@@ -252,9 +252,17 @@ with worst deviation 5.16e-10, including the formerly failing `d=46` control.
 `JacobiSemantics.lean` itself compiles with standard foundational axioms.
 
 The broader checks completed: 243 imaginary-class formula tests (worst
-1.034e-15), 182 real-unit ratio tests (0 mismatches, 5 no-unit-found rows), and
-Hurwitz comparisons within 5.74e-16. The supplied 24318-row dense table has no
+1.034e-15), 176 real-unit ratios verified (0 mismatches; six no-unit-found
+cases skipped, not passed), and Hurwitz comparisons within 5.74e-16. The supplied 24318-row dense table has no
 nonpositive sign and minimum scaled value 5.190508052 at `d=-163`; its extrema
 and exact row count were reproduced. That table is numerical evidence, not a
 universal sign theorem. A separate large-d probe attempted here exceeded the
 VM's memory on an unblocked table and was not used as a validation.
+
+## Corrected numerical audit accepted
+
+The resubmitted `smx1yko1h/m6` package is accepted as a scoped semantic and
+numerical audit. Its actual denominator correction was re-run and is preserved.
+The analytic swarm has ended with eight accepted scoped results; there are no
+pending reports in that run. No near-one sign, L-one bound, native coefficient
+bridge, or unconditional conjecture closure follows from this acceptance.

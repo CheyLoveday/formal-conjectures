@@ -124,14 +124,14 @@ because `Σ_a χ(a) = 0`), evaluated by shifted Euler–Maclaurin and vectorised
    conductor.
 2. `L(1,χ_D)` vs `2πh/(w√|D|)` with `h` counted from reduced **definite** forms:
    243 imaginary quadratic fields, worst deviation `1.0e-15` (`checks2.py` V1).
-3. `L(1,χ_D)·√D/(2 log ε_D)` is a positive rational integer for the 182 real
-   quadratic fields whose fundamental unit the Pell search found, `0` mismatches
-   (`checks2.py` V2).  Six fields (`d = 151, 166, 199, 211, 214, 271`) were
-   skipped: their units exceed the brute-force bound, and the continued-fraction
-   route was not implemented, so they are simply absent from the check rather than
-   silently passing.  (Reduced **indefinite** forms count `h × period length`, not
-   `h`; naive counting there is wrong, which is why the real-quadratic check uses
-   the Pell unit `ε_D` and integer arithmetic instead of counting forms.)
+3. `L(1,χ_D)·√D/(2 log ε_D)` is a positive rational integer for the **176** real
+   quadratic fields `2 ≤ d < 300` whose fundamental unit the Pell search found,
+   `0` mismatches.  Six fields (`d = 151, 166, 199, 211, 214, 271`) are **skipped,
+   not passed**: their units exceed the brute-force bound and the continued-fraction
+   route was not implemented, so `checks2.py` prints them as `SKIPPED` (`V2` line:
+   `176 verified, 6 skipped, 0 mismatches`).  (Reduced **indefinite** forms count
+   `h × period length`, not `h`; naive counting there is wrong, which is why this
+   check uses the Pell unit `ε_D` and integer arithmetic instead of counting forms.)
 4. `L(31/32,χ_D)` vs a 40-digit `mpmath` Hurwitz sum: agreement `2e-16`
    (`checks2.py` V3).
 

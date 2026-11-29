@@ -87,5 +87,6 @@ audits. This is a completed component, not the unconditional theorem.
 probe's hardcoded odd denominator with the actual `J_mathlib(d,2)` factor,
 the corrected probe passes 48 checks (worst error `5.16e-10`) including
 `d=46`. The class/unit/Hurwitz checks and dense-table extrema are retained.
-Full member resubmission is pending; this is bounded numerical evidence, not
-a proof of a sign or quantitative L-one estimate.
+The corrected resubmission is accepted as bounded numerical evidence. The
+analytic swarm is complete at its scoped directions, not at the unconditional
+sign or quantitative L-one estimates.

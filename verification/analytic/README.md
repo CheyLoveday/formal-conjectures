@@ -50,15 +50,15 @@ previous `d=46` discrepancy is resolved. The file and regression log are
 preserved in `verification/reports/`.
 
 `checks2.py` also completed: class-formula comparison for 243 imaginary
-quadratic fields has worst difference `1.034e-15`, 182 real quadratic checks
-have zero ratio mismatches (with five explicitly reported no-unit-found rows),
-and four Hurwitz comparisons agree within `5.74e-16`. The dense table has
+quadratic fields has worst difference `1.034e-15`. The 176 real quadratic
+ratios have zero mismatches; six no-unit-found cases are explicitly skipped,
+not passed. Four Hurwitz comparisons agree within `5.74e-16`. The dense table has
 24318 nonzero core values with all signs positive and minimum scaled value
 about 5.19050805. Its extrema were recomputed independently, but the entire
 dense table was not regenerated. These are bounded numerical checks, not a
 near-one sign proof or a uniform quantitative estimate.
 
-This theorem/numerical report was initially rejected for the probe defect.
-The corrected artifact passes the coordinator's checks; the member's formal
-resubmission and verdict are still pending. No native `chi d n = jacobiSym n d`
+The initial probe defect was rejected and corrected. The resubmitted artifact
+was rechecked and accepted as a scoped semantic and numerical audit. The analytic
+swarm is complete at those scoped directions, not at the global theorem. No native `chi d n = jacobiSym n d`
 bridge or quantitative L-one result is inferred from this coefficient family.

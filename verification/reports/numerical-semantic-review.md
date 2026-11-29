@@ -20,3 +20,10 @@
 Formal resubmission by the member is pending at the time of this bundle. This
 is not a case-closed near-one sign or Pintz bound and does not implement a
 bridge from the reciprocal Jacobi coefficient family to native `chi`.
+
+## Resubmission verdict
+
+**Accepted as a scoped semantic and numerical audit.** The corrected probe and
+its native Lean semantic declarations were rechecked, and `smx1yko1h` has now
+ended with eight accepted scoped results. No near-one sign/nonvanishing result,
+quantitative L-one bound, or full A343099 closure is asserted by that verdict.
