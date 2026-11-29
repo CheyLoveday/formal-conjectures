@@ -1,4 +1,12 @@
-# Landau coefficient audit (narrow scope)
+# Analytic components
+
+## New generic Pintz donor replay, not a production supplier
+
+The separate 640-line quantitative donor identified in the local `PINTZ_CUTOFF.md` document has now been read and replayed on Lean 4.35.0. It compiles from `Mathlib` alone in 13.92 s. An exact application to `A343099.PintzCutoff.GeneralPintzLower` also compiled; `PintzData.one_le`, `sum_conv_ge`, and the native application report only the allowed standard axioms. Receipt and source/license boundaries: [pintz-generic-replay.md](../reports/pintz-generic-replay.md).
+
+This is **not** a completed production formalization of `GeneralPintzLower`: the pinned donor has no explicit reuse licence and has been kept only as a research replay in `.scratch/`. A new properly attributed formalization is needed for a production supplier. Nor does this close `LOneLower`: the required near-one `OddIntervalSign`, equivalently the native interval nonnegativity on `[19/20,1)`, is still unproved. The much larger near-one donor closure was not built.
+
+## Landau coefficient audit (narrow scope)
 
 `LandauCoeffs.lean` proves local geometric-sum and multiplicative divisor-sum
 nonnegativity for `jacobiAF d n = jacobiSym d n`, plus the `(1,∞)` positivity
@@ -62,3 +70,24 @@ The initial probe defect was rejected and corrected. The resubmitted artifact
 was rechecked and accepted as a scoped semantic and numerical audit. The analytic
 swarm is complete at those scoped directions, not at the global theorem. No native `chi d n = jacobiSym n d`
 bridge or quantitative L-one result is inferred from this coefficient family.
+
+## Reviewed real-Abel and Pintz arithmetic components
+
+`RealAbelSign.lean` (accepted m3) proves unconditional positivity at 1 and on
+`[1,∞)` for the actual native real-Abel value, proves the odd-support ordered
+sum convergence via the exact χ(2) = -1 factor `1 + 2^{-s}`, and reduces
+`OddIntervalSign` to interval nonnegativity. It also gives the `H2` assembly
+from an explicitly supplied zero-free strip. This is not a proof of that strip
+or of sub-one L-function continuation, nor a quantitative L-one bound.
+Coordinator rerun of the submitted build: 7.674 s; its 21 new exports and the
+20 supporting bridge exports all use only the allowed foundational axioms.
+
+`PintzAudit.lean` (accepted m6) audits the exact exposed `GeneralPintzLower`.
+It proves `1 ≤ a 1` and the elementary nonnegative-series and regulator-arithmetic
+steps. In particular it shows the usual minimal elementary regulator bound is
+insufficient at the required scale, and converts L-one/density into a direction
+opposite to what was already available. The real-quadratic class-number formula
+is an explicit conditional premise in `loneLower_iff_regulator`, not a locally
+proved supply. The full Pintz theorem, actual candidate L-one lower bound, and
+OddIntervalSign all remain open. Coordinator compilation: 3.538 s with all eight
+reports standard-axiom clean.

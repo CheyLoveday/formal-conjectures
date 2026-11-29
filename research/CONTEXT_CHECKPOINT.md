@@ -1,228 +1,269 @@
 # A343099 current checkpoint
 
-## Proof status and current work
+## Bottom line
 
-The unconditional `OeisA343099.israel_three_odd_squares_conjecture` classification
-is **not proved in this repository**. The native development remains conditional.
-Important scoped components are proved, including
-`A343099.PintzCutoff.RootLower`. Both external H1/H2 pull requests are merged,
-but their proof files have not been replayed or independently checked here.
-Merged upstream is not proved here; source identified is not input admitted.
-
-Read [closure-routes.md](closure-routes.md) for the alternative Gauss–Tatuzawa,
-squarefree-Gauss/Abel, quaternion/Pintz and Shallit-qualified hybrid routes.
-Read [external-suppliers.md](external-suppliers.md) for the externally verified
-records and the actual source boundary. The older
-[workstreams/STATUS.md](workstreams/STATUS.md) is chronological and contains
-superseded statements; this file and those two files are the current account.
-
-A new eight-member Ultramath run `smx23gemu` started in this session with
-`deepseek/deepseek-v4.1-flash`, a 180-minute deadline and 120 steps per member.
-Its directions are independent PT2–PT6, squarefree/full Gauss, and the actual
-analytic sign/lower estimate. All previous three runs named below are complete;
-their accepted scoped results are not completions of the original theorem.
-
-## Target and verification constraints
-
-The public declaration is at recorded commit
-`89664b0555f0eaeca45611bed2d2f78c454211fa`; its upstream `sorry` body is not
-evidence. For `n ≡ 3 (mod 8)`, the registered predicate for three distinct
-positive odd squares is to be equivalent to exclusion of
+The unconditional public theorem
+`OeisA343099.israel_three_odd_squares_conjecture` is **not proved**. The public
+statement is recorded at upstream commit
+`89664b0555f0eaeca45611bed2d2f78c454211fa`; its placeholder proof is not
+evidence. For `n ≡ 3 (mod 8)`, it asks for representation by three distinct
+positive odd squares exactly outside
 `{3,11,19,27,43,51,67,99,123,163,187,267,627}`.
 
-Environment: Lean 4.35.0 (`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`),
-Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. Allowed axioms are only
-`propext`, `Classical.choice`, `Quot.sound`. No `sorry`, new axioms,
-`native_decide`, or substituted hypotheses. The VM has four CPUs and about 15
-GiB RAM: a Mathlib-alone PT5 replay used 7 GiB peak resident memory, so heavy
-builds must not be multiplied. The unblocked `D = 10^8` numerical probe failed
-by exhausting memory and is not evidence.
+Allowed axioms remain only `propext`, `Classical.choice`, and `Quot.sound`.
+No `sorry`, custom axiom, `native_decide`, weakened statement, or substituted
+hypothesis is accepted. Ordinary `decide`, `decide +kernel`, and `norm_num` are
+used for bounded computations. Lean is 4.35.0 and Mathlib is commit
+`56a005855ea17e0b0958f73ec801ae140b0a1679`.
 
-Local branch: `codex/a343099-completion`, at `81cc79e8` before this checkpoint's
-new research/adapter additions. The connected repository's tracked branch is at
-`45a887c2`. Unrelated `.skill/` and `verification/__pycache__/` remain unstaged.
-The ignored `.ultramath/` and `.scratch/` are research stores, not durable
-project proof dependencies.
+See [closure-routes.md](closure-routes.md) for separated alternative routes,
+[external-suppliers.md](external-suppliers.md) for source boundaries, and the
+READMEs under `verification/` for per-component receipts. Chronological notes
+in `workstreams/STATUS.md` are older context, not the current dependency graph.
 
-## Completed and checked local components
+## New verified quaternion assembly
 
-1. **Exact root-density supplier, now closed.** For squarefree `d ≡ 3 (mod 8)`
-   and arbitrary natural `X`,
-   `A343099.Recover.roots_card_eq_partialCoeff` proves
-   `((A343099.RootDensity.roots d X).card : ℤ) =
-     A343099.FiniteConvolution.partialCoeff (A343099.JacobiCharacter.chi d) X`.
-   `A343099.RootConsumerCheck.rootLower` discharges the actual
-   `A343099.PintzCutoff.RootLower` at `X = d^4`, not a renamed premise. This is
-   a reconstruction through CRT, simple-root Hensel lifting, ramified and
-   unramified prime-power counts, multiplicativity and reindexing, not recovery
-   from `ConcreteDensity.lean`. Coordinator replay: 13.18 s, standard axioms.
-   Sources: `verification/root-equality/` and its README. Do not reconstruct
-   this result again; `.ultramath/smx1yknqk/{m1,m3,m5}` is earlier substrate.
+`verification/transport/PT2Normalize.lean` is the preserved accepted m4 file
+from `smx25u2fd`, not the failed `.scratch/transport-closure/PT2Complete-draft.lean`.
+Its main export `A343099.PT2Lift.exists_norm_p_eigen` constructs general integral
+`β,δ` with
 
-2. **Structural infrastructure.** Reduction, root tracking, root-pair counts,
-   boundary/interior counting, finite 142-chunk core, multiplier lifting and all
-   13 exceptions being bad are compiled in the conditional main development.
-   `GaussPrimitiveExistence` makes 24 distinct images from one primitive
-   representation, but not the full Gauss representation/class inequality.
-   `verification/native/BadCoreSeed.lean` gives odd coprime `a,b` with
-   `d = 2a²+b²` and prime support `1,3 mod 8` for squarefree bad `d`.
-   `RootPairLower.lean` proves exact `nCount d = 2^(ω(d)-1)` under prime
-   support and bridges archive/main counts. It does not prove `SquarefreeGauss`.
-
-3. **Quaternion components, partial.** `verification/transport/QuatAPI.lean`
-   supplies integral transport and PT2.3 norm-2p/norm-3p rescaling;
-   `Transport.lean` gives PT3 and the PT4 commuting sandwich;
-   `PureNormForm.lean` and `PT2Support.lean` supply divisibility, box support
-   and anticommutation controls. PT2.1, its complete norm-p lift, PT4's nonzero
-   centralizer coefficient, PT5/PT6 and the native counting assembly remain.
-   Integral general `β` must be retained: purity fails (counterexample 187, 7).
-
-4. **Analytic components, partial.** `verification/analytic/SignObligations.lean`,
-   `LFunctionBridge.lean` and `Controls.lean` prove continuity, positivity at 2,
-   the native/continued L-function bridge for `s > 1` and at `s = 1`, reality
-   controls and nonvanishing on `[1,2]`. The sub-one bridge remains open; an
-   actual native real-Abel sign route could bypass it.
-   `verification/native/PintzScalarBudget.lean` proves the sharper scalar cutoff
-   constant `(18/5)*32*(8 log 10 + 16)/10^4 ≈ 0.39652624`; `1/2` is enough for
-   that scalar comparison. It is not the quantitative `L(1)` lower estimate.
-   The donor's 2924-module closure was not built here (RadicalWindows/Sobolev
-   gates 2690), and its 7/8 result is not admitted or a sign/lower bound.
-
-5. **Corrected numerical semantic audit.** Actual Jacobi local factors at 2 are
-   now used, with 48 controls passing to worst `5.16e-10`, including even `d`
-   and `d=46`. The supplied 24318-row table was analyzed (not wholly
-   regenerated): no nonpositive entries, minimum `L_-163(31/32) =
-   0.229426733936`, scaled minimum `5.190508052482` at `-163`. Class/Hurwitz/
-   unit checks have small numerical discrepancies; 151,166,199,211,214,271
-   are skipped in the real-unit test, not passed. This is bounded numerical
-   evidence, never a universal sign or effective constant.
-
-## PT5 replay and the next adapter (not source closure)
-
-Coordinator replay, in this session:
-
-```
-lean -o .scratch/pt5-replay/PT5Arith.olean .ultramath/smx1yknwj/m5/PT5Arith.lean
+```lean
+Quaternion.normSq β = (p : ℤ) ∧
+  A343099.PT22.seedZ a b * β = r • β + (p : ℤ) • δ
 ```
 
-succeeded in 9.12 s, maximum RSS 7,010,132 KiB. All 18 printed theorems use only
-standard axioms. The module proves boundary/no-small-split results **from its
-explicit `Transport`/`TransportInt` equation**, not PT2–PT4 or unconditional
-closure. It includes the adverse `d=59` witness: `TransportInt 59` is false.
-No `TransportInt` theorem should therefore be asserted for arbitrary squarefree
-`d ≡ 3 (mod 8)`.
+for an odd prime `p` and a nonzero residue root `r` of `-(2a²+b²)`. It also
+supplies the `M6.IsDiv` version and `transport_seed_of_pt22`. No purity of `β`
+is required. It uses the sharp box bound `N(B) ≤ 4⌊√p⌋²`, the norm trichotomy,
+`M6.normalize_two`/`normalize_three`, and coordinatewise cancellation only for
+the central scalars 2 and 3. In particular `N(B)<4p` alone would not exclude
+the `3p` branch at `p=3`. Coordinator replay previously took 3.28 seconds; its
+17 printed declarations all have standard axioms. The focused rerun before the
+PT5 assembly also succeeded.
 
-The reported (still uninspected) Shallit declaration
-`primitive_norm_equation_of_bad_split` is in
+`verification/transport/PT5QuaternionTarget.lean` now compiles. The remaining
+error was solely the scalar-action cast in its `hcong` proof. Mapping the
+additive eigenline first and simplifying with `Int.cast_smul_eq_zsmul` fixes
+it; no upstream PT2/PT4 statement was changed and β remains a general integral
+quaternion. Its checked exports are:
+
+```lean
+A343099.QuaternionTarget.transport_at_root
+A343099.QuaternionTarget.transportInt_of_squarefree_bad
+A343099.QuaternionTarget.upperCount_of_squarefree_bad
+A343099.QuaternionTarget.squarefreeObstructions_of_squarefree_bad
+A343099.QuaternionTarget.target_of_pintz_lower
+```
+
+`target_of_pintz_lower` has exactly the form
+
+```lean
+(lower : A343099.PintzCutoff.LOneLower) : A343099.Target
+```
+
+All five `#print axioms` outputs
+are `[propext, Classical.choice, Quot.sound]`. Focused lean exit 0 took 4.93
+seconds; log `.scratch/PT5QuaternionTarget.second.log`.
+
+The exact native registered consumer was added to
+`verification/native/InterfaceAudit.lean`:
+
+```lean
+A343099.QuaternionTarget.registeredTarget_of_pintz_lower
+  (lower : A343099.PintzCutoff.LOneLower) :
+    A343099.RegisteredSpec.MainType
+```
+
+It compiled with standard axioms, exit 0 in 2.41 seconds; log
+`.scratch/PT5QuaternionTarget.consumer.log`. This is a check of the native
+`RegisteredSpec` statement, not an elaboration of the separately recorded public
+Lean declaration. No upstream merge record was used as proof input.
+
+## What remains on this route — one analytic premise
+
+Following the actual final consumer `PintzCutoff.target_from_pintz`, the route
+uses:
+
+```text
+SquarefreeObstructions → UpperCount → RootLower → LOneLower → native Target
+```
+
+The new quaternion assembly supplies the first two without an external wall
+equation. `A343099.RootConsumerCheck.rootLower` was already proved from the
+actual root cardinality equality at `X=d^4`. The remaining route input is
+`LOneLower`:
+
+```lean
+∀ d, A343099.Consolidated.Cutoff.LargeBad d →
+  1 / (2 * (Real.log (d : ℝ) + 16)) ≤ A343099.JacobiAbel.Lreal d 1
+```
+
+This is a substantive estimate for every large bad candidate, not a finite
+check, a clean-axiom technicality, or the already-proved positivity at `1`.
+`GeneralPintzLower` plus `OddIntervalSign` is one candidate route to it, not a
+new required assumption of the quaternion assembly itself.
+
+**Additional analytic replay.** The separate 640-line quantitative donor
+linked in the original `PINTZ_CUTOFF.md` has now been inspected and compiled on
+Lean 4.35.0 (13.92 s, `Mathlib` alone). Its exact application to native
+`GeneralPintzLower` compiled too, and all three relevant axiom reports are
+standard. It is distinct from the unbuilt 2,924-module near-one proof. The
+pinned donor has no explicit reuse licence, so its source and adapter are kept
+in `.scratch/` and are not production dependencies; a new properly attributed
+formalization is required. Also, the generic theorem's nonnegativity hypothesis
+on `[19/20,1)` remains a real gap. Native `OddIntervalSign`, equivalently that
+interval sign, is still open, so this replay does not prove `LOneLower`.
+See [pintz-generic-replay.md](../verification/reports/pintz-generic-replay.md).
+
+In the PT2--PT4 transport derivation, `q` is an odd prime with a specified
+nonzero split root, `4q²<d` is the relevant no-small-split use, and the PT4.1
+nonzero-coefficient theorem supplies the needed `k≠0`. The upper-count proof
+uses the genuine native converse `PrimeTransport.upper_count_of_boundary`,
+not the one-direction `SquarefreeBoundary.upper_count_forces_no_interior`.
+The primitive-seed hypotheses, `3<d` guards in their original results, and
+arbitrary nonzero-root quantifiers must be retained. Nothing here supplies a
+full Gauss correspondence or makes the analytic bound unnecessary.
+
+## Alternative routes (not cumulative prerequisites)
+
+1. **Classical Gauss--Tatuzawa:** full `OneSidedGauss`, including nonfundamental
+   discriminants, plus an effective class/form comparison.
+2. **Squarefree Gauss + Abel:** squarefree Gauss, `AbelComparison`, and a real
+   candidate sign; `RootLower` is already supplied.
+3. **Quaternion/Pintz:** the now compiled conditional assembly above, with
+   `LOneLower` as its sole native argument.
+4. **Shallit-qualified hybrid:** a source-qualified wall equation on squarefree
+   bad cores, plus `LOneLower`. The conditional
+   `PT5ConditionalTarget.target_of_wall_and_pintz_lower` already takes precisely
+   those arguments. The reported external Shallit declaration has not been
+   inspected or replayed here and is not used by the independent quaternion
+   assembly.
+
+The genuine blockers of the classical routes remain full one-sided Gauss,
+`BadSquarefreeClassNumberComparison` or an equivalent effective reduced-form
+lower bound, squarefree/non-squarefree structural control, and the appropriate
+analytic sign or lower estimate. These must not be accumulated spuriously onto
+the route actually used. `NonSquarefreeBadUpper` is a separate nonfundamental
+input of its own route; badness descending to a squarefree core does not make
+primitivity descend. On the squarefree bad branch used in earlier structural
+audits, Gauss and the root-pair upper count have no slack; this does not prove
+either input.
+
+## Already established components
+
+* Reduction, the finite 142-chunk core, root tracking, root-pair bounds,
+  representation/form bridges, multiplier lifting, and all 13 exceptions being
+  bad were previously compiled in their respective main/native environments.
+* `RootPairLower.lean` and the main `OneSidedGauss` interfaces are reviewed;
+  one primitive representation gives 24 distinct images but not a complete
+  Gauss correspondence.
+* `SquarefreeBadCase.lean`, `MinimalBadInterface.lean`,
+  `CandidateGauss.lean`, and `GaussOrbitCount.lean` preserve checked structural
+  or conditional results and finite candidate certificates, not a general
+  nonfundamental Gauss proof.
+* `PT21.lean`, `PT22.lean`, and `PT4NonzeroCentralizer.lean` supply the
+  pure-seed eigenspace/box instrument and the PT4.1 nonzero coefficient,
+  including the non-vacuous 187,7 control.
+* `RealAbelSign.lean` proves native `Lreal` positivity at `1` and on
+  `[1,∞)`, exact odd-support convergence with the factor `1+2^{-s}`,
+  equivalence of `OddIntervalSign` with native interval nonnegativity, and
+  reductions to a fixed-width zero-free statement. It does **not** prove that
+  statement.
+* `PintzAudit.lean` contains conditional regulator/class-number reductions;
+  its explicit real class-number formula is not admitted as a proved supply.
+* `PintzScalarBudget.lean` proves only the scalar cutoff, not the quantitative
+  `L(1)` estimate.
+* The native L-function bridge supplies continuity, a positive anchor at `2`,
+  correspondence at `s>1` and `s=1`, and nonvanishing on `[1,2]`. The general
+  sub-one continuation bridge and actual near-one zero-free interval/sign remain
+  open. `GeneralPintzLower` has the newly replayed donor application described
+  above, but is not yet a licensing-cleared production module; `LOneLower` and
+  the actual candidate interval sign remain open.
+
+The main and native trees both declare `A343099.Bad` with incompatible meanings
+and must never share a combined import environment. Keep all main/native replay
+separation enforced by `verification/build_native_additions.py`.
+
+## Source and evidence boundaries
+
+Upstream merges are not local replays. PR 84653 (H1) merged 2026-11-29
+16:39:58 UTC, merge SHA `3c0572826088cfcf51f014fc5447dc205f229367`;
+PR 84668 (H2) merged 16:40:22 UTC, SHA
+`61e7810eb74e531cb1e3de722da85b93f8d91b59`. Only merge records/file inventories
+were inspected; their source files have not been elaborated here.
+`primitive_norm_equation_of_bad_split` in
 `lefttosolve2/open-math-agents/proofs/oeis-a004432.lean`, revision
-`f819bc658afbbdf8af8329decacc6335d1f13c9d` at commit `f819bc658`. The reported
-form is `d*k² + b² = c*p²`, `c ∈ {1,2,4}`, with `p ∤ k`. The immediate elementary
-adapter is: `c=2` impossible modulo 4 for `d ≡ 3 (mod 8)` and odd `p`;
-`c=1` gives the `c=4` equation by doubling `k,b`; `c=4` is already in transport
-shape. **A nonzero transport coefficient remains an explicit requirement**:
-`p ∤ k` alone does not exclude `k=0`. If `p ∤ b` from the split root is supplied,
-primality does force `k ≠ 0` in the displayed equation. This distinction must be
-kept until the literal source theorem and consumer bridge exist.
+`f819bc658afbbdf8af8329decacc6335d1f13c9d`, is only a reported supplier.
+`LValueContinuation.lean` and `ConcreteAbel.lean` are likewise identified but
+not qualified. Do not infer their interfaces or admit them without inspection.
+Earlier raw-source requests returned 404 and subsequent GitHub API access hit
+429. Do not retry those requests or seek workarounds/credentials.
 
-An adapter proving only those algebra/parity steps plus exact native PT5
-`reducedForms` consumers is useful, but is neither the Shallit theorem nor an
-independent PT2–PT4 proof. In particular the `c=4` output alone must not be
-silently substituted for a source theorem not inspected here.
+Negative controls to retain:
 
-**Update, implemented and focused-replayed:** `verification/transport/PT5Arith.lean`
-now preserves the original file byte-for-byte; `PT5WallAdapter.lean` proves the
-three case conversions, derives `k ≠ 0` from `p ∤ b`, and discharges the literal
-native no-small-split, `Canonical` boundary and no-interior consequences. Focused
-compile took 2.27 s; all ten exports have standard axioms.
+* `d=59` rejects blanket badness/boundary claims: it is squarefree, `3 mod 8`,
+  not bad, and has a small split.
+* A pure norm-`p` β can fail at `d=187,p=7`; only β purity is unnecessary.
+  Normalized `B` or β can be general integral quaternions.
+* Reverse normalized coverage fails at 35 and 51; primitive Gram shortcuts at
+  171 and 219. There is no global polynomial construction family.
+* `n=3` demonstrates the need for the `3<n` guard in `OneSidedGauss`.
+* Landau coefficient positivity does not yield near-one sign: the `ζL` pole at
+  `1` blocks the routine entire-function argument. Nonvanishing on `[1,2]` is
+  not a near-one interval sign or quantitative lower bound.
+* The 508/508 root-pair comparisons through 5000, including 29 interior-free
+  squarefree cases, are not the original classification or a proof of equal
+  difficulty. The weaker transport relation does not imply equivalence with the
+  external `q∤k` restricted formulation.
+* Bounded numerical controls/sparse numerical tables cannot establish a uniform
+  sign or lower bound. The corrected 48-control audit has worst error
+  `5.16e-10`; the supplied 24318-core table has minimum
+  `L_(-163)(31/32)=0.229426733936`, scaled minimum `5.190508052482`. Six real
+  unit cases (151,166,199,211,214,271) were skipped, not passed. The unblocked
+  `D=10^8` probe exhausted memory, and the 2924-module donor proof was not built.
 
-The needed native boundary-cover converse was then found already present as
-`TransportBoundaryCount.lean`'s `PrimeTransport.upper_count_of_boundary`; it was
-missing from the expanded build list, not from the source tree. That source and
-`PrimeTransport.support_of_bad` were separately compiled. New
-`PT5NativeUpper.lean` proves the exact native upper count, `UpperCount`, and
-bad-core `SquarefreeObstructions` from a wall supplier, without Gauss. New
-`PT5ConditionalTarget.lean` proves
+## Repository and reproduction state
 
-```
-target_of_wall_and_pintz_lower
-  (hWall : ∀ d, Squarefree d → Bad d → WallEquation d)
-  (lower : PintzCutoff.LOneLower) : A343099.Target
-```
+Branch: `codex/a343099-completion`, connected repository
+`CheyLoveday/formal-conjectures`, last verified pushed commit
+`491457ec255901fa9f35fb98d2b04a12d8b6b951`. The new PT2/PT5 files, their driver
+and audit changes, and the earlier reviewed packages are not yet committed.
+Unrelated `.skill/` and `verification/__pycache__/` are untracked and are not
+part of the proof package. `.scratch/` and `.ultramath/` are research stores,
+not durable dependencies.
 
-with only standard axioms. These are the two actual missing inputs for this
-hybrid assembly, not completed results. The literal external theorem still needs
-to be inspected, including compatibility with every nonzero split root, and the
-$L(1)$ lower estimate remains substantive open work. See [wall-adapter.md](wall-adapter.md).
-First expanded replay, `jmx23oicp`, including both initial PT5 files, exited 0 in
-177 s. The later upper-count/target additions were then included in full replay
-`jmx23w5j2`, which exited 0 in 221 s; log `.scratch/wall-target-replay.log`.
-That complete replay printed standard axioms for the new target and both
-separate interface audits.
+`verification/build_native_additions.py` now includes PT2Normalize and
+PT5QuaternionTarget, with the registered native consumer check in the existing
+native `InterfaceAudit`. The failed PT2Complete draft remains excluded.
+Previous full separate replays `jmx23w5j2` (221 s) and `jmx265x3w` (238.46 s)
+passed before these additions. A fresh full replay of the expanded build is
+was run as job `jmx27vezp` and passed: exit 0 in 368.33 s, log
+`.scratch/quaternion-assembly-replay.log`. A script collected the axiom reports
+from every replay log: 448 native and 123 main reports, all with only the
+allowed three axioms. Earlier accepted `smx23gemu` and `smx25u2fd` scoped
+components are preserved separately as documented above.
 
-- **A: independent Gauss–Tatuzawa.** Full `OneSidedGauss`, including
-  nonfundamental cases, followed by an effective class/form comparison or a
-  valid `ReducedFormLowerBound` with `0 < C ≤ 14`.
-- **B: squarefree Gauss + real Abel.** `SquarefreeGauss`, `AbelComparison` and
-  a restricted sign for the actual candidate population. RootLower is proved.
-  `LValueContinuation.lean` and `ConcreteAbel.lean` are identified archived
-  suppliers, not locally admitted proofs. Direct native real Abel need not
-  require the complex sub-one continuation bridge.
-- **C: quaternion + Pintz.** A squarefree upper count/obstruction, the proved
-  RootLower, and `GeneralPintzLower` with `OddIntervalSign` (or a checked
-  replacement). PT2.1/PT4/PT5/PT6 remain independent structural work.
-- **Shallit hybrid.** A source-qualified norm equation can bypass PT2–PT4 after
-  its exact adapter and factor-pair/count bridge are checked. It still needs
-  the Pintz computation and does not close independent quaternion transport.
+Prior accepted swarms `smx23gemu` and `smx25u2fd` are complete and have no
+pending reports. They certified scoped conditional/structural artifacts, not the
+conjecture. The current bounded run is `smx27oj82`, using
+`deepseek/deepseek-v4.1-flash`, six members, 360 minutes and 150 model calls per
+member. It is reviewing the exact assembly/analytic interfaces and investigating
+the quantitative lower bound. Review each eventual submission independently;
+do not call it closure merely because transport now compiles.
 
-The main remaining mathematical blocker is an effective sign or lower bound for
-the actual candidate characters. A structural supply alone cannot close the
-public classification. `SquarefreeGauss` on the branch where it is used is the
-native bad upper-form bound (see `verification/reports/squarefree-gauss-assessment.md`),
-not a third independent structural theorem.
+Next steps:
 
-## Source access and prohibited repetitions
-
-The H1/H2 merge records verified by API are
-`lefttosolve2/open-math-agents#84653` (merged 2026-11-29 16:39:58 UTC, merge
-SHA `3c0572826088cfcf51f014fc5447dc205f229367`) and `#84668` (16:40:22 UTC,
-merge SHA `61e7810eb74e531cb1e3de722da85b93f8d91b59`). Only their file
-inventories—not their bodies or local checker receipts—are verified here.
-The historical analytic sources are in the earlier authenticated `odskills`
-intake snapshot described by `external-suppliers.md`. These artifacts must be
-obtained through that authorized channel and elaborated; do not guess their
-statements. Earlier raw URLs returned 404; subsequent GitHub API requests hit
-429. Do not repeat those requests or work around the refusal/rate limit.
-`platform_request` without a configured service does not provide another
-authenticated archive channel. Do not request or invent credentials.
-
-Other settled negative controls: normalized reverse representations fail at
-35 and 51; universal primitive Gram lifts at 171 and 219; no global polynomial
-root-construction family; `n=59` rejects blanket boundary claims; `n=3` proves
-`3<n` necessary in OneSidedGauss; Landau coefficient positivity cannot provide
-near-one sign because the `ζL` pole at 1 blocks it; the full tree's
-`A343099.Bad` collides with native `A343099.Bad` and builds must stay separate.
-Historical timeout/OOM is not formal impossibility: the corrected dependency-
-isolated expanded replay succeeded in about 164 s with standard axioms.
-
-## Reproduction and handoff order
-
-- Main: `make check` (previously 5.20 s).
-- Current full separate native/main replay: `python3 verification/build_native_additions.py`;
-  job `jmx23w5j2` exited 0 in 221 s, log `.scratch/wall-target-replay.log`.
-  It includes PT5, the native upper count, the conditional target, root equality
-  and both separate audits. Initial PT5 integration replay `jmx23oicp` also
-  exited 0 in 177 s.
-- Earlier full replay exited 0 in about 164 s, log
-  `.scratch/root-and-analytic-replay-final.log`. Old `jmx1zw49l` failed;
-  superseding `jmx20i71v` exited 0 (~156 s).
-- The previous root, analytic and quaternion runs are `smx1yknqk`, `smx1yko1h`
-  and `smx1yknwj`; each accepted only its stated scoped components.
-- No earlier run is live: the newly started current run is `smx23gemu`.
-
-Next: inspect the exact external wall equation and prove its bridge to
-`WallEquation` on every nonzero split root; establish `PintzCutoff.LOneLower`
-or its two independently named analytic suppliers; judge each live Ultramath
-report. The conditional native adapter/target and full separate replay are done,
-not pending. Only then assemble and independently replay the exact original
-public declaration. Do not claim closure from the new conditional target,
-numbered upstream merges, clean axioms alone or numerics.
+1. The expanded separate native/main replay `jmx27vezp` passed, exit 0 in
+   368.33 s (log `.scratch/quaternion-assembly-replay.log`). Its 448 native and
+   123 main axiom reports contain only the three allowed axioms. Commit/push the
+   verified structural conditional assembly only after the file inventory is
+   rechecked.
+2. Judge `smx27oj82` submissions against exact declarations and fresh compilations.
+3. Resolve the genuine analytic gap: a quantitative Pintz-type bound or a
+   sufficient checked alternative; a fixed-width real zero-free interval plus
+   the separately missing `GeneralPintzLower` suffices through that specific
+   route. No finite numerical scan substitutes for these.
+4. Only after `LOneLower` (or a route-equivalent analytic input) is discharged,
+   replay the actual original public declaration independently. Until then,
+   state exactly what is proved: conditional native quaternion/Pintz closure.

@@ -29,6 +29,22 @@ root-equality replay uses only `propext`, `Classical.choice`, and `Quot.sound`.
 Conditional final assemblies must not be conflated with the original upstream
 classification or any of its independent reconstruction routes.
 
+## Independent quaternion update — structural assembly checked
+
+`verification/transport/PT2Normalize.lean` now proves the general integral normalized norm-p eigenline lift and its PT3 transport. `verification/transport/PT5QuaternionTarget.lean` has been focused-compiled after a local quotient scalar-cast correction. Together with the already proved `RootLower`, it supplies all three structural arguments of `PintzCutoff.target_from_pintz`: squarefree obstructions, the exact native upper count, and the root lower bound. No Shallit premise is used. Its five new declarations and the exact native consumer `A343099.QuaternionTarget.registeredTarget_of_pintz_lower : A343099.RegisteredSpec.MainType` have only the three permitted axioms. Focused compile receipts are in `.scratch/PT5QuaternionTarget.second.log` and `.scratch/PT5QuaternionTarget.consumer.log`; the expanded full replay `jmx27vezp` passed, exit 0 in 368.33 s, with only standard-axiom reports.
+
+The quaternion/Pintz route therefore now has one remaining argument, not a new structural correspondence or a hidden wall equation:
+
+```lean
+A343099.PintzCutoff.LOneLower =
+  ∀ d, LargeBad d →
+    1 / (2 * (Real.log (d : ℝ) + 16)) ≤ JacobiAbel.Lreal d 1
+```
+
+This is still open; the unconditional public conjecture is not proved. GeneralPintzLower plus OddIntervalSign is only one prospective way to discharge it. The focused run `smx25u2fd` is finished with bounded normalized PT2 success; the current `smx27oj82` run investigates the analytic estimate and audits the new consumer, and has not been accepted as an analytic solution.
+
+The earlier table and route notes remain useful for alternatives. Statements below that PT2 normalization or its full transport assembly are pending describe their historical state, superseded by this update and the explicit historical closure notes below. The failed `.scratch/transport-closure/PT2Complete-draft.lean` is still excluded.
+
 ## Separated sufficient routes
 
 The table describes alternative, not cumulative, ways to supply the final
@@ -136,8 +152,11 @@ lemmas do not themselves provide the missing interval sign or Pintz bound.
    WallEquation d` (every nonzero split root); do not infer it from the
    reported theorem without inspecting its exact statement. The second
    remaining hybrid input is `PintzCutoff.LOneLower`.
-3. **ATK-03 — Continue independent quaternion transport.** PT2.1, the nonzero
-   centralizer coefficient, and PT5/PT6 are still named open obligations.
+3. **ATK-03 — Complete expanded quaternion replay.** PT2.1, normalized general
+   PT2/PT3, PT4.1, and the exact native upper-count/obstruction assembly are all
+   now proved in focused checks. `PT5QuaternionTarget.lean` has standard-axiom
+   exports and needs no wall equation; its remaining native argument is only
+   `PintzCutoff.LOneLower`. See the current update at the top of this file.
 4. **ATK-04 — Establish squarefree Gauss.** Prove the exact
    class/representation correspondence or an equally precise sufficient
    supplier.
@@ -156,3 +175,41 @@ obligation.
 Source map: [status notes](workstreams/STATUS.md), [original gap
 record](GAPS.md), and the issue packet's separated tracks in the attached
 `a343099_issue_packet.zip`.
+
+## Reviewed scoped interfaces after `smx23gemu`
+
+The routes above still describe alternative sufficient arguments. The following
+checked reductions refine some tuples but do not change the open analytic or
+class-count inputs; none is a completed classification.
+
+- **ATK-03 independent quaternion transport.** The pure-seed eigenspace,
+  boxed integral lift, PT4.1 nonzero coefficient, normalized general-integral
+  norm-p representative, PT3 transport, and exact native upper-count assembly
+  are now proved and focused-replayed. `PT2Normalize.lean` replaces the failed
+  draft; `PT5QuaternionTarget.lean` supplies the exact transport/count
+  consumers without a wall equation. The expanded full replay `jmx27vezp`
+  passed in 368.33 s, and `LOneLower` remains a genuine analytic input.
+- **ATK-04 structural counting.** `A343099.SqAudit` and `A343099Min` show the
+  classification can use the bad-case count plus appropriate primitive/solution
+  and analytic inputs rather than full Gauss at non-bad arguments. Their
+  `SquarefreeBadUpper ↔ SquarefreeBadUpperN`/`BadBoundaryUpper ↔ Interior...`
+  figures remain conditional. `NonSquarefreeBadUpper` is an independent
+  nonfundamental-discriminant input, not supplied by squarefree badness.
+- **ATK-04 finite candidate control.** All twelve bad-list candidates above 3,
+  including 27 and 99, have exact disjoint-family certificates. General
+  one-sided Gauss and its ideal/Picard/optimal-embedding correspondences remain
+  open. `r3prim = 24 * #orbits` and `GaussFormSelection ↔ OneSidedGauss` make the
+  remaining structural content explicit, not computational.
+- **ATK-05 Abel sign and Pintz arithmetic.** `RealAbelSign.lean` supplies the
+  positive anchor at 1 and exact odd-series convergence. `OddIntervalSign` is
+  equivalent to native interval nonnegativity. The actual near-one fixed-width
+  zero-free region is still an input, as is quantitative `LOneLower`.
+  `PintzAudit.lean` supplies several elementary reductions; it does not prove
+  GeneralPintzLower or the class-number formula used by its regulator variant.
+
+Sources and coordinator caveats are in
+[`verification/reports/smx23gemu-review.md`](verification/reports/smx23gemu-review.md).
+The failed PT2 normalization draft is not an accepted component. Focused run
+`smx25u2fd` is complete; its accepted normalized lift is preserved and used in
+`PT2Normalize.lean` and the PT5 assembly. Its scope does not include the
+analytic lower bound or a proof of the public conjecture.

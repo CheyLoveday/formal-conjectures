@@ -11,8 +11,19 @@ import Controls
 import JacobiSemantics
 import SignObligations
 import LFunctionBridge
+import StatementAudit
+import PT5QuaternionTarget
 
 open A343099.PintzBudget
+
+/-- The quaternion assembly is consumed at the exact registered native statement,
+not just under an unrelated wrapper. This is still conditional on `LOneLower`. -/
+theorem A343099.QuaternionTarget.registeredTarget_of_pintz_lower
+    (lower : A343099.PintzCutoff.LOneLower) : A343099.RegisteredSpec.MainType :=
+  A343099.QuaternionTarget.target_of_pintz_lower lower
+
+#print axioms A343099.QuaternionTarget.registeredTarget_of_pintz_lower
+
 
 /-- The sharper scalar proof is used at the existing native cutoff type. -/
 theorem A343099.PintzCutoff.native_sharp_cutoff (d h m : ℕ) (ell : ℝ)

@@ -1,5 +1,24 @@
 # Checked quaternion and wall-adapter components
 
+## Current conditional quaternion/Pintz assembly
+
+The previously open normalized lift is proved in `PT2Normalize.lean`, preserving the accepted `smx25u2fd/m4/PT2Lift.lean`. Its `A343099.PT2Lift.exists_norm_p_eigen`, the `IsDiv` form, and `transport_seed_of_pt22` replay with only standard axioms. β and the residual are general integral quaternions; only the seed is pure. The sharp floor-box bound is essential for excluding the `3p` branch at `p=3`.
+
+`PT5QuaternionTarget.lean` now compiles independently of an external wall equation. Its final error was only the quotient scalar-action cast in `hcong`: after `map_add`/`map_zsmul` on the normalized eigenline, `Int.cast_smul_eq_zsmul` identifies the quotient scalar action. Its five final declarations, including `transport_at_root`, `upperCount_of_squarefree_bad`, `squarefreeObstructions_of_squarefree_bad`, and `target_of_pintz_lower`, all print only `propext`, `Classical.choice`, and `Quot.sound`.
+
+The exact export remains
+
+```lean
+theorem A343099.QuaternionTarget.target_of_pintz_lower
+    (lower : A343099.PintzCutoff.LOneLower) : A343099.Target
+```
+
+The corresponding native consumer `registeredTarget_of_pintz_lower : A343099.RegisteredSpec.MainType` was checked in `verification/native/InterfaceAudit.lean` and has only standard axioms. These are conditional native routes, not a replay of the public `OeisA343099.israel_three_odd_squares_conjecture`. `LOneLower`, the analytic bound on every `LargeBad d`, remains unresolved. Both files are included in `verification/build_native_additions.py`; the expanded fresh replay `jmx27vezp` passed, exit 0 in 368.33 s. The existing `PT5ConditionalTarget.lean` remains the alternative wall/Pintz route and is not a premise of the independent quaternion target.
+
+The earlier review sections below describe their state before normalized PT2 was completed. `smx25u2fd` has ended with four accepted scoped submissions and no pending reports; the focused run noted at the end is no longer live. The failed PT2Complete draft is excluded.
+
+## Earlier checked transport and wall-adapter components
+
 - `Transport.lean`: exact integral PT3 transport without purity of `β`, its
   norm/eigenline identities, parity and the PT4 commuting sandwich.
 - `PureNormForm.lean`: divisibility and combinatorial norm arithmetic, including
@@ -73,3 +92,35 @@ remain unverified. The required $L(1)$ lower estimate is also unresolved.
 This is a **conditional native assembly**, not independent PT2--PT4 completion,
 not a replay of `OeisA343099.israel_three_odd_squares_conjecture`, and not an
 unconditional classification.
+
+## Reviewed PT2/PT4 and wall packages
+
+`PT21.lean` and `PT22.lean` are coordinator-replayed copies of the accepted
+`smx23gemu/m8` finite-field eigenspace and box-lift proofs. Purity is required
+only for the seed `alpha`, not for the output `B`. They establish the eigenspace
+cardinality and an integral nonzero box difference with the exact left-residual
+relation and strong floor-square norm bound. These files do not by themselves
+supply normalized PT2 or PT3.
+
+`PT4NonzeroCentralizer.lean`, from accepted `smx23gemu/m4`, closes PT4.1's
+nonzero coefficient under its explicit seed/eigenline hypotheses. It includes
+the non-vacuity instance at `187,7`, with a general non-pure beta. PT2's
+normalized norm-p representative and its full PT3 assembly are still not
+claimed here.
+
+`WallCore.lean`, `WallPT5.lean`, `WallFactorPair.lean`, and `WallSharp.lean`
+preserve the independently reviewed `smx23gemu/m2` wall package. In addition to
+the initial adapter, it exposes the sharp `SquareAt` form and reaches the native
+factor-pair upper-count consumer. Its `wallRel_iff_transportRel` equivalence
+omits the source side condition `q ∤ k`; that condition is unused for the
+implication but not proved equivalent to PT4. The finite `equiv.py` experiment
+through 5000 is not a proof of global equivalence or hardness: it checks all
+squarefree candidates in its range, including interior-free good `d=35`, not
+just bad cores. No external wall theorem is inferred. See
+`verification/reports/smx23gemu-review.md`.
+
+The unsuccessful integration scratch `.scratch/transport-closure/PT2Complete-draft.lean`
+is deliberately excluded from this directory and from the replay. The focused
+run `smx25u2fd` subsequently supplied the independently accepted replacement
+`PT2Normalize.lean`; it is the current normalization result described at the
+top of this README, not the abandoned draft.

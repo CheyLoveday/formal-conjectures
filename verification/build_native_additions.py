@@ -34,7 +34,15 @@ NATIVE_ADDITIONS = [
     "RootCRT", "PintzScalarBudget", "IntervalSign", "SevenEighthsPin",
     "ThresholdReduction", "JacobiCharacterBridge", "ZeroFreeIntervalAudit",
 ]
-MAIN_ADDITIONS = ["BadCoreSeed", "RootPairLower", "InterfaceAudit"]
+MAIN_ADDITIONS = {
+    "BadCoreSeed": NATIVE / "BadCoreSeed.lean",
+    "RootPairLower": NATIVE / "RootPairLower.lean",
+    "CandidateGauss": ROOT / "verification/main/CandidateGauss.lean",
+    "GaussOrbitCount": ROOT / "verification/main/GaussOrbitCount.lean",
+    "SquarefreeBadCase": ROOT / "verification/main/SquarefreeBadCase.lean",
+    "MinimalBadInterface": ROOT / "verification/main/MinimalBadInterface.lean",
+    "InterfaceAudit": ROOT / "verification/main/InterfaceAudit.lean",
+}
 
 
 def build(label: str, source: Path, out: Path, env: dict, *, native: bool = False) -> None:
@@ -82,13 +90,27 @@ for label, relative in [
     ("Count", "verification/root-equality/Count.lean"),
     ("Main", "verification/root-equality/Main.lean"),
     ("PT5Arith", "verification/transport/PT5Arith.lean"),
+    ("WallCore", "verification/transport/WallCore.lean"),
+    ("WallPT5", "verification/transport/WallPT5.lean"),
+    ("WallFactorPair", "verification/transport/WallFactorPair.lean"),
+    ("WallSharp", "verification/transport/WallSharp.lean"),
     ("PT5WallAdapter", "verification/transport/PT5WallAdapter.lean"),
     ("PT5NativeUpper", "verification/transport/PT5NativeUpper.lean"),
     ("RootLowerBridge", "verification/root-equality/RootLowerBridge.lean"),
     ("PT5ConditionalTarget", "verification/transport/PT5ConditionalTarget.lean"),
+    ("PT21", "verification/transport/PT21.lean"),
+    ("PT2Support", "verification/transport/PT2Support.lean"),
+    ("PT22", "verification/transport/PT22.lean"),
+    ("PT4NonzeroCentralizer", "verification/transport/PT4NonzeroCentralizer.lean"),
+    ("Transport", "verification/transport/Transport.lean"),
+    ("PureNormForm", "verification/transport/PureNormForm.lean"),
+    ("PT2Normalize", "verification/transport/PT2Normalize.lean"),
+    ("PT5QuaternionTarget", "verification/transport/PT5QuaternionTarget.lean"),
     ("Controls", "verification/analytic/Controls.lean"),
     ("SignObligations", "verification/analytic/SignObligations.lean"),
     ("LFunctionBridge", "verification/analytic/LFunctionBridge.lean"),
+    ("RealAbelSign", "verification/analytic/RealAbelSign.lean"),
+    ("PintzAudit", "verification/analytic/PintzAudit.lean"),
     ("ScalarBudget", "verification/analytic/ScalarBudget.lean"),
     ("JacobiSemantics", "verification/analytic/JacobiSemantics.lean"),
 ]:
@@ -96,8 +118,7 @@ for label, relative in [
 build("InterfaceAudit", NATIVE / "InterfaceAudit.lean", NATIVE_OUT, NATIVE_ENV)
 
 # The main and native trees both declare A343099.Bad; never merge their oleans.
-for module in MAIN_ADDITIONS:
-    source = (ROOT / "verification/main/InterfaceAudit.lean") if module == "InterfaceAudit" else NATIVE / (module + ".lean")
+for module, source in MAIN_ADDITIONS.items():
     if module == "BadCoreSeed":
         build("LegendreThreeSquares", SRC / "LegendreThreeSquares.lean", MAIN_OUT, MAIN_ENV)
     build(module, source, MAIN_OUT, MAIN_ENV)

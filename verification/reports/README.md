@@ -90,3 +90,46 @@ the corrected probe passes 48 checks (worst error `5.16e-10`) including
 The corrected resubmission is accepted as bounded numerical evidence. The
 analytic swarm is complete at its scoped directions, not at the unconditional
 sign or quantitative L-one estimates.
+
+## Parallel run smx23gemu
+
+[smx23gemu-review.md](smx23gemu-review.md) records the coordinator's acceptance
+of eight independent scoped submissions: bad-case interfaces, the wall/sharp
+adapter, real-Abel convergence and reductions, PT4.1, finite/disjoint-family
+Gauss certificates, Pintz arithmetic, the minimal structural interface, and the
+finite-field boxed eigenline lift.
+
+It also records the corrections: `wallRel_iff_transportRel` omits the source's
+`q ∤ k` condition; the finite equivalence script does not prove target-equivalent
+hardness (35 is interior-free but representable); PT2 normalization was not
+finished by these component results; strip nonvanishing and quantitative L-one
+estimates remain separate. An unsuccessful normalization draft is explicitly
+excluded, and focused run `smx25u2fd` is checking that bridge independently.
+
+The sources are preserved in `verification/transport/`, `verification/main/`,
+and `verification/analytic/`, with `build_native_additions.py` updated to replay
+them in the separate native and main build trees.
+
+## Current transport closure and quantitative donor replay
+
+`verification/transport/PT2Normalize.lean` supplies the general integral
+normalized norm-p eigenline lift and transport. `PT5QuaternionTarget.lean`
+reuses that input, PT4.1, PT5 arithmetic, the actual boundary converse, and the
+proved RootLower to construct the exact native upper-count/obstruction inputs.
+Its `target_of_pintz_lower` therefore reduces `A343099.Target` to only native
+`PintzCutoff.LOneLower`, without an external wall equation. Its five exports
+and the registered native consumer use only standard axioms. The expanded
+separate native/main replay is `jmx27vezp`, exit 0 in 368.33 s, with log
+`.scratch/quaternion-assembly-replay.log`. All 448 native and 123 main
+collected axiom reports are standard. The failed PT2Complete draft is not an
+ingredient.
+
+`pintz-generic-replay.md` records the newly inspected 640-line quantitative
+donor, distinct from the unbuilt large near-one import closure. Its exact
+application to `PintzCutoff.GeneralPintzLower` has standard-axiom reports after
+local Lean 4.35.0 elaboration. The donor remains research-only in `.scratch/`
+because its pinned source has no explicit reuse licence; no donor source was
+added to the committed build. This does not discharge the required near-one
+`OddIntervalSign`, `LOneLower`, or the public conjecture. Production closure
+still needs a suitably sourced/reformulated generic bound plus the interval
+sign, or another fully proved analytic lower bound.
