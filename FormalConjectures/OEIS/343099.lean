@@ -60,13 +60,13 @@ theorem a_5 : A 91 := by
   exact ⟨0, 1, 4, by decide, by decide, by decide⟩
 
 /--
-Robert Israel's conjecture in the OEIS entry:
+Robert Israel's classification conjecture, recorded in the comments of OEIS A343099.
 
 "Conjecture: contains all numbers == 3 (mod 8) except 3, 11, 19, 27, 43, 51, 67, 99, 123, 163, 187,
 267, 627."
 -/
 @[category research open, AMS 11]
-theorem conjecture (n : ℕ) (hn : n % 8 = 3) :
+theorem israel_three_odd_squares_conjecture (n : ℕ) (hn : n % 8 = 3) :
     A n ↔ n ∉ ({3, 11, 19, 27, 43, 51, 67, 99, 123, 163, 187, 267, 627} : Finset ℕ) := by
   sorry
 
