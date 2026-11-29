@@ -2,6 +2,19 @@
 
 This is a status map of the current repository, not a proof. Labels:
 
+## Provenance
+
+This package was assembled in Open Math OS and pushed as commit `8224b3b`.
+The separate archived run identified by `f8e009ca…` has not been recovered:
+that commit is not present in `CheyLoveday/formal-conjectures`, and the earlier
+public link returned 404. Main's expected `FormalConjectures/OEIS/343099.lean`
+was absent on inspection. Thus this map records the local development's exact
+premises and build status, not what the original archived Open Conjectures run
+proved or admitted. Replay on Lean 4.35 used Mathlib
+`56a005855ea17e0b0958f73ec801ae140b0a1679`.
+
+
+
 - **DONE** = an actual Lean theorem was checked in this project.
 - **OPEN** = the mathematical result has not yet been proved here.
 - **COND** = a proved reduction whose named premise remains OPEN.
