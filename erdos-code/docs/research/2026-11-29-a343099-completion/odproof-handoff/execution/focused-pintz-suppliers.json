@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "id": "jacobi-odd-series",
+      "requires": [],
+      "module": "JacobiOddSeries"
+    },
+    {
+      "id": "transport-seed",
+      "requires": [],
+      "module": "PrimeTransportSeed"
+    },
+    {
+      "id": "transport-seed-type",
+      "requires": [
+        "transport-seed"
+      ],
+      "scratch": "scratch/PrimeTransportSeedTypes.lean",
+      "sha256": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7",
+      "axioms": {
+        "A343099.PrimeTransport.repeated_seed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.PrimeTransport.support_of_bad": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.PrimeTransport.repeated_seed": "A343099.ExpectedTransport.seed",
+        "A343099.PrimeTransport.support_of_bad": "A343099.ExpectedTransport.support"
+      }
+    },
+    {
+      "id": "jacobi-coefficients",
+      "requires": [],
+      "module": "JacobiDivisorCoefficients"
+    },
+    {
+      "id": "pintz-inputs",
+      "requires": [
+        "jacobi-odd-series",
+        "jacobi-coefficients"
+      ],
+      "module": "PintzInputs"
+    },
+    {
+      "id": "boundary-upper-count",
+      "requires": [],
+      "module": "TransportBoundaryCount"
+    },
+    {
+      "id": "hensel-digit",
+      "requires": [],
+      "module": "QuadraticRootLift"
+    },
+    {
+      "id": "prime-power-lift",
+      "requires": [
+        "hensel-digit"
+      ],
+      "module": "PrimePowerRoots"
+    }
+  ]
+}

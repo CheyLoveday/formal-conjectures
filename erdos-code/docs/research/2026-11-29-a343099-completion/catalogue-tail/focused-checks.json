@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "id": "catalogue-tail",
+      "requires": [],
+      "module": "CatalogueTail"
+    },
+    {
+      "id": "catalogue-tail-exact-types",
+      "requires": [
+        "catalogue-tail"
+      ],
+      "scratch": "scratch/ExactTypes.lean",
+      "sha256": "b37a35ca37846bd0d4a701fd97c6f7dcc3d4701a173a735339b65a732bb36b8b",
+      "axioms": {
+        "A343099.CatalogueTail.witnesses": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.CatalogueTail.filtered_catalogue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.CatalogueTail.core_of_bad_in_catalogue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.CatalogueTailAudit.literal_witnesses": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.CatalogueTailAudit.literal_core_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "purpose": "operator selection record; not an odProof CLI schema",
+  "finite": {
+    "targets": [
+      "A343099.CatalogueTail.witnesses",
+      "A343099.CatalogueTail.filtered_catalogue",
+      "A343099.CatalogueTail.core_of_bad_in_catalogue"
+    ],
+    "protected_definitions": [
+      "A343099.CatalogueTail.Rep",
+      "A343099.CatalogueTail.appendix",
+      "A343099.CatalogueTail.represented",
+      "A343099.CatalogueTail.cores"
+    ],
+    "reference": "finite-reference",
+    "scope": "complete finite tail only"
+  },
+  "conditional": {
+    "targets": [
+      "A343099.CatalogueClosure.registered_from_cores",
+      "A343099.CatalogueClosure.registered_from_catalogue",
+      "A343099.RemainingAudit.registered_from_count_and_analytic_inputs",
+      "A343099.JacobiAbel.cutoff_error"
+    ],
+    "scope": "explicit premises remain; not an unconditional solution"
+  },
+  "final": {
+    "target": "A343099.solution",
+    "status": "NOT_CREATED_OPEN_MATHEMATICS",
+    "statement_source": "specification/STATEMENT.md",
+    "protected_definitions": [
+      "OMA.S_oeis_a343099.IsSumThreeDistinctOddSquares",
+      "OMA.S_oeis_a343099.exceptions",
+      "A343099.Target"
+    ]
+  }
+}

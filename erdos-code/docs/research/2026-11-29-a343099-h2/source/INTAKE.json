@@ -1,0 +1,41 @@
+{
+  "archive": {
+    "source": "var/intake/a343099_h2_source_handover.zip",
+    "sha256": "4ab52eaf8624497caf646a2d4e9a72948c2073545eb9fc73e4993d06d85304bf",
+    "bytes": 16739
+  },
+  "manifest_members": [
+    {
+      "name": "H2Reconstruction.lean",
+      "bytes": 13315,
+      "declared_sha256": "6c1f43dac21c29a33e06baa57720c0e50d964ed919ad496c860c8a8f08fe1a3e",
+      "observed_sha256": "6c1f43dac21c29a33e06baa57720c0e50d964ed919ad496c860c8a8f08fe1a3e",
+      "matches": true
+    },
+    {
+      "name": "H2_LAMPORT_PLUS.md",
+      "bytes": 18344,
+      "declared_sha256": "ef74d8e0e236d2c2c8c48f53c9146ca1f379d229d98091496cbad4c074365870",
+      "observed_sha256": "5d2607ca3c962b42eeab36c3d8ec2edde4e8dd21a7577df0c2fdd8f6aa8e25c3",
+      "matches": false
+    },
+    {
+      "name": "verify_reconstruction.py",
+      "bytes": 5674,
+      "declared_sha256": "7abde1ca4a47a4afcbcaac3f66f6ab06c8d01767bb4daac3571437e036f0ae95",
+      "observed_sha256": "7abde1ca4a47a4afcbcaac3f66f6ab06c8d01767bb4daac3571437e036f0ae95",
+      "matches": true
+    },
+    {
+      "name": "replay.json",
+      "bytes": 2427,
+      "declared_sha256": "d4a34cd482fff91f50710df1dfbd5c48217e93890292f2615dd4f01a51633fc2",
+      "observed_sha256": "d4a34cd482fff91f50710df1dfbd5c48217e93890292f2615dd4f01a51633fc2",
+      "matches": true
+    }
+  ],
+  "corroborating_issue_comment": {
+    "url": "https://github.com/CheyLoveday/erdos-code/issues/339#issuecomment-7248488944",
+    "sha256": "c4bdf70bf4720c4182000293277b3f79a56652e67074a7d5915cad66fb2303f0"
+  }
+}

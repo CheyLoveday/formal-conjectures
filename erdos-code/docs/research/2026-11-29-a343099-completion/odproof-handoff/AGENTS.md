@@ -1,0 +1,2 @@
+# Handoff scope
+Read README, RUNBOOK, specification and assurance before work. Keep both proof routes and original theorem invariant. Use cloud odProof only; no local Lean execution. Retain source hashes, actual receipts, independent acquisition and failures. Do not promote conditional or finite claims to unconditional theorem status. No public fork writes without a separately selected release. Do not invent provider parameters or bypass the installed CLI qualification. Source selection is bounded to this packet and the cited donor pins.

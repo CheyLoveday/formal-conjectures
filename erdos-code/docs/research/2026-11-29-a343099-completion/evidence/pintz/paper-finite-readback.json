@@ -1,0 +1,32 @@
+{
+  "kind": "A343099_PAPER_FINITE_READBACK_V1",
+  "appendix": "https://www.preprints.org/manuscript/202611.1131",
+  "entries_in_primary_table": 101,
+  "entries_3_mod_8": 34,
+  "progression_tested_by_form_enumeration": {
+    "first": 3,
+    "last": 7387,
+    "step": 8,
+    "count": 924
+  },
+  "positive_increasing_triples_in_paper_check": 286,
+  "exceptions": [
+    3,
+    11,
+    19,
+    27,
+    43,
+    51,
+    67,
+    99,
+    123,
+    163,
+    187,
+    267,
+    627
+  ],
+  "adverse_control": {
+    "removed_prime_filter_count": 34,
+    "smallest_removed_representable_35": 35
+  }
+}

@@ -1,0 +1,5 @@
+# Verification report — source preparation
+
+Date 2026-11-29. Candidate, finite reference and separate literal type witnesses written, no new Lean elaboration. The 101-entry literal input has 101 distinct values; exact finite filtering gives 29 values, partitioned into 18 represented values and 11 cores. Fresh source-data controls enumerate positive odd triples by a,b and exact c² check; all 18 represented inputs have witnesses, no core or listed exception has one. This is a source-data check, not Lean/kernel/hosted evidence. The old final OMA verdict is accepted for the two-premise reduction only; the earlier verdict.json in evidence/local/oma-checker is a rejected attempt, retained separately. No prior receipt is reassigned to the new package.
+
+odProof run ID: NOT_CREATED. Preview: NOT_RUN. Focused checks: NOT_RUN. Strict verification: NOT_RUN. Axiom readback: NOT_RUN. Comparator: NOT_RUN. Remote validation: NOT_RUN. Cleanup: NOT_APPLICABLE_NO_VM. Consumer acceptance: NOT_ASSERTED. Publication: NONE.

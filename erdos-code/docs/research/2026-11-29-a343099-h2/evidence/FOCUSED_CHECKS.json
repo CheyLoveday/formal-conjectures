@@ -1,0 +1,297 @@
+{
+  "odproof_revision": "1d6f4173d2300e280761d605a0bdb86c164fc817",
+  "profile": "FOCUSED_CHECKS",
+  "h2": {
+    "focused_selection": "focused-checks.json",
+    "focused_selection_sha256": "cd0a6511f3fd0c43a5dcf5788083efed791bcbb54f20bdfbc8b391f3356956df",
+    "completion": "COMPLETE",
+    "verdict": "PASS",
+    "vm_cleanup": "CONFIRMED",
+    "source_archive_sha256": "0d7a67b8885beece7fe327ea6630b15bee68ea99e3273ebf83b7193a8372f41d",
+    "receipt_sha256": "2ed6dffc6034ea68c36e782125000b81fa4a21403a9fee40cd2b65725f5a9056",
+    "expected_request_sha256": "a65baf99c63760be7e7d7c727909038b9d2383c48d3f516821d4cf39e7e69772",
+    "prepared_environment_sha256": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+    "files": [
+      {
+        "input_path": "A343099.lean",
+        "review_path": "lean/A343099.lean",
+        "sha256": "aff607aedbf1915bca17cf9ad9df560704ef122dd8c9cf4368098eb66398af7f",
+        "bytes": 98
+      },
+      {
+        "input_path": "A343099/Arithmetic.lean",
+        "review_path": "lean/A343099/Arithmetic.lean",
+        "sha256": "181f33ab90a88faf4b8476ca1a0fea9199c39db7b87d336c1f8bb566a39a0444",
+        "bytes": 9726
+      },
+      {
+        "input_path": "A343099/H2Bridge.lean",
+        "review_path": "lean/A343099/H2Bridge.lean",
+        "sha256": "dc1918229aee88c4bc119587297c3d1649adef3e80503c2f9d5a20c673ef5070",
+        "bytes": 5126
+      },
+      {
+        "input_path": "A343099/H2Reconstruction.lean",
+        "review_path": "lean/A343099/H2Reconstruction.lean",
+        "sha256": "b5fd4a87d1b193125121fa29d392e4dc1d78895da9248ed1da1552fd61d112d6",
+        "bytes": 13297
+      },
+      {
+        "input_path": "A343099/IssueReduction.lean",
+        "review_path": "lean/A343099/IssueReduction.lean",
+        "sha256": "b3b0e0503ac5435fe9a8bb2311b3de19e1ddc2e4739c1fcb767d450236d4a711",
+        "bytes": 4627
+      },
+      {
+        "input_path": "A343099/Obligations.lean",
+        "review_path": "lean/A343099/Obligations.lean",
+        "sha256": "25216ac7ac997565b3993e50f15d97d2a536a704861368954c730657bd5ec1b3",
+        "bytes": 1581
+      },
+      {
+        "input_path": "A343099/Sieve.lean",
+        "review_path": "lean/A343099/Sieve.lean",
+        "sha256": "0b4402110868891a9af38fb5d800081b22b688e76d74d586dd539bc8bda6c7ef",
+        "bytes": 1091
+      },
+      {
+        "input_path": "A343099/Target.lean",
+        "review_path": "lean/A343099/Target.lean",
+        "sha256": "6c6c815aa4bb97a77806828928e637310f2ad0fce76af74811cc846767d420f2",
+        "bytes": 1252
+      },
+      {
+        "input_path": "audit/H2BridgeTypes.lean",
+        "review_path": "lean/audit/H2BridgeTypes.lean",
+        "sha256": "2c3cc1f5ae9eb5410167180480282b0bb9c47994b57c5fd3ad34959e9984e44b",
+        "bytes": 512
+      },
+      {
+        "input_path": "audit/H2ReconstructionTypes.lean",
+        "review_path": "lean/audit/H2ReconstructionTypes.lean",
+        "sha256": "100cd17131cce0f469c26f4281ee3693fd04a4a09c067c2de39853ebe71f4d84",
+        "bytes": 1004
+      },
+      {
+        "input_path": "lake-manifest.json",
+        "review_path": "lean/lake-manifest.json",
+        "sha256": "f5f93adfadb1e28dd9d8b5415df10eb0ef50ccf05af88c9e87e962f671f7b1e1",
+        "bytes": 3537
+      },
+      {
+        "input_path": "lakefile.toml",
+        "review_path": "lean/lakefile.toml.txt",
+        "sha256": "3b4a41fcbd60d2e16fddbadef14a50935eac7bb0ca5c5af7233853a37b50c86a",
+        "bytes": 235
+      },
+      {
+        "input_path": "lean-toolchain",
+        "review_path": "lean/lean-toolchain",
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+        "bytes": 25
+      }
+    ],
+    "checks": [
+      {
+        "id": "reconstruction",
+        "status": "PASS",
+        "transitive_axioms": null
+      },
+      {
+        "id": "reconstruction-exact-types",
+        "status": "PASS",
+        "transitive_axioms": {
+          "A343099H2.h2_from_leaves": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099H2.large_bad_negative": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099H2.power_bound_of_sign": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "id": "posted-h2-bridge",
+        "status": "PASS",
+        "transitive_axioms": null
+      },
+      {
+        "id": "posted-h2-bridge-exact-types",
+        "status": "PASS",
+        "transitive_axioms": {
+          "A343099.h2_from_reconstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.reconstructed_form_count_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.reconstructed_h2_iff_posted": [
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "baseline": {
+    "focused_selection": "source/baseline-focused-checks.json",
+    "focused_selection_sha256": "1cc46c3a2e722e09465f6dc94a8f07b744ed6e247d30af40126f890ab75185be",
+    "completion": "COMPLETE",
+    "verdict": "PASS",
+    "vm_cleanup": "CONFIRMED",
+    "source_archive_sha256": "40156188267858a4ad2b7168a3f6ab74ffcc53e5bfa5ae9cbbc8d4f344965247",
+    "receipt_sha256": "c9aba4258f6c0d6a983ca6909415d5d9ec7245173eea73398edc478521c25b26",
+    "expected_request_sha256": "7524158293eefdf84f1f138e1b958803eefe6380636e45759d714ebc8b219711",
+    "prepared_environment_sha256": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+    "files": [
+      {
+        "input_path": "A343099.lean",
+        "review_path": "source/baseline-A343099.lean.txt",
+        "sha256": "c8e9bab60954f28c77578f0391ed6bd12aea88c46a183651565063fb3bbdc916",
+        "bytes": 74
+      },
+      {
+        "input_path": "A343099/Arithmetic.lean",
+        "review_path": "lean/A343099/Arithmetic.lean",
+        "sha256": "181f33ab90a88faf4b8476ca1a0fea9199c39db7b87d336c1f8bb566a39a0444",
+        "bytes": 9726
+      },
+      {
+        "input_path": "A343099/IssueReduction.lean",
+        "review_path": "lean/A343099/IssueReduction.lean",
+        "sha256": "b3b0e0503ac5435fe9a8bb2311b3de19e1ddc2e4739c1fcb767d450236d4a711",
+        "bytes": 4627
+      },
+      {
+        "input_path": "A343099/Obligations.lean",
+        "review_path": "lean/A343099/Obligations.lean",
+        "sha256": "25216ac7ac997565b3993e50f15d97d2a536a704861368954c730657bd5ec1b3",
+        "bytes": 1581
+      },
+      {
+        "input_path": "A343099/Sieve.lean",
+        "review_path": "lean/A343099/Sieve.lean",
+        "sha256": "0b4402110868891a9af38fb5d800081b22b688e76d74d586dd539bc8bda6c7ef",
+        "bytes": 1091
+      },
+      {
+        "input_path": "A343099/Target.lean",
+        "review_path": "lean/A343099/Target.lean",
+        "sha256": "6c6c815aa4bb97a77806828928e637310f2ad0fce76af74811cc846767d420f2",
+        "bytes": 1252
+      },
+      {
+        "input_path": "audit/ArithmeticTypes.lean",
+        "review_path": "lean/audit/ArithmeticTypes.lean",
+        "sha256": "320d6a50efbe3c03b61aeaf15cc0787e77ef19e610d95fd98e8173fc831c3dcb",
+        "bytes": 708
+      },
+      {
+        "input_path": "audit/IssueType.lean",
+        "review_path": "lean/audit/IssueType.lean",
+        "sha256": "5cd0341d56ea8559bd7abf1d6e0b309b156f14017b1f929a8eccb3a033f8afcf",
+        "bytes": 431
+      },
+      {
+        "input_path": "audit/SieveType.lean",
+        "review_path": "lean/audit/SieveType.lean",
+        "sha256": "b68f3ca669d6f08987598ef6f50775a4e8bd6378db0c4f8568ef008342febf8a",
+        "bytes": 163
+      },
+      {
+        "input_path": "lake-manifest.json",
+        "review_path": "lean/lake-manifest.json",
+        "sha256": "f5f93adfadb1e28dd9d8b5415df10eb0ef50ccf05af88c9e87e962f671f7b1e1",
+        "bytes": 3537
+      },
+      {
+        "input_path": "lakefile.toml",
+        "review_path": "lean/lakefile.toml.txt",
+        "sha256": "3b4a41fcbd60d2e16fddbadef14a50935eac7bb0ca5c5af7233853a37b50c86a",
+        "bytes": 235
+      },
+      {
+        "input_path": "lean-toolchain",
+        "review_path": "lean/lean-toolchain",
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+        "bytes": 25
+      }
+    ],
+    "checks": [
+      {
+        "id": "issue-reduction",
+        "status": "PASS",
+        "transitive_axioms": null
+      },
+      {
+        "id": "issue-exact-type",
+        "status": "PASS",
+        "transitive_axioms": {
+          "OMA.R_oeis_a343099_R1.main": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "id": "elementary-bridges",
+        "status": "PASS",
+        "transitive_axioms": null
+      },
+      {
+        "id": "elementary-exact-types",
+        "status": "PASS",
+        "transitive_axioms": {
+          "A343099.h1_from_local_obstructions": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.h4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.main_with_remaining_inputs": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "id": "sieve-bridge",
+        "status": "PASS",
+        "transitive_axioms": null
+      },
+      {
+        "id": "sieve-exact-type",
+        "status": "PASS",
+        "transitive_axioms": {
+          "A343099.h3_from_certificate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "id": "counting-and-analysis-types",
+        "status": "PASS",
+        "transitive_axioms": null
+      }
+    ]
+  }
+}

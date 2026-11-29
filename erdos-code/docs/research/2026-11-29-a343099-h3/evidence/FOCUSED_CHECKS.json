@@ -1,0 +1,249 @@
+{
+  "check_selection_sha256": "74c64fb097890086c8e89ed3c4e1c9f3a22164784b9b46598f3dbd01c7f279ed",
+  "checked_source": {
+    "archive_sha256": "49a6e104c23dadcd6718a3f47c082d004611fc2426055cc1af86c2048d6ca052",
+    "files": [
+      {
+        "mode": 420,
+        "path": "A343099.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/A343099.lean",
+        "sha256": "702b0cf6498910b6b7b66447ee1c251633e3a67bb85c675c76e2f05df5d37955",
+        "size": 152
+      },
+      {
+        "mode": 420,
+        "path": "A343099/Arithmetic.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/Arithmetic.lean",
+        "sha256": "181f33ab90a88faf4b8476ca1a0fea9199c39db7b87d336c1f8bb566a39a0444",
+        "size": 9726
+      },
+      {
+        "mode": 420,
+        "path": "A343099/H2Bridge.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/H2Bridge.lean",
+        "sha256": "dc1918229aee88c4bc119587297c3d1649adef3e80503c2f9d5a20c673ef5070",
+        "size": 5126
+      },
+      {
+        "mode": 420,
+        "path": "A343099/H2Reconstruction.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/H2Reconstruction.lean",
+        "sha256": "b5fd4a87d1b193125121fa29d392e4dc1d78895da9248ed1da1552fd61d112d6",
+        "size": 13297
+      },
+      {
+        "mode": 420,
+        "path": "A343099/H3Bridge.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/A343099/H3Bridge.lean",
+        "sha256": "bb65aeefce8167d5cf5d19be26014cc3910438cad34b6fba0ef644f25025262e",
+        "size": 580
+      },
+      {
+        "mode": 420,
+        "path": "A343099/H3Certificate.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/A343099/H3Certificate.lean",
+        "sha256": "dd80b8ebfc1da1e4191c31514923a23ec7d4125759a7846d6bc8edaca9daca67",
+        "size": 46211
+      },
+      {
+        "mode": 420,
+        "path": "A343099/IssueReduction.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/IssueReduction.lean",
+        "sha256": "b3b0e0503ac5435fe9a8bb2311b3de19e1ddc2e4739c1fcb767d450236d4a711",
+        "size": 4627
+      },
+      {
+        "mode": 420,
+        "path": "A343099/Obligations.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/Obligations.lean",
+        "sha256": "25216ac7ac997565b3993e50f15d97d2a536a704861368954c730657bd5ec1b3",
+        "size": 1581
+      },
+      {
+        "mode": 420,
+        "path": "A343099/RealAbelBridge.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/A343099/RealAbelBridge.lean",
+        "sha256": "5344d12e7b3a4b0f3d011a88068f45bd0c1eddd0bffa62fb23d4e7ede6d43606",
+        "size": 1063
+      },
+      {
+        "mode": 420,
+        "path": "A343099/RealAbelSign.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/A343099/RealAbelSign.lean",
+        "sha256": "8b23111e54031b3b7d78892144cb5d39e60db43f2e1896aaf9edfaeeb56f4e82",
+        "size": 5443
+      },
+      {
+        "mode": 420,
+        "path": "A343099/Sieve.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/Sieve.lean",
+        "sha256": "0b4402110868891a9af38fb5d800081b22b688e76d74d586dd539bc8bda6c7ef",
+        "size": 1091
+      },
+      {
+        "mode": 420,
+        "path": "A343099/Target.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/A343099/Target.lean",
+        "sha256": "6c6c815aa4bb97a77806828928e637310f2ad0fce76af74811cc846767d420f2",
+        "size": 1252
+      },
+      {
+        "mode": 420,
+        "path": "audit/H3Types.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/audit/H3Types.lean",
+        "sha256": "827525756288069cf1c1aeb3a7067a27f50339a58dd41236b98aac0a984e824a",
+        "size": 940
+      },
+      {
+        "mode": 420,
+        "path": "audit/RealAbelTypes.lean",
+        "review_path": "docs/research/2026-11-29-a343099-h3/lean/audit/RealAbelTypes.lean",
+        "sha256": "439bfaef50a85db5ef05ce9b4f1dae62db0b6ded4dc3dc2f9cc0fb3c0f170844",
+        "size": 616
+      },
+      {
+        "mode": 420,
+        "path": "lake-manifest.json",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/lake-manifest.json",
+        "sha256": "f5f93adfadb1e28dd9d8b5415df10eb0ef50ccf05af88c9e87e962f671f7b1e1",
+        "size": 3537
+      },
+      {
+        "mode": 420,
+        "path": "lakefile.toml",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/lakefile.toml.txt",
+        "sha256": "3b4a41fcbd60d2e16fddbadef14a50935eac7bb0ca5c5af7233853a37b50c86a",
+        "size": 235
+      },
+      {
+        "mode": 420,
+        "path": "lean-toolchain",
+        "review_path": "docs/research/2026-11-29-a343099-h2/lean/lean-toolchain",
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+        "size": 25
+      }
+    ],
+    "metadata_sha256": [
+      [
+        "lake-manifest.json",
+        "f5f93adfadb1e28dd9d8b5415df10eb0ef50ccf05af88c9e87e962f671f7b1e1"
+      ],
+      [
+        "lakefile.toml",
+        "3b4a41fcbd60d2e16fddbadef14a50935eac7bb0ca5c5af7233853a37b50c86a"
+      ],
+      [
+        "lean-toolchain",
+        "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+      ]
+    ]
+  },
+  "environment": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "odproof_revision": "1d6f4173d2300e280761d605a0bdb86c164fc817",
+    "provider": "Modal"
+  },
+  "local_receipt_custody": "var/validation/a343099-h3-odproof-20261129/evidence/attempt-01/result/receipt.json",
+  "prior_checkpoint": "cca8582ab6caec145a914d948c1189190c567770",
+  "run": {
+    "checks": [
+      {
+        "axioms": null,
+        "blocked_by": [],
+        "cleanup_confirmed": true,
+        "diagnostic": null,
+        "id": "h3-certificate",
+        "returncode": 0,
+        "stages": [
+          "build-h3-certificate"
+        ],
+        "status": "PASS"
+      },
+      {
+        "axioms": {
+          "A343099.h3_discharged": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.main_after_h3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099H3.h3_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099H3.h3_stronger": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "blocked_by": [],
+        "cleanup_confirmed": true,
+        "diagnostic": null,
+        "id": "h3-certificate-exact-types",
+        "returncode": 0,
+        "stages": [
+          "scratch-h3-certificate-exact-types",
+          "axioms-h3-certificate-exact-types"
+        ],
+        "status": "PASS"
+      },
+      {
+        "axioms": null,
+        "blocked_by": [],
+        "cleanup_confirmed": true,
+        "diagnostic": null,
+        "id": "real-abel-consumer",
+        "returncode": 0,
+        "stages": [
+          "build-real-abel-consumer"
+        ],
+        "status": "PASS"
+      },
+      {
+        "axioms": {
+          "A343099.real_abel_Lreal_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "A343099.real_abel_power_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "blocked_by": [],
+        "cleanup_confirmed": true,
+        "diagnostic": null,
+        "id": "real-abel-consumer-exact-types",
+        "returncode": 0,
+        "stages": [
+          "scratch-real-abel-consumer-exact-types",
+          "axioms-real-abel-consumer-exact-types"
+        ],
+        "status": "PASS"
+      }
+    ],
+    "consumer_acceptance": "NOT_ASSERTED",
+    "date": "2026-11-29",
+    "input_digest": "671f86bf9608bd425335b9c2a35f3ed5f085970044fe23a3b106fda394af0135",
+    "offline_inspection_scope": "ORIGINAL_REMOTE_VALIDATION",
+    "offline_inspection_sha256": "2932afccea80e19008431f7d43bf8ccd5f13381c2452a31ec792ca306fc7c641",
+    "original_receipt_sha256": "0e73eb9e38e31d18f10762cba7f0bfc9748700513752553412371b128a55a29e",
+    "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+    "remote_validation": "VERIFIED",
+    "result_sha256": "5132cc25bd3024a33791702cda6335e36ec7dfda93c89c8569e8d18dec3cd0e2",
+    "run_completion": "COMPLETE",
+    "run_id": "53b33d316d1485c06a4c28114015a67e",
+    "scope": "FOCUSED_CHECKS",
+    "verification_verdict": "PASS",
+    "vm_cleanup": "CONFIRMED"
+  }
+}
