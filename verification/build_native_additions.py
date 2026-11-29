@@ -66,6 +66,14 @@ for module in NATIVE_DEPS:
 for module in NATIVE_ADDITIONS:
     build(module, NATIVE / (module + ".lean"), NATIVE_OUT, NATIVE_ENV)
 
+# Independent mathematical components, without importing or bridging their
+# different Jacobi-convention/collision-prone parent developments.
+for label, relative in [
+    ("QuatAPI", "verification/transport/QuatAPI.lean"),
+    ("LandauCoeffs", "verification/analytic/LandauCoeffs.lean"),
+]:
+    build(label, ROOT / relative, NATIVE_OUT, NATIVE_ENV)
+
 # The main and native trees both declare A343099.Bad; never merge their oleans.
 for module in MAIN_ADDITIONS:
     source = (ROOT / "verification/main/InterfaceAudit.lean") if module == "InterfaceAudit" else NATIVE / (module + ".lean")

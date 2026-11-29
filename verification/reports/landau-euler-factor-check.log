@@ -1,0 +1,12 @@
+d=  -3 D=   -3 j2=1 chiD(2)=-1 | sum chi(n)n^-2=1.302170688132 pred=1.302170688161 | periodic mod 12? NO, witness [(8, 1, -1), (20, -1, 1)]
+d=   5 D=    5 j2=1 chiD(2)=-1 | sum chi(n)n^-2=1.177019005454 pred=1.177019005433 | periodic mod 20? NO, witness [(4, 1, -1), (8, 1, -1)]
+d=   7 D=   28 j2=1 chiD(2)=+0 | sum chi(n)n^-2=1.421089457401 pred=1.421089457626 | periodic mod 28? NO, witness [(2, 1, -1), (6, 1, -1)]
+d=  11 D=   44 j2=1 chiD(2)=+0 | sum chi(n)n^-2=1.262459627576 pred=1.262459627513 | periodic mod 44? NO, witness [(2, 1, -1), (4, 1, -1)]
+d=  13 D=   13 j2=1 chiD(2)=-1 | sum chi(n)n^-2=1.403761922606 pred=1.403761922551 | periodic mod 52? NO, witness [(4, 1, -1), (8, 1, -1)]
+d=  15 D=   60 j2=1 chiD(2)=+0 | sum chi(n)n^-2=1.359104479391 pred=1.359104479256 | periodic mod 60? NO, witness [(2, 1, -1), (14, 1, -1)]
+d=  23 D=   92 j2=1 chiD(2)=+0 | sum chi(n)n^-2=1.193017262905 pred=1.193017262996 | periodic mod 92? NO, witness [(2, 1, -1), (4, 1, -1)]
+d=   6 D=   24 j2=0 chiD(2)=+0 | sum chi(n)n^-2=1.0073122811 pred=1.007312281075 | periodic mod 24? YES
+d=  -7 D=   -7 j2=1 chiD(2)=+1 | sum chi(n)n^-2=1.151925470544 pred=1.151925470544 | periodic mod 28? YES
+d=  21 D=   21 j2=1 chiD(2)=-1 | sum chi(n)n^-2=1.367443968264 pred=1.367443968171 | periodic mod 84? NO, witness [(4, 1, -1), (8, 1, -1)]
+d=  33 D=   33 j2=1 chiD(2)=+1 | sum chi(n)n^-2=1.249510981322 pred=1.249510981347 | periodic mod 132? YES
+Euler probe elapsed 4.21 maxrss 82940KB

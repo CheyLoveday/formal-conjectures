@@ -48,3 +48,16 @@ cross-check through 50000; it is not a Lean proof of Gauss.
 (job `jmx20i71v`, exit 0, about 156 seconds). The independent local-substrate,
 reindex, quaternion, and audit compilations above were separate runs. Do not
 merge their colliding root-density environments into a single unchecked audit.
+
+## Quaternion normalization and the Landau dead end
+
+`quaternion-api.md` documents integral PT3 transport and PT2.3 norm-2/norm-3
+rescaling. `verification/transport/QuatAPI.lean` compiled in 2.04 seconds with
+standard axioms; this completes the scoped report but not PT2.1/PT5/PT6.
+
+`landau-coefficients.md` documents nonnegativity of the coefficient system
+`jacobiSym d n`, not the native `chi d n = jacobiSym n d`. The compiled file is
+`verification/analytic/LandauCoeffs.lean`. The 485-value sweep at 31/32 was
+reproduced, but the simple numerical check returned `nan` at 1 and cannot
+support an L-one estimate. No coefficient-only proof of near-one sign is
+claimed. The original grid sweep was not rerun.

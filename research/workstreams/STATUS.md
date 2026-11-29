@@ -182,3 +182,28 @@ still open.
 The corrected full replay of the first preserved batch, `jmx20i71v`, finished
 with exit 0 after about 156 seconds. It rebuilt the separate native and main
 audits from their sources and printed only standard foundational axioms.
+
+## Quaternion normalization and analytic-convention checkpoint
+
+`smx1yknwj/m6` was accepted after recompiling `QuatAPI.lean`: integral
+IsDiv transport and PT2.3 normalization by 2 and 3, plus the necessary
+finite-field norm-zero controls. The quaternion run is now complete at its
+scoped directions; it has not discharged PT2.1, the centralizer nonzero
+coefficient, PT5/PT6, or the full boundary theorem.
+
+`smx1yko1h/m7` was accepted only for the Landau coefficient arithmetic and
+its negative conclusion: coefficient positivity cannot establish the
+near-one interval sign. Its `jacobiSym d n` is not the native
+`chi d n = jacobiSym n d`. The 485 sampled values at 31/32 were all positive
+on rerun, but the naive numerical check returned `nan` at 1, so there is no
+validated L-one numerical bound. Sources and limitations are under
+`verification/analytic/` and `verification/reports/`.
+
+The analytic controls submission `smx1yko1h/m1` compiles, including a valid
+identity-theorem proof that a nontrivial real character has real L-values.
+It was nevertheless rejected in this round because its report substitutes the
+reversed Jacobi argument order and a wrong primitive-χ4d normalization for
+the native coefficient object. The native `JacobiCharacter.integerCharacter`
+and its complex-valued specialization already prove the corresponding
+character construction at modulus d. A corrected bridge must use those actual
+definitions; sign and quantitative L-one inputs remain open.

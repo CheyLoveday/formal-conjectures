@@ -1,0 +1,24 @@
+L(2,chi_-3) = 0.781302412896486297  (expected 0.781302412896486296867)
+L(2,chi_5)  = 0.70621140325974097  (expected 0.7062114032597409... = L(2,chi5))
+L(1,chi_-3) = nan  (expected 0.604599788078072616 = pi/(3sqrt3))
+beta(1)=L(1,chi_-4) = nan  (expected 0.785398163397448 = pi/4)
+beta(31/32) = 0.779294249586411525
+
+quadratic characters from squarefree cores 1<|d|<=400: 485 computed
+smallest L_D(31/32):
+   core d=  -163  disc D=   -163   L=+2.294267e-01
+   core d=   398  disc D=   1592   L=+3.098703e-01
+   core d=   293  disc D=    293   L=+3.206902e-01
+   core d=   362  disc D=   1448   L=+3.607722e-01
+   core d=  -267  disc D=   -267   L=+3.696415e-01
+   core d=  -253  disc D=  -1012   L=+3.698816e-01
+   core d=   -67  disc D=    -67   L=+3.761395e-01
+   core d=   173  disc D=    173   L=+3.829141e-01
+   core d=   227  disc D=    908   L=+3.868772e-01
+   core d=   -58  disc D=   -232   L=+3.937274e-01
+largest  L_D(31/32):
+   core d=  -335  disc D=   -335   L=+3.204905e+00
+   core d=  -359  disc D=   -359   L=+3.269732e+00
+   core d=  -311  disc D=   -311   L=+3.516052e+00
+nonpositive: NONE
+Landau numerics2 elapsed 42.04 maxrss 24180KB
