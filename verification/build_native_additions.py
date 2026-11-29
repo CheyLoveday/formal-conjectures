@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Replay the native additions and the separate main-development additions."""
+from pathlib import Path
+import os
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate"
+NATIVE = ROOT / "verification/native"
+OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / ".scratch/a343099-additions"
+NATIVE_OUT = OUT / "native"
+MAIN_OUT = OUT / "main"
+BASE_PATH = os.environ.get("LEAN_PATH", "")
+NATIVE_ENV = os.environ.copy()
+NATIVE_ENV["LEAN_PATH"] = os.pathsep.join(map(str, [NATIVE_OUT, NATIVE, SRC, BASE_PATH]))
+MAIN_ENV = os.environ.copy()
+MAIN_ENV["LEAN_PATH"] = os.pathsep.join(map(str, [ROOT, MAIN_OUT, NATIVE, SRC, BASE_PATH]))
+
+NATIVE_DEPS = [
+    "A343099.Target", "A343099.IssueReduction", "Coverage", "A343099.Arithmetic",
+    "Assembly", "Constants", "OrderedEta", "PrimeNormTwo", "SplitForm",
+    "StatementAudit", "SignedRepresentation", "SquarefreeAssembly", "SplitLift",
+    "NonsplitLift", "Closure", "CutoffJoin", "FormReduction", "FiniteDensity",
+    "RootDensity", "LegendreThreeSquares", "PintzCutoff",
+]
+NATIVE_ADDITIONS = [
+    "RootCRT", "PintzScalarBudget", "IntervalSign", "SevenEighthsPin",
+    "ThresholdReduction", "JacobiCharacterBridge", "ZeroFreeIntervalAudit",
+    "InterfaceAudit",
+]
+MAIN_ADDITIONS = ["BadCoreSeed", "RootPairLower", "InterfaceAudit"]
+
+
+def build(label: str, source: Path, out: Path, env: dict, *, native: bool = False) -> None:
+    dest = out / (label.replace(".", "/") + ".olean")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    command = ["lean"]
+    if native:
+        command += ["--root", str(SRC)]
+    command += ["-o", str(dest), str(source)]
+    print("LEAN", out.name, label, flush=True)
+    result = subprocess.run(command, cwd=ROOT, env=env, text=True,
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    dest.with_suffix(".log").write_text(result.stdout)
+    if result.returncode:
+        print(result.stdout, end="")
+        raise SystemExit(f"FAILED {label}: exit {result.returncode}")
+    if result.stdout:
+        print(result.stdout, end="")
+
+
+# Ensure the main development's own (ignored) olean dependencies are current.
+print("CHECK main", flush=True)
+result = subprocess.run(["make", "check"], cwd=ROOT, env=MAIN_ENV, text=True,
+                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+(OUT / "main-check.log").parent.mkdir(parents=True, exist_ok=True)
+(OUT / "main-check.log").write_text(result.stdout)
+if result.returncode:
+    print(result.stdout, end="")
+    raise SystemExit(f"FAILED make check: exit {result.returncode}")
+
+for module in NATIVE_DEPS:
+    build(module, SRC / (module.replace(".", "/") + ".lean"), NATIVE_OUT,
+          NATIVE_ENV, native=True)
+for module in NATIVE_ADDITIONS:
+    build(module, NATIVE / (module + ".lean"), NATIVE_OUT, NATIVE_ENV)
+
+# The main and native trees both declare A343099.Bad; never merge their oleans.
+for module in MAIN_ADDITIONS:
+    source = (ROOT / "verification/main/InterfaceAudit.lean") if module == "InterfaceAudit" else NATIVE / (module + ".lean")
+    if module == "BadCoreSeed":
+        build("LegendreThreeSquares", SRC / "LegendreThreeSquares.lean", MAIN_OUT, MAIN_ENV)
+    build(module, source, MAIN_OUT, MAIN_ENV)
+print(f"Separate native and main replays completed; artifacts: {OUT}")
