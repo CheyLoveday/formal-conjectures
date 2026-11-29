@@ -28,6 +28,7 @@ NATIVE_DEPS = [
     "FiniteHyperbola", "PeriodicSum", "JacobiCharacter", "JacobiAbel",
     "HyperbolaError", "JacobiHyperbola", "SquarefreeBoundary", "PintzJoin",
     "JacobiOddSeries", "JacobiDivisorCoefficients", "PintzInputs", "SignTransfer",
+    "PrimeTransportSeed", "TransportBoundaryCount",
 ]
 NATIVE_ADDITIONS = [
     "RootCRT", "PintzScalarBudget", "IntervalSign", "SevenEighthsPin",
@@ -80,7 +81,11 @@ for label, relative in [
     ("RhoPow", "verification/root-equality/RhoPow.lean"),
     ("Count", "verification/root-equality/Count.lean"),
     ("Main", "verification/root-equality/Main.lean"),
+    ("PT5Arith", "verification/transport/PT5Arith.lean"),
+    ("PT5WallAdapter", "verification/transport/PT5WallAdapter.lean"),
+    ("PT5NativeUpper", "verification/transport/PT5NativeUpper.lean"),
     ("RootLowerBridge", "verification/root-equality/RootLowerBridge.lean"),
+    ("PT5ConditionalTarget", "verification/transport/PT5ConditionalTarget.lean"),
     ("Controls", "verification/analytic/Controls.lean"),
     ("SignObligations", "verification/analytic/SignObligations.lean"),
     ("LFunctionBridge", "verification/analytic/LFunctionBridge.lean"),
