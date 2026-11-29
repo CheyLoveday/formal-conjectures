@@ -81,3 +81,26 @@ of these limitations. The new replay driver includes all preserved accepted
 sources and the two already-separated build environments. No native and main
 `A343099.Bad` declarations are merged, and no unconditional public declaration
 is claimed.
+
+## Post-acceptance wall-premise correction
+
+A later independent review found an additional correspondence defect in the
+separate first `PT5WallAdapter.WallEquation`: it tied the integer wall witness
+to the modular root. `d=11,p=3,r=7` makes it false: `11k²+49=9c` with
+`c≤4` requires `49≤36`. This was not established by the original clean-axiom
+replay and is precisely why a valid implication does not by itself validate an
+introduced premise.
+
+The independent-rooted `WallZ` in m2's *own preserved `WallCore.lean`* already
+has the correct source shape. The first adapter has now been changed to alias
+that interface rather than inventing a root-tied version. This is not a
+correction to m2's checked `WallCore` arithmetic; it is a rejection of the
+separate incorrect adapter. `WallPremiseAudit.lean` proves the old
+counterexample, supplies the independent witness `(b,k,c)=(5,1,4)` at
+`d=11,p=3`, and is part of the expanded replay. The repaired wall consumer and
+hybrid conditional target also compile. The erroneous sentence claiming
+`p∤k` does not imply `k≠0` has been corrected in the documentation.
+
+The external supplier remains uninspected, `LOneLower` remains open, and the
+independent quaternion conditional target was never dependent on the defective
+adapter. See `verification/reports/wall-premise-repair.md`.

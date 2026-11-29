@@ -39,11 +39,21 @@ reported separately from the focused successful replay.
 
 The reported equation is not yet checked: the local search found no source for
 `primitive_norm_equation_of_bad_split`, and `research/external-suppliers.md`
-records only an earlier authenticated report identifying it. Merely requiring
-`p ∤ k` does **not** imply `k ≠ 0`. The adapter obtains nonvanishing from the
-nonzero split root: if `k=0`, the norm equation gives `p ∣ b²`, so primality
-gives `p ∣ b`, contradiction. Thus the nonzero transport coefficient is proved,
-not guessed or silently added to an alleged source statement.
+records only an earlier authenticated report identifying it.
+
+A subsequent premise audit exposed a real defect in the first version of this
+adapter: it required `b=r`, confusing the independent integral witness with a
+selected modular root. At `11,3,7` this gives `11k²+49=9c`, with the left side
+at least `49` and the right side at most `36`. The interface is now an
+**abbreviation of the already existing `WallEq.WallZ`**, whose independent
+`b,k` witnesses have the correct source shape. `WallPremiseAudit.lean` proves
+both the falsity of that retired root-tied predicate and the replacement
+example `WallEq.WallAtZ 11 3`, with `b=5,k=1,c=4`.
+
+There was a second documentation error: `p ∤ k` **does** imply `k ≠ 0`, because
+`0` is divisible by every integer. No split-root nonvanishing argument is
+needed for that implication. The earlier `p ∤ b` lemma remains true in its
+special root-tied setting but is not used to justify the repaired interface.
 
 For `d ≡ 3 (mod 8)` and odd `p`, `c=2` is impossible modulo four; `c=1` is
 converted to `c=4` by doubling both integral coordinates; `c=4` only needs

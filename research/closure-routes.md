@@ -100,12 +100,18 @@ OneSidedGauss or a final analytic comparison is redundant.
 
 `verification/transport/PT5Arith.lean` preserves the original arithmetic module
 byte-for-byte and was independently replayed in 9.12 s, with standard axioms.
-`PT5WallAdapter.lean` proves the three scalar cases, including the necessary
-nonzero-coefficient argument from `p ∤ b`, and the literal native no-small-split,
-no-interior and `Canonical` consumers. Focused compile: 2.27 s; ten standard-axiom
-exports. Its `WallEquation` is an **unproved source interface**, not an assertion
-that Shallit's theorem is locally available. The reported `p ∤ k` alone does not
-exclude zero, so the adapter does not rely on that implication.
+`PT5WallAdapter.lean` proves the three scalar cases and the literal native
+no-small-split, no-interior and `Canonical` consumers. Its `WallEquation` now
+**abbreviates the existing independent-witness `WallEq.WallZ`**, rather than
+incorrectly tying its coordinate to the modular root. The repaired adapter,
+native consumers, and `WallPremiseAudit` regression all compile with only
+standard axioms. The audit certifies that the old root-tied premise fails at
+`d=11,p=3,r=7`, and supplies the valid replacement `b=5,k=1,c=4`.
+
+Contrary to the earlier note, `p ∤ k` does imply `k ≠ 0`, since every integer
+divides zero. The older `p ∤ b` argument remains valid only for a genuinely
+root-tied equation; it is not the new interface argument. As before, the actual
+external Shallit supplier is not admitted without inspecting its exact statement.
 
 The native source tree already supplied the needed converse, previously absent
 from the replay list: `TransportBoundaryCount.lean` proves

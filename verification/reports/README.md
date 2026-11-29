@@ -133,3 +133,14 @@ added to the committed build. This does not discharge the required near-one
 `OddIntervalSign`, `LOneLower`, or the public conjecture. Production closure
 still needs a suitably sourced/reformulated generic bound plus the interval
 sign, or another fully proved analytic lower bound.
+
+## Wall premise correction
+
+`wall-premise-repair.md` records the falsified root-tied interface and its
+replacement by the existing independent-witness `WallEq.WallZ`. The new
+`verification/transport/WallPremiseAudit.lean` proves the exact `(11,3,7)`
+counterexample and a valid independent witness. The repaired adapter, native
+wall consumers, and conditional hybrid target compile with standard axioms.
+An uninspected source theorem and `LOneLower` remain unresolved. This correction
+does not affect the independent quaternion target, which never consumed the
+root-tied premise.

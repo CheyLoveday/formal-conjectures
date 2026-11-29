@@ -43,23 +43,25 @@ historical “normalisation by 2 and 3 remains open” line is superseded; it do
 not supply the complete norm-p lift or PT4 coefficient.
 
 `PT5WallAdapter.lean` proves the modulo-four `c=2` exclusion, `c=1` doubling,
-and `c=4` identity for an explicitly declared `WallEquation`. It derives the
-nonzero transport coefficient from the nonzero split root and primality. It
-then checks `Split`, `NoSmallSplit` and `reducedForms` against the native
-literal definitions by equality, and proves native no-small-split,
-`Canonical` boundary, and no-interior consequences.
+and `c=4` identity, then checks `Split`, `NoSmallSplit` and `reducedForms`
+against the native literals and derives native boundary consequences.
+Its `WallEquation` now **abbreviates the already established
+`A343099.WallEq.WallZ` interface**. That interface has independent `b,k`
+witnesses with `k≠0` and `p∤k`, never the invalid identification `b=r`.
+The old duplicate root-tied interface is retained only in
+`WallPremiseAudit.lean` as a counterexample: `d=11,p=3,r=7` forces a left
+side at least 49 against a right side at most 36. The same audit checks the
+valid independent witness `b=5,k=1,c=4`.
 
-The compile replay for this adapter took 2.27 s; all ten printed results use
-only `propext`, `Classical.choice`, `Quot.sound`. The two preserved native
-bridges are elaborated using the separate native build environment; the main
-`A343099.Bad` environment must not be imported into this adapter.
+The `p ∤ b` nonzero lemma from the first special-case adapter remains true,
+but it is not used to support the repaired alias. The earlier claim that
+`p ∤ k` does not imply `k≠0` was false: every integer divides zero.
 
-This file alone does **not** prove `primitive_norm_equation_of_bad_split`,
-`WallEquation`, or independent PT2–PT4; the later native count consumer is in
-the next section. The source theorem is
-only reported externally and remains uninspected. Its reported `p ∤ k` does
-not by itself exclude `k=0`; the adapter instead uses the split root's `p ∤ b`.
-No final nonzero centralizer coefficient or Pintz estimate is supplied.
+The repaired adapter, both native wall consumers, the premise audit, and the
+hybrid target compile with standard axioms. This does **not** prove
+`primitive_norm_equation_of_bad_split` or `WallEquation`; the external supplier
+is still only reported and uninspected. It also does not prove the quaternion
+chain, nonzero centralizer coefficient, or any Pintz estimate.
 
 For the combined reproducibility check, run
 `python3 verification/build_native_additions.py`; it builds the modules in the

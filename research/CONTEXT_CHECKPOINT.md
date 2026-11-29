@@ -80,6 +80,25 @@ It compiled with standard axioms, exit 0 in 2.41 seconds; log
 `RegisteredSpec` statement, not an elaboration of the separately recorded public
 Lean declaration. No upstream merge record was used as proof input.
 
+## Corrected wall-equation premise correspondence
+
+The independent review correctly identified a premise defect in the first
+`PT5WallAdapter`: it identified the modular root `r` with the integral wall
+coordinate, making `WallEquation 11` false at `p=3,r=7` because
+`11*k²+49≥49>36≥9c`. The current `WallAdapter.WallEquation` is an abbreviation
+of the already existing `WallEq.WallZ`, which has independent integral `b,k`
+witnesses and `p∤k`. The native wall consumer still reaches the exact target
+with that interface plus `LOneLower`. `WallPremiseAudit.lean` proves the old
+counterexample and supplies `WallAtZ 11 3` with `b=5,k=1,c=4`; the repaired
+adapter, native upper count, and conditional target all compile. This new
+source-compatibility check does not admit the uninspected external Shallit
+supplier. Also, `p∤k` does imply `k≠0`, since every integer divides zero;
+notes asserting the contrary were corrected. The independent quaternion route
+above never consumed this defective root-tied premise. The final expanded native/main
+replay for the repair passed as `jmx28me0m`, exit 0 in 430.64 s, with all 454 native
+and 123 main collected axiom reports standard. The repair is committed after
+`717889d3` on the branch. See [wall-premise-repair.md](../verification/reports/wall-premise-repair.md).
+
 ## What remains on this route — one analytic premise
 
 Following the actual final consumer `PintzCutoff.target_from_pintz`, the route
@@ -226,9 +245,10 @@ Negative controls to retain:
 ## Repository and reproduction state
 
 Branch: `codex/a343099-completion`, connected repository
-`CheyLoveday/formal-conjectures`, last verified pushed commit
-`491457ec255901fa9f35fb98d2b04a12d8b6b951`. The new PT2/PT5 files, their driver
-and audit changes, and the earlier reviewed packages are not yet committed.
+`CheyLoveday/formal-conjectures`. The reviewed packages, PT2/PT5 files, their
+driver, native consumer audit, documentation, and reports were committed as
+`717889d372dcbdd2fa5264554a20467fa6ba3214` and pushed to this branch after
+the successful replay. A later documentation commit records this handoff state.
 Unrelated `.skill/` and `verification/__pycache__/` are untracked and are not
 part of the proof package. `.scratch/` and `.ultramath/` are research stores,
 not durable dependencies.

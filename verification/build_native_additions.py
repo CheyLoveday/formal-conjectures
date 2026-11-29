@@ -98,6 +98,7 @@ for label, relative in [
     ("PT5NativeUpper", "verification/transport/PT5NativeUpper.lean"),
     ("RootLowerBridge", "verification/root-equality/RootLowerBridge.lean"),
     ("PT5ConditionalTarget", "verification/transport/PT5ConditionalTarget.lean"),
+    ("WallPremiseAudit", "verification/transport/WallPremiseAudit.lean"),
     ("PT21", "verification/transport/PT21.lean"),
     ("PT2Support", "verification/transport/PT2Support.lean"),
     ("PT22", "verification/transport/PT22.lean"),
