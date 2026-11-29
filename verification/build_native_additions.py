@@ -85,6 +85,7 @@ for label, relative in [
     ("SignObligations", "verification/analytic/SignObligations.lean"),
     ("LFunctionBridge", "verification/analytic/LFunctionBridge.lean"),
     ("ScalarBudget", "verification/analytic/ScalarBudget.lean"),
+    ("JacobiSemantics", "verification/analytic/JacobiSemantics.lean"),
 ]:
     build(label, ROOT / relative, NATIVE_OUT, NATIVE_ENV)
 build("InterfaceAudit", NATIVE / "InterfaceAudit.lean", NATIVE_OUT, NATIVE_ENV)

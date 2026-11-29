@@ -1,0 +1,93 @@
+value of jacobiSym d 2
+   d=   3  J(d|2)=+1  chi_{D_d}(2)=+0   equal=False
+   d=   5  J(d|2)=+1  chi_{D_d}(2)=-1   equal=False
+   d=   7  J(d|2)=+1  chi_{D_d}(2)=+0   equal=False
+   d=  11  J(d|2)=+1  chi_{D_d}(2)=+0   equal=False
+   d=  13  J(d|2)=+1  chi_{D_d}(2)=-1   equal=False
+   d=  15  J(d|2)=+1  chi_{D_d}(2)=+0   equal=False
+   d=  21  J(d|2)=+1  chi_{D_d}(2)=-1   equal=False
+   d=  -3  J(d|2)=+1  chi_{D_d}(2)=-1   equal=False
+   d=  -5  J(d|2)=+1  chi_{D_d}(2)=+0   equal=False
+   d=  -7  J(d|2)=+1  chi_{D_d}(2)=+1   equal=True
+   d=   6  J(d|2)=+0  chi_{D_d}(2)=+0   equal=True
+   d=  -6  J(d|2)=+0  chi_{D_d}(2)=+0   equal=True
+   d=   2  J(d|2)=+0  chi_{D_d}(2)=+0   equal=True
+   d=  10  J(d|2)=+0  chi_{D_d}(2)=+0   equal=True
+
+agreement of n |-> J(d|n) with chi_{D_d}
+   d=   3 D=   12 d mod 8 = 3  periodic mod |D|: False  agreement: 32/96 mismatch, all even: True
+   d=   5 D=    5 d mod 8 = 5  periodic mod |D|: False  agreement: 11/40 mismatch, all even: True
+   d=   7 D=   28 d mod 8 = 7  periodic mod |D|: False  agreement: 96/224 mismatch, all even: True
+   d=  11 D=   44 d mod 8 = 3  periodic mod |D|: False  agreement: 160/352 mismatch, all even: True
+   d=  13 D=   13 d mod 8 = 5  periodic mod |D|: False  agreement: 32/104 mismatch, all even: True
+   d=  15 D=   60 d mod 8 = 7  periodic mod |D|: False  agreement: 128/480 mismatch, all even: True
+   d=  17 D=   17 d mod 8 = 1  periodic mod |D|: True   agreement: EQUAL
+   d=  21 D=   21 d mod 8 = 5  periodic mod |D|: False  agreement: 33/168 mismatch, all even: True
+   d=  33 D=   33 d mod 8 = 1  periodic mod |D|: True   agreement: EQUAL
+   d=  41 D=   41 d mod 8 = 1  periodic mod |D|: True   agreement: EQUAL
+   d=  -3 D=   -3 d mod 8 = 5  periodic mod |D|: False  agreement: 5/24 mismatch, all even: True
+   d=  -5 D=  -20 d mod 8 = 3  periodic mod |D|: False  agreement: 64/160 mismatch, all even: True
+   d=  -7 D=   -7 d mod 8 = 1  periodic mod |D|: True   agreement: EQUAL
+   d=  46 D=  184 d mod 8 = 6  periodic mod |D|: True   agreement: EQUAL
+   d=   6 D=   24 d mod 8 = 6  periodic mod |D|: True   agreement: EQUAL
+   d=   2 D=    8 d mod 8 = 2  periodic mod |D|: True   agreement: EQUAL
+   d=  10 D=   40 d mod 8 = 2  periodic mod |D|: True   agreement: EQUAL
+   d= -10 D=  -40 d mod 8 = 6  periodic mod |D|: True   agreement: EQUAL
+
+Euler-factor identity  sum_n J(d|n) n^-s = L(s,chi_D)*(1-g2 2^-s)/(1-j2 2^-s),  j2=J(d|2)
+   s=1.75 d=  3 g2=+0 j2=+1  L= 0.925134579  pred= 1.316546066  partial= 1.316546067  err=1.7e-10
+   s=1.75 d=  5 g2=-1 j2=+1  L= 0.651393517  pred= 1.202584470  partial= 1.202584471  err=3.4e-11
+   s=1.75 d=  7 g2=+0 j2=+1  L= 1.075316847  pred= 1.530268349  partial= 1.530268349  err=3.0e-10
+   s=1.75 d= 11 g2=+0 j2=+1  L= 0.939098063  pred= 1.336417305  partial= 1.336417305  err=5.2e-10
+   s=1.75 d= 13 g2=-1 j2=+1  L= 0.814045257  pred= 1.502867559  partial= 1.502867559  err=2.9e-10
+   s=1.75 d= 15 g2=+0 j2=+1  L= 1.029100691  pred= 1.464498784  partial= 1.464498785  err=3.3e-10
+   s=1.75 d= 19 g2=+0 j2=+1  L= 1.173189423  pred= 1.669549442  partial= 1.669549442  err=4.0e-10
+   s=1.75 d= 23 g2=+0 j2=+1  L= 0.871121526  pred= 1.239680846  partial= 1.239680846  err=2.4e-10
+   s=1.75 d= 31 g2=+0 j2=+1  L= 1.193518938  pred= 1.698480090  partial= 1.698480090  err=3.9e-10
+   s=1.75 d= 39 g2=+0 j2=+1  L= 1.080739602  pred= 1.537985396  partial= 1.537985396  err=7.5e-11
+   s=1.75 d= 41 g2=+1 j2=+1  L= 1.235323791  pred= 1.235323791  partial= 1.235323791  err=1.5e-10
+   s=1.75 d= 46 g2=+0 j2=+0  L= 1.235242452  pred= 1.235242452  partial= 1.235242452  err=2.3e-10
+   s=1.75 d=  2 g2=+0 j2=+0  L= 0.831794361  pred= 0.831794361  partial= 0.831794361  err=2.2e-16
+   s=1.75 d=  6 g2=+0 j2=+0  L= 1.004624310  pred= 1.004624310  partial= 1.004624310  err=1.3e-15
+   s=1.75 d= 10 g2=+0 j2=+0  L= 1.113675726  pred= 1.113675726  partial= 1.113675726  err=3.1e-15
+   s=1.75 d= 14 g2=+0 j2=+0  L= 0.933817770  pred= 0.933817770  partial= 0.933817771  err=2.3e-10
+   s=1.75 d= 22 g2=+0 j2=+0  L= 1.131808437  pred= 1.131808437  partial= 1.131808437  err=2.3e-10
+   s=1.75 d= 26 g2=+0 j2=+0  L= 0.919017791  pred= 0.919017791  partial= 0.919017792  err=3.9e-10
+   s=1.75 d= 34 g2=+0 j2=+0  L= 1.196147526  pred= 1.196147526  partial= 1.196147526  err=2.3e-10
+   s=1.75 d= 38 g2=+0 j2=+0  L= 0.825171117  pred= 0.825171117  partial= 0.825171117  err=2.3e-10
+   s=1.75 d= 58 g2=+0 j2=+0  L= 1.144813548  pred= 1.144813548  partial= 1.144813548  err=2.3e-10
+   s=1.75 d= -6 g2=+0 j2=+0  L= 1.087011232  pred= 1.087011232  partial= 1.087011232  err=1.5e-10
+   s=1.75 d=-10 g2=+0 j2=+0  L= 0.925163034  pred= 0.925163034  partial= 0.925163034  err=1.5e-10
+   s=1.75 d=-14 g2=+0 j2=+0  L= 1.231991994  pred= 1.231991994  partial= 1.231991994  err=7.7e-11
+   s=2.50 d=  3 g2=+0 j2=+1  L= 0.977517681  pred= 1.187427124  partial= 1.187427124  err=7.8e-15
+   s=2.50 d=  5 g2=-1 j2=+1  L= 0.792822940  pred= 1.133320150  partial= 1.133320150  err=1.1e-15
+   s=2.50 d=  7 g2=+0 j2=+1  L= 1.045215657  pred= 1.269662375  partial= 1.269662375  err=1.4e-14
+   s=2.50 d= 11 g2=+0 j2=+1  L= 0.961733855  pred= 1.168253922  partial= 1.168253922  err=2.4e-14
+   s=2.50 d= 13 g2=-1 j2=+1  L= 0.883412962  pred= 1.262816274  partial= 1.262816274  err=1.4e-14
+   s=2.50 d= 15 g2=+0 j2=+1  L= 1.007942910  pred= 1.224385782  partial= 1.224385782  err=1.6e-14
+   s=2.50 d= 19 g2=+0 j2=+1  L= 1.075382213  pred= 1.306306815  partial= 1.306306815  err=2.0e-14
+   s=2.50 d= 23 g2=+0 j2=+1  L= 0.933969561  pred= 1.134527602  partial= 1.134527602  err=1.0e-14
+   s=2.50 d= 31 g2=+0 j2=+1  L= 1.079035241  pred= 1.310744283  partial= 1.310744283  err=1.8e-14
+   s=2.50 d= 39 g2=+0 j2=+1  L= 1.023441651  pred= 1.243212681  partial= 1.243212681  err=4.2e-15
+   s=2.50 d= 41 g2=+1 j2=+1  L= 1.147493000  pred= 1.147493000  partial= 1.147493000  err=7.1e-15
+   s=2.50 d= 46 g2=+0 j2=+0  L= 1.090041027  pred= 1.090041027  partial= 1.090041027  err=1.1e-14
+   s=2.50 d=  2 g2=+0 j2=+0  L= 0.926943101  pred= 0.926943101  partial= 0.926943101  err=0.0e+00
+   s=2.50 d=  6 g2=+0 j2=+0  L= 1.006401875  pred= 1.006401875  partial= 1.006401875  err=0.0e+00
+   s=2.50 d= 10 g2=+0 j2=+0  L= 1.057700275  pred= 1.057700275  partial= 1.057700275  err=0.0e+00
+   s=2.50 d= 14 g2=+0 j2=+0  L= 0.958814515  pred= 0.958814515  partial= 0.958814515  err=1.1e-14
+   s=2.50 d= 22 g2=+0 j2=+0  L= 1.057389262  pred= 1.057389262  partial= 1.057389262  err=1.1e-14
+   s=2.50 d= 26 g2=+0 j2=+0  L= 0.953096651  pred= 0.953096651  partial= 0.953096651  err=1.8e-14
+   s=2.50 d= 34 g2=+0 j2=+0  L= 1.079406551  pred= 1.079406551  partial= 1.079406551  err=1.1e-14
+   s=2.50 d= 38 g2=+0 j2=+0  L= 0.920765982  pred= 0.920765982  partial= 0.920765982  err=1.1e-14
+   s=2.50 d= 58 g2=+0 j2=+0  L= 1.058731855  pred= 1.058731855  partial= 1.058731855  err=1.1e-14
+   s=2.50 d= -6 g2=+0 j2=+0  L= 1.025208587  pred= 1.025208587  partial= 1.025208587  err=7.3e-15
+   s=2.50 d=-10 g2=+0 j2=+0  L= 0.950859739  pred= 0.950859739  partial= 0.950859739  err=7.2e-15
+   s=2.50 d=-14 g2=+0 j2=+0  L= 1.086481869  pred= 1.086481869  partial= 1.086481869  err=3.8e-15
+
+SELF-TEST: 48 cases, worst |partial - pred| = 5.16e-10 -> PASS
+   even-d regression (denominator 1 - J(d|2)2^-s = 1): PASS
+
+multiplier (1-g2 2^-s)/(1-J(d|2)2^-s)
+   s=0.96875   d=1 mod 8 -> 1.000000000 ;  d=5 mod 8 -> 3.089549473 ;  d=3 mod 4 -> 2.044774736 ;  d even -> 1.000000000
+   s=1.0       d=1 mod 8 -> 1.000000000 ;  d=5 mod 8 -> 3.000000000 ;  d=3 mod 4 -> 2.000000000 ;  d even -> 1.000000000
+corrected semantics2 elapsed 16.10 maxrss 81284KB

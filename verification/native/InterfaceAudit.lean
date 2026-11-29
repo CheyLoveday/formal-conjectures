@@ -8,6 +8,7 @@ import JacobiCharacterBridge
 import ZeroFreeIntervalAudit
 import RootLowerBridge
 import Controls
+import JacobiSemantics
 import SignObligations
 import LFunctionBridge
 
@@ -36,3 +37,5 @@ theorem A343099.PintzCutoff.native_sharp_cutoff (d h m : ℕ) (ell : ℝ)
 #print axioms A343099.SignObligations.Lreal_one_eq_LFunction
 #print axioms A343099.SignObligations.Lreal_pos_of_pintz_only
 #print axioms A343099Controls.isReal_LFunction
+
+#print axioms A343099.two_factor_pos

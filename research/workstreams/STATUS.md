@@ -241,3 +241,20 @@ controls, both interface audits, and `make check`. The root equality removes
 one supplier only: `SquarefreeGauss`/`UpperCount`, `AbelComparison`,
 `GeneralPintzLower`/`OddIntervalSign`, and the sub-one analytic bridge/signs
 remain open, and the unconditional conjecture is not claimed.
+
+## Numerical semantic audit: correction verified
+
+`smx1yko1h/m6` initially had a validation failure in `semantics2.py`: its factor
+probe always used `1-2^{-s}` as the denominator, even when the raw Jacobi
+local factor at 2 was 0. The latest version computes the denominator using
+`J_mathlib(d,2)` and adds even-core regressions. I reran it: all 48 cases pass
+with worst deviation 5.16e-10, including the formerly failing `d=46` control.
+`JacobiSemantics.lean` itself compiles with standard foundational axioms.
+
+The broader checks completed: 243 imaginary-class formula tests (worst
+1.034e-15), 182 real-unit ratio tests (0 mismatches, 5 no-unit-found rows), and
+Hurwitz comparisons within 5.74e-16. The supplied 24318-row dense table has no
+nonpositive sign and minimum scaled value 5.190508052 at `d=-163`; its extrema
+and exact row count were reproduced. That table is numerical evidence, not a
+universal sign theorem. A separate large-d probe attempted here exceeded the
+VM's memory on an unblocked table and was not used as a validation.

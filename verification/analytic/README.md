@@ -38,3 +38,27 @@ budget in `verification/native/PintzScalarBudget.lean`, approximately
 The replay includes `roots_card_eq_partialCoeff` and a proved `RootLower`;
 those are not premises supplied to `InterfaceAudit`. Structural Gauss/count,
 `AbelComparison`, and the near-one sign/L-one estimates remain open.
+
+## Semantic/numerical audit (corrected and verified)
+
+`JacobiSemantics.lean` compiles cleanly and proves the Jacobi-even-modulus,
+square-part, and positive Euler-factor controls. `semantics2.py` initially had
+an incorrect hardcoded odd-denominator in its factor probe. The member has now
+corrected it to use `1 - J_mathlib(d,2) * 2^{-s}` explicitly, including the
+even-`d` case. The rerun passes 48 cases with worst error `5.16e-10`; the
+previous `d=46` discrepancy is resolved. The file and regression log are
+preserved in `verification/reports/`.
+
+`checks2.py` also completed: class-formula comparison for 243 imaginary
+quadratic fields has worst difference `1.034e-15`, 182 real quadratic checks
+have zero ratio mismatches (with five explicitly reported no-unit-found rows),
+and four Hurwitz comparisons agree within `5.74e-16`. The dense table has
+24318 nonzero core values with all signs positive and minimum scaled value
+about 5.19050805. Its extrema were recomputed independently, but the entire
+dense table was not regenerated. These are bounded numerical checks, not a
+near-one sign proof or a uniform quantitative estimate.
+
+This theorem/numerical report was initially rejected for the probe defect.
+The corrected artifact passes the coordinator's checks; the member's formal
+resubmission and verdict are still pending. No native `chi d n = jacobiSym n d`
+bridge or quantitative L-one result is inferred from this coefficient family.

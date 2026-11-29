@@ -1,0 +1,30 @@
+V1  D<0: L(1) vs 2*pi*h/(w*sqrt|D|), h counted from reduced forms
+     checked 243 imaginary quadratic fields, worst |diff| = 1.034e-15
+
+V2  D>0: L(1)*sqrt(D)/(2 log eps_D) must be a positive integer
+     d=151 no unit found
+     d=166 no unit found
+     d=199 no unit found
+     d=211 no unit found
+     d=214 no unit found
+     d=271 no unit found
+     182 real quadratic fields checked, 0 mismatches
+
+V3  high-precision spot check of L(31/32) (mpmath Hurwitz, 40 dps)
+     d=    5  fast=0.419193897746811428  ref=0.419193897746811261  diff=1.67e-16
+     d= -163  fast=0.229426733936217569  ref=0.229426733936217288  diff=2.81e-16
+     d=   46  fast=1.61140304297845582  ref=1.61140304297845525  diff=5.74e-16
+     d=   94  fast=1.6004566047232831  ref=1.60045660472328339  diff=2.82e-16
+
+D   diagnostic:  L_d(1)*sqrt|d|  <=  (18/5)*h ?  with h the class number
+   d= -163 D= -163 h= 1  L*sqrt=   3.14159  (18/5)h=   3.600  holds=True   w=2
+   d=  -23 D=  -23 h= 3  L*sqrt=   9.42478  (18/5)h=  10.800  holds=True   w=2
+   d=   -7 D=   -7 h= 1  L*sqrt=   3.14159  (18/5)h=   3.600  holds=True   w=2
+   d=   -3 D=   -3 h= 1  L*sqrt=   1.04720  (18/5)h=   3.600  holds=True   w=6
+   d=    5 D=    5 h= 1  L*sqrt=   0.96242  (18/5)h=   3.600  holds=True   eps=1.61803399
+   d=   13 D=   13 h= 1  L*sqrt=   2.38953  (18/5)h=   3.600  holds=True   eps=3.30277564
+   d=   17 D=   17 h= 1  L*sqrt=   4.18943  (18/5)h=   3.600  holds=False  eps=8.12310563
+   d=   21 D=   21 h= 1  L*sqrt=   3.13360  (18/5)h=   3.600  holds=True   eps=4.79128785
+   d=   33 D=   33 h= 1  L*sqrt=   7.65634  (18/5)h=   3.600  holds=False  eps=45.9782506
+   d=   41 D=   41 h= 1  L*sqrt=   8.31825  (18/5)h=   3.600  holds=False  eps=64.0156212
+   d=  105 D=  105 h= 2  L*sqrt=  17.62628  (18/5)h=   7.200  holds=False  eps=81.9878031

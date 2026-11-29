@@ -78,3 +78,14 @@ bridge, near-one signs, GeneralPintzLower, or Gauss/UpperCount.
 The final full replay, `.scratch/root-and-analytic-replay-final.log`, exited 0
 in about 164 s and includes the root equality and both separate interface
 audits. This is a completed component, not the unconditional theorem.
+
+## Corrected semantic/numerical evidence bundle
+
+`numerical-semantic-audit.md` is the member's report;
+`numerical-semantic-review.md` records independent verification.
+`JacobiSemantics.lean` compiles with standard axioms. After replacing the
+probe's hardcoded odd denominator with the actual `J_mathlib(d,2)` factor,
+the corrected probe passes 48 checks (worst error `5.16e-10`) including
+`d=46`. The class/unit/Hurwitz checks and dense-table extrema are retained.
+Full member resubmission is pending; this is bounded numerical evidence, not
+a proof of a sign or quantitative L-one estimate.
