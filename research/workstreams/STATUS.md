@@ -207,3 +207,37 @@ the native coefficient object. The native `JacobiCharacter.integerCharacter`
 and its complex-valued specialization already prove the corresponding
 character construction at modulus d. A corrected bridge must use those actual
 definitions; sign and quantitative L-one inputs remain open.
+
+## Completed root supplier and analytic convergence bridge
+
+`smx1yknqk/m2` is a completed reconstruction of the native root/Jacobi identity,
+not an archived replay: `A343099.Recover.roots_card_eq_partialCoeff` proves for
+squarefree `d ≡ 3 (mod 8)` and arbitrary `X` that the actual native
+`roots d X` cardinality equals `partialCoeff (chi d) X`. It uses CRT,
+simple-root Hensel lifting, an explicit ramified/unramified prime-power count,
+finite multiplicativity, and hyperbola reindexing. I rebuilt the five proof
+modules in 13.18 s and compiled an additional theorem proving the actual
+`PintzCutoff.RootLower` at `d^4`, with standard axioms. Files are preserved in
+`verification/root-equality/`; **RootLower is now proved**, not a remaining
+supplier. The root swarm has ended with this result.
+
+`smx1yko1h/m4` proves continuity of native `Lreal`, `Lreal_two_pos`, the
+`Lreal`/`LFunction` bridge at `s > 1` by absolute convergence and at `s = 1` by
+continuity, nonvanishing on `[1,2]`, and the reduction of the 31/32 sign to
+interval nonvanishing. Its files are in `verification/analytic/`. The bridge to
+the continued L-function on `(0,1)` and the near-one signs/quantitative
+estimates remain open.
+
+The corrected analytic controls `smx1yko1h/m1` are also accepted. They separate
+native `jacobiSym n d` from the reciprocal convention, prove reality of
+nontrivial real-character L-values, and retain the sign/pole controls without
+asserting the erroneous conductor-4d bridge. The coarse scalar threshold is
+independently recovered; the sharper earlier `PintzScalarBudget.lean` remains
+the stronger scalar result.
+
+Full replay `python3 verification/build_native_additions.py` finished with exit
+0 in about 164 s, covering the new equality, `RootLower`, analytic bridges,
+controls, both interface audits, and `make check`. The root equality removes
+one supplier only: `SquarefreeGauss`/`UpperCount`, `AbelComparison`,
+`GeneralPintzLower`/`OddIntervalSign`, and the sub-one analytic bridge/signs
+remain open, and the unconditional conjecture is not claimed.

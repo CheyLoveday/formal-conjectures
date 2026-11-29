@@ -13,7 +13,8 @@ NATIVE_OUT = OUT / "native"
 MAIN_OUT = OUT / "main"
 BASE_PATH = os.environ.get("LEAN_PATH", "")
 NATIVE_ENV = os.environ.copy()
-NATIVE_ENV["LEAN_PATH"] = os.pathsep.join(map(str, [NATIVE_OUT, NATIVE, SRC, BASE_PATH]))
+NATIVE_ENV["LEAN_PATH"] = os.pathsep.join(map(str, [NATIVE_OUT, NATIVE,
+    ROOT / "verification/root-equality", ROOT / "verification/analytic", SRC, BASE_PATH]))
 MAIN_ENV = os.environ.copy()
 MAIN_ENV["LEAN_PATH"] = os.pathsep.join(map(str, [ROOT, MAIN_OUT, NATIVE, SRC, BASE_PATH]))
 
@@ -22,12 +23,15 @@ NATIVE_DEPS = [
     "Assembly", "Constants", "OrderedEta", "PrimeNormTwo", "SplitForm",
     "StatementAudit", "SignedRepresentation", "SquarefreeAssembly", "SplitLift",
     "NonsplitLift", "Closure", "CutoffJoin", "FormReduction", "FiniteDensity",
-    "RootDensity", "LegendreThreeSquares", "PintzCutoff",
+    "RootDensity", "QuadraticRootLift", "PrimePowerRoots", "LegendreThreeSquares",
+    "PintzCutoff", "FiniteConvolution",
+    "FiniteHyperbola", "PeriodicSum", "JacobiCharacter", "JacobiAbel",
+    "HyperbolaError", "JacobiHyperbola", "SquarefreeBoundary", "PintzJoin",
+    "JacobiOddSeries", "JacobiDivisorCoefficients", "PintzInputs", "SignTransfer",
 ]
 NATIVE_ADDITIONS = [
     "RootCRT", "PintzScalarBudget", "IntervalSign", "SevenEighthsPin",
     "ThresholdReduction", "JacobiCharacterBridge", "ZeroFreeIntervalAudit",
-    "InterfaceAudit",
 ]
 MAIN_ADDITIONS = ["BadCoreSeed", "RootPairLower", "InterfaceAudit"]
 
@@ -71,8 +75,19 @@ for module in NATIVE_ADDITIONS:
 for label, relative in [
     ("QuatAPI", "verification/transport/QuatAPI.lean"),
     ("LandauCoeffs", "verification/analytic/LandauCoeffs.lean"),
+    ("RhoBasic", "verification/root-equality/RhoBasic.lean"),
+    ("RhoPrime", "verification/root-equality/RhoPrime.lean"),
+    ("RhoPow", "verification/root-equality/RhoPow.lean"),
+    ("Count", "verification/root-equality/Count.lean"),
+    ("Main", "verification/root-equality/Main.lean"),
+    ("RootLowerBridge", "verification/root-equality/RootLowerBridge.lean"),
+    ("Controls", "verification/analytic/Controls.lean"),
+    ("SignObligations", "verification/analytic/SignObligations.lean"),
+    ("LFunctionBridge", "verification/analytic/LFunctionBridge.lean"),
+    ("ScalarBudget", "verification/analytic/ScalarBudget.lean"),
 ]:
     build(label, ROOT / relative, NATIVE_OUT, NATIVE_ENV)
+build("InterfaceAudit", NATIVE / "InterfaceAudit.lean", NATIVE_OUT, NATIVE_ENV)
 
 # The main and native trees both declare A343099.Bad; never merge their oleans.
 for module in MAIN_ADDITIONS:

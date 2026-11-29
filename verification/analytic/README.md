@@ -19,7 +19,22 @@ Hurwitz-zeta checks. Those outputs are retained in
 L-one bound and is not a near-one proof. The additional grid scan was not
 rerun by the coordinator.
 
-The analytic reality/control submission `smx1yko1h/m1` was **not** accepted:
-its general reality lemmas are useful, but its report conflates the two Jacobi
-argument orders and incorrectly identifies a primitive `χ_{4d}` normalization
-for `d ≡ 3 (mod 4)`. Correction is pending in that direction.
+`Controls.lean` is the corrected and accepted adverse-control audit. It proves
+reality of `L(σ,χ)` for a nontrivial real character using the identity theorem,
+and keeps the native `jacobiSym n d` convention distinct from the reciprocal
+`jacobiSym d n`; the withdrawn conductor-`4d` bridge is not used. It proves no
+near-one sign or L-one estimate.
+
+`SignObligations.lean` proves continuity of native `Lreal`, its positivity at
+$s=2$, and reductions from interval sign/nonvanishing to the point sign.
+`LFunctionBridge.lean` identifies the native Abel value with the continued
+`LFunction` for $s>1$ by absolute convergence and at $s=1$ by continuity. It
+also gives nonvanishing on $[1,2]$. The corresponding bridge for $0<s<1$ still
+requires holomorphy/conditional-convergence input; it is not claimed here.
+`ScalarBudget.lean` is the earlier coarse `288/625` scalar proof. The sharper
+budget in `verification/native/PintzScalarBudget.lean`, approximately
+`0.39652624`, remains the stronger scalar result.
+
+The replay includes `roots_card_eq_partialCoeff` and a proved `RootLower`;
+those are not premises supplied to `InterfaceAudit`. Structural Gauss/count,
+`AbelComparison`, and the near-one sign/L-one estimates remain open.

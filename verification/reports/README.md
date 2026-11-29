@@ -61,3 +61,20 @@ standard axioms; this completes the scoped report but not PT2.1/PT5/PT6.
 reproduced, but the simple numerical check returned `nan` at 1 and cannot
 support an L-one estimate. No coefficient-only proof of near-one sign is
 claimed. The original grid sweep was not rerun.
+
+## Completed root supplier and convergence bridge
+
+`root-equality.md` is a completed proof: the native root count equals the
+Jacobi divisor coefficient sum for every squarefree `d ≡ 3 (mod 8)`, and the
+actual `PintzCutoff.RootLower` follows. The five-file proof and consumer bridge
+both have standard axioms. It is not a conditional supplier anymore.
+
+`analytic-lfunction-bridge.md` proves continuity, the `Lreal`/`LFunction`
+identification on `s > 1` and `s = 1`, and sign/nonvanishing transfer lemmas.
+`analytic-controls-corrected.md` is accepted after withdrawing the incorrect
+Jacobi-convention/χ4d bridge. Neither proves the sub-one continued-function
+bridge, near-one signs, GeneralPintzLower, or Gauss/UpperCount.
+
+The final full replay, `.scratch/root-and-analytic-replay-final.log`, exited 0
+in about 164 s and includes the root equality and both separate interface
+audits. This is a completed component, not the unconditional theorem.

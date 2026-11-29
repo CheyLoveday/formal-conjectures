@@ -6,6 +6,10 @@ import SevenEighthsPin
 import ThresholdReduction
 import JacobiCharacterBridge
 import ZeroFreeIntervalAudit
+import RootLowerBridge
+import Controls
+import SignObligations
+import LFunctionBridge
 
 open A343099.PintzBudget
 
@@ -26,3 +30,9 @@ theorem A343099.PintzCutoff.native_sharp_cutoff (d h m : ℕ) (ell : ℝ)
 
 #print axioms JacobiCoeff.jacobiChar_LFunction_eq_LSeries
 #print axioms ZeroFreeAudit.candidateSign_of_noZeroAbove
+#print axioms A343099.Recover.roots_card_eq_partialCoeff
+#print axioms A343099.RootConsumerCheck.rootLower
+#print axioms A343099.SignObligations.Lreal_eq_LFunction_complex
+#print axioms A343099.SignObligations.Lreal_one_eq_LFunction
+#print axioms A343099.SignObligations.Lreal_pos_of_pintz_only
+#print axioms A343099Controls.isReal_LFunction
