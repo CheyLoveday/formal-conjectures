@@ -1,0 +1,13 @@
+{
+  "connect-mcp-server": "sha256:db132007fd291e2902aa25e8ca300ef266fb0637b7a7093c6ecedecf6c23ada2",
+  "lean-elaboration": "sha256:11b5c6a7906707bd9dc79ecab76e4713beaeda8acd62b4c7a38d7c16ab4f91cc",
+  "lean-project-architecture": "sha256:1118bf9fe3289aeae2a918d81013bdc09faf50444054f155e69e1ea8b5d3c115",
+  "lean-statement-audit": "sha256:de2a8d37a057207d90d3cf0a0b7b70084a802c8e3e166c2d3539dcd773a62b33",
+  "lean-workflow": "sha256:3e8c48908208af56662820435b9bde26237c5bcf6ffa2f6566093adeb42b5ae0",
+  "lmfdb-query": "sha256:6e3920b801009386ffec833e5f6855f3f04184678623fe57ddbb692279c32124",
+  "math-databases": "sha256:1fba2e8a976c009f697ffca52c4e86c6ec9fac0f965bedab7ffdf1796e4025dd",
+  "oeis-query": "sha256:d21bc3882d2c5eb9cf16fc99347d46e51e3041f3e9e2d1d02e2192aa89a757da",
+  "optimization-constants-query": "sha256:fe9642634b2305d0cee994e6e9ee636ee49ecb31228f930fafc7544786242188",
+  "siege-workflow": "sha256:646bc91a2b5bd3762a2de9df1a87b5d87790e9dedcc38495c6ed15631fe94f34",
+  "zbmath-query": "sha256:a8b126522690a42696f5126ddf842eed2a707a1f862dff45ce00fb08cc64dff4"
+}
