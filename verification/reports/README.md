@@ -110,7 +110,20 @@ The sources are preserved in `verification/transport/`, `verification/main/`,
 and `verification/analytic/`, with `build_native_additions.py` updated to replay
 them in the separate native and main build trees.
 
-## Current transport closure and quantitative donor replay
+## Current transport closure and production analytic sources
+
+`analytic-production-sources.md` documents accepted m3/m5 preservation in
+`verification/analytic/`: the self-contained `GeneralPintzLower` proof and the
+`Lreal`/`LFunction` continuation on the full positive real axis. Those sources
+are now in `verification/build_native_additions.py`. Registered native consumers
+from the odd-support interval sign or the equivalent real-zero strip also
+compile. Full native/main replay: exit 0 in 294.76 s, max RSS 7,041,760 KiB,
+log `.scratch/analytic-production-replay.log`. All 465 native and 123 main
+collected axiom reports contain only the three allowed foundational axioms.
+The real-zero strip/`OddIntervalSign`, `LOneLower`, and the public conjecture
+remain open; this packaging is not an unconditional classification.
+
+## Earlier transport closure and quantitative donor replay
 
 `verification/transport/PT2Normalize.lean` supplies the general integral
 normalized norm-p eigenline lift and transport. `PT5QuaternionTarget.lean`

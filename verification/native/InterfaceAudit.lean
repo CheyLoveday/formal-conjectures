@@ -13,8 +13,36 @@ import SignObligations
 import LFunctionBridge
 import StatementAudit
 import PT5QuaternionTarget
+import PintzExport
+import SubOneContinuation
 
 open A343099.PintzBudget
+
+/-- The proved generic Pintz bound discharges `LOneLower` from exactly the odd
+support interval sign; the remaining sign premise is not proved here. -/
+theorem A343099.QuaternionTarget.registeredTarget_of_oddIntervalSign
+    (oddSign : A343099.PintzCutoff.OddIntervalSign) :
+    A343099.RegisteredSpec.MainType :=
+  A343099.QuaternionTarget.target_of_pintz_lower
+    (A343099.PintzBound.lOneLower_of_oddIntervalSign oddSign)
+
+/-- `GeneralPintzLower` and the native structural inputs are now proved. The
+only remaining input on this route is the real-zero strip itself. -/
+theorem A343099.QuaternionTarget.registeredTarget_of_realZeroStrip
+    (H : A343099.SubOneContinuation.StripZeroFreeLFunction (19 / 20)) :
+    A343099.RegisteredSpec.MainType :=
+  A343099.QuaternionTarget.target_of_pintz_lower
+    (A343099.SubOneContinuation.lOneLower_of_pintz_and_LFunction_strip
+      A343099.PintzBound.generalPintzLower H)
+
+#print axioms A343099.QuaternionTarget.registeredTarget_of_oddIntervalSign
+#print axioms A343099.QuaternionTarget.registeredTarget_of_realZeroStrip
+#print axioms A343099.PintzBound.pintzLowerBound
+#print axioms A343099.SubOneContinuation.Lreal_eq_LFunction_re_of_pos
+#print axioms A343099.SubOneContinuation.noRealZeroAbove_iff_LFunction
+#print axioms A343099.SubOneContinuation.stripLFunction_of_seven_eighths
+#print axioms A343099.SubOneContinuation.candidateSign_of_LFunction_strip
+#print axioms A343099.SubOneContinuation.lOneLower_sharp_of_pintz
 
 /-- The quaternion assembly is consumed at the exact registered native statement,
 not just under an unrelated wrapper. This is still conditional on `LOneLower`. -/

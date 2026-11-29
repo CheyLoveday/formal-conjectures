@@ -1,10 +1,16 @@
 # Analytic components
 
-## New generic Pintz donor replay, not a production supplier
+## Proved generic Pintz bound and sub-one continuation
 
-The separate 640-line quantitative donor identified in the local `PINTZ_CUTOFF.md` document has now been read and replayed on Lean 4.35.0. It compiles from `Mathlib` alone in 13.92 s. An exact application to `A343099.PintzCutoff.GeneralPintzLower` also compiled; `PintzData.one_le`, `sum_conv_ge`, and the native application report only the allowed standard axioms. Receipt and source/license boundaries: [pintz-generic-replay.md](../reports/pintz-generic-replay.md).
+`PintzCore.lean` and `PintzExport.lean` preserve the accepted `smx27oj82/m3` self-contained reimplementation of Pintz's hyperbola argument. `A343099.PintzBound.generalPintzLower` now proves the exact native `A343099.PintzCutoff.GeneralPintzLower` from its six stated hypotheses. The supplied odd-series interval sign yields `LOneLower`; that sign itself remains unproved. The earlier 640-line donor replay, kept only in `.scratch/` due to its missing explicit reuse licence, is not used by these production files and is superseded by this separately formalized argument.
 
-This is **not** a completed production formalization of `GeneralPintzLower`: the pinned donor has no explicit reuse licence and has been kept only as a research replay in `.scratch/`. A new properly attributed formalization is needed for a production supplier. Nor does this close `LOneLower`: the required near-one `OddIntervalSign`, equivalently the native interval nonnegativity on `[19/20,1)`, is still unproved. The much larger near-one donor closure was not built.
+`SubOneContinuation.lean` preserves accepted `smx27oj82/m5/build/SubOneContinuation.lean`. It proves the exact bridge `Lreal d s = (DirichletCharacter.LFunction (complexCharacter d) (s:ℂ)).re` for `d ≡ 3 (mod 8)` and every real `s > 0`, including the previously missing sub-one range. The proof uses a complexified Abel integral and the identity theorem on the positive half-plane. This is not a zero-free-region or interval-sign theorem.
+
+The native `InterfaceAudit.lean` now checks the generic bound and those continuation exports together with registered native consumers from `OddIntervalSign` and `StripZeroFreeLFunction (19/20)`. Both yielded declarations have only the permitted foundational axioms. Source hashes, focused timings and the full native/main replay receipt are in [analytic-production-sources.md](../reports/analytic-production-sources.md). The remaining genuinely open analytic premise is the explicit interval sign/zero-free strip; `LOneLower` and the public conjecture remain unproved.
+
+### Historical donor replay
+
+The earlier 640-line quantitative donor was independently replayed on Lean 4.35.0 as mathematical evidence only, with exact standard-axiom native application. It remains outside the build because of its source-licence status; see [pintz-generic-replay.md](../reports/pintz-generic-replay.md). It is no longer needed as a production supplier after the accepted m3 reimplementation above.
 
 ## Landau coefficient audit (narrow scope)
 
@@ -77,8 +83,10 @@ bridge or quantitative L-one result is inferred from this coefficient family.
 `[1,∞)` for the actual native real-Abel value, proves the odd-support ordered
 sum convergence via the exact χ(2) = -1 factor `1 + 2^{-s}`, and reduces
 `OddIntervalSign` to interval nonnegativity. It also gives the `H2` assembly
-from an explicitly supplied zero-free strip. This is not a proof of that strip
-or of sub-one L-function continuation, nor a quantitative L-one bound.
+from an explicitly supplied zero-free strip. This is not a proof of that strip.
+The later `SubOneContinuation.lean` above supplies the independently missing
+continuation. The separately proved `GeneralPintzLower` does not discharge the
+interval nonnegativity or `LOneLower`.
 Coordinator rerun of the submitted build: 7.674 s; its 21 new exports and the
 20 supporting bridge exports all use only the allowed foundational axioms.
 
@@ -88,6 +96,7 @@ steps. In particular it shows the usual minimal elementary regulator bound is
 insufficient at the required scale, and converts L-one/density into a direction
 opposite to what was already available. The real-quadratic class-number formula
 is an explicit conditional premise in `loneLower_iff_regulator`, not a locally
-proved supply. The full Pintz theorem, actual candidate L-one lower bound, and
-OddIntervalSign all remain open. Coordinator compilation: 3.538 s with all eight
-reports standard-axiom clean.
+proved supply. It did not prove the general bound by itself. The generic
+`GeneralPintzLower` is now independently proved by the preserved m3 source at
+the top of this file. The near-one interval sign and `LOneLower` still remain
+open. Coordinator compilation: 3.538 s with all eight reports standard-axiom clean.

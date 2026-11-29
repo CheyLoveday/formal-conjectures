@@ -123,17 +123,33 @@ check, a clean-axiom technicality, or the already-proved positivity at `1`.
 `GeneralPintzLower` plus `OddIntervalSign` is one candidate route to it, not a
 new required assumption of the quaternion assembly itself.
 
-**Additional analytic replay.** The separate 640-line quantitative donor
-linked in the original `PINTZ_CUTOFF.md` has now been inspected and compiled on
-Lean 4.35.0 (13.92 s, `Mathlib` alone). Its exact application to native
-`GeneralPintzLower` compiled too, and all three relevant axiom reports are
-standard. It is distinct from the unbuilt 2,924-module near-one proof. The
-pinned donor has no explicit reuse licence, so its source and adapter are kept
-in `.scratch/` and are not production dependencies; a new properly attributed
-formalization is required. Also, the generic theorem's nonnegativity hypothesis
-on `[19/20,1)` remains a real gap. Native `OddIntervalSign`, equivalently that
-interval sign, is still open, so this replay does not prove `LOneLower`.
-See [pintz-generic-replay.md](../verification/reports/pintz-generic-replay.md).
+**Production analytic suppliers now preserved.** The accepted m3 sources
+`verification/analytic/PintzCore.lean` and `PintzExport.lean` prove
+`GeneralPintzLower` from its original six hypotheses. `PintzBound.lOneLower_of_oddIntervalSign`
+therefore needs only `OddIntervalSign` for `LOneLower`. The accepted m5
+`SubOneContinuation.lean` identifies native `Lreal` with Mathlib's continued
+`LFunction` for every real `s > 0`, via holomorphy of the Abel integral and the
+identity theorem. The two new registered native consumers are
+`registeredTarget_of_oddIntervalSign` and `registeredTarget_of_realZeroStrip`;
+both reach `RegisteredSpec.MainType` with only the allowed foundational axioms.
+They expose precisely the interval-sign / real-zero-strip obligation.
+
+The full separate native/main replay with these additions passed, exit 0 in
+294.76 s, peak RSS 7,041,760 KiB, log `.scratch/analytic-production-replay.log`.
+All 465 native and 123 main collected axiom reports contain only the allowed
+axioms. Source hashes and focused receipts are at
+[analytic-production-sources.md](../verification/reports/analytic-production-sources.md).
+
+The original 640-line donor was independently replayed earlier as mathematical
+evidence but remains outside production because the pinned source has no
+explicit reuse licence. It is not imported by the new self-contained m3
+implementation. The much larger 2,924-module near-one donor remains unbuilt.
+Neither numeric evidence nor continuation below `1` supplies the zero-free
+strip. Hence `GeneralPintzLower` itself is now proved, while the required
+`OddIntervalSign`, equivalently nonnegativity on `[19/20,1)`, is still open;
+`LOneLower` and the public conjecture remain unproved. See
+[pintz-generic-replay.md](../verification/reports/pintz-generic-replay.md)
+for the donor's separately recorded historical replay.
 
 In the PT2--PT4 transport derivation, `q` is an odd prime with a specified
 nonzero split root, `4q²<d` is the relevant no-small-split use, and the PT4.1
@@ -195,10 +211,12 @@ either input.
   `L(1)` estimate.
 * The native L-function bridge supplies continuity, a positive anchor at `2`,
   correspondence at `s>1` and `s=1`, and nonvanishing on `[1,2]`. The general
-  sub-one continuation bridge and actual near-one zero-free interval/sign remain
-  open. `GeneralPintzLower` has the newly replayed donor application described
-  above, but is not yet a licensing-cleared production module; `LOneLower` and
-  the actual candidate interval sign remain open.
+  continued `LFunction` on the entire positive real axis now exists in
+  `SubOneContinuation.lean`. `GeneralPintzLower` is proved by the preserved
+  m3 production source described above. The actual near-one zero-free interval,
+  equivalently `OddIntervalSign`/native nonnegativity on that interval, is still
+  unproved. `LOneLower` remains open for that reason. No interval sign can be
+  inferred merely from the continuation identification or positivity at `1`.
 
 The main and native trees both declare `A343099.Bad` with incompatible meanings
 and must never share a combined import environment. Keep all main/native replay
@@ -245,45 +263,47 @@ Negative controls to retain:
 ## Repository and reproduction state
 
 Branch: `codex/a343099-completion`, connected repository
-`CheyLoveday/formal-conjectures`. The reviewed packages, PT2/PT5 files, their
-driver, native consumer audit, documentation, and reports were committed as
-`717889d372dcbdd2fa5264554a20467fa6ba3214` and pushed to this branch after
-the successful replay. A later documentation commit records this handoff state.
-Unrelated `.skill/` and `verification/__pycache__/` are untracked and are not
-part of the proof package. `.scratch/` and `.ultramath/` are research stores,
-not durable dependencies.
+`CheyLoveday/formal-conjectures`. The structural package was previously pushed
+as `717889d372dcbdd2fa5264554a20467fa6ba3214`, and the independent-wall
+interface repair as `5b17a795a87c47819cfd065f8eca8466797428a1`.
+`PintzCore.lean`, `PintzExport.lean`, `SubOneContinuation.lean`, their native
+registered-consumer checks, and these documentation updates form the current
+production package. It passed the separate native/main replay before this
+commit. Unrelated `.skill/` and `verification/__pycache__/` are untracked and
+are not part of the proof package. `.scratch/` and `.ultramath/` are research
+stores, not durable dependencies.
 
 `verification/build_native_additions.py` now includes PT2Normalize and
 PT5QuaternionTarget, with the registered native consumer check in the existing
 native `InterfaceAudit`. The failed PT2Complete draft remains excluded.
 Previous full separate replays `jmx23w5j2` (221 s) and `jmx265x3w` (238.46 s)
-passed before these additions. A fresh full replay of the expanded build is
-was run as job `jmx27vezp` and passed: exit 0 in 368.33 s, log
-`.scratch/quaternion-assembly-replay.log`. A script collected the axiom reports
-from every replay log: 448 native and 123 main reports, all with only the
-allowed three axioms. Earlier accepted `smx23gemu` and `smx25u2fd` scoped
-components are preserved separately as documented above.
+passed before those additions. The earlier expanded quaternion replay was run
+as job `jmx27vezp`, exit 0 in 368.33 s, log
+`.scratch/quaternion-assembly-replay.log`. The wall repair passed as
+`jmx28me0m`, exit 0 in 430.64 s. The production Pintz/sub-one replay, including
+`PintzCore`/`PintzExport` and the registered odd/strip consumers, then passed
+in the foreground from the packaged sources: exit 0 in 294.76 s, log
+`.scratch/analytic-production-replay.log`. All 465 native and 123 main reports
+from the latest replay use only the allowed three axioms. A script collected the axiom reports
+from every replay log as described above. Earlier accepted `smx23gemu` and `smx25u2fd`
+scoped components are preserved separately as documented above.
 
-Prior accepted swarms `smx23gemu` and `smx25u2fd` are complete and have no
-pending reports. They certified scoped conditional/structural artifacts, not the
-conjecture. The current bounded run is `smx27oj82`, using
-`deepseek/deepseek-v4.1-flash`, six members, 360 minutes and 150 model calls per
-member. It is reviewing the exact assembly/analytic interfaces and investigating
-the quantitative lower bound. Review each eventual submission independently;
-do not call it closure merely because transport now compiles.
+Both `smx23gemu` and `smx25u2fd` completed with no pending reports. The current
+bounded run `smx27oj82` has also ended: five scoped submissions were accepted,
+and one hygiene/report direction ended without a solution. The m3
+`GeneralPintzLower` and m5 `SubOneContinuation` sources are now the production
+files above; this is not an unconditional proof of the original theorem.
 
 Next steps:
 
-1. The expanded separate native/main replay `jmx27vezp` passed, exit 0 in
-   368.33 s (log `.scratch/quaternion-assembly-replay.log`). Its 448 native and
-   123 main axiom reports contain only the three allowed axioms. Commit/push the
-   verified structural conditional assembly only after the file inventory is
-   rechecked.
-2. Judge `smx27oj82` submissions against exact declarations and fresh compilations.
-3. Resolve the genuine analytic gap: a quantitative Pintz-type bound or a
-   sufficient checked alternative; a fixed-width real zero-free interval plus
-   the separately missing `GeneralPintzLower` suffices through that specific
-   route. No finite numerical scan substitutes for these.
-4. Only after `LOneLower` (or a route-equivalent analytic input) is discharged,
+1. Commit and push the production m3/m5 sources and native registered-consumer
+   checks after rechecking the file inventory. The preceding full separate
+   native/main replay already passed in 294.76 s with all reports axiom-clean.
+2. Resolve the genuine remaining analytic gap: `OddIntervalSign`, equivalently
+   nonnegativity of the native value on `[19/20,1)`, or a sufficient checked
+   alternative. The generic quantitative bound itself is now proved. No finite
+   numerical scan substitutes for the interval obligation.
+3. Only after `LOneLower` (or a route-equivalent analytic input) is discharged,
    replay the actual original public declaration independently. Until then,
-   state exactly what is proved: conditional native quaternion/Pintz closure.
+   state exactly what is proved: the generic bound and a conditional native
+   quaternion/Pintz/strip reduction, not the public conjecture.

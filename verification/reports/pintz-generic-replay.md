@@ -1,6 +1,14 @@
 # Generic Pintz lower bound: isolated donor replay
 
-## Status
+## Historical replay status
+
+This document describes an isolated donor replay from before the production
+reimplementation. It was accurate at that time, not a current open-supplier
+list. `verification/analytic/PintzCore.lean` and `PintzExport.lean` now prove
+the exact generic predicate independently of this unlicensed donor, and are
+part of `verification/build_native_additions.py`. See
+`verification/reports/analytic-production-sources.md` for the current receipt.
+No donor source below is imported by that production proof.
 
 The exact abstract predicate `A343099.PintzCutoff.GeneralPintzLower` has been
 established by a separately replayed third-party proof, with only the three

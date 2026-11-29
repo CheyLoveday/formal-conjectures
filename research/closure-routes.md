@@ -41,7 +41,26 @@ A343099.PintzCutoff.LOneLower =
     1 / (2 * (Real.log (d : ℝ) + 16)) ≤ JacobiAbel.Lreal d 1
 ```
 
-This is still open; the unconditional public conjecture is not proved. GeneralPintzLower plus OddIntervalSign is only one prospective way to discharge it. The focused run `smx25u2fd` is finished with bounded normalized PT2 success; the current `smx27oj82` run investigates the analytic estimate and audits the new consumer, and has not been accepted as an analytic solution.
+This is still open; the unconditional public conjecture is not proved.
+
+**Analytic production update.** Accepted m3's `PintzCore.lean` and
+`PintzExport.lean` now prove `GeneralPintzLower` from its six stated hypotheses,
+so `OddIntervalSign` suffices for `LOneLower`. Accepted m5's
+`SubOneContinuation.lean` proves `Lreal` agrees with the continued `LFunction`
+for every positive real argument and gives its strip premise in exact Mathlib
+form. Registered native consumers from the odd-support interval sign and from
+`StripZeroFreeLFunction (19/20)` use the existing structural suppliers and now
+that proved generic bound. All have the three allowed foundational axioms only.
+The final replay was exit 0 in 294.76 s, with log
+`.scratch/analytic-production-replay.log`. All 465 native and 123 main reports
+have only those axioms. The actual interval sign/zero-free strip is **not**
+discharged by those sources. `LOneLower` and the public classification remain
+open. See `verification/reports/analytic-production-sources.md`.
+
+The original unlicensed donor replay is not a production dependency; the
+2,924-module near-one development remains unbuilt. The earlier text below names
+`GeneralPintzLower` as a prospect because it describes the position before the
+accepted m3 reimplementation.
 
 The earlier table and route notes remain useful for alternatives. Statements below that PT2 normalization or its full transport assembly are pending describe their historical state, superseded by this update and the explicit historical closure notes below. The failed `.scratch/transport-closure/PT2Complete-draft.lean` is still excluded.
 
@@ -168,8 +187,10 @@ lemmas do not themselves provide the missing interval sign or Pintz bound.
    supplier.
 5. **ATK-05 — Establish the restricted real-Abel sign on the actual candidate
    population.** Numerical evidence alone does not meet this stopping condition.
-6. **ATK-06 — Establish the native Pintz quantitative lower bound.**
-   `GeneralPintzLower` plus the full interval sign, or a checked alternative.
+6. **ATK-06 — Supply the remaining native Pintz sign.** `GeneralPintzLower`
+   is now a proved production theorem. The full interval sign / equivalent
+   real-zero strip on `[19/20,1)` remains necessary for `LOneLower`; a checked
+   alternative effective bound is another possible route to the target.
 7. **ATK-07 — Establish the full classical route.** All-order Gauss plus the
    effective form/ideal-class analytic bound and exact final admission.
 
