@@ -1,0 +1,17 @@
+{
+  "kind": "STATIC_TRANSITIVE_IMPORT_INVENTORY",
+  "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "root": "OAI.NumberTheory.DirichletL.Nonvanishing",
+  "root_git_blob": "46c67f4000906b1391a471d6e6396ac0da3c16a5",
+  "lean": "4.34.1",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_modules": 2924,
+  "source_bytes": 25009201,
+  "third_party_module_imports": [
+    "PrimeNumberTheoremAnd.Wiener",
+    "RellichKondrachov.Analysis.FunctionalSpaces.Sobolev.Euclidean.Rellich"
+  ],
+  "full_graph_sha256": "b7df45e8dcbb93dead6d59e942a4540202ce3963f3c7b721aa2c5301df1e822b",
+  "hosted_replay": "NOT_RUN",
+  "longest_internal_import_chain_modules": 404
+}

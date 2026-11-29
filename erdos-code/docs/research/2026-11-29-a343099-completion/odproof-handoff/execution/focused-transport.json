@@ -1,0 +1,9 @@
+{
+  "checks": [
+    {
+      "id": "prime-transport-algebra",
+      "requires": [],
+      "module": "PrimeTransportAlgebra"
+    }
+  ]
+}

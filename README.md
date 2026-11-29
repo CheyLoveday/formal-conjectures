@@ -1,5 +1,7 @@
 # A343099: verified reduction and finite arithmetic
 
+Both proof developments are on this branch. Start with the [proof map and erdos-code sources](erdos-code/README.md).
+
 This is a Lean 4/Mathlib development for the characterization attached as
 `A343099 — closure analysis.txt`.
 

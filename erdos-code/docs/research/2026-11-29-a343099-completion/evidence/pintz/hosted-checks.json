@@ -1,0 +1,479 @@
+{
+  "kind": "A343099_ODPROOF_FOCUSED_READBACK_V1",
+  "controller_revision": "1d6f4173d2300e280761d605a0bdb86c164fc817",
+  "lean": "4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "attempts": [
+    {
+      "attempt": "bridges-01",
+      "run_id": "745d9748b6a47cb8c130f88a086b5823",
+      "receipt_sha256": "3729408e6906464676bb17aab4235e03c136f5ae9c8f347069d16bc2edd5e2c6",
+      "source_sha256": "32541ac634202091eec9260dba1938722b5f8e303109385a49085b08ea5b18a2",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "JacobiOddSeries.lean": "0dce8e17f115b9e2305bca4b6ddb999364a1bbdee68ac1896edbbeed2b32d0ff",
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzJoin.lean": "fd3e89ae1d60e6e8703964a78e528ee6ade2aa3fdc20fdb92113d0f25b62cbdb",
+        "PrimeTransportSeed.lean": "7e3abb885ef730b64ce3655618ce1d94cb4d1af8484547c65ba4aadffc645ab5",
+        "scratch/PintzCutoffTypes.lean": "d6abaf69e1c81dd52b5ce4c081500203ed6370a70a6f0491b77f553a633ae2de",
+        "scratch/PintzJoinTypes.lean": "039d5c7d049d2bc0b28e9bc0abd246200de5ce72f686584d3865e1f20c03040c",
+        "scratch/PrimeTransportSeedTypes.lean": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7"
+      },
+      "checks": [
+        {
+          "id": "pintz-arithmetic",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-arithmetic-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PintzCutoff.lt_cutoff": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "pintz-join",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-join-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PintzCutoff.target_from_pintz": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "jacobi-odd-series",
+          "status": "FAIL",
+          "diagnostic": "error: JacobiOddSeries.lean:21:10: Unknown identifier `\u03c7\u2084_nat_one_mod_four`",
+          "axioms": null
+        },
+        {
+          "id": "transport-seed",
+          "status": "FAIL",
+          "diagnostic": "error: PrimeTransportSeed.lean:17:8: No goals to be solved",
+          "axioms": null
+        },
+        {
+          "id": "transport-seed-type",
+          "status": "BLOCKED",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "bridges-02",
+      "run_id": "612eb2ca7f398c0808ec2c1cd5b52d86",
+      "receipt_sha256": "f5d1f07639c1a7592e389e8bd592727db4fb73cb812815b4cbe195cddcb765be",
+      "source_sha256": "61ffbc6bf25c35c8d3a783e5282b1b4ccb82726d2e3f64df83a9c37916748f0d",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "JacobiDivisorCoefficients.lean": "dbed6773708d7da9da2a256300e903a668dbc720390e6a6cc931a3ecd0d49e78",
+        "JacobiOddSeries.lean": "fec5efa54115ef7d5284c8ca6ef4748f3a67d53ac9737019976a511198478400",
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzInputs.lean": "35d5018963df612dd395921db2add13c027f65c7c55d005fea57e82481e26280",
+        "PintzJoin.lean": "fd3e89ae1d60e6e8703964a78e528ee6ade2aa3fdc20fdb92113d0f25b62cbdb",
+        "PrimeTransportSeed.lean": "f42a098ff54aeb5faf642a9e5f9fc751e1fa4cec9a44f4560e125780aa844f25",
+        "scratch/PintzCutoffTypes.lean": "d6abaf69e1c81dd52b5ce4c081500203ed6370a70a6f0491b77f553a633ae2de",
+        "scratch/PintzJoinTypes.lean": "039d5c7d049d2bc0b28e9bc0abd246200de5ce72f686584d3865e1f20c03040c",
+        "scratch/PrimeTransportSeedTypes.lean": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7"
+      },
+      "checks": [
+        {
+          "id": "pintz-arithmetic",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-arithmetic-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PintzCutoff.lt_cutoff": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "pintz-join",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-join-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PintzCutoff.target_from_pintz": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "jacobi-odd-series",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed-type",
+          "status": "FAIL",
+          "diagnostic": "Declaration statement differs from frozen scratch witness: A343099.PrimeTransport.support_of_bad",
+          "axioms": null
+        },
+        {
+          "id": "jacobi-coefficients",
+          "status": "FAIL",
+          "diagnostic": "error: JacobiDivisorCoefficients.lean:21:2: Type mismatch",
+          "axioms": null
+        },
+        {
+          "id": "pintz-inputs",
+          "status": "BLOCKED",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "join-01",
+      "run_id": "7dcf5a7c4c5a112e0b2e376db07ade6e",
+      "receipt_sha256": "ee3cf79ddcaad4b117795925d414169bc11768654a030d8d62581938882379c1",
+      "source_sha256": "683110a5bf3e18d43c2c5547d8ece068722d38996d561349baeb071d8eb04d36",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzJoin.lean": "bf3d82e6d8c0861c867a82943cedeb02b9adafc20ab3747d89aa47e4ecc1f019",
+        "scratch/PintzCutoffTypes.lean": "d6abaf69e1c81dd52b5ce4c081500203ed6370a70a6f0491b77f553a633ae2de",
+        "scratch/PintzJoinTypes.lean": "039d5c7d049d2bc0b28e9bc0abd246200de5ce72f686584d3865e1f20c03040c"
+      },
+      "checks": [
+        {
+          "id": "pintz-arithmetic",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-arithmetic-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PintzCutoff.lt_cutoff": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "pintz-join",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-join-type",
+          "status": "FAIL",
+          "diagnostic": "Declaration statement differs from frozen scratch witness: A343099.PintzCutoff.target_from_pintz",
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "local-arithmetic-01",
+      "run_id": "89148623cde35a1acff84e3092e70d48",
+      "receipt_sha256": "7691c73367bd2e017adfb7aa91e2b283de38451173e8d769bb0d6f3149f90626",
+      "source_sha256": "f7cf5155bd91d7fcb549627f0763ecf26dc13fae45b2ad8af520e471bce3dcaa",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "JacobiDivisorCoefficients.lean": "dbed6773708d7da9da2a256300e903a668dbc720390e6a6cc931a3ecd0d49e78",
+        "JacobiOddSeries.lean": "fec5efa54115ef7d5284c8ca6ef4748f3a67d53ac9737019976a511198478400",
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzInputs.lean": "35d5018963df612dd395921db2add13c027f65c7c55d005fea57e82481e26280",
+        "PintzJoin.lean": "fd3e89ae1d60e6e8703964a78e528ee6ade2aa3fdc20fdb92113d0f25b62cbdb",
+        "PrimeTransportSeed.lean": "f42a098ff54aeb5faf642a9e5f9fc751e1fa4cec9a44f4560e125780aa844f25",
+        "QuadraticRootLift.lean": "2badc983c2cbb7d12c8282fa6b218d8130cf7aff76c3e29b1e145dae8319605f",
+        "TransportBoundaryCount.lean": "035c14954dfc4870e516f7a06170c739078de5b6363a7042da2b85d8ef8df293"
+      },
+      "checks": [
+        {
+          "id": "boundary-upper-count",
+          "status": "FAIL",
+          "diagnostic": "error: TransportBoundaryCount.lean:33:41: omega could not prove the goal:",
+          "axioms": null
+        },
+        {
+          "id": "hensel-digit",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "scalar-03",
+      "run_id": "abc0127666fe604f510485c39530d871",
+      "receipt_sha256": "4ecd75a9ad5619bb1ef26204817053d895042b37129d63005235bcc746f14e39",
+      "source_sha256": "3fd67d898dae82cbd2b000aeab43f80508f464deb703cd0e04c6edc61a1b37eb",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "scratch/PintzCutoffTypes.lean": "832635eb1d16a77f529e515962599e6fd0793d5e8ed5d093c0debf737cd187c4"
+      },
+      "checks": [
+        {
+          "id": "pintz-arithmetic",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-arithmetic-type",
+          "status": "FAIL",
+          "diagnostic": "Declaration statement differs from frozen scratch witness: A343099.PintzCutoff.lt_cutoff",
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "seed-01",
+      "run_id": "d92eae56540bfb5e5855264dfeb4f85c",
+      "receipt_sha256": "2789edd19f9c741db09d8e6644ca8914fba836b17606307af551c45360f07bfb",
+      "source_sha256": "f04169bb1a4f3251121b7cd9838680fc66412908e512328be74d034805dc845f",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzJoin.lean": "bf3d82e6d8c0861c867a82943cedeb02b9adafc20ab3747d89aa47e4ecc1f019",
+        "PrimeTransportSeed.lean": "7e3abb885ef730b64ce3655618ce1d94cb4d1af8484547c65ba4aadffc645ab5",
+        "scratch/PrimeTransportSeedTypes.lean": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7"
+      },
+      "checks": [
+        {
+          "id": "transport-seed",
+          "status": "FAIL",
+          "diagnostic": "error: PrimeTransportSeed.lean:1:0: unknown module prefix 'LegendreThreeSquares'",
+          "axioms": null
+        },
+        {
+          "id": "transport-seed-type",
+          "status": "BLOCKED",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "suppliers-01",
+      "run_id": "7f68a0b2720c6f9fa4ebafb9f4721019",
+      "receipt_sha256": "9e28ad62398206873f372529774616d4327981644a567950a0a649e36028e46f",
+      "source_sha256": "3d33180654246bfb96edaff6728597476067ec5da45395c53f151f902d7f14a5",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "JacobiDivisorCoefficients.lean": "1a17a65f3748197d47c5435df43a62ef6749546caf059533fdedcb81e0dd0150",
+        "JacobiOddSeries.lean": "fec5efa54115ef7d5284c8ca6ef4748f3a67d53ac9737019976a511198478400",
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzInputs.lean": "35d5018963df612dd395921db2add13c027f65c7c55d005fea57e82481e26280",
+        "PintzJoin.lean": "fd3e89ae1d60e6e8703964a78e528ee6ade2aa3fdc20fdb92113d0f25b62cbdb",
+        "PrimePowerRoots.lean": "5e52618819341d43695c8b357d360c01000c5478344b59fc700c4ed11fbe53d7",
+        "PrimeTransportSeed.lean": "6329d3359b784dbcadfb083cc2d53b6c61a33e3c8aad592241e3cfab293484dc",
+        "QuadraticRootLift.lean": "2badc983c2cbb7d12c8282fa6b218d8130cf7aff76c3e29b1e145dae8319605f",
+        "TransportBoundaryCount.lean": "933e1a92275e83ce9ad9202201ed21f257ce99f652cba1954ce8e393ae5c780d",
+        "scratch/PrimeTransportSeedTypes.lean": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7"
+      },
+      "checks": [
+        {
+          "id": "jacobi-odd-series",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PrimeTransport.repeated_seed": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "A343099.PrimeTransport.support_of_bad": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "jacobi-coefficients",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-inputs",
+          "status": "FAIL",
+          "diagnostic": "error: PintzInputs.lean:18:20: Invalid field notation: Type of",
+          "axioms": null
+        },
+        {
+          "id": "boundary-upper-count",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "hensel-digit",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "prime-power-lift",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "UNKNOWN",
+      "remote_validation": "VERIFIED"
+    },
+    {
+      "attempt": "suppliers-01/revisions/bf4d9a5aaf50696aef20ef7f378d6a80",
+      "run_id": "bf4d9a5aaf50696aef20ef7f378d6a80",
+      "receipt_sha256": "9934645b1d7e2618545f4d73e445360efc348dfbf7a398143cd634df91b3dfd3",
+      "source_sha256": "7ea12920b14c8dce8676928aa29b43716237efb59c08cc21e1124c67adc54e85",
+      "prepared_environment_digest": "67e5df2e7843312763df3ac8667c908df1323f0ed3db7fb08887e68a54b7c4c7",
+      "source_file_sha256": {
+        "JacobiDivisorCoefficients.lean": "1a17a65f3748197d47c5435df43a62ef6749546caf059533fdedcb81e0dd0150",
+        "JacobiOddSeries.lean": "fec5efa54115ef7d5284c8ca6ef4748f3a67d53ac9737019976a511198478400",
+        "PintzCutoff.lean": "89f753d04801be940f0af15e5326072ca5ab34da13815a6eae65dc291f8e2f53",
+        "PintzInputs.lean": "90c3d39375e841cda922cfe2ac99eb20a26b62816ba04fe8c80a687cf25a1487",
+        "PintzJoin.lean": "fd3e89ae1d60e6e8703964a78e528ee6ade2aa3fdc20fdb92113d0f25b62cbdb",
+        "PrimePowerRoots.lean": "5e52618819341d43695c8b357d360c01000c5478344b59fc700c4ed11fbe53d7",
+        "PrimeTransportSeed.lean": "6329d3359b784dbcadfb083cc2d53b6c61a33e3c8aad592241e3cfab293484dc",
+        "QuadraticRootLift.lean": "2badc983c2cbb7d12c8282fa6b218d8130cf7aff76c3e29b1e145dae8319605f",
+        "TransportBoundaryCount.lean": "933e1a92275e83ce9ad9202201ed21f257ce99f652cba1954ce8e393ae5c780d",
+        "scratch/PrimeTransportSeedTypes.lean": "f1f738b8bac94cef0372680f69dbc3e66a86b2c0748f3d46dec6cd12ae2dbce7"
+      },
+      "checks": [
+        {
+          "id": "jacobi-odd-series",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "transport-seed-type",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": {
+            "A343099.PrimeTransport.repeated_seed": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "A343099.PrimeTransport.support_of_bad": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        },
+        {
+          "id": "jacobi-coefficients",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "pintz-inputs",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "boundary-upper-count",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "hensel-digit",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        },
+        {
+          "id": "prime-power-lift",
+          "status": "PASS",
+          "diagnostic": null,
+          "axioms": null
+        }
+      ],
+      "cleanup": "CONFIRMED",
+      "remote_validation": "VERIFIED"
+    }
+  ],
+  "pre_dispatch_failures": {
+    "scalar-01": "controller lacked Modal SDK",
+    "scalar-02": "default Modal profile did not contain the app"
+  },
+  "campaign_ceiling_usd": "20.00",
+  "supplier_vm_cleanup": "CONFIRMED",
+  "campaign_ledger_reserved_usd": "14.740104",
+  "independent_paper_review": "PENDING",
+  "unconditional_lean_solution": "OPEN"
+}

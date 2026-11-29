@@ -1,0 +1,433 @@
+{
+  "purpose": "producer custody inventory, not a native odProof request",
+  "source_repo": "CheyLoveday/erdos-code",
+  "base_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+  "source_blobs": [
+    {
+      "path": "candidate/A343099/Target.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/baseline/A343099/Target.lean",
+      "git_blob": "b0aaffb93ea0396eeadc740d63fe060f74b37c43",
+      "bytes": 1252,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/A343099/IssueReduction.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/baseline/A343099/IssueReduction.lean",
+      "git_blob": "db7212d8eb5c054e97ca1dbf95e96faa29a8ee3b",
+      "bytes": 4627,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/A343099/Arithmetic.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/baseline/A343099/Arithmetic.lean",
+      "git_blob": "6d1ee21ee616bec5a1e534eea23f57d7f6403c41",
+      "bytes": 9726,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/Coverage.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/Coverage.lean",
+      "git_blob": "5a6dea68712dbb2a6f362afb37e66bb7f09cc658",
+      "bytes": 9158,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/Assembly.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/Assembly.lean",
+      "git_blob": "51e2abfb2f608f31596dfe768f8fbc7468426db6",
+      "bytes": 588,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/StatementAudit.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h3/StatementAudit.lean",
+      "git_blob": "78b84d329d45315dd88fb940f5315deb50c7b02e",
+      "bytes": 3086,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/Constants.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h2/Constants.lean",
+      "git_blob": "1cba149af96bae31d9f3ce03b39c40e98ff60827",
+      "bytes": 5174,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/RootRecovery.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h2/RootRecovery.lean",
+      "git_blob": "97867cc169e18cecaef28c3409ccf2b40322bb1b",
+      "bytes": 2006,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SplitForm.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h1/SplitForm.lean",
+      "git_blob": "6b6f5d3e1eceae3a37e0ac52b3994ce4bc0ab1f2",
+      "bytes": 2261,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/RepeatedRoot.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-structural-simplification/h1/RepeatedRoot.lean",
+      "git_blob": "710b31c7d50fddd82d2a6ae79667803d984fcf9a",
+      "bytes": 2305,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/Closure.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/Closure.lean",
+      "git_blob": "639718d5a3434f0ff5fdd16e7323e3312564a854",
+      "bytes": 1375,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/CutoffJoin.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/CutoffJoin.lean",
+      "git_blob": "ee92bfd825cc1be9ded1bd94f78b075b130f3e56",
+      "bytes": 7870,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/NonsplitLift.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/NonsplitLift.lean",
+      "git_blob": "b950f2ff1a440004a2c93ce11182478b10d60bd7",
+      "bytes": 9651,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/OrderedEta.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/OrderedEta.lean",
+      "git_blob": "8c5183c8648d0a103432f562c5082ece45190c93",
+      "bytes": 1819,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/PeriodicSum.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/PeriodicSum.lean",
+      "git_blob": "575916fa4c886b6b3d2cc1b86325cc74f3987741",
+      "bytes": 2334,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/PrimeNormTwo.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/PrimeNormTwo.lean",
+      "git_blob": "79b35ef3b8fac72f1d3507edc84cb5ba1987d476",
+      "bytes": 4559,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SignTransfer.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/SignTransfer.lean",
+      "git_blob": "5f3e0fc9e664ed04a0256b758a45435c60b4d743",
+      "bytes": 5399,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SignedRepresentation.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/SignedRepresentation.lean",
+      "git_blob": "c254a639ec5a2a53a74b0086b145d1ea8733b3d7",
+      "bytes": 3199,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SplitLift.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/SplitLift.lean",
+      "git_blob": "e185aae9b7cab01b11c1f7eae0d8de50b42b34e2",
+      "bytes": 8359,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SquarefreeAssembly.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-consolidated-closure/lean/SquarefreeAssembly.lean",
+      "git_blob": "730588112c0bd7266130eac861e301da730c2c7c",
+      "bytes": 3638,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/FiniteConvolution.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/FiniteConvolution.lean",
+      "git_blob": "f3d1eec4ebd16ecf16db1c31a63fd35e2602d582",
+      "bytes": 4800,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/FiniteDensity.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/FiniteDensity.lean",
+      "git_blob": "f4adb53954059d143449b1dcd1da7881d16345bd",
+      "bytes": 14002,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/FiniteHyperbola.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/FiniteHyperbola.lean",
+      "git_blob": "d79686e034c21d03e5f95a338713289e82beb042",
+      "bytes": 5979,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/FormReduction.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/FormReduction.lean",
+      "git_blob": "b037743c8613b39c2928d09bcc2f86c8775c2e84",
+      "bytes": 12576,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/GaussCount.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/GaussCount.lean",
+      "git_blob": "89154a722b0bb61ee90eba25e244fa10cadb87ea",
+      "bytes": 9302,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/HyperbolaError.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/HyperbolaError.lean",
+      "git_blob": "3627d882b316b7575ddeeb74388e80e26df3dd15",
+      "bytes": 5233,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/RemainingAudit.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/RemainingAudit.lean",
+      "git_blob": "9f1427efddad61c0d1e0576d69cd46d3771dc8be",
+      "bytes": 3197,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/RootDensity.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/RootDensity.lean",
+      "git_blob": "3c6f4cd75f8cc9400649176d9746c21bcb19c046",
+      "bytes": 16481,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/SquarefreeBoundary.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-concrete-bridges/lean/SquarefreeBoundary.lean",
+      "git_blob": "06596553eae4cb81914ac249971916b3a69670fe",
+      "bytes": 9424,
+      "category": "historical_4.35"
+    },
+    {
+      "path": "candidate/JacobiCharacter.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-oma-reduction/followup/JacobiCharacter.lean",
+      "git_blob": "4bd25408caedfb05eb1cdb53602691bd3883f567",
+      "bytes": 5930,
+      "category": "port_replay_4.35"
+    },
+    {
+      "path": "candidate/JacobiAbel.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-oma-reduction/followup/JacobiAbel.lean",
+      "git_blob": "f9e4ba702121062bf275a4cd76ea320d88ebbf09",
+      "bytes": 7378,
+      "category": "port_replay_4.35"
+    },
+    {
+      "path": "candidate/JacobiHyperbola.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/odskills/2026-11-29-a343099-oma-reduction/followup/JacobiHyperbola.lean",
+      "git_blob": "b6dd12259dc0478960ba4068e2d5485744330628",
+      "bytes": 2185,
+      "category": "port_replay_4.35"
+    },
+    {
+      "path": "candidate/CatalogueTail.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/catalogue-tail/project/CatalogueTail.lean",
+      "git_blob": "00e07c1fa3470faa090c1102eede5ad62255b2ef",
+      "bytes": 3843,
+      "category": "new_4.35_replay"
+    },
+    {
+      "path": "finite-candidate/CatalogueTail.lean",
+      "source_commit": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+      "source_path": "docs/research/2026-11-29-a343099-completion/catalogue-tail/project/CatalogueTail.lean",
+      "git_blob": "00e07c1fa3470faa090c1102eede5ad62255b2ef",
+      "bytes": 3843,
+      "category": "new_4.35_replay"
+    }
+  ],
+  "generated_sha256": {
+    "AGENTS.md": "5d48cb9216b4053bb5301e662962c95de9af50e16a9113eb595087c048e88675",
+    "assurance/ACCEPTANCE_CRITERIA.md": "4cbebaf7eb6973595ca867d6b9df3f03c0ecd0bfcc2af0430777a66893ed63b2",
+    "assurance/VERIFICATION_REPORT.md": "d269261ac9eb2ae43df3ed62256c73bfba727980b1164875484010256d51f899",
+    "candidate/CatalogueJoin.lean": "193fa2421aaab8fc68f9bb0fd6c3d041ba1ef17aae0377bdca596dea1373a7c5",
+    "candidate/lake-manifest.json": "7232ac5fc769d0b81d1fb4725359b5e4c3c20234f0b56cc4cb7789ca6120481c",
+    "candidate/lakefile.toml": "e8fa95438a5722dccaab9a5035070269404eec48f826cc966e0f49c96e035ff1",
+    "candidate/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "candidate/scratch/AnalyticTypes.lean": "9ae889c3d9634c578a9f0b2d3e96b89e5a733dc93832893c46d7fc9e7e57daab",
+    "candidate/scratch/CatalogueJoinTypes.lean": "35310bc0b3d1c79552b29dc3880b292622b2cce2613d0a1be501676256a3703d",
+    "execution/focused-consolidation.json": "965d7b692d971bdbfb6a731bf10b9a930055f065e108c463e15d06275ffa8cf3",
+    "execution/focused-finite.json": "d59b8b1a910cf2e69b977dbdd20ecdd1924f4a2be9d2cb44b14a17667bbeedac",
+    "execution/FORK_INTEGRATION.md": "779374c153a85fcfa8a74c0fe688223bf1473707f31f07ad27eb6253420ce9ad",
+    "execution/status.json": "482607c49e3f28094e6f24ee4683e17fd4fa73424ca1e978afeacfc2c397d5b7",
+    "execution/targets.json": "885958972a8afd4b6077b2941857522c9634d1a95feb1d63daff601844ea878c",
+    "finite-candidate/lake-manifest.json": "6f1d591a1cd3811dbae9d62d7a52ba4628d73efbd613d46bf2698c258c3e99d7",
+    "finite-candidate/lakefile.toml": "8f2685a6900c246983c6b63a4f39a48363641ee53466b29e3d3007ae1ccce69c",
+    "finite-candidate/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "finite-candidate/scratch/ExactTypes.lean": "b71da0350cab84ba66890da315430fd90cf642bfcd30b642fdac9fac416d52a7",
+    "finite-reference/CatalogueTail.lean": "84f36e4d18c8056c0f9a05fd93600967f6a55f37bb010c24488943c3681f9bec",
+    "finite-reference/lake-manifest.json": "6f1d591a1cd3811dbae9d62d7a52ba4628d73efbd613d46bf2698c258c3e99d7",
+    "finite-reference/lakefile.toml": "8f2685a6900c246983c6b63a4f39a48363641ee53466b29e3d3007ae1ccce69c",
+    "finite-reference/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "README.md": "a82b76042781fd306d6f4664ddf4998a32de971ced2774f6192c9646e69f956d",
+    "RUNBOOK.md": "0aaee1fa3860a7171253619fc5111fb4328d547eec23339954181e8c2910a77f",
+    "specification/LAMPORT_PLUS.md": "9d41ea772abbe94068a7a7c2705591b70f62dc82514f9484e45b57adce2a8f48",
+    "specification/OBLIGATIONS.md": "c083e53659ce5a2924899aff9cba0ca5623ba35a354689d202deea474c76b9af",
+    "specification/STATEMENT.md": "2781e84c48ed8d23601be4ce5f346166fca39a6cacdeec4af171c37e47be6126"
+  },
+  "module_order": [
+    "A343099.Target",
+    "Coverage",
+    "Constants",
+    "RootRecovery",
+    "SplitForm",
+    "RepeatedRoot",
+    "OrderedEta",
+    "PeriodicSum",
+    "PrimeNormTwo",
+    "SignTransfer",
+    "FiniteConvolution",
+    "FiniteDensity",
+    "FormReduction",
+    "CatalogueTail",
+    "A343099.IssueReduction",
+    "FiniteHyperbola",
+    "JacobiCharacter",
+    "A343099.Arithmetic",
+    "HyperbolaError",
+    "JacobiAbel",
+    "Assembly",
+    "JacobiHyperbola",
+    "StatementAudit",
+    "SignedRepresentation",
+    "SquarefreeAssembly",
+    "NonsplitLift",
+    "SplitLift",
+    "Closure",
+    "CutoffJoin",
+    "CatalogueJoin",
+    "RootDensity",
+    "SquarefreeBoundary",
+    "GaussCount",
+    "RemainingAudit"
+  ],
+  "dependencies": {
+    "A343099.Target": [],
+    "A343099.IssueReduction": [
+      "A343099.Target"
+    ],
+    "A343099.Arithmetic": [
+      "A343099.IssueReduction"
+    ],
+    "Coverage": [],
+    "Assembly": [
+      "A343099.Arithmetic",
+      "Coverage"
+    ],
+    "StatementAudit": [
+      "Assembly"
+    ],
+    "Constants": [],
+    "RootRecovery": [],
+    "SplitForm": [],
+    "RepeatedRoot": [],
+    "Closure": [
+      "NonsplitLift",
+      "SplitLift",
+      "SquarefreeAssembly"
+    ],
+    "CutoffJoin": [
+      "Closure",
+      "Constants",
+      "OrderedEta"
+    ],
+    "NonsplitLift": [
+      "SignedRepresentation"
+    ],
+    "OrderedEta": [],
+    "PeriodicSum": [],
+    "PrimeNormTwo": [],
+    "SignTransfer": [],
+    "SignedRepresentation": [
+      "StatementAudit"
+    ],
+    "SplitLift": [
+      "PrimeNormTwo",
+      "SignedRepresentation"
+    ],
+    "SquarefreeAssembly": [
+      "StatementAudit"
+    ],
+    "FiniteConvolution": [],
+    "FiniteDensity": [],
+    "FiniteHyperbola": [
+      "FiniteConvolution"
+    ],
+    "FormReduction": [],
+    "GaussCount": [
+      "SquarefreeBoundary",
+      "SignedRepresentation"
+    ],
+    "HyperbolaError": [
+      "FiniteHyperbola"
+    ],
+    "RemainingAudit": [
+      "GaussCount",
+      "HyperbolaError"
+    ],
+    "RootDensity": [
+      "FormReduction",
+      "FiniteDensity",
+      "CutoffJoin"
+    ],
+    "SquarefreeBoundary": [
+      "SplitForm",
+      "RootDensity"
+    ],
+    "JacobiCharacter": [
+      "PeriodicSum"
+    ],
+    "JacobiAbel": [
+      "JacobiCharacter"
+    ],
+    "JacobiHyperbola": [
+      "JacobiAbel",
+      "HyperbolaError"
+    ],
+    "CatalogueTail": [],
+    "CatalogueJoin": [
+      "CatalogueTail",
+      "Closure"
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "checks": [
+    {
+      "id": "a343099-target",
+      "requires": [],
+      "module": "A343099.Target"
+    },
+    {
+      "id": "coverage",
+      "requires": [],
+      "module": "Coverage"
+    },
+    {
+      "id": "constants",
+      "requires": [],
+      "module": "Constants"
+    },
+    {
+      "id": "rootrecovery",
+      "requires": [],
+      "module": "RootRecovery"
+    },
+    {
+      "id": "splitform",
+      "requires": [],
+      "module": "SplitForm"
+    },
+    {
+      "id": "repeatedroot",
+      "requires": [],
+      "module": "RepeatedRoot"
+    },
+    {
+      "id": "orderedeta",
+      "requires": [],
+      "module": "OrderedEta"
+    },
+    {
+      "id": "periodicsum",
+      "requires": [],
+      "module": "PeriodicSum"
+    },
+    {
+      "id": "primenormtwo",
+      "requires": [],
+      "module": "PrimeNormTwo"
+    },
+    {
+      "id": "signtransfer",
+      "requires": [],
+      "module": "SignTransfer"
+    },
+    {
+      "id": "finiteconvolution",
+      "requires": [],
+      "module": "FiniteConvolution"
+    },
+    {
+      "id": "finitedensity",
+      "requires": [],
+      "module": "FiniteDensity"
+    },
+    {
+      "id": "formreduction",
+      "requires": [],
+      "module": "FormReduction"
+    },
+    {
+      "id": "cataloguetail",
+      "requires": [],
+      "module": "CatalogueTail"
+    },
+    {
+      "id": "a343099-issuereduction",
+      "requires": [
+        "a343099-target"
+      ],
+      "module": "A343099.IssueReduction"
+    },
+    {
+      "id": "finitehyperbola",
+      "requires": [
+        "finiteconvolution"
+      ],
+      "module": "FiniteHyperbola"
+    },
+    {
+      "id": "jacobicharacter",
+      "requires": [
+        "periodicsum"
+      ],
+      "module": "JacobiCharacter"
+    },
+    {
+      "id": "a343099-arithmetic",
+      "requires": [
+        "a343099-issuereduction"
+      ],
+      "module": "A343099.Arithmetic"
+    },
+    {
+      "id": "hyperbolaerror",
+      "requires": [
+        "finitehyperbola"
+      ],
+      "module": "HyperbolaError"
+    },
+    {
+      "id": "jacobiabel",
+      "requires": [
+        "jacobicharacter"
+      ],
+      "module": "JacobiAbel"
+    },
+    {
+      "id": "assembly",
+      "requires": [
+        "a343099-arithmetic",
+        "coverage"
+      ],
+      "module": "Assembly"
+    },
+    {
+      "id": "jacobihyperbola",
+      "requires": [
+        "jacobiabel",
+        "hyperbolaerror"
+      ],
+      "module": "JacobiHyperbola"
+    },
+    {
+      "id": "statementaudit",
+      "requires": [
+        "assembly"
+      ],
+      "module": "StatementAudit"
+    },
+    {
+      "id": "signedrepresentation",
+      "requires": [
+        "statementaudit"
+      ],
+      "module": "SignedRepresentation"
+    },
+    {
+      "id": "squarefreeassembly",
+      "requires": [
+        "statementaudit"
+      ],
+      "module": "SquarefreeAssembly"
+    },
+    {
+      "id": "nonsplitlift",
+      "requires": [
+        "signedrepresentation"
+      ],
+      "module": "NonsplitLift"
+    },
+    {
+      "id": "splitlift",
+      "requires": [
+        "primenormtwo",
+        "signedrepresentation"
+      ],
+      "module": "SplitLift"
+    },
+    {
+      "id": "closure",
+      "requires": [
+        "nonsplitlift",
+        "splitlift",
+        "squarefreeassembly"
+      ],
+      "module": "Closure"
+    },
+    {
+      "id": "cutoffjoin",
+      "requires": [
+        "closure",
+        "constants",
+        "orderedeta"
+      ],
+      "module": "CutoffJoin"
+    },
+    {
+      "id": "cataloguejoin",
+      "requires": [
+        "cataloguetail",
+        "closure"
+      ],
+      "module": "CatalogueJoin"
+    },
+    {
+      "id": "rootdensity",
+      "requires": [
+        "formreduction",
+        "finitedensity",
+        "cutoffjoin"
+      ],
+      "module": "RootDensity"
+    },
+    {
+      "id": "squarefreeboundary",
+      "requires": [
+        "splitform",
+        "rootdensity"
+      ],
+      "module": "SquarefreeBoundary"
+    },
+    {
+      "id": "gausscount",
+      "requires": [
+        "squarefreeboundary",
+        "signedrepresentation"
+      ],
+      "module": "GaussCount"
+    },
+    {
+      "id": "remainingaudit",
+      "requires": [
+        "gausscount",
+        "hyperbolaerror"
+      ],
+      "module": "RemainingAudit"
+    },
+    {
+      "id": "catalogue-join-exact-types",
+      "requires": [
+        "cataloguejoin"
+      ],
+      "scratch": "scratch/CatalogueJoinTypes.lean",
+      "sha256": "35310bc0b3d1c79552b29dc3880b292622b2cce2613d0a1be501676256a3703d",
+      "axioms": {
+        "A343099.CatalogueClosure.registered_from_cores": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.CatalogueClosure.registered_from_catalogue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.CatalogueClosure.registered_from_cores": "A343099.ExpectedJoin.cores_exact",
+        "A343099.CatalogueClosure.registered_from_catalogue": "A343099.ExpectedJoin.catalogue_exact"
+      }
+    },
+    {
+      "id": "analytic-exact-types",
+      "requires": [
+        "remainingaudit",
+        "jacobihyperbola",
+        "signtransfer"
+      ],
+      "scratch": "scratch/AnalyticTypes.lean",
+      "sha256": "9ae889c3d9634c578a9f0b2d3e96b89e5a733dc93832893c46d7fc9e7e57daab",
+      "axioms": {
+        "A343099.RemainingAudit.registered_from_count_and_analytic_inputs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.JacobiAbel.cutoff_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.RemainingAudit.registered_from_count_and_analytic_inputs": "A343099.ExpectedAnalytic.conditional_target",
+        "A343099.JacobiAbel.cutoff_error": "A343099.ExpectedAnalytic.cutoff_error"
+      }
+    }
+  ]
+}

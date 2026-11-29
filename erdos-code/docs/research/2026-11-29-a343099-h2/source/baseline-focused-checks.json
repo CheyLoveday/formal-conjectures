@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "id": "issue-reduction",
+      "module": "A343099.IssueReduction",
+      "requires": []
+    },
+    {
+      "id": "issue-exact-type",
+      "requires": [
+        "issue-reduction"
+      ],
+      "scratch": "audit/IssueType.lean",
+      "sha256": "5cd0341d56ea8559bd7abf1d6e0b309b156f14017b1f929a8eccb3a033f8afcf",
+      "axioms": {
+        "OMA.R_oeis_a343099_R1.main": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "OMA.R_oeis_a343099_R1.main": "A343099.Audit.issueType"
+      }
+    },
+    {
+      "id": "elementary-bridges",
+      "module": "A343099.Arithmetic",
+      "requires": [
+        "issue-reduction"
+      ]
+    },
+    {
+      "id": "elementary-exact-types",
+      "requires": [
+        "elementary-bridges"
+      ],
+      "scratch": "audit/ArithmeticTypes.lean",
+      "sha256": "320d6a50efbe3c03b61aeaf15cc0787e77ef19e610d95fd98e8173fc831c3dcb",
+      "axioms": {
+        "A343099.h1_from_local_obstructions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.h4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.main_with_remaining_inputs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.h1_from_local_obstructions": "A343099.Audit.structureType",
+        "A343099.h4": "A343099.Audit.liftType",
+        "A343099.main_with_remaining_inputs": "A343099.Audit.remainingInputsType"
+      }
+    },
+    {
+      "id": "sieve-bridge",
+      "module": "A343099.Sieve",
+      "requires": [
+        "issue-reduction"
+      ]
+    },
+    {
+      "id": "sieve-exact-type",
+      "requires": [
+        "sieve-bridge"
+      ],
+      "scratch": "audit/SieveType.lean",
+      "sha256": "b68f3ca669d6f08987598ef6f50775a4e8bd6378db0c4f8568ef008342febf8a",
+      "axioms": {
+        "A343099.h3_from_certificate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.h3_from_certificate": "A343099.Audit.sieveType"
+      }
+    },
+    {
+      "id": "counting-and-analysis-types",
+      "module": "A343099.Obligations",
+      "requires": []
+    }
+  ]
+}

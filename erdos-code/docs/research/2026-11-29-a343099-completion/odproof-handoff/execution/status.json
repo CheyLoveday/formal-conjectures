@@ -1,0 +1,26 @@
+{
+  "base": "76ee71eb781f1fe9c786b07a150cc7b6f2fdea2a",
+  "branch": "codex/a343099-completion",
+  "odproof": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "odskills": "90be14e2acfd2cb33a3d6438aca0d202597be442",
+  "lean": "4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "execution": "NOT_RUN",
+  "new_sources": "SOURCE_WRITTEN_UNCOMPILED",
+  "controller_environment": "NOT_ESTABLISHED",
+  "finite_data_controls": {
+    "appendix": 101,
+    "residue_squarefree": 29,
+    "represented": 18,
+    "cores": 11,
+    "all_witnesses_found": true,
+    "all_exception_controls": true
+  },
+  "conditional_target": "OPEN",
+  "problem_status_effect": "NONE",
+  "canonical_evidence_state": null,
+  "closure_authorized": false,
+  "live_provider_execution": false,
+  "publication_performed": false,
+  "public_fork_write": false
+}

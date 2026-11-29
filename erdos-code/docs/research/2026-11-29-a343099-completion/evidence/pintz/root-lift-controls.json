@@ -1,0 +1,27 @@
+{
+  "simple_root_steps": 540,
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23
+  ],
+  "initial_constants": "all residues modulo p",
+  "power_steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "singular_no_lift": {
+    "p": 3,
+    "r": 1,
+    "c": 1
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "archive": {
+    "bytes": 35394,
+    "original_repo_relative_intake_path": "var/intake/A343099_H3_next_handover.zip",
+    "path": "A343099_H3_next_handover.zip",
+    "sha256": "d564b603f6daf04c13a8d373ca3c2a82a989d6ea658f0f0115bf0b7d3583bd40"
+  },
+  "members": [
+    {
+      "expected": "60dc0cb9630efb3cbda7a54dd2b5081cc450a28f5515bd07cfc9e3f5552f2784",
+      "matches": true,
+      "observed": "60dc0cb9630efb3cbda7a54dd2b5081cc450a28f5515bd07cfc9e3f5552f2784",
+      "path": "HANDOVER.md"
+    },
+    {
+      "expected": "78460f533fdc0e08b199756c7295a3729c0e61a6b6aa029a4b25b439654f9f18",
+      "matches": true,
+      "observed": "78460f533fdc0e08b199756c7295a3729c0e61a6b6aa029a4b25b439654f9f18",
+      "path": "H3_LAMPORT_PLUS.md"
+    },
+    {
+      "expected": "dd80b8ebfc1da1e4191c31514923a23ec7d4125759a7846d6bc8edaca9daca67",
+      "matches": true,
+      "observed": "dd80b8ebfc1da1e4191c31514923a23ec7d4125759a7846d6bc8edaca9daca67",
+      "path": "H3Certificate.lean"
+    },
+    {
+      "expected": "7eb9f61c7b3c636f3e1d8d035b41e71c138ed4953aa96d9d638b2f635c22e360",
+      "matches": true,
+      "observed": "7eb9f61c7b3c636f3e1d8d035b41e71c138ed4953aa96d9d638b2f635c22e360",
+      "path": "verify.py"
+    },
+    {
+      "expected": "26b33b2e2068b4dec141008c621e5716573bdab2ef05d5395e922de70025fe18",
+      "matches": true,
+      "observed": "26b33b2e2068b4dec141008c621e5716573bdab2ef05d5395e922de70025fe18",
+      "path": "generate_lean.py"
+    },
+    {
+      "expected": "1924915fe7e8554e1e193c32cfe58e423b9a349eed1c516662f93be61ce1da12",
+      "matches": true,
+      "observed": "1924915fe7e8554e1e193c32cfe58e423b9a349eed1c516662f93be61ce1da12",
+      "path": "audit_source.py"
+    },
+    {
+      "expected": "256bc2ee91cd7ba4ba0ea7ec813a5c0e71487f4e2aa243b7556671e14098c23a",
+      "matches": true,
+      "observed": "256bc2ee91cd7ba4ba0ea7ec813a5c0e71487f4e2aa243b7556671e14098c23a",
+      "path": "replay.json"
+    },
+    {
+      "expected": "231158acb3aaa5079caa08adfb831713f4fbe32296b883ad08fcd6a5366ed1a5",
+      "matches": true,
+      "observed": "231158acb3aaa5079caa08adfb831713f4fbe32296b883ad08fcd6a5366ed1a5",
+      "path": "source_audit.json"
+    },
+    {
+      "expected": "efd575b2ff057dcd6eaab645b143df16d129d79aad92ab17ef31ec8bd02b9085",
+      "matches": true,
+      "observed": "efd575b2ff057dcd6eaab645b143df16d129d79aad92ab17ef31ec8bd02b9085",
+      "path": "REAL_ABEL_LAMPORT_PLUS.md"
+    },
+    {
+      "expected": "8b23111e54031b3b7d78892144cb5d39e60db43f2e1896aaf9edfaeeb56f4e82",
+      "matches": true,
+      "observed": "8b23111e54031b3b7d78892144cb5d39e60db43f2e1896aaf9edfaeeb56f4e82",
+      "path": "RealAbelSign.lean"
+    },
+    {
+      "expected": "4a3a8b26eb09577c48ffb637b4746cb80bbb18fc5e755b77c682e3132d401a82",
+      "matches": true,
+      "observed": "4a3a8b26eb09577c48ffb637b4746cb80bbb18fc5e755b77c682e3132d401a82",
+      "path": "verify_real_abel.py"
+    },
+    {
+      "expected": "328dc5a5638f653834655a433144ad38b825c83f4f170624a0d1146279b4465c",
+      "matches": true,
+      "observed": "328dc5a5638f653834655a433144ad38b825c83f4f170624a0d1146279b4465c",
+      "path": "real_abel_replay.json"
+    },
+    {
+      "expected": "b443961b7a25c928cb256a02947e511d729bc8752a42c6424d9f69247466a9da",
+      "matches": true,
+      "observed": "b443961b7a25c928cb256a02947e511d729bc8752a42c6424d9f69247466a9da",
+      "path": "FAILURES.md"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "id": "pintz-arithmetic",
+      "requires": [],
+      "module": "PintzCutoff"
+    },
+    {
+      "id": "pintz-arithmetic-type",
+      "requires": [
+        "pintz-arithmetic"
+      ],
+      "scratch": "scratch/PintzCutoffTypes.lean",
+      "sha256": "d6abaf69e1c81dd52b5ce4c081500203ed6370a70a6f0491b77f553a633ae2de",
+      "axioms": {
+        "A343099.PintzCutoff.lt_cutoff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.PintzCutoff.lt_cutoff": "A343099.ExpectedPintz.scalar"
+      }
+    },
+    {
+      "id": "pintz-join",
+      "requires": [
+        "pintz-arithmetic"
+      ],
+      "module": "PintzJoin"
+    },
+    {
+      "id": "pintz-join-type",
+      "requires": [
+        "pintz-join"
+      ],
+      "scratch": "scratch/PintzJoinTypes.lean",
+      "sha256": "039d5c7d049d2bc0b28e9bc0abd246200de5ce72f686584d3865e1f20c03040c",
+      "axioms": {
+        "A343099.PintzCutoff.target_from_pintz": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.PintzCutoff.target_from_pintz": "A343099.ExpectedPintz.full_target"
+      }
+    }
+  ]
+}

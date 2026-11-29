@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "id": "h3-certificate",
+      "module": "A343099.H3Bridge",
+      "requires": []
+    },
+    {
+      "id": "h3-certificate-exact-types",
+      "requires": [
+        "h3-certificate"
+      ],
+      "scratch": "audit/H3Types.lean",
+      "sha256": "827525756288069cf1c1aeb3a7067a27f50339a58dd41236b98aac0a984e824a",
+      "axioms": {
+        "A343099H3.h3_stronger": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099H3.h3_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.h3_discharged": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.main_after_h3": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099H3.h3_stronger": "A343099.Audit.strongerFinite",
+        "A343099H3.h3_exact": "A343099.Audit.postedFiniteLiteral",
+        "A343099.h3_discharged": "A343099.Audit.postedFinite",
+        "A343099.main_after_h3": "A343099.Audit.remainingAfterH3"
+      }
+    },
+    {
+      "id": "real-abel-consumer",
+      "module": "A343099.RealAbelBridge",
+      "requires": []
+    },
+    {
+      "id": "real-abel-consumer-exact-types",
+      "requires": [
+        "real-abel-consumer"
+      ],
+      "scratch": "audit/RealAbelTypes.lean",
+      "sha256": "439bfaef50a85db5ef05ce9b4f1dae62db0b6ded4dc3dc2f9cc0fb3c0f170844",
+      "axioms": {
+        "A343099.real_abel_Lreal_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "A343099.real_abel_power_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.real_abel_Lreal_eq": "A343099.Audit.sameIntegral",
+        "A343099.real_abel_power_bound": "A343099.Audit.realOnlyPowerBound"
+      }
+    }
+  ]
+}
