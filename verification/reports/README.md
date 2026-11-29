@@ -32,3 +32,19 @@ provenance, not admission of its full proof into this project.
 
 `squarefree_gauss_numeric.json` is the member-generated finite numerical
 cross-check through 50000; it is not a Lean proof of Gauss.
+
+## Additional accepted components
+
+| Report | Scope | Verification boundary |
+|---|---|---|
+| `root-local-counts.md` | odd-modulus counts, Hensel/CRT and multiplicative local-root substrate | six modules rebuilt in an isolated chain; not the final root/Jacobi identity |
+| `root-reindex.md` | square-divisor reindexing, CRT and Jacobi positivity/multiplicativity | full chi/reindex chain compiled; final comparison/assembly still open despite the prose "complete proof" heading |
+| `root-consumer-bridge.md` | exact `partialCoeff` namespace and conditional RootLower/density/H2 consumers | bridge compiles against the full native closure; `RootCountStatement` remains a hypothesis |
+| `quaternion-transport.md` | PT3 exact transport and PT4 sandwich | compiled with standard axioms; no PT2.1 or final boundary proof |
+| `quaternion-pure-norm.md` | pure lift refutation, norm bounds, PT2.2 box/interface | both files compiled; PT2.1, normalization and PT5/6 open |
+| `soundness-audit.md` | axiom/hypothesis tooling and statement controls | planted sorry/custom/native axioms detected; repository scan, pure-lift obstruction and $n=3$ guard compiled |
+
+`verification/build_native_additions.py` completed its corrected full replay
+(job `jmx20i71v`, exit 0, about 156 seconds). The independent local-substrate,
+reindex, quaternion, and audit compilations above were separate runs. Do not
+merge their colliding root-density environments into a single unchecked audit.

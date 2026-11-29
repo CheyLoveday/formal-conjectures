@@ -162,3 +162,23 @@ audit and main audit then passed in 3.84 s and 4.92 s respectively with only
 standard axioms. `verification/build_native_additions.py` encodes the two
 separate build environments; this distinction replaces the earlier naive
 combined-import attempt. The original conjecture remains unproved.
+
+## Accepted follow-up components
+
+The root work has accepted local-root/Hensel/CRT substrate, a second CRT and
+square-reindexing development, and an exact conditional consumer bridge. None
+proves `roots_card_eq_partialCoeff`: the last prime-power/Jacobi comparison and
+pointwise-to-global assembly are still needed. Sources and reports are under
+`verification/root-substrate/`, `verification/bridge/`, and
+`verification/reports/`.
+
+The quaternion work has accepted the full PT3 transport/PT4 sandwich component,
+the non-pure PT2.2 norm and box layer, and the independent soundness/pure-lift
+controls. These are in `verification/transport/` and `verification/audit/`.
+The finite-field PT2.1 input, norm-2/3 normalization, centralizer `k ≠ 0`, and
+PT5/PT6 remain open. The boundary/Gauss input and the analytic estimates are
+still open.
+
+The corrected full replay of the first preserved batch, `jmx20i71v`, finished
+with exit 0 after about 156 seconds. It rebuilt the separate native and main
+audits from their sources and printed only standard foundational axioms.
