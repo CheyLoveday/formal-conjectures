@@ -1,0 +1,27 @@
+# Checked partial results from `smx2js8ff`
+
+These are bounded, partial-return reusable results, not completion claims.
+Each accepted report was read in full and replayed locally against the current
+sources. m5/d6 was returned once for correction of a textual constant/sign
+conclusion; its corrected resubmission is included, bounded to conditional scalar
+arithmetic. The rejected claims are not part of this bank.
+
+| direction | banked result and file | mathematical boundary | source/replay |
+|---|---|---|---|
+| m1 / wall semantic controls | `verification/transport/WallSemanticAdapter.lean`, `WallDonorShapeCheck.lean`, `OMAStatements/S_oeis_a004432.lean` | Exact local main-literal `Bad` → `WallZ` given the pinned external theorem. Local congruence supplies `¬4∣d`, local Legendre supplies sum-of-three-squares, root and integer divisibility conversions are complete; d=59,21,11 controls are compiled. Donor proof not replayed; separate candidate/OMA `Bad` bridge and full target consumption not attempted. | External statement f819bc658afbbdf8af8329decacc6335d1f13c9d; fresh `build.sh` exit 0. `md` import corrected to the actual `A343099.Defs` when preserved. |
+| m2 / chirality | `verification/gauss/M2GaussChirality.lean` | Primitive v with pairwise different absolute coordinates gives disjoint sign/cyclic families and r3prim≥48, hence count at that n given hPrim≤2. Equal first absolutes give exact stabilizer. Explicit n=35 collision disproves the normalized-complement class bijection. No full Gauss. | File sha256 before banking `a1d0b68ced215f652021d47ad7dbca6c090aacf1868b9039e842b352107eade3`; coordinator lean exit 0. |
+| m3 / unit frames | `verification/gauss/UnitFrame.lean` | Norm-two orthogonality iff a repeated square coordinate, with constructive frames. Forces n=2x²+z²; exact nonexistence at 35 and membership of the missed reduced form (1,1,9). Bounded obstruction to normalized complement only, not a theorem that Gauss must use a named class action. | Coordinator lean exit 0; all 14 reports standard. |
+| m8 / seed and transport control | `verification/gauss/Card5Obstruction.lean`, `Card5Seed.lean` | Bad essential for quaternion transport: the non-bad 59 example satisfies all other hypotheses including seed while the norm equation is impossible. `bad_seed` gives 2a²+b²=n, a,b>0, for every bad n without squarefree or coprimality. Not distinct-coordinate existence. | Replay of both, including the same locally maintained Legendre source, exit 0 and standard axioms. |
+| m6 / class-number window | `verification/analytic/LOneConstantLedger.lean` | Given the separate ClassNumberFormula, L-one is exactly the hPrim-reduced inequality. C≤2π suffices for its consumer; literal Tatuzawa/source constants leave explicit gaps. Logarithmic/trivial estimates do not reach the requirement. This does not prove the actual formula, its native identification, or necessity against other proofs. | Coordinator lean exit 0; all 15 reports standard, including odd/even character controls. |
+| m7 / Pintz moving point | `verification/analytic/PintzPoint.lean`, `PintzPointExport.lean` | Generic Pintz really uses the sign once, at `signPoint M`. Native `lOneLower_of_pintzPoint` takes only ∀d, LargeBad d → 0≤Lreal d(signPoint d), with all other local character/convolution inputs supplied. That premise is still open; no sign or L-one bound is constructed from it yet. | New full generic and native coordinator replays both exit 0. Reports only propext/Classical.choice/Quot.sound. |
+| m4 / diagonal multiplicities | `verification/gauss/DiagCount.lean`, `Audit.lean` | Positive primitive ordered representations decompose exactly into six Dset-bijections and three Rset-bijections. This is formal `Pos.card_eq`. The sign-factor step to the full odd triple formula and classical genus criteria are explicitly not compiled and not counted as delivered Gauss. | Fresh build plus Audit exit 0; all 13 records standard. |
+| m5 / corrected scalar arithmetic | `verification/analytic/LoneArithmetic.lean` | Returns conditional hcnf + hPrim-count arithmetization and the small-card threshold, with precise `C≤2π` deficit and no claim that χ-only routes are impossible. Initial wrong Tatuzawa conclusion was withdrawn. Class-formula and Cutoff.h↔hPrim translation remain open. | Fresh replay of corrected source exit 0; all reports standard. |
+
+
+The extra m4/d8 diagonal research was initially noticed after its first finding;
+it is now explicitly bounded by `attack-cards/ATK-DIAGONAL-DECOMPOSITION-01.md`
+and has its own stop conditions. m7 is a separate bounded Pintz-strengthening
+screen. All eight directions have now ended with reviewed partial results, including
+one correction. Administrative completion of the swarm is not mathematical closure.
+No result above discloses an unconditional proof of LOneLower (or of its moving-point
+sign), SquarefreeGauss, OddIntervalSign or the registered target.

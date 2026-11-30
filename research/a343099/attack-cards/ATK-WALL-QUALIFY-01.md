@@ -1,6 +1,6 @@
 # ATK-WALL-QUALIFY-01 — source-compatible wall adapter
 
-**State: ACTIVE (2026-11-30). Budget: at most 120 model calls, 120 minutes;
+**State: PARTIAL-RETURN (accepted scoped output; no closure claim). Budget: at most 120 model calls, 120 minutes;
 one focused Lean build at a time, no full donor replay.**
 
 ## Exact objective

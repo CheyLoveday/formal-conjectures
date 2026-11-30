@@ -42,8 +42,10 @@ extraction, not a race to recreate the registry's first proof. Conditional
 interfaces are evidence about dependency and useful APIs only. They never
 close the remaining mathematical obligation.
 
-**Local baseline:** branch `codex/a343099-completion`, `8752a458037d97399a3f112e6c6271c1b87b834b`
-plus this map/banking patch. Major source points: `PT5QuaternionTarget@717889d372dcbdd2fa5264554a20467fa6ba3214`,
+**Local baseline:** the scope-map commit `996c6a0075fdc032686f6db81d4f0c295aa4e2a8`
+on branch `codex/a343099-completion`, plus the subsequent checked partial-result
+patch under `REPORTED_RESULTS.md`. The earlier map-review base was
+`8752a458037d97399a3f112e6c6271c1b87b834b`. Major source points: `PT5QuaternionTarget@717889d372dcbdd2fa5264554a20467fa6ba3214`,
 `PintzCore`/`PintzExport`/`SubOneContinuation@7aa1fe8aec5cba2da7f7eebad0ac4eebcc2366ad`,
 root equality `Main@d8fb6f789f98bb96e045c5ea555110fd148aae25`.
 Lean `4.35.0`, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`;
@@ -63,8 +65,8 @@ no `sorry`, custom axiom or `native_decide` as proof of an obligation.
 
 ### Declaration-inventory coverage
 
-`DECLARATIONS.json` indexes **325 files and 2,781 declaration sites**: 390 in
-the native candidate, 1,268 in the main `A343099` tree, and 1,123 in
+`DECLARATIONS.json` indexes **338 files and 2,972 declaration sites**: 390 in
+the native candidate, 1,268 in the main `A343099` tree, and 1,314 in
 `verification`. `MODULES.tsv` records each file's SHA-256. `inventory.py`
 regenerates this index. The lanes are deliberately separate; source names are
 not merged when their text coincides. This is a declaration index, not an
@@ -259,21 +261,35 @@ current structural consumer.
 
 $$[\text{$LOneLower$}\;\text{remains OPEN}].$$
 
-**⟨2⟩2 — Current route to that bound, not a necessary global reformulation.**
+**⟨2⟩2 — New banked weaker sufficient input: a moving point.**
 
-```text
-OddIntervalSign + proved GeneralPintzLower
-  → LOneLower
-  + proved quaternion structure + proved RootLower
-  → native Target / RegisteredSpec.MainType.
+The independently replayed `PintzPoint.generalPintzLowerPoint` strengthens the
+hyperbola argument: it needs `0 ≤ L (signPoint M)` for only the one selected
+point
+
+```lean
+signPoint M :=
+  1 - 1 / Real.log (1000 * ((⌈1000 * M * (Real.log M + 16)⌉₊ : ℕ) : ℝ))
 ```
 
-The current formalized Pintz proof uses nonnegativity for **every**
-$s\in[19/20,1)$. The current `OddIntervalSign` therefore remains one sufficient
-analytic route, **OPEN**, not the weakest theorem that could mathematically
-finish the problem. Any moving-point/negative-tolerance proposal is unbanked
-until a genuinely different mathematical argument establishes it; no such
-proposal is in this map as a supplier.
+rather than all $s\in[19/20,1)$. The sign is used exactly once at that
+choice; the other coefficient, convolution, ordered-series and size premises
+are preserved. The complete generic proof and native
+`PintzPointExport.lOneLower_of_pintzPoint` were replayed. The native analytic
+remaining input is therefore now exactly
+
+```lean
+∀ d, LargeBad d → 0 ≤ JacobiAbel.Lreal d
+  (A343099.PintzPoint.signPoint (d : ℝ))
+```
+
+**This moving-point condition is also still OPEN**, and `LOneLower` itself is
+still open. It is weaker than the old full-interval supply because for the
+range the selected point lies in $[19/20,1)$, so the old
+`OddIntervalSign` implies it. That implication is not turned into a claimed
+equivalence or a proof of the point sign. No negative-tolerance premise or
+moving-point proof by fiat was admitted; the sign really is consumed by the
+kernel-checked head/upper-bound arguments.
 
 **⟨2⟩3 — Stronger optional zero results.**
 
@@ -293,14 +309,16 @@ proposal is in this map as a supplier.
 * Shrinking `1-c/log d` regions cannot cover $[19/20,1)$ uniformly. Class
   positivity at $s=1$ cannot settle a sign earlier than one.
 
-For this particular chain, with the generic Pintz and structural consumers held
-fixed, the implications run
-$$\text{nonnegative interval}\Rightarrow LOneLower,\qquad
-\text{real strip}\Rightarrow\text{nonnegative interval}\Rightarrow\text{point sign at }31/32.$$
-These are implications, not a total order on arbitrary alternative routes. In
-particular L-one is the **weakest accepted input of the existing quaternion
-consumer**, not a globally minimal theorem or an equivalence with the interval
-sign. Similarly, the complex zero-free and GRH-style inputs are optional
+For this native chain, the raw analytic sign inputs now have the implications
+$$\text{nonnegative interval}\Rightarrow\text{selected moving-point sign}
+  \Rightarrow LOneLower,$$
+with the middle implication supplied by `lOneLower_of_pintzPoint`. A real
+nonvanishing strip still implies the whole-interval nonneg sign; the separate
+Abel sign at $31/32$ is a different consumer, not the above moving point. These
+are not a total order on arbitrary routes or global equivalences. L-one is the
+**weakest accepted input of the existing quaternion consumer**, and the point
+sign is the **weakest formally banked Pintz supply input**, not a globally
+minimal theorem. Complex zero-free and GRH-style inputs are optional
 strengthenings on different domains. No reverse implication is asserted here
 without separately checked multiplicity/endpoint arithmetic.
 
@@ -326,8 +344,10 @@ functional-equation zero symmetry, generic Pintz bound, exact scalar controls,
 generic wall/factor-pair arithmetic. Helpers under this map's inventory are
 included by path, not promoted to alternative statements of the target.
 
-**⟨2⟩2 — OPEN independent mathematical goals:** `LOneLower`; the sufficient
-full `OddIntervalSign` if pursuing Pintz; `SquarefreeGauss` and full
+**⟨2⟩2 — OPEN independent mathematical goals:** `LOneLower`; the selected
+moving-point sign `∀d, LargeBad d → 0 ≤ Lreal d (signPoint d)` from the banked
+weaker Pintz supply (the older full `OddIntervalSign` is sufficient but not
+required by this new chain); `SquarefreeGauss` and full
 `OneSidedGauss` at their stated distinct scopes; `AbelComparison`; concrete
 `ClassNumberFormula`; `Lemma2Pointwise`; and any advertised effective lower
 bound outside a no-Siegel hypothesis. Elsewhere, `AbelComparison` is not the
@@ -344,14 +364,14 @@ nor the large-bad classification follows from the existence of conditional
 final assemblers, a clean axiom report, a numerical scan, a source merge or a
 “swarm solved” administrative label.
 
-## 7. Bounded attack cards required
+## 7. Bounded attack cards and their scoped returns
 
 No subsequent mathematical attempt is admitted without a card in
 `attack-cards/` that names an exact mathematical leaf and mechanism, source
 revisions, prior failed or rejected approaches, allowed instruments, success,
 partial return, stopping rule and validation/axiom obligations.
 
-The following cards are **ACTIVE as of 2026-11-30** under the recorded bounded run (see `SWARM.md` for its actual ID and limits):
+The following cards were active under the recorded bounded run (see `SWARM.md` for its actual ID, accepted partial results and limits). Their status is **PARTIAL-RETURN, not closure of L-one, Gauss or the registered target:**
 
 * `ATK-WALL-QUALIFY-01`: bounded source-compatible Shallit adapter and
   predicate tests; partial source qualification is success only for the wall,
@@ -363,8 +383,11 @@ The following cards are **ACTIVE as of 2026-11-30** under the recorded bounded r
   effective estimate or new mathematical mechanism that could yield
   `LOneLower`; stop if the output is merely another equivalent interval,
   zero-free premise or unsupported lower estimate.
-
-No numerical grid search, swamp of new analytic interfaces, donor-wide rebuild,
+* `ATK-DIAGONAL-DECOMPOSITION-01` (added during review, board direction d8):
+  exact signed-triple/multiset decomposition and genus arithmetic, with
+  stopping conditions ruling out a disguised repeat of the Gauss criterion or
+  numerical-only classification.
+No numerical grid search, further equivalent analytic formulation, donor-wide rebuild,
 or claim of proving the registered target by importing its existing upstream
 solution will substitute for one of these objectives. One Lean build at a time
 per worker on the shared VM; no mass download or full donor replay. Each card

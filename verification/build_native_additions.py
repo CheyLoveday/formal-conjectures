@@ -113,6 +113,8 @@ for label, relative in [
     ("RealAbelSign", "verification/analytic/RealAbelSign.lean"),
     ("PintzCore", "verification/analytic/PintzCore.lean"),
     ("PintzExport", "verification/analytic/PintzExport.lean"),
+    ("PintzPoint", "verification/analytic/PintzPoint.lean"),
+    ("PintzPointExport", "verification/analytic/PintzPointExport.lean"),
     ("SubOneContinuation", "verification/analytic/SubOneContinuation.lean"),
     ("ZeroSymmetry", "verification/analytic/ZeroSymmetry.lean"),
     ("ClassicalWindow", "verification/analytic/ClassicalWindow.lean"),
@@ -133,4 +135,23 @@ for module, source in MAIN_ADDITIONS.items():
     if module == "BadCoreSeed":
         build("LegendreThreeSquares", SRC / "LegendreThreeSquares.lean", MAIN_OUT, MAIN_ENV)
     build(module, source, MAIN_OUT, MAIN_ENV)
+
+# Checked partial results using main-tree Defs/hPrim. These must not be
+# co-imported with the separate native Target/OMA Bad development. The donor
+# input to WallSemanticAdapter remains a hypothesis, never an imported proof.
+for label, relative in [
+    ("WallCore", "verification/transport/WallCore.lean"),
+    ("OMAStatements.S_oeis_a004432", "verification/transport/OMAStatements/S_oeis_a004432.lean"),
+    ("WallSemanticAdapter", "verification/transport/WallSemanticAdapter.lean"),
+    ("WallDonorShapeCheck", "verification/transport/WallDonorShapeCheck.lean"),
+    ("M2GaussChirality", "verification/gauss/M2GaussChirality.lean"),
+    ("UnitFrame", "verification/gauss/UnitFrame.lean"),
+    ("Card5Obstruction", "verification/gauss/Card5Obstruction.lean"),
+    ("Card5Seed", "verification/gauss/Card5Seed.lean"),
+    ("DiagCount", "verification/gauss/DiagCount.lean"),
+    ("Audit", "verification/gauss/Audit.lean"),
+    ("LOneConstantLedger", "verification/analytic/LOneConstantLedger.lean"),
+    ("LoneArithmetic", "verification/analytic/LoneArithmetic.lean"),
+]:
+    build(label, ROOT / relative, MAIN_OUT, MAIN_ENV)
 print(f"Separate native and main replays completed; artifacts: {OUT}")

@@ -1,6 +1,6 @@
 # ATK-GAUSS-EMBEDDING-01 — independent class/representation count
 
-**State: ACTIVE (2026-11-30). Budget: at most 180 model calls, 180 minutes;
+**State: PARTIAL-RETURN (accepted scoped output; no closure claim). Budget: at most 180 model calls, 180 minutes;
 one Lean build per worker at a time. Literature first, no broad numeric scans.**
 
 ## Exact objective

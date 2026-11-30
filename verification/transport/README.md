@@ -1,5 +1,18 @@
 # Checked quaternion and wall-adapter components
 
+## Banked semantic wall source qualification (main-literal environment)
+
+`WallSemanticAdapter.lean`, `WallDonorShapeCheck.lean` and
+`OMAStatements/S_oeis_a004432.lean` preserve a replayed partial source
+qualification. The pinned external theorem has exactly the required independent
+integer wall witnesses; local Legendre and congruence arguments supply the other
+native-arithmetic premises. The donor proof is not replayed, and this is not a
+full PT5/native-OMA consumption proof. The main-tree `Bad` here must not be
+accidentally identified with the native candidate's qualified namespace.
+
+See `research/a343099/REPORTED_RESULTS.md` for its precise acceptance boundary.
+The independent quaternion route below does not use the donor theorem.
+
 ## Current conditional quaternion/Pintz assembly
 
 The previously open normalized lift is proved in `PT2Normalize.lean`, preserving the accepted `smx25u2fd/m4/PT2Lift.lean`. Its `A343099.PT2Lift.exists_norm_p_eigen`, the `IsDiv` form, and `transport_seed_of_pt22` replay with only standard axioms. β and the residual are general integral quaternions; only the seed is pure. The sharp floor-box bound is essential for excluding the `3p` branch at `p=3`.

@@ -22,3 +22,25 @@ claim of completion. A conditional interface or an externally merged source is
 not independent closure. If a direction produces no substantive proof, the
 required return is a specific mismatch or stopping reason, not another generic
 interval or zero-free hypothesis.
+
+## Added during review
+
+Member m4 registered an additional `ATK-DEGENERACY` direction beyond the
+initial assignments. It is now bounded by the explicitly named
+`ATK-DIAGONAL-DECOMPOSITION-01` card in `attack-cards/`: exact signed-triple
+multiset decomposition and genus arithmetic, rather than an unbounded new
+research direction. No extra swarm was started for it. Its appropriateness
+will be judged on the actual counting/count-classification mathematics, not
+by implicit inclusion in the three earlier cards.
+
+## Final board outcome
+
+All eight directions ended as accepted **partial-return** research artifacts.
+The run's "solved" administrative status means only that the coordinator accepted
+those scoped reports. It does not prove LOneLower or the registered target.
+Members m4 and m5 were explicitly bounded to Pos-level diag decomposition and
+corrected conditional scalar arithmetic respectively, not their broader initial
+prose claims. Member m7 supplied the genuinely weaker moving-point Pintz input
+and was verified at its exact native consumer. The native moving-point sign
+still requires independent mathematical proof; subsequent work needs a new
+card and must not just regenerate the same equivalence variants.

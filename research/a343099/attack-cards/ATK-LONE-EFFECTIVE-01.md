@@ -1,6 +1,6 @@
 # ATK-LONE-EFFECTIVE-01 — a new mechanism for the quantitative L-one bound
 
-**State: ACTIVE (2026-11-30). Literature/mechanism screen: at most 120
+**State: PARTIAL-RETURN (accepted scoped output; no closure claim). Literature/mechanism screen: at most 120
 model calls, 180 minutes, up to 4 primary mathematical sources; no large scans.**
 
 ## Exact objective

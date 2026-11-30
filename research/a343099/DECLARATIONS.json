@@ -1,5 +1,5 @@
 {
-  "baseline": "8752a458037d97399a3f112e6c6271c1b87b834b",
+  "baseline": "996c6a0075fdc032686f6db81d4f0c295aa4e2a8",
   "scope": [
     "native candidate (excluding scratch)",
     "A343099 main",
@@ -12,8 +12,8 @@
     "downloaded upstream"
   ],
   "peer_distinguishing_warning": "Do not equate declarations by matching names. Inspect the module and type. See PROOF_MAP.md.",
-  "declaration_sites": 2781,
-  "files": 325,
+  "declaration_sites": 2972,
+  "files": 338,
   "declarations": [
     {
       "lane": "native",
@@ -13921,6 +13921,166 @@
     },
     {
       "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 19,
+      "kind": "class",
+      "declaration": "groups",
+      "qualified_name": "groups"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 64,
+      "kind": "def",
+      "declaration": "LargeBadMain",
+      "qualified_name": "A343099.LOneLedger.LargeBadMain"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 70,
+      "kind": "def",
+      "declaration": "LOneLowerOf",
+      "qualified_name": "A343099.LOneLedger.LOneLowerOf"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 75,
+      "kind": "lemma",
+      "declaration": "largeBadMain_arith",
+      "qualified_name": "A343099.LOneLedger.largeBadMain_arith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 81,
+      "kind": "lemma",
+      "declaration": "one_lt_of_large",
+      "qualified_name": "A343099.LOneLedger.one_lt_of_large"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 92,
+      "kind": "theorem",
+      "declaration": "loneLower_iff_hPrim",
+      "qualified_name": "A343099.LOneLedger.loneLower_iff_hPrim"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 125,
+      "kind": "theorem",
+      "declaration": "loneLower_of_reducedFormLowerBoundWith",
+      "qualified_name": "A343099.LOneLedger.loneLower_of_reducedFormLowerBoundWith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 146,
+      "kind": "theorem",
+      "declaration": "loneLowerMain_of_reducedFormLowerBoundWith",
+      "qualified_name": "A343099.LOneLedger.loneLowerMain_of_reducedFormLowerBoundWith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 160,
+      "kind": "theorem",
+      "declaration": "exists_required_gt_supplied",
+      "qualified_name": "A343099.LOneLedger.exists_required_gt_supplied"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 201,
+      "kind": "theorem",
+      "declaration": "two_pi_is_sharp",
+      "qualified_name": "A343099.LOneLedger.two_pi_is_sharp"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 237,
+      "kind": "theorem",
+      "declaration": "two_pi_lt_tatuzawa_constant",
+      "qualified_name": "A343099.LOneLedger.two_pi_lt_tatuzawa_constant"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 245,
+      "kind": "theorem",
+      "declaration": "admissible_at_cutoff_lt_thirteen",
+      "qualified_name": "A343099.LOneLedger.admissible_at_cutoff_lt_thirteen"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 277,
+      "kind": "theorem",
+      "declaration": "tatuzawa_value_below_target",
+      "qualified_name": "A343099.LOneLedger.tatuzawa_value_below_target"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 308,
+      "kind": "theorem",
+      "declaration": "trivial_bound_insufficient",
+      "qualified_name": "A343099.LOneLedger.trivial_bound_insufficient"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 352,
+      "kind": "lemma",
+      "declaration": "log_ten_lt",
+      "qualified_name": "A343099.LOneLedger.log_ten_lt"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 365,
+      "kind": "theorem",
+      "declaration": "log_shape_insufficient",
+      "qualified_name": "A343099.LOneLedger.log_shape_insufficient"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 398,
+      "kind": "theorem",
+      "declaration": "loneLower_of_sqrt_bound",
+      "qualified_name": "A343099.LOneLedger.loneLower_of_sqrt_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 426,
+      "kind": "lemma",
+      "declaration": "neg_one_emod_eq",
+      "qualified_name": "A343099.LOneLedger.neg_one_emod_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 435,
+      "kind": "theorem",
+      "declaration": "chi_odd",
+      "qualified_name": "A343099.LOneLedger.chi_odd"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LOneConstantLedger.lean",
+      "line": 450,
+      "kind": "theorem",
+      "declaration": "chiAF_at_pred",
+      "qualified_name": "A343099.LOneLedger.chiAF_at_pred"
+    },
+    {
+      "lane": "verification",
       "module": "verification/analytic/LandauCoeffs.lean",
       "line": 29,
       "kind": "theorem",
@@ -14006,6 +14166,118 @@
       "kind": "theorem",
       "declaration": "tsum_pos_of_nonneg_of_pos_one",
       "qualified_name": "LandauCoeffs.tsum_pos_of_nonneg_of_pos_one"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 39,
+      "kind": "class",
+      "declaration": "number",
+      "qualified_name": "number"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 66,
+      "kind": "theorem",
+      "declaration": "log_ten_lt",
+      "qualified_name": "A343099.LoneArith.log_ten_lt"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 83,
+      "kind": "theorem",
+      "declaration": "hPrim_eq_of_card_upper",
+      "qualified_name": "A343099.LoneArith.hPrim_eq_of_card_upper"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 90,
+      "kind": "theorem",
+      "declaration": "one_div_le_div_iff_mul",
+      "qualified_name": "A343099.LoneArith.one_div_le_div_iff_mul"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 95,
+      "kind": "theorem",
+      "declaration": "div_lt_one_div_iff_mul",
+      "qualified_name": "A343099.LoneArith.div_lt_one_div_iff_mul"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 111,
+      "kind": "theorem",
+      "declaration": "loneLower_iff_arith",
+      "qualified_name": "A343099.LoneArith.loneLower_iff_arith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 129,
+      "kind": "theorem",
+      "declaration": "sixtyfour_pi_log_lt",
+      "qualified_name": "A343099.LoneArith.sixtyfour_pi_log_lt"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 168,
+      "kind": "theorem",
+      "declaration": "target_fails_of_small_card",
+      "qualified_name": "A343099.LoneArith.target_fails_of_small_card"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 219,
+      "kind": "class",
+      "declaration": "count",
+      "qualified_name": "A343099.LoneArith.count"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 222,
+      "kind": "theorem",
+      "declaration": "forall_loneLower_iff_arith",
+      "qualified_name": "A343099.LoneArith.forall_loneLower_iff_arith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 243,
+      "kind": "theorem",
+      "declaration": "loneLower_fails_of_small_card",
+      "qualified_name": "A343099.LoneArith.loneLower_fails_of_small_card"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 269,
+      "kind": "theorem",
+      "declaration": "log_ten_gt",
+      "qualified_name": "A343099.LoneArith.log_ten_gt"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 295,
+      "kind": "theorem",
+      "declaration": "tatuzawa_lower_lt_target",
+      "qualified_name": "A343099.LoneArith.tatuzawa_lower_lt_target"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/LoneArithmetic.lean",
+      "line": 308,
+      "kind": "theorem",
+      "declaration": "tatuzawa_lower_lt_target_log",
+      "qualified_name": "A343099.LoneArith.tatuzawa_lower_lt_target_log"
     },
     {
       "lane": "verification",
@@ -14806,6 +15078,390 @@
       "kind": "theorem",
       "declaration": "target_from_pintz_oddSign",
       "qualified_name": "A343099.PintzBound.target_from_pintz_oddSign"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 31,
+      "kind": "theorem",
+      "declaration": "rpow_tangent",
+      "qualified_name": "A343099.PintzPoint.rpow_tangent"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 51,
+      "kind": "def",
+      "declaration": "Hp",
+      "qualified_name": "A343099.PintzPoint.Hp"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 54,
+      "kind": "def",
+      "declaration": "Del",
+      "qualified_name": "A343099.PintzPoint.Del"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 56,
+      "kind": "theorem",
+      "declaration": "Hp_zero",
+      "qualified_name": "A343099.PintzPoint.Hp_zero"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 58,
+      "kind": "theorem",
+      "declaration": "Hp_succ",
+      "qualified_name": "A343099.PintzPoint.Hp_succ"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 65,
+      "kind": "theorem",
+      "declaration": "Hp_mono",
+      "qualified_name": "A343099.PintzPoint.Hp_mono"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 70,
+      "kind": "theorem",
+      "declaration": "Hp_nonneg",
+      "qualified_name": "A343099.PintzPoint.Hp_nonneg"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 74,
+      "kind": "theorem",
+      "declaration": "Del_zero",
+      "qualified_name": "A343099.PintzPoint.Del_zero"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 79,
+      "kind": "theorem",
+      "declaration": "Del_succ_sub",
+      "qualified_name": "A343099.PintzPoint.Del_succ_sub"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 88,
+      "kind": "theorem",
+      "declaration": "Del_step_lower",
+      "qualified_name": "A343099.PintzPoint.Del_step_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 102,
+      "kind": "theorem",
+      "declaration": "Del_step_upper",
+      "qualified_name": "A343099.PintzPoint.Del_step_upper"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 115,
+      "kind": "theorem",
+      "declaration": "Del_mono",
+      "qualified_name": "A343099.PintzPoint.Del_mono"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 121,
+      "kind": "theorem",
+      "declaration": "Del_nonneg",
+      "qualified_name": "A343099.PintzPoint.Del_nonneg"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 126,
+      "kind": "theorem",
+      "declaration": "Del_diff",
+      "qualified_name": "A343099.PintzPoint.Del_diff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 135,
+      "kind": "theorem",
+      "declaration": "Del_le",
+      "qualified_name": "A343099.PintzPoint.Del_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 145,
+      "kind": "theorem",
+      "declaration": "Hp_le",
+      "qualified_name": "A343099.PintzPoint.Hp_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 154,
+      "kind": "theorem",
+      "declaration": "Icc_one_split",
+      "qualified_name": "A343099.PintzPoint.Icc_one_split"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 163,
+      "kind": "theorem",
+      "declaration": "abel_aux",
+      "qualified_name": "A343099.PintzPoint.abel_aux"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 192,
+      "kind": "theorem",
+      "declaration": "abel_bound",
+      "qualified_name": "A343099.PintzPoint.abel_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 209,
+      "kind": "theorem",
+      "declaration": "Ioc_partial",
+      "qualified_name": "A343099.PintzPoint.Ioc_partial"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 222,
+      "kind": "theorem",
+      "declaration": "L_tail",
+      "qualified_name": "A343099.PintzPoint.L_tail"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 256,
+      "kind": "theorem",
+      "declaration": "filter_dvd_Icc_eq_image",
+      "qualified_name": "A343099.PintzPoint.filter_dvd_Icc_eq_image"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 285,
+      "kind": "theorem",
+      "declaration": "sum_divisors_interchange",
+      "qualified_name": "A343099.PintzPoint.sum_divisors_interchange"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 321,
+      "kind": "theorem",
+      "declaration": "nat_div_bounds",
+      "qualified_name": "A343099.PintzPoint.nat_div_bounds"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 347,
+      "kind": "theorem",
+      "declaration": "cast_div_pos",
+      "qualified_name": "A343099.PintzPoint.cast_div_pos"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 352,
+      "kind": "theorem",
+      "declaration": "mul_N_rpow_le",
+      "qualified_name": "A343099.PintzPoint.mul_N_rpow_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 379,
+      "kind": "def",
+      "declaration": "deldev",
+      "qualified_name": "A343099.PintzPoint.deldev"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 382,
+      "kind": "theorem",
+      "declaration": "deldev_nonneg",
+      "qualified_name": "A343099.PintzPoint.deldev_nonneg"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 391,
+      "kind": "theorem",
+      "declaration": "head_dev",
+      "qualified_name": "A343099.PintzPoint.head_dev"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 424,
+      "kind": "theorem",
+      "declaration": "rpow_mul_div_eq",
+      "qualified_name": "A343099.PintzPoint.rpow_mul_div_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 438,
+      "kind": "theorem",
+      "declaration": "head_pointwise",
+      "qualified_name": "A343099.PintzPoint.head_pointwise"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 452,
+      "kind": "theorem",
+      "declaration": "tail_weight_le",
+      "qualified_name": "A343099.PintzPoint.tail_weight_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 490,
+      "kind": "theorem",
+      "declaration": "neg_bound_mul",
+      "qualified_name": "A343099.PintzPoint.neg_bound_mul"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 496,
+      "kind": "theorem",
+      "declaration": "head_bound",
+      "qualified_name": "A343099.PintzPoint.head_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 636,
+      "kind": "theorem",
+      "declaration": "tail_bound",
+      "qualified_name": "A343099.PintzPoint.tail_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 673,
+      "kind": "theorem",
+      "declaration": "G_lower",
+      "qualified_name": "A343099.PintzPoint.G_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 724,
+      "kind": "theorem",
+      "declaration": "G_upper",
+      "qualified_name": "A343099.PintzPoint.G_upper"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 774,
+      "kind": "def",
+      "declaration": "signPoint",
+      "qualified_name": "A343099.PintzPoint.signPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 780,
+      "kind": "theorem",
+      "declaration": "pintzLowerBound",
+      "qualified_name": "A343099.PintzPoint.pintzLowerBound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1040,
+      "kind": "theorem",
+      "declaration": "pintz_param",
+      "qualified_name": "A343099.PintzPoint.pintz_param"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1059,
+      "kind": "theorem",
+      "declaration": "pintz_param_lower",
+      "qualified_name": "A343099.PintzPoint.pintz_param_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1094,
+      "kind": "def",
+      "declaration": "GeneralPintzLowerPoint",
+      "qualified_name": "A343099.PintzPoint.GeneralPintzLowerPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1106,
+      "kind": "theorem",
+      "declaration": "generalPintzLowerPoint",
+      "qualified_name": "A343099.PintzPoint.generalPintzLowerPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1125,
+      "kind": "theorem",
+      "declaration": "signPoint_lt_one",
+      "qualified_name": "A343099.PintzPoint.signPoint_lt_one"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1142,
+      "kind": "theorem",
+      "declaration": "signPoint_ge_nineteen_twentieths",
+      "qualified_name": "A343099.PintzPoint.signPoint_ge_nineteen_twentieths"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1172,
+      "kind": "theorem",
+      "declaration": "pintzLowerBound_of_interval",
+      "qualified_name": "A343099.PintzPoint.pintzLowerBound_of_interval"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPoint.lean",
+      "line": 1189,
+      "kind": "theorem",
+      "declaration": "pintz_param_information",
+      "qualified_name": "A343099.PintzPoint.pintz_param_information"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzPointExport.lean",
+      "line": 22,
+      "kind": "theorem",
+      "declaration": "lOneLower_of_pintzPoint",
+      "qualified_name": "A343099.PintzCutoff.lOneLower_of_pintzPoint"
     },
     {
       "lane": "verification",
@@ -15798,6 +16454,534 @@
       "kind": "theorem",
       "declaration": "rootCountStatement_at_eleven_four",
       "qualified_name": "A343099.ConcreteDensity.as.rootCountStatement_at_eleven_four"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 45,
+      "kind": "theorem",
+      "declaration": "not_representable_eleven",
+      "qualified_name": "A343099.Card5.not_representable_eleven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 55,
+      "kind": "theorem",
+      "declaration": "bad_eleven",
+      "qualified_name": "A343099.Card5.bad_eleven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 59,
+      "kind": "theorem",
+      "declaration": "seed_eleven",
+      "qualified_name": "A343099.Card5.seed_eleven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 66,
+      "kind": "theorem",
+      "declaration": "representable_fiftynine",
+      "qualified_name": "A343099.Card5.representable_fiftynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 70,
+      "kind": "theorem",
+      "declaration": "not_bad_fiftynine",
+      "qualified_name": "A343099.Card5.not_bad_fiftynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 73,
+      "kind": "theorem",
+      "declaration": "seed_fiftynine",
+      "qualified_name": "A343099.Card5.seed_fiftynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 81,
+      "kind": "theorem",
+      "declaration": "no_transport_fiftynine",
+      "qualified_name": "A343099.Card5.no_transport_fiftynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 101,
+      "kind": "theorem",
+      "declaration": "transport_data_does_not_imply_conclusion",
+      "qualified_name": "A343099.Card5.transport_data_does_not_imply_conclusion"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Obstruction.lean",
+      "line": 113,
+      "kind": "theorem",
+      "declaration": "seed_data_is_badness_blind",
+      "qualified_name": "A343099.Card5.seed_data_is_badness_blind"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Seed.lean",
+      "line": 36,
+      "kind": "lemma",
+      "declaration": "nat_eq_of_sq_eq_sq",
+      "qualified_name": "A343099.Card5.nat_eq_of_sq_eq_sq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Seed.lean",
+      "line": 53,
+      "kind": "theorem",
+      "declaration": "bad_seed",
+      "qualified_name": "A343099.Card5.bad_seed"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/Card5Seed.lean",
+      "line": 98,
+      "kind": "theorem",
+      "declaration": "eleven_from_bad_seed",
+      "qualified_name": "A343099.Card5.eleven_from_bad_seed"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 27,
+      "kind": "lemma",
+      "declaration": "mem_Pos_of",
+      "qualified_name": "DiagCount.mem_Pos_of"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 34,
+      "kind": "lemma",
+      "declaration": "card_S123_eq",
+      "qualified_name": "DiagCount.card_S123_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 46,
+      "kind": "lemma",
+      "declaration": "card_S132_eq",
+      "qualified_name": "DiagCount.card_S132_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 64,
+      "kind": "lemma",
+      "declaration": "card_S213_eq",
+      "qualified_name": "DiagCount.card_S213_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 82,
+      "kind": "lemma",
+      "declaration": "card_S231_eq",
+      "qualified_name": "DiagCount.card_S231_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 100,
+      "kind": "lemma",
+      "declaration": "card_S312_eq",
+      "qualified_name": "DiagCount.card_S312_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 118,
+      "kind": "lemma",
+      "declaration": "card_S321_eq",
+      "qualified_name": "DiagCount.card_S321_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 138,
+      "kind": "lemma",
+      "declaration": "card_T12_eq",
+      "qualified_name": "DiagCount.card_T12_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 170,
+      "kind": "lemma",
+      "declaration": "card_T13_eq",
+      "qualified_name": "DiagCount.card_T13_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 202,
+      "kind": "lemma",
+      "declaration": "card_T23_eq",
+      "qualified_name": "DiagCount.card_T23_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 236,
+      "kind": "lemma",
+      "declaration": "all_equal_eq_three",
+      "qualified_name": "DiagCount.all_equal_eq_three"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 245,
+      "kind": "def",
+      "declaration": "pieces",
+      "qualified_name": "DiagCount.pieces"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 256,
+      "kind": "lemma",
+      "declaration": "pieces_pairwiseDisjoint",
+      "qualified_name": "DiagCount.pieces_pairwiseDisjoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 272,
+      "kind": "lemma",
+      "declaration": "pieces_card",
+      "qualified_name": "DiagCount.pieces_card"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/DiagCount.lean",
+      "line": 278,
+      "kind": "lemma",
+      "declaration": "pos_card_eq",
+      "qualified_name": "DiagCount.pos_card_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 57,
+      "kind": "theorem",
+      "declaration": "mem_primRepTriples_of_arith",
+      "qualified_name": "M2.mem_primRepTriples_of_arith"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 75,
+      "kind": "def",
+      "declaration": "swp",
+      "qualified_name": "M2.swp"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 81,
+      "kind": "def",
+      "declaration": "swapv",
+      "qualified_name": "M2.swapv"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 88,
+      "kind": "lemma",
+      "declaration": "mem_famSet_iff",
+      "qualified_name": "M2.mem_famSet_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 97,
+      "kind": "lemma",
+      "declaration": "abs_inj_of_distinct",
+      "qualified_name": "M2.abs_inj_of_distinct"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 104,
+      "kind": "lemma",
+      "declaration": "no_perm",
+      "qualified_name": "M2.no_perm"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 112,
+      "kind": "theorem",
+      "declaration": "famSet_swapv_disjoint",
+      "qualified_name": "M2.famSet_swapv_disjoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 137,
+      "kind": "theorem",
+      "declaration": "swapv_mem",
+      "qualified_name": "M2.swapv_mem"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 164,
+      "kind": "def",
+      "declaration": "bof",
+      "qualified_name": "M2.bof"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 173,
+      "kind": "theorem",
+      "declaration": "swapv_mem_famSet_of_abs_eq",
+      "qualified_name": "M2.swapv_mem_famSet_of_abs_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 210,
+      "kind": "theorem",
+      "declaration": "not_disjoint_famSet_swapv",
+      "qualified_name": "M2.not_disjoint_famSet_swapv"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 226,
+      "kind": "theorem",
+      "declaration": "fortyeight_le_r3prim",
+      "qualified_name": "M2.fortyeight_le_r3prim"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 256,
+      "kind": "theorem",
+      "declaration": "oneSidedGauss_at_of_hPrim_le_two",
+      "qualified_name": "M2.oneSidedGauss_at_of_hPrim_le_two"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 269,
+      "kind": "def",
+      "declaration": "v135",
+      "qualified_name": "M2.v135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 271,
+      "kind": "lemma",
+      "declaration": "tripleOf_v135",
+      "qualified_name": "M2.tripleOf_v135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 273,
+      "kind": "lemma",
+      "declaration": "prim_135",
+      "qualified_name": "M2.prim_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 285,
+      "kind": "lemma",
+      "declaration": "prim_swap_135",
+      "qualified_name": "M2.prim_swap_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 287,
+      "kind": "lemma",
+      "declaration": "abs_distinct_135",
+      "qualified_name": "M2.abs_distinct_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 293,
+      "kind": "theorem",
+      "declaration": "famSet_135_disjoint",
+      "qualified_name": "M2.famSet_135_disjoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 296,
+      "kind": "lemma",
+      "declaration": "cross_135",
+      "qualified_name": "M2.cross_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 300,
+      "kind": "lemma",
+      "declaration": "cross_swap_135",
+      "qualified_name": "M2.cross_swap_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 304,
+      "kind": "lemma",
+      "declaration": "halved_135",
+      "qualified_name": "M2.halved_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 309,
+      "kind": "lemma",
+      "declaration": "halved_swap_135",
+      "qualified_name": "M2.halved_swap_135"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 316,
+      "kind": "theorem",
+      "declaration": "halved_form_class_313",
+      "qualified_name": "M2.halved_form_class_313"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/M2GaussChirality.lean",
+      "line": 329,
+      "kind": "theorem",
+      "declaration": "halved_class_collision_at_35",
+      "qualified_name": "M2.halved_class_collision_at_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 33,
+      "kind": "lemma",
+      "declaration": "nrm_two_iff",
+      "qualified_name": "A343099.UnitFrame.nrm_two_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 53,
+      "kind": "lemma",
+      "declaration": "nrm_one_iff",
+      "qualified_name": "A343099.UnitFrame.nrm_one_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 75,
+      "kind": "theorem",
+      "declaration": "sq_eq_of_nrm_two",
+      "qualified_name": "A343099.UnitFrame.sq_eq_of_nrm_two"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 108,
+      "kind": "theorem",
+      "declaration": "exists_unit_frame_of_sq_eq",
+      "qualified_name": "A343099.UnitFrame.exists_unit_frame_of_sq_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 142,
+      "kind": "theorem",
+      "declaration": "unit_frame_iff",
+      "qualified_name": "A343099.UnitFrame.unit_frame_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 151,
+      "kind": "theorem",
+      "declaration": "no_two_sq_add_35",
+      "qualified_name": "A343099.UnitFrame.no_two_sq_add_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 164,
+      "kind": "theorem",
+      "declaration": "no_unit_frame_35",
+      "qualified_name": "A343099.UnitFrame.no_unit_frame_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 182,
+      "kind": "theorem",
+      "declaration": "two_sq_of_unit_frame",
+      "qualified_name": "A343099.UnitFrame.two_sq_of_unit_frame"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 197,
+      "kind": "theorem",
+      "declaration": "no_unit_frame_of_no_two_sq",
+      "qualified_name": "A343099.UnitFrame.no_unit_frame_of_no_two_sq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 206,
+      "kind": "theorem",
+      "declaration": "halved_lead_eq_one_iff",
+      "qualified_name": "A343099.UnitFrame.halved_lead_eq_one_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 214,
+      "kind": "theorem",
+      "declaration": "unit_frame_59",
+      "qualified_name": "A343099.UnitFrame.unit_frame_59"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 225,
+      "kind": "theorem",
+      "declaration": "exists_norm_two_orth_iff",
+      "qualified_name": "A343099.UnitFrame.exists_norm_two_orth_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 240,
+      "kind": "theorem",
+      "declaration": "no_norm_two_in_complement_35",
+      "qualified_name": "A343099.UnitFrame.no_norm_two_in_complement_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/UnitFrame.lean",
+      "line": 258,
+      "kind": "theorem",
+      "declaration": "nine_one_one_mem_35",
+      "qualified_name": "A343099.UnitFrame.nine_one_one_mem_35"
     },
     {
       "lane": "verification",
@@ -19449,6 +20633,22 @@
     },
     {
       "lane": "verification",
+      "module": "verification/transport/OMAStatements/S_oeis_a004432.lean",
+      "line": 23,
+      "kind": "def",
+      "declaration": "IsSumOfThreeSquares",
+      "qualified_name": "OMA.S_oeis_a004432.IsSumOfThreeSquares"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/OMAStatements/S_oeis_a004432.lean",
+      "line": 27,
+      "kind": "def",
+      "declaration": "IsSumOfThreeDistinctNonzeroSquares",
+      "qualified_name": "OMA.S_oeis_a004432.IsSumOfThreeDistinctNonzeroSquares"
+    },
+    {
+      "lane": "verification",
       "module": "verification/transport/PT21.lean",
       "line": 39,
       "kind": "theorem",
@@ -21961,6 +23161,46 @@
     },
     {
       "lane": "verification",
+      "module": "verification/transport/WallDonorShapeCheck.lean",
+      "line": 32,
+      "kind": "def",
+      "declaration": "DonorType",
+      "qualified_name": "A343099.WallQualify.DonorType"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallDonorShapeCheck.lean",
+      "line": 45,
+      "kind": "theorem",
+      "declaration": "donor_shape_check",
+      "qualified_name": "A343099.WallQualify.donor_shape_check"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallDonorShapeCheck.lean",
+      "line": 48,
+      "kind": "theorem",
+      "declaration": "donor_shape_check'",
+      "qualified_name": "A343099.WallQualify.donor_shape_check'"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallDonorShapeCheck.lean",
+      "line": 52,
+      "kind": "theorem",
+      "declaration": "donor_instantiation",
+      "qualified_name": "A343099.WallQualify.donor_instantiation"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallDonorShapeCheck.lean",
+      "line": 57,
+      "kind": "theorem",
+      "declaration": "donor_instantiation_bad",
+      "qualified_name": "A343099.WallQualify.donor_instantiation_bad"
+    },
+    {
+      "lane": "verification",
       "module": "verification/transport/WallFactorPair.lean",
       "line": 29,
       "kind": "theorem",
@@ -22158,6 +23398,294 @@
       "kind": "theorem",
       "declaration": "wallEquation_eq_WallZ",
       "qualified_name": "A343099.PT5.WallPremiseAudit.wallEquation_eq_WallZ"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 77,
+      "kind": "def",
+      "declaration": "IsSumOfThreeSquares",
+      "qualified_name": "A343099.WallQualify.Src.IsSumOfThreeSquares"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 80,
+      "kind": "def",
+      "declaration": "IsSumOfThreeDistinctNonzeroSquares",
+      "qualified_name": "A343099.WallQualify.Src.IsSumOfThreeDistinctNonzeroSquares"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 83,
+      "kind": "theorem",
+      "declaration": "isSumOfThreeSquares_iff",
+      "qualified_name": "A343099.WallQualify.Src.isSumOfThreeSquares_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 86,
+      "kind": "theorem",
+      "declaration": "isSumOfThreeDistinctNonzeroSquares_iff",
+      "qualified_name": "A343099.WallQualify.Src.isSumOfThreeDistinctNonzeroSquares_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 102,
+      "kind": "def",
+      "declaration": "ExternalWallSupplier",
+      "qualified_name": "A343099.WallQualify.ExternalWallSupplier"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 120,
+      "kind": "lemma",
+      "declaration": "pos_of_mod_eight_three",
+      "qualified_name": "A343099.WallQualify.pos_of_mod_eight_three"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 122,
+      "kind": "lemma",
+      "declaration": "not_four_dvd_of_mod_eight_three",
+      "qualified_name": "A343099.WallQualify.not_four_dvd_of_mod_eight_three"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 128,
+      "kind": "lemma",
+      "declaration": "not_four_pow_mul_seven",
+      "qualified_name": "A343099.WallQualify.not_four_pow_mul_seven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 144,
+      "kind": "theorem",
+      "declaration": "isSumOfThreeSquares_of_mod_eight_three",
+      "qualified_name": "A343099.WallQualify.isSumOfThreeSquares_of_mod_eight_three"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 161,
+      "kind": "lemma",
+      "declaration": "sq_mod_eight_of_odd",
+      "qualified_name": "A343099.WallQualify.sq_mod_eight_of_odd"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 167,
+      "kind": "lemma",
+      "declaration": "odd_of_sq_mod_four",
+      "qualified_name": "A343099.WallQualify.odd_of_sq_mod_four"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 179,
+      "kind": "lemma",
+      "declaration": "odd_of_sum_three_sq",
+      "qualified_name": "A343099.WallQualify.odd_of_sum_three_sq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 197,
+      "kind": "theorem",
+      "declaration": "isSumOfThreeDistinctNonzeroSquares_of_representable",
+      "qualified_name": "A343099.WallQualify.isSumOfThreeDistinctNonzeroSquares_of_representable"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 204,
+      "kind": "theorem",
+      "declaration": "representable_of_isSumOfThreeDistinctNonzeroSquares",
+      "qualified_name": "A343099.WallQualify.representable_of_isSumOfThreeDistinctNonzeroSquares"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 214,
+      "kind": "theorem",
+      "declaration": "representable_iff_isSumOfThreeDistinctNonzeroSquares",
+      "qualified_name": "A343099.WallQualify.representable_iff_isSumOfThreeDistinctNonzeroSquares"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 221,
+      "kind": "theorem",
+      "declaration": "mod_eight_three_of_representable",
+      "qualified_name": "A343099.WallQualify.mod_eight_three_of_representable"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 236,
+      "kind": "theorem",
+      "declaration": "zmod_natCast_ne_zero_iff",
+      "qualified_name": "A343099.WallQualify.zmod_natCast_ne_zero_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 239,
+      "kind": "theorem",
+      "declaration": "zmod_intCast_ne_zero_iff",
+      "qualified_name": "A343099.WallQualify.zmod_intCast_ne_zero_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 243,
+      "kind": "theorem",
+      "declaration": "zmod_root_iff",
+      "qualified_name": "A343099.WallQualify.zmod_root_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 247,
+      "kind": "lemma",
+      "declaration": "int_ne_zero_of_not_dvd",
+      "qualified_name": "A343099.WallQualify.int_ne_zero_of_not_dvd"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 252,
+      "kind": "theorem",
+      "declaration": "two_lt_of_prime_odd",
+      "qualified_name": "A343099.WallQualify.two_lt_of_prime_odd"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 263,
+      "kind": "theorem",
+      "declaration": "exists_nat_root_of_zmod",
+      "qualified_name": "A343099.WallQualify.exists_nat_root_of_zmod"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 282,
+      "kind": "theorem",
+      "declaration": "wallZ_of_external",
+      "qualified_name": "A343099.WallQualify.wallZ_of_external"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 307,
+      "kind": "theorem",
+      "declaration": "wallZ_of_external_bad",
+      "qualified_name": "A343099.WallQualify.wallZ_of_external_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 323,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_sumSq",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_sumSq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 325,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_representable",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_representable"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 328,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_distinct",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_distinct"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 332,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_squarefree_not_bad",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_squarefree_not_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 339,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_other_premises",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_other_premises"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 346,
+      "kind": "theorem",
+      "declaration": "control_fiftynine_not_wallZ",
+      "qualified_name": "A343099.WallQualify.control_fiftynine_not_wallZ"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 355,
+      "kind": "theorem",
+      "declaration": "control_twentyone",
+      "qualified_name": "A343099.WallQualify.control_twentyone"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 369,
+      "kind": "theorem",
+      "declaration": "control_c_two_vacuous",
+      "qualified_name": "A343099.WallQualify.control_c_two_vacuous"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 375,
+      "kind": "theorem",
+      "declaration": "control_wallAtZ_shape",
+      "qualified_name": "A343099.WallQualify.control_wallAtZ_shape"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 402,
+      "kind": "theorem",
+      "declaration": "control_eleven_root_tied_fails",
+      "qualified_name": "A343099.WallQualify.control_eleven_root_tied_fails"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 407,
+      "kind": "theorem",
+      "declaration": "control_eleven_root_exists",
+      "qualified_name": "A343099.WallQualify.control_eleven_root_exists"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/transport/WallSemanticAdapter.lean",
+      "line": 409,
+      "kind": "theorem",
+      "declaration": "control_eleven_independent_witness",
+      "qualified_name": "A343099.WallQualify.control_eleven_independent_witness"
     },
     {
       "lane": "verification",
