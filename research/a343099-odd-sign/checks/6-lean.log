@@ -1,0 +1,41 @@
+'A343099.OddSignInterface.continuousAt_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.pos_of_intervalZeroFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.nonneg_left_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_of_intervalZeroFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.intervalZeroFree_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_of_no_real_zero_above_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.deriv_eq_zero_of_oddIntervalSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.zerosDegenerate_of_oddIntervalSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.intervalZeroFree_of_oddIntervalSign_of_zerosSimple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_and_zerosSimple_iff_intervalZeroFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.intervalZeroFree_iff_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.noRealZeroAbove_iff_intervalZeroFree_and_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_and_simple_and_endpoint_iff_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_and_simple_and_endpoint_iff_noRealZeroAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.Lreal_ne_zero_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.strip_iff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_iff_nonneg_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.not_oddIntervalSign_of_simple_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.exists_nonneg_analytic_with_degenerate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.exists_nonneg_analytic_simple_zero_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.OddSignInterface.nonneg_iff_nonneg_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.OddSignInterface.oddIntervalSign_iff_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 12.60 s MAXRSS 5846880 KB
