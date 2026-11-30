@@ -1,0 +1,24 @@
+# Bounded independent research run
+
+**Active run:** `smx2js8ff` (started after correction of the task's target
+exception-membership clause). Model: `deepseek/deepseek-v4.1-flash`, max
+reasoning. Eight members, at most 180 model calls per member, 180 minutes
+overall; analytic cards specify fewer calls and literature sources. Shared 4
+CPU/15 GiB VM, one Lean build per member at a time. Members are explicitly
+restricted to their own directories and to the registered card direction.
+
+The initial registration `smx2jq6tm` was stopped before any result was accepted:
+its target clause used `n ∈ exceptions` instead of the registered
+`n ∉ exceptions`. It was replaced once with the corrected exact target, not as a
+restart of a failed mathematical line. The map and all subsequent tasks carry that
+correction explicitly.
+
+Directions: two bounded wall-source qualification directions, three distinct
+independent Gauss/optimal-embedding mechanisms, and three bounded effective
+L-one mechanisms under ATK-WALL-QUALIFY-01, ATK-GAUSS-EMBEDDING-01 and
+ATK-LONE-EFFECTIVE-01. Submissions must be judged on actual statement,
+dependencies and replay, never on use of a familiar declaration name or on a
+claim of completion. A conditional interface or an externally merged source is
+not independent closure. If a direction produces no substantive proof, the
+required return is a specific mismatch or stopping reason, not another generic
+interval or zero-free hypothesis.

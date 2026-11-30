@@ -1,5 +1,19 @@
 # Analytic components
 
+## Scope-corrected registry and banked interfaces
+
+The authority for target identity, remaining dependencies and bounded attacks is
+[PROOF_MAP.md](../../research/a343099/PROOF_MAP.md). This README preserves older
+component receipts and is not a claim that `OddIntervalSign`, `LOneLower` or
+the registered theorem has been proved.
+
+The already reviewed `ZeroSymmetry.lean`, `ClassicalWindow.lean` and
+`ExceptionalZero.lean` are now banked here, in addition to the audited
+`OddIntervalAudit`, `OddIntervalDonorBridge`, `OddSignInterface` and
+`OddIntervalPartialSums`. They are included in the normal native replay driver.
+These are conditional interface/semantic results, not suppliers of
+nonnegativity or a shrinking/fixed zero-free region.
+
 ## Proved generic Pintz bound and sub-one continuation
 
 `PintzCore.lean` and `PintzExport.lean` preserve the accepted `smx27oj82/m3` self-contained reimplementation of Pintz's hyperbola argument. `A343099.PintzBound.generalPintzLower` now proves the exact native `A343099.PintzCutoff.GeneralPintzLower` from its six stated hypotheses. The supplied odd-series interval sign yields `LOneLower`; that sign itself remains unproved. The earlier 640-line donor replay, kept only in `.scratch/` due to its missing explicit reuse licence, is not used by these production files and is superseded by this separately formalized argument.

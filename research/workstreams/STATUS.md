@@ -1,4 +1,10 @@
-# Parallel A343099 workstreams
+# Parallel A343099 workstreams (historical log)
+
+> The current target and dependency map is [PROOF_MAP.md](../a343099/PROOF_MAP.md).
+> In particular, the Formal Conjectures namespace below is a historical target
+> annotation, not the registered `OMA.S_oeis_a343099.main`; upstream and local
+> `OMA.R_oeis_a343099_R1.H1`/`H2` have different semantics. Subsequent open
+> obligations and merged-source qualifications are superseded by that map.
 
 ## Environment and original target
 

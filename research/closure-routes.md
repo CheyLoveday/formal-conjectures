@@ -1,4 +1,9 @@
-# A343099: closure targets and separated sufficient routes
+# A343099: closure targets and separated sufficient routes (historical detail)
+
+> Read this with the [current scope-corrected proof map](a343099/PROOF_MAP.md).
+> This file is retained for per-route replay details. Its older target/source
+> annotations, uninspected Shallit-supplier note and local-versus-upstream R1
+> usage are not the current dependency authority.
 
 ## Status vocabulary
 
@@ -235,7 +240,7 @@ class-count inputs; none is a completed classification.
   GeneralPintzLower or the class-number formula used by its regulator variant.
 
 Sources and coordinator caveats are in
-[`verification/reports/smx23gemu-review.md`](verification/reports/smx23gemu-review.md).
+[`verification/reports/smx23gemu-review.md`](../verification/reports/smx23gemu-review.md).
 The failed PT2 normalization draft is not an accepted component. Focused run
 `smx25u2fd` is complete; its accepted normalized lift is preserved and used in
 `PT2Normalize.lean` and the PT5 assembly. Its scope does not include the

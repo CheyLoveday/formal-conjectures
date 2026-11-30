@@ -1,4 +1,10 @@
-# A343099 current checkpoint
+# A343099 technical history
+
+> **Scope correction:** use [the current Lamport-Plus proof map](a343099/PROOF_MAP.md)
+> as the dependency authority. The exact OMA target, the mod-16 upstream R1, and
+> the local four-obligation R1 must not be identified by coinciding names.
+> This file preserves earlier source receipts, including the older historical
+> Formal Conjectures target citation; those are not the registered namespace.
 
 ## Bottom line
 
