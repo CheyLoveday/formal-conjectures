@@ -14,6 +14,7 @@ import LFunctionBridge
 import StatementAudit
 import PT5QuaternionTarget
 import PintzExport
+import PintzPointExport
 import SubOneContinuation
 
 open A343099.PintzBudget
@@ -78,3 +79,31 @@ theorem A343099.PintzCutoff.native_sharp_cutoff (d h m : ℕ) (ell : ℝ)
 #print axioms A343099Controls.isReal_LFunction
 
 #print axioms A343099.two_factor_pos
+
+namespace A343099.PointClosure
+
+open JacobiAbel (Lreal)
+open Consolidated.Cutoff (LargeBad)
+
+/-- The complete native conditional closure starting at the single Pintz point.
+No sign or real-zero exclusion is asserted here: its hypothesis remains open. -/
+theorem target_of_pintzPoint
+    (hpoint : ∀ d : ℕ, LargeBad d →
+      0 ≤ Lreal d (A343099.PintzPoint.signPoint (d : ℝ))) :
+    A343099.Target :=
+  A343099.QuaternionTarget.target_of_pintz_lower
+    (A343099.PintzCutoff.lOneLower_of_pintzPoint hpoint)
+
+/-- The same conditional closure at the local reproduction of the exact OMA
+proposition. This is not a proof of OMA `main` or its moving-point premise. -/
+theorem registered_of_pintzPoint
+    (hpoint : ∀ d : ℕ, LargeBad d →
+      0 ≤ Lreal d (A343099.PintzPoint.signPoint (d : ℝ))) :
+    A343099.RegisteredSpec.MainType := by
+  change A343099.Target
+  exact target_of_pintzPoint hpoint
+
+#print axioms A343099.PointClosure.target_of_pintzPoint
+#print axioms A343099.PointClosure.registered_of_pintzPoint
+
+end A343099.PointClosure

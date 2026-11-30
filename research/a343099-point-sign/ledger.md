@@ -1,0 +1,8 @@
+1. OPEN [goal]: Prove the exact moving-point nonnegative native L-value at every LargeBad d at signPoint d with no additional hypotheses and only the three allowed foundational axioms. — problem.md
+2. PROVED: The exact moving-point sign implies the native quantitative PintzCutoff.LOneLower from the already checked local generic and character-supplier arguments. — verification/analytic/PintzPointExport.lean
+3. CHECK #2 [lean]: PASS: direct native replay of PintzPointExport with project paths confirms its exact moving-point premise and only standard foundational axioms. — .scratch/a343099-additions/native/PintzPointExport.log
+4. PROVED: The same moving-point hypothesis closes A343099.Target and RegisteredSpec.MainType through the banked Pintz bound and independent quaternion structure; this remains strictly conditional on the unproved point sign, not an OMA admission or proof of main. — verification/native/InterfaceAudit.lean
+5. CHECK #4 [self]: PASS: self reading of exact quantifiers, frozen point, ActualTarget versus local MainType and lack of any hidden intervening premise in the two wrapper theorems. — checks/2-read.md
+6. CHECK #4 [lean]: PASS: focused lean InterfaceAudit exited 0 and both new point-closure theorems print only propext, Classical.choice and Quot.sound. — checks/wrapper-lean.log
+7. OPEN: Find and justify an actual derivative and positive-endpoint magnitude pair at the exact selected point and then either discharge the moving-point sign or stop on the exact source-specific deficit; unnamed derivative logarithmic bounds and empty near-one exception branches are not suppliers. — notes.md
+- checkpoint after #7: progress

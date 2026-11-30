@@ -25,3 +25,16 @@ screen. All eight directions have now ended with reviewed partial results, inclu
 one correction. Administrative completion of the swarm is not mathematical closure.
 No result above discloses an unconditional proof of LOneLower (or of its moving-point
 sign), SquarefreeGauss, OddIntervalSign or the registered target.
+
+## PointClosure verified wrapper (separate bounded audit)
+
+At the base commit above, two further conditional exports were added to the
+existing native `InterfaceAudit`: `A343099.PointClosure.target_of_pintzPoint`
+and `A343099.PointClosure.registered_of_pintzPoint`. Both retain exactly the
+moving-point sign assumption, feed the native `lOneLower_of_pintzPoint` and
+independent quaternion target, and introduce no extra axiom or hidden premise.
+Focus replay and the full native/main additions replay both completed; the latter
+exited 0 in 449.33 s with 764 standard-axiom reports and no forbidden axiom
+occurrences. The raw log, a self statement audit, skills used, and the still-open
+sign obligation are in `research/a343099-point-sign/`. No attack on that sign was
+run during that wrapper check; the derivative-margin card is registered only.

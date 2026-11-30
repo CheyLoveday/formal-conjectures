@@ -1,5 +1,5 @@
 {
-  "baseline": "996c6a0075fdc032686f6db81d4f0c295aa4e2a8",
+  "baseline": "845abc8887c59bc81e59d1f8143d8230c1092f5c",
   "scope": [
     "native candidate (excluding scratch)",
     "A343099 main",
@@ -12,7 +12,7 @@
     "downloaded upstream"
   ],
   "peer_distinguishing_warning": "Do not equate declarations by matching names. Inspect the module and type. See PROOF_MAP.md.",
-  "declaration_sites": 2972,
+  "declaration_sites": 2974,
   "files": 338,
   "declarations": [
     {
@@ -18082,7 +18082,7 @@
     {
       "lane": "verification",
       "module": "verification/native/InterfaceAudit.lean",
-      "line": 23,
+      "line": 24,
       "kind": "theorem",
       "declaration": "A343099.QuaternionTarget.registeredTarget_of_oddIntervalSign",
       "qualified_name": "A343099.QuaternionTarget.registeredTarget_of_oddIntervalSign"
@@ -18090,7 +18090,7 @@
     {
       "lane": "verification",
       "module": "verification/native/InterfaceAudit.lean",
-      "line": 31,
+      "line": 32,
       "kind": "theorem",
       "declaration": "A343099.QuaternionTarget.registeredTarget_of_realZeroStrip",
       "qualified_name": "A343099.QuaternionTarget.registeredTarget_of_realZeroStrip"
@@ -18098,7 +18098,7 @@
     {
       "lane": "verification",
       "module": "verification/native/InterfaceAudit.lean",
-      "line": 49,
+      "line": 50,
       "kind": "theorem",
       "declaration": "A343099.QuaternionTarget.registeredTarget_of_pintz_lower",
       "qualified_name": "A343099.QuaternionTarget.registeredTarget_of_pintz_lower"
@@ -18106,10 +18106,26 @@
     {
       "lane": "verification",
       "module": "verification/native/InterfaceAudit.lean",
-      "line": 57,
+      "line": 58,
       "kind": "theorem",
       "declaration": "A343099.PintzCutoff.native_sharp_cutoff",
       "qualified_name": "A343099.PintzCutoff.native_sharp_cutoff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/native/InterfaceAudit.lean",
+      "line": 90,
+      "kind": "theorem",
+      "declaration": "target_of_pintzPoint",
+      "qualified_name": "A343099.PointClosure.target_of_pintzPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/native/InterfaceAudit.lean",
+      "line": 99,
+      "kind": "theorem",
+      "declaration": "registered_of_pintzPoint",
+      "qualified_name": "A343099.PointClosure.registered_of_pintzPoint"
     },
     {
       "lane": "verification",

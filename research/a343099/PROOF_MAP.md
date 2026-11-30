@@ -42,10 +42,10 @@ extraction, not a race to recreate the registry's first proof. Conditional
 interfaces are evidence about dependency and useful APIs only. They never
 close the remaining mathematical obligation.
 
-**Local baseline:** the scope-map commit `996c6a0075fdc032686f6db81d4f0c295aa4e2a8`
-on branch `codex/a343099-completion`, plus the subsequent checked partial-result
-patch under `REPORTED_RESULTS.md`. The earlier map-review base was
-`8752a458037d97399a3f112e6c6271c1b87b834b`. Major source points: `PT5QuaternionTarget@717889d372dcbdd2fa5264554a20467fa6ba3214`,
+**Local baseline:** `845abc8887c59bc81e59d1f8143d8230c1092f5c` on
+`codex/a343099-completion`, plus the subsequently verified `PointClosure` wrapper
+and the moving-point attack outline recorded in `research/a343099-point-sign/`.
+The scope-map base was `996c6a00…`; the earlier map-review base was `8752a458…`. Major source points: `PT5QuaternionTarget@717889d372dcbdd2fa5264554a20467fa6ba3214`,
 `PintzCore`/`PintzExport`/`SubOneContinuation@7aa1fe8aec5cba2da7f7eebad0ac4eebcc2366ad`,
 root equality `Main@d8fb6f789f98bb96e045c5ea555110fd148aae25`.
 Lean `4.35.0`, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`;
@@ -65,8 +65,8 @@ no `sorry`, custom axiom or `native_decide` as proof of an obligation.
 
 ### Declaration-inventory coverage
 
-`DECLARATIONS.json` indexes **338 files and 2,972 declaration sites**: 390 in
-the native candidate, 1,268 in the main `A343099` tree, and 1,314 in
+`DECLARATIONS.json` indexes **338 files and 2,974 declaration sites**: 390 in
+the native candidate, 1,268 in the main `A343099` tree, and 1,316 in
 `verification`. `MODULES.tsv` records each file's SHA-256. `inventory.py`
 regenerates this index. The lanes are deliberately separate; source names are
 not merged when their text coincides. This is a declaration index, not an
@@ -289,7 +289,13 @@ range the selected point lies in $[19/20,1)$, so the old
 `OddIntervalSign` implies it. That implication is not turned into a claimed
 equivalence or a proof of the point sign. No negative-tolerance premise or
 moving-point proof by fiat was admitted; the sign really is consumed by the
-kernel-checked head/upper-bound arguments.
+kernel-checked head/upper-bound arguments. The complete conditional wrappers
+`A343099.PointClosure.target_of_pintzPoint` and
+`A343099.PointClosure.registered_of_pintzPoint` are also now verified. They
+consume this same point sign and yield the corresponding target or registered
+local OMA proposition. They retain the open hypothesis by construction and are
+not unconditional OMA or L-one proofs. See the standalone receipt
+`research/a343099-point-sign/README.md`.
 
 **⟨2⟩3 — Stronger optional zero results.**
 
@@ -387,6 +393,12 @@ The following cards were active under the recorded bounded run (see `SWARM.md` f
   exact signed-triple/multiset decomposition and genus arithmetic, with
   stopping conditions ruling out a disguised repeat of the Gauss criterion or
   numerical-only classification.
+* `ATK-MOVING-POINT-DERIVATIVE-01` (REGISTERED, not run): source-first
+  derivative/endpoint-margin bound at the exact `signPoint M`, with at most two
+  primary sources, 45 minutes, 20 model calls. Stop on an actual constant deficit,
+  required absent zero-free interval, or lack of character/class-number source
+  correspondence. Outcome and instructions registered only; no proof of this
+  margin or moving-point sign was returned in the wrapper campaign.
 No numerical grid search, further equivalent analytic formulation, donor-wide rebuild,
 or claim of proving the registered target by importing its existing upstream
 solution will substitute for one of these objectives. One Lean build at a time

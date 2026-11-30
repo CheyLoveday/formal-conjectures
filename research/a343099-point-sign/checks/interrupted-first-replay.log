@@ -1,0 +1,475 @@
+CHECK main
+LEAN native A343099.Target
+LEAN native A343099.IssueReduction
+LEAN native Coverage
+'A343099.H3Coverage.h3_of_nine_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.H3Coverage.h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native A343099.Arithmetic
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:43:46: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:43:50: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:43:50: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:180:54: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:180:58: warning: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/A343099/Arithmetic.lean:180:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LEAN native Assembly
+'A343099.exact_h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.main_after_h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native Constants
+'A343099.H2Constants.finite_density_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.H2Constants.power_bound_of_finite_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.H2Constants.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native OrderedEta
+'A343099.Consolidated.Eta.ordered_eta_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Eta.exists_ordered_eta_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native PrimeNormTwo
+'A343099.Consolidated.PrimeNormTwo.prime_eq_sq_add_two_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native SplitForm
+'A343099.H1SplitForm.strict_form_of_split_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native StatementAudit
+'A343099.StatementAudit.target_matches_registration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.StatementAudit.h3_matches_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.StatementAudit.h4_matches_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.StatementAudit.representation_implies_domain' depends on axioms: [propext, Quot.sound]
+'A343099.StatementAudit.listed_exception_has_no_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.StatementAudit.registered_equivalence_from_remaining_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.StatementAudit.first_nonexception_witness' depends on axioms: [propext]
+LEAN native SignedRepresentation
+'A343099.Consolidated.representation_of_signed_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native SquarefreeAssembly
+'A343099.Consolidated.bad_odd_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.target_from_squarefree_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native SplitLift
+'A343099.Consolidated.SplitLift.prime_lift_when_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native NonsplitLift
+'A343099.Consolidated.NonsplitLift.prime_lift_when_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native Closure
+'A343099.Consolidated.direct_prime_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.registered_after_direct_lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native CutoffJoin
+'A343099.Consolidated.Cutoff.support_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Cutoff.h2_from_revised_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Cutoff.registered_from_revised_suppliers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LEAN native FormReduction
+LEAN native FiniteDensity
+LEAN native RootDensity
+'A343099.RootDensity.roots_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.ramified_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.no_root_at_two' depends on axioms: [propext, Quot.sound]
+'A343099.RootDensity.no_root_at_ramified_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.cutoff_density_from_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.principal_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.reducedForms_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.roster_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native QuadraticRootLift
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/QuadraticRootLift.lean:14:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/QuadraticRootLift.lean:15:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/QuadraticRootLift.lean:23:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/QuadraticRootLift.lean:23:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LEAN native PrimePowerRoots
+LEAN native LegendreThreeSquares
+LEAN native PintzCutoff
+LEAN native FiniteConvolution
+'A343099.FiniteConvolution.partialAlt_real_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.FiniteConvolution.altCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.FiniteConvolution.partialAlt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native FiniteHyperbola
+'A343099.FiniteHyperbola.partialCoeff_sub_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.FiniteHyperbola.sum_divisor_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.FiniteHyperbola.partialCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.FiniteHyperbola.sum_divisor_weights_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native PeriodicSum
+'A343099.Consolidated.Character.half_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native JacobiCharacter
+'A343099.JacobiCharacter.nonzero_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiCharacter.integerCharacter_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiCharacter.period_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiCharacter.partialChi_real_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiCharacter.complexCharacter_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiCharacter.continuous_real_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native JacobiAbel
+'A343099.JacobiAbel.ordered_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiAbel.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiAbel.abel_at_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native HyperbolaError
+'A343099.HyperbolaError.bound_from_abel_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native JacobiHyperbola
+'A343099.JacobiAbel.cutoff_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.JacobiAbel.hyperbola_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native SquarefreeBoundary
+'A343099.SquarefreeBoundary.noSmallSplit_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.SquarefreeBoundary.0.A343099.SquarefreeBoundary.all_factorizations_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.SquarefreeBoundary.factorPairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.SquarefreeBoundary.upper_count_forces_no_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.SquarefreeBoundary.factorPairs_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.SquarefreeBoundary.factorPairs_card_lt_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native PintzJoin
+LEAN native JacobiOddSeries
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/JacobiOddSeries.lean:19:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/JacobiOddSeries.lean:19:35: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/JacobiOddSeries.lean:30:51: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/JacobiOddSeries.lean:30:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LEAN native JacobiDivisorCoefficients
+LEAN native PintzInputs
+LEAN native SignTransfer
+'A343099.Consolidated.Sign.positive_left_of_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Sign.interior_zero_of_opposite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Sign.endpoint_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.Consolidated.Sign.positive_at_candidate_of_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native PrimeTransportSeed
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/PrimeTransportSeed.lean:62:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+LEAN native TransportBoundaryCount
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/TransportBoundaryCount.lean:41:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff/candidate/TransportBoundaryCount.lean:54:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+LEAN native RootCRT
+'A343099.RootDensity.residues_card_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.residues_card_prod_primeFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.residues_card_primeFactors_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.residues_ramified_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.residues_eq_empty_of_two_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.RootDensity.residues_eq_empty_of_ramified_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native PintzScalarBudget
+'A343099.PintzBudget.lt_cutoff_of_logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.lt_cutoff_of_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.lt_cutoff_of_gt_288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.lt_cutoff_of_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.sharpC_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.sharpC_lt_288_div_625' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.budgetC_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzBudget.pi_lt_eighteen_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native IntervalSign
+'A343099.IntervalSign.interval_sign_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.interval_pos_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.interval_sign_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.interval_nonvanishing_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.sign_at_point_not_interval_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.interval_nonvanishing_not_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.sign_narrow_not_sign_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.pos_on_interval_not_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.IntervalSign.nonneg_at_endpoint_not_pos_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native SevenEighthsPin
+jacobiSym : ℤ → ℕ → ℤ
+jacobiSym.mod_left : ∀ (a : ℤ) (b : ℕ), jacobiSym a b = jacobiSym (a % ↑b) b
+jacobiSym.mul_left : ∀ (a₁ a₂ : ℤ) (b : ℕ), jacobiSym (a₁ * a₂) b = jacobiSym a₁ b * jacobiSym a₂ b
+@jacobiSym.eq_zero_iff_not_coprime : ∀ {a : ℤ} {b : ℕ} [NeZero b], jacobiSym a b = 0 ↔ a.gcd ↑b ≠ 1
+@jacobiSym.at_neg_one : ∀ {b : ℕ}, Odd b → jacobiSym (-1) b = ZMod.χ₄ ↑b
+@DirichletCharacter.LFunction : {N : ℕ} → [NeZero N] → DirichletCharacter ℂ N → ℂ → ℂ
+@DirichletCharacter.LFunction_eq_LSeries : ∀ {N : ℕ} [inst : NeZero N] (χ : DirichletCharacter ℂ N) {s : ℂ},
+  1 < s.re → DirichletCharacter.LFunction χ s = LSeries (fun x => χ ↑x) s
+@DirichletCharacter.differentiable_LFunction : ∀ {N : ℕ} [inst : NeZero N] {χ : DirichletCharacter ℂ N},
+  χ ≠ 1 → Differentiable ℂ (DirichletCharacter.LFunction χ)
+@SummableLocallyUniformlyOn.differentiableOn : ∀ {ι : Type u_1} {E : Type u_2} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℂ E] [CompleteSpace E] {f : ι → ℂ → E} {s : Set ℂ},
+  IsOpen s →
+    SummableLocallyUniformlyOn f s →
+      (∀ (n : ι), ∀ r ∈ s, DifferentiableAt ℂ (f n) r) → DifferentiableOn ℂ (fun z => ∑' (n : ι), f n z) s
+riemannZeta_one : riemannZeta 1 = (↑Real.eulerMascheroniConstant - Complex.log (4 * ↑Real.pi)) / 2
+riemannZeta_one_ne_zero : riemannZeta 1 ≠ 0
+riemannZeta_zero : riemannZeta 0 = -1 / 2
+@DirichletCharacter.LFunction_ne_zero_of_one_le_re : ∀ {N : ℕ} (χ : DirichletCharacter ℂ N) [inst : NeZero N] ⦃s : ℂ⦄,
+  χ ≠ 1 ∨ s ≠ 1 → 1 ≤ s.re → DirichletCharacter.LFunction χ s ≠ 0
+riemannZeta_ne_zero_of_one_le_re : ∀ ⦃s : ℂ⦄, 1 ≤ s.re → riemannZeta s ≠ 0
+@riemannZeta_ne_zero_of_one_lt_re : ∀ {s : ℂ}, 1 < s.re → riemannZeta s ≠ 0
+'A343099Pin.donor_iff_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.donorZeta_iff_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.donor_gives_interval_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.donorZeta_gives_interval_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native ThresholdReduction
+'A343099Pin.sSup_le_of_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.sSup_insert_le_of_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.sevenEighths_of_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.sevenEighths_of_uniform_margin_with_sentinel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099Pin.thirtyOneThirtySecondths_of_uniform_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native JacobiCharacterBridge
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/native/JacobiCharacterBridge.lean:147:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'JacobiCoeff.jacobiChar_apply_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_apply_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_eq_one_or_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_sq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_isQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiSym_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_apply_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_ne_one_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_LFunction_apply_one_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_LFunction_apply_one_ne_zero_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_differentiable_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_continuous_LFunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JacobiCoeff.jacobiChar_LFunction_eq_LSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native ZeroFreeIntervalAudit
+'ZeroFreeAudit.edgeAt_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.exists_conductor_edge_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.no_zero_on_Ico_of_permissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.interval_nonvanishing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.coverage_31_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.coverage_19_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.coverage_7_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.Ico_subset_Ioi_seven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.nonvanishing_Ico_of_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.Ico_31_32_subset_Ico_19_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.Ico_19_20_subset_Ioi_seven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.separating_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.pos_of_pos_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.pos_on_Ico_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.two_lt_log_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.required_at_eight_gt_one'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.noZeroAbove_of_halfplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.noZeroAbove_31_32_of_seven_eighths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.nonvanishing_of_noZeroAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.point_sign_not_imp_interval_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.nonneg_31_32_not_imp_nonneg_19_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.nonneg_19_20_imp_nonneg_31_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroFreeAudit.candidateSign_of_noZeroAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native QuatAPI
+'M6.mod3_zero_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.mod3_zero_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.not_forall_normSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.star_eq_neg_iff_re_eq_zero' depends on axioms: [propext]
+'M6.sAlpha_mul_self' depends on axioms: [propext, Quot.sound]
+'M6.sAlpha_normSq' depends on axioms: [propext, Quot.sound]
+'M6.sAlpha_anticomm' depends on axioms: [propext, Quot.sound]
+'M6.sAlpha_mul_star_sU' depends on axioms: [propext, Quot.sound]
+'M6.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.transport_isDiv' depends on axioms: [propext, Quot.sound]
+'M6.transport_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.transport_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.transport_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.two_odd_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.normalize_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.three_nonzero_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.normalize_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'M6.transport_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native LandauCoeffs
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/analytic/LandauCoeffs.lean:69:2: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+1
+1
+1
+1
+-1
+1
+1
+1
+'LandauCoeffs.geom_sum_nonneg_of_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.mul_zeta_apply_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.jacobi_divisor_sum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.jacobi_divisor_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.tsum_pos_of_nonneg_of_pos_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.jacobiSym_two_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandauCoeffs.one_sub_mul_rpow_two_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN native RhoBasic
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoBasic.lean:76:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoBasic.lean:106:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoBasic.lean:107:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoBasic.lean:108:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+LEAN native RhoPrime
+legendreSym : (p : ℕ) → [Fact (Nat.Prime p)] → ℤ → ℤ
+legendreSym.eq_one_iff : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {a : ℤ}, ↑a ≠ 0 → (legendreSym p a = 1 ↔ IsSquare ↑a)
+legendreSym.eq_neg_one_iff : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {a : ℤ}, legendreSym p a = -1 ↔ ¬IsSquare ↑a
+@ZMod.χ₄_eq_neg_one_pow : ∀ {n : ℕ}, n % 2 = 1 → ZMod.χ₄ ↑n = (-1) ^ (n / 2)
+@Even.neg_one_pow : ∀ {α : Type u_1} [inst : Monoid α] [inst_1 : HasDistribNeg α] {n : ℕ}, Even n → (-1) ^ n = 1
+@Nat.Prime.dvd_of_dvd_pow : ∀ {p m n : ℕ}, Nat.Prime p → p ∣ m ^ n → p ∣ m
+@Nat.dvd_prime : ∀ {p m : ℕ}, Nat.Prime p → (m ∣ p ↔ m = 1 ∨ m = p)
+@mul_left_cancel₀ : ∀ {M₀ : Type u_1} [inst : Mul M₀] [inst_1 : Zero M₀] [IsLeftCancelMulZero M₀] {a b c : M₀},
+  a ≠ 0 → a * b = a * c → b = c
+LEAN native RhoPow
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoPow.lean:10:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoPow.lean:11:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoPow.lean:46:6: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoPow.lean:66:60: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/RhoPow.lean:113:69: warning: Variable name `hp2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LEAN native Count
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Count.lean:16:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Count.lean:25:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Count.lean:25:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Count.lean:29:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Count.lean:48:30: warning: Variable name `hsf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LEAN native Main
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:104:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:130:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:134:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:121:37: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:122:5: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:138:19: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-24f7164bc4ad48abaa62ac19757d123f/repo/verification/root-equality/Main.lean:180:40: warning: Variable name `hgX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LEAN native PT5Arith
