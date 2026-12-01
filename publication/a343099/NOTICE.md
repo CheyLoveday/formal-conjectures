@@ -10,14 +10,13 @@
 - `LegendreThreeSquares.lean` carries the retained [Apache-2.0 notice](LICENSES/LegendreThreeSquares.txt)
   for the port of Michael Siebert's three-square proof. Lean and external
   packages have their respective terms and are pinned in `PROVENANCE.json`.
-- **Public redistribution pending.** `PrimeMassGeometry.lean` and
-  `PrimeMassComparison.lean` reproduce selected portions of the A004432 proof
-  outside the determinant notice. The pinned donor tree supplies no general
-  licence. The pinned A343099 registration tree likewise has no apparent
-  root licence. Confirm permission for the exact copied registration source
-  and lifted slices before uploading. The same holdings occur inside both
-  frozen proof archives. A permission or a right-cleared replacement with
-  fresh applicable assurance would allow a final source-inclusive packet.
+- **Redistribution confirmed for this packet.** On 1 December 2026 Chey G. A.
+  Loveday confirmed that redistribution of the A004432 spacing and comparison
+  excerpts and the copied A343099 registration is permitted. This covers
+  `PrimeMassGeometry.lean`, `PrimeMassComparison.lean`, the pinned registration
+  source, and the corresponding material inside the frozen proof archives.
+  The source pins and attribution remain in `PROVENANCE.json`. Upstream
+  components retain their own terms.
 - OpenAI Codex assisted with proof development, verification operations,
   manuscript and packaging. The recorded review is source and evidence
   review assisted by Codex.

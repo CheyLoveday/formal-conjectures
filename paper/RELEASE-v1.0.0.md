@@ -19,20 +19,16 @@ coverage. It credits the earlier Open Math Agents proof of the registered result
   [six-checker Modal receipt](../verification/prime-mass/README.md#full-verification).
 - [Citation metadata](../CITATION.cff) and [licence notice](../LICENSE.md).
 
-The standalone reading package contains the article PDF and source, citation
-metadata, licence terms and a file digest manifest. The verification and
-reconstruction material is linked from the article to the working branch.
-The research checkout retains the full receipt and evidence history.
-Original sources and dependencies are identified in the verification record.
-
-The prepared asset is `a343099-v1.0.0-reading.zip`. Its SHA-256 is
-`a12a8e1aa8324257f685e4b87c121e52a9c7c715f935e653dd1e141137bc71bc`. The package uses six explicit files and a
-`SHA256SUMS` member, with members stored in name order and timestamps fixed
-to 1 December 2026. Rebuilding the package produced identical bytes.
+The [standalone deposit candidate](../publication/a343099/README.md) contains
+the article PDF and source, the exact verified proof and reference archives,
+the independent finite audit, authenticated odProof evidence, and deposit
+metadata. The packet bundles a file inventory and a dependency lock. Its
+companion SHA-256 identifies the exact ZIP. The canonical verification
+record retains the full history of attempts.
 
 ## Scale
 
-The reading article is three pages and states one main theorem. The
+The article is four pages and states one main theorem. The
 frozen formal project has 59 Lean library modules and one auxiliary Lean
 reporter, with about 0.61 MB of source and metadata. Coverage identified
 1,864 project-owned declarations. The strict audit covered 78,901 exported
@@ -44,10 +40,7 @@ and is substantially larger than the selected proof project.
 ## Release state
 
 The byline, affiliation and split licence terms follow the immutable
-Shifted Squares precedent. The licence notice limits the prospective grant
-to original contributions and records the unresolved redistribution scope of
-the donor excerpts. A release of the whole Git tree needs that rights review.
-The intended reading package avoids redistribution of the donor source
-archives. The release date and identifier remain unassigned. Claim Closure,
-independent human review and publication status are separate from the completed
-mechanical assurance.
+Shifted Squares precedent. The licence notice records the author's
+redistribution confirmation for the selected donor excerpts and registration.
+The DOI and publication date remain unassigned. Claim Closure and independent
+human review are outside the completed mechanical assurance.

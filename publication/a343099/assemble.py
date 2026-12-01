@@ -1,4 +1,4 @@
-"""Build the local A343099 v1.0.0 review packet from selected repository inputs."""
+"""Build the A343099 v1.0.0 deposit candidate from selected repository inputs."""
 
 import argparse
 import gzip
@@ -24,6 +24,7 @@ CERTIFICATE = "A343099_finite_complement_audit_2026-12-01.zip"
 HANDOFF = "erdos-code/docs/research/2026-11-29-a343099-completion/odproof-handoff"
 REGISTRATION = "6dfed3675af86c6d6841a2676fbc66831d2e4665"
 RUN = "1d349ad6bc204d10af2f657054f0400c"
+DEPOSIT_STATUS = "DEPOSIT_CANDIDATE_DOI_PENDING"
 
 
 def digest(data):
@@ -213,9 +214,9 @@ def metadata(source_commit):
             {"identifier": f"{GITHUB}/commit/{FROZEN}", "scheme": "url", "relation_type": {"id": "issupplementedby"}},
             {"identifier": "https://oeis.org/A343099", "scheme": "url", "relation_type": {"id": "references"}},
         ],
-        "deposit_notes": {"status": "LOCAL_REVIEW_DONOR_RIGHTS_PENDING", "doi": None, "publication_date": None,
+        "deposit_notes": {"status": DEPOSIT_STATUS, "doi": None, "publication_date": None,
                           "orcid": None, "article_source_commit": source_commit,
-                          "license_scope": "Original contributions only. See LICENSE and NOTICE."},
+                          "license_scope": "Original contributions by component. Upstream material retains its terms. See LICENSE and NOTICE."},
     }
 
 
@@ -269,12 +270,15 @@ def main():
     if lock != json.loads((packet / "specification/reference/lake-manifest.json").read_bytes()):
         raise ValueError("Candidate and reference dependency locks differ")
     provenance = {
-        "version": "1.0.0", "status": "LOCAL_REVIEW_DONOR_RIGHTS_PENDING",
+        "version": "1.0.0", "status": DEPOSIT_STATUS,
         "repository": GITHUB, "branch": "codex/a343099-completion", "article_source_commit": source_commit,
         "verified_source_commit": FROZEN, "previous_publication_commit": READERS,
         "registration": {"commit": "67bdb5b869f286a4459acd597ccc87ab04a6f6de", "git_blob_sha1": REGISTRATION},
         "donor": {"commit": "f819bc658afbbdf8af8329decacc6335d1f13c9d",
                   "source_sha256": "06bef3c9cdbe956f4e1f6e138eec6f04f11bbfe3a6ff83bf0ed2e61e6766c22a"},
+        "redistribution": {"status": "AUTHOR_CONFIRMED", "confirmed_on": "2026-12-01",
+                           "scope": ["A004432 spacing and comparison excerpts", "copied A343099 registration"],
+                           "notice": "NOTICE"},
         "lean_toolchain": (packet / "proof/candidate/lean-toolchain").read_text().strip(),
         "dependencies": lock["packages"], "odproof_commit": "cecb980fe7c3c7573418027e3a7b05002fdda442",
         "odskills_commits": {"odskills": "edf858c591df112883948c7121cf79a9cefaa49c",
@@ -284,11 +288,11 @@ def main():
     }
     put_json(packet, "PROVENANCE.json", provenance)
     write_inventory(packet)
-    zip_path = args.output / f"{NAME}-REVIEW-ONLY.zip"
+    zip_path = args.output / f"{NAME}.zip"
     write_zip(packet, zip_path)
     shutil.copyfile(packet / "paper/A343099.pdf", args.output / "A343099.pdf")
     shutil.copyfile(packet / "zenodo-metadata.json", args.output / "zenodo-metadata.json")
-    put(args.output, f"{NAME}-REVIEW-ONLY.zip.sha256", f"{digest(zip_path.read_bytes())}  {zip_path.name}\n")
+    put(args.output, f"{zip_path.name}.sha256", f"{digest(zip_path.read_bytes())}  {zip_path.name}\n")
     print(f"{zip_path}: {sum(path.is_file() for path in packet.rglob('*'))} files")
 
 

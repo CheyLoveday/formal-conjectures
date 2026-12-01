@@ -25,14 +25,12 @@ recorded in the [source preparation script](https://github.com/CheyLoveday/forma
 The archived Legendre port retains its [original notice][legendre].
 Lean, Mathlib and dependencies retain their respective licences.
 
-The branch contains source-qualified donor excerpts, an imported handoff,
-and archived verifier records. This notice grants terms for original
-contributions only. A repository-wide licence label or a replay receipt
-does not establish permission for third-party material. The exact A004432
-pin has no general licence file in its root tree. A broader grant for its
-spacing and comparison excerpts has not been established in this pass.
-The standalone reading assets cite those inputs by immutable reference.
-A whole-tree source distribution needs its separate rights review.
+On 1 December 2026, Chey G. A. Loveday confirmed redistribution of the
+A004432 spacing and comparison excerpts and the copied A343099 registration
+within the standalone v1.0.0 packet. The confirmation covers the source
+copies and their contents in the frozen archives. The original-material
+licences above apply by component. Upstream components retain their own
+terms. [Standalone packet notice](publication/a343099/NOTICE.md)
 [Pinned A004432 source][a004432] · [ELEM licence][elem] · [Formal Conjectures main licence][parent]
 
 [shifted]: https://github.com/CheyLoveday/erdos-364-shifted-squares/blob/4aba4a5ea2d243bc49c4ec31e805bdabe599619a/LICENSE.md

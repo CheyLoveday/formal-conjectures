@@ -1,7 +1,7 @@
 # Three distinct odd squares through a single-circle prime bound
 
 Chey G. A. Loveday, Overdog.ai Ltd, Colchester, England. Version 1.0.0,
-local review packet.
+standalone deposit candidate.
 
 Every natural number congruent to 3 modulo 8 is a sum of three distinct
 positive odd squares apart from thirteen explicitly listed exceptions.
@@ -27,11 +27,11 @@ records both source identities, the full verification selection and exact depend
 
 ## Deposit status
 
-The archive is for local review. The `NOTICE` lists the donor rights that
-still need confirmation. The [manual-deposit metadata](zenodo-metadata.json)
-has no assigned DOI, release date or ORCID. After rights and author clearance,
-reserve the DOI in a new Zenodo preprint draft. Add it to the publication
-source and citation, regenerate the PDF and archive, and update all hashes.
+The author confirmed redistribution of the included donor material. See
+[NOTICE](NOTICE) for the scope. The [manual-deposit metadata](zenodo-metadata.json)
+has no assigned DOI or publication date. When authorized, reserve the DOI in
+a new Zenodo preprint draft. Add it to the publication source and citation,
+regenerate the PDF and archive, and update all hashes.
 Verify the reserved identifier and exact assets before separately authorized
 publication. [Zenodo DOI reservation](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/) ·
 [Zenodo mixed licences](https://help.zenodo.org/docs/deposit/describe-records/licenses/)

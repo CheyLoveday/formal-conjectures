@@ -61,4 +61,4 @@ available to copy into other projects. The [release notes](RELEASE-v1.0.0.md)
 and [assurance record](ASSURANCE.md) show how it applies to this candidate.
 
 The [standalone packet recipe](../publication/a343099/README.md) packages the selected
-proof and evidence for local review.
+proof and evidence for the v1.0.0 preprint deposit candidate.

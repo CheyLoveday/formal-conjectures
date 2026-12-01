@@ -3,9 +3,9 @@
 The manuscript's editable authority is `paper/A343099.md`. The proof and
 reference archives and authenticated evidence originate at
 `e63e8dacfef0f8174da1fd636287931c26634dcb`. The build copies only selected
-items and never packages the repository tree. Unresolved donor rights make
-the source-inclusive artifact a local review packet. The build and checks
-perform no external writes or Lean execution.
+items to produce the standalone deposit candidate. The author confirmed
+redistribution of the included donor material on 1 December 2026. The build
+and checks operate offline and use the existing Lean evidence.
 
 From the repository root, using Pandoc 3.9.0.2 and Tectonic 0.16.9 with its
 cached bundle, generate the PDF from the manuscript in the selected article
@@ -27,7 +27,7 @@ commit containing the selected manuscript, generated PDF and this recipe.
 registration_file=$(mktemp)
 curl -fLSs https://raw.githubusercontent.com/lefttosolve2/open-math-agents/67bdb5b869f286a4459acd597ccc87ab04a6f6de/statements/oeis-a343099.lean -o "$registration_file"
 python3 publication/a343099/assemble.py --registration "$registration_file" \
-  --article-commit HEAD --output /tmp/a343099-release-review
+  --article-commit HEAD --output /tmp/a343099-deposit-candidate
 ```
 
 The output includes an extracted tree, deterministic ZIP, outer SHA-256,
