@@ -8,7 +8,7 @@ earlier Open Math Agents proof and the ELEM determinant development.
 ## Start here
 
 - [Read the article on GitHub](A343099.md), starting with [Theorem 1](A343099.md#theorem-1).
-- [Read the three-page PDF](A343099.pdf).
+- [Read the four-page PDF](A343099.pdf).
 - [Reconstruct the proof with the Lamport-Plus companion](LAMPORT_PLUS.md).
 - [Trace the formal statements and proof suppliers](CROSSWALK.md).
 - [Check the paper against the archived odProof run](ASSURANCE.md).
@@ -36,9 +36,9 @@ Make article changes in the Markdown. The crosswalk records the formal
 correspondence independently of article formatting.
 
 The source SHA-256 is
-`5641a75ee491fc1918accaa47e727f3c0e50572cfccc8f14072aa79e05935ead`.
+`ba3d6a6e2a73ce6ddb9277dcca3455fcabc0e602b21a65ebb062e6df3a5ec9d5`.
 The generated PDF SHA-256 is
-`a89b44db87fb3c8ffd82f9cad633f381b5d7d4a458f8a46a1e4634ed8cde8510`.
+`aabec832037f262a1573f05fab9d5ce36457972cb5402d44060f4f77685592c8`.
 From the repository root, the recorded build used Pandoc 3.9.0.2 and
 Tectonic 0.16.9 with its TeX bundle already cached. A fresh build with the
 same inputs reproduced the PDF byte for byte.
@@ -59,3 +59,6 @@ See [CITATION.cff](../CITATION.cff) for citation details.
 The [formal paper release template](../templates/FORMAL_PAPER_RELEASE.md) is
 available to copy into other projects. The [release notes](RELEASE-v1.0.0.md)
 and [assurance record](ASSURANCE.md) show how it applies to this candidate.
+
+The [standalone packet recipe](../publication/a343099/README.md) packages the selected
+proof and evidence for local review.
