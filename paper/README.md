@@ -55,3 +55,7 @@ The [v1.0.0 release candidate](RELEASE-v1.0.0.md) includes the byline and
 affiliation used in Shifted Squares. The [licence notice](../LICENSE.md)
 sets out the original-material terms and the upstream rights boundary.
 See [CITATION.cff](../CITATION.cff) for citation details.
+
+The [formal paper release template](../templates/FORMAL_PAPER_RELEASE.md) is
+available to copy into other projects. The [release notes](RELEASE-v1.0.0.md)
+and [assurance record](ASSURANCE.md) show how it applies to this candidate.
