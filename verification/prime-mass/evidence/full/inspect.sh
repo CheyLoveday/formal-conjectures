@@ -1,0 +1,1 @@
+/Users/chey/Coding_Projects/formal-conjectures/.scratch/prime-mass-odproof/full-six-20261201/controller/bin/formal-code inspect /Users/chey/Coding_Projects/formal-conjectures/.scratch/prime-mass-odproof/full-six-20261201/result --request /Users/chey/Coding_Projects/formal-conjectures/.scratch/prime-mass-odproof/full-six-20261201/result.expected.json

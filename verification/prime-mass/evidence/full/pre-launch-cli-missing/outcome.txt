@@ -1,0 +1,1 @@
+Exit 1. The operating system could not start /tmp/a343099-odproof-cli/bin/formal-code (FileNotFoundError). The wrapper never entered the installed CLI or called Modal. Both submission streams were empty and no result, intent or budget ledger was created.

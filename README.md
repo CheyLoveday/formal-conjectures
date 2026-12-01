@@ -18,10 +18,10 @@ exceptions in the registration. Its unconditional Lean theorem is
 ## Status
 
 The prime-mass proof uses the native quaternion transport and finite coverage
-with explicitly attributed determinant and prime-mass lemmas. The focused
-run verified its literal registered type and the three standard axioms.
-The [verification record](verification/prime-mass/README.md) gives the scope
-of the separate full run.
+with explicitly attributed determinant and prime-mass lemmas. The full
+Modal replay passed six checkers, complete export coverage, independent
+statement comparison, and strict all-exported axiom auditing on Lean 4.35.0.
+[Verification record](verification/prime-mass/README.md#full-verification)
 
 ## Earlier MathCode reduction
 

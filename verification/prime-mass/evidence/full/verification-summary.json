@@ -1,0 +1,97 @@
+{
+  "run_id": "1d349ad6bc204d10af2f657054f0400c",
+  "sandbox_id": "sb-01M8SH7DATVNJHTJRRT864517W",
+  "input_digest": "ecd57b9e10fa9c488ee82103e8f7ef308fd8720cc93ba874df5073a39eac247b",
+  "selection_sha256": "d81a1ee3c74afd35b31aa7ac38ebd88e47b62069923161ce366eb2a47fac752a",
+  "candidate_archive_sha256": "224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705",
+  "reference_archive_sha256": "9aa20beff584f396d5eaa9c3d3a025677d9941e0c4e51651023ecc205fdaa9a7",
+  "environment_digest": "3cd594fb399a49728757505c0ad8616b56e6e86b4bcbe375d0eeb51fc2e2e620",
+  "tool_identities_digest": "bc71b888449ae1966279a7b0e7bd1fdafc91d16cf7ccdd41585d30b7926f79ff",
+  "checker_outcomes": [
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker-paranoid",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "lean4lean",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "nanoda",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-leche",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-ron",
+      "returncode": 0,
+      "stage": "PASS"
+    }
+  ],
+  "coverage": {
+    "candidate_export_sha256": "148cb8180cc45feee7fc21db098000f8d188dcc287c86f8299ee3639ba102379",
+    "conflicting": [],
+    "extra": [],
+    "kind": "NATIVE_COVERAGE_V2",
+    "matches": true,
+    "missing": [],
+    "project_declarations": 1864,
+    "reference": {
+      "conflicting": [],
+      "extra": [],
+      "matches": true,
+      "missing": []
+    },
+    "reference_export_sha256": "1c459432d68632cb40d00822712e6084230e267241257948406d73811c5c86a6"
+  },
+  "all_exported_axioms_checked": true,
+  "exported_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "exported_units": 78901,
+  "targets": [
+    "A343099.solution",
+    "A343099PrimeMassRegistration.matches"
+  ],
+  "protected_definitions": [
+    "A343099.RegisteredSpec.IsSumThreeDistinctOddSquares",
+    "A343099.RegisteredSpec.exceptions",
+    "A343099.RegisteredSpec.MainType",
+    "A343099PrimeMassRegistration.IsSumThreeDistinctOddSquares",
+    "A343099PrimeMassRegistration.exceptions",
+    "A343099PrimeMassRegistration.Target"
+  ],
+  "comparison": "PASS",
+  "claim_disposition": null,
+  "run_completion": "COMPLETE",
+  "verification_verdict": "PASS",
+  "consumer_acceptance": "NOT_ASSERTED",
+  "native_cleanup": "CONFIRMED",
+  "modal_cleanup": "CONFIRMED",
+  "local_acceptance_errors": []
+}

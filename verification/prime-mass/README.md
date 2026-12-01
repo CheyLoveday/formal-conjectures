@@ -2,7 +2,11 @@
 
 The proof joins the native single-circle packing and density arguments with a kernel-checked certificate for the finite interval `[10^8, 2^34)`. The determinant and prime-mass arguments are qualification copies of selected external proof terms. The final theorem states the literal 13-exception equivalence. [Proof and numerical review](../../research/a343099/PRIME_MASS_SECOND_PASS_2026-12-01.md)
 
-**Focused verification passed on 1 December 2026.** The unconditional `A343099.solution` builds on Lean 4.35.0 against a literal restatement of the independent registration, and odProof's separate readback records exactly `Classical.choice`, `Quot.sound` and `propext`.
+**The full selected odProof run passed on 1 December 2026.** The unconditional
+`A343099.solution` builds on Lean 4.35.0. Both selected theorem types and
+the six protected definitions matched the independent registration, and
+the complete export passed all six checkers and strict axiom auditing.
+[Full run evidence](#full-verification)
 
 | Module | Obligation |
 | --- | --- |
@@ -20,10 +24,62 @@ The proof joins the native single-circle packing and density arguments with a ke
 
 ## Full verification
 
-The reviewed full odProof operation began on Modal on 1 December 2026 as
-`1d349ad6bc204d10af2f657054f0400c`. It selects six kernel checkers, an
-independent statement comparison and a strict audit of every exported axiom.
-The focused result below is the completed verification evidence at this point.
+odProof ran the complete selection on Modal as
+`1d349ad6bc204d10af2f657054f0400c` in
+`sb-01M8SH7DATVNJHTJRRT864517W`. The candidate archive SHA-256 was
+`224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705`,
+identical to the successful focused run. The reference archive SHA-256 was
+`9aa20beff584f396d5eaa9c3d3a025677d9941e0c4e51651023ecc205fdaa9a7`.
+It was built separately from a specification extracted from the pinned
+registration, using the frozen proof support to discharge the reference
+theorems without admissions. The native request binds the Lean/Mathlib
+environment and the actual checker binaries by hash.
+[Source selection and configuration](evidence/full/SELECTION.md) ·
+[Authenticated native request](evidence/full/authenticated-readback/native-request.json)
+
+| Check | Outcome |
+| --- | --- |
+| Candidate and reference build and export | PASS. Complete coverage for both graphs with no missing, extra, or conflicting entries. The candidate has 1,864 project-owned declarations. |
+| `leanchecker` | PASS, exit 0. |
+| `leanchecker-paranoid` | PASS, exit 0. |
+| `lean4lean` | PASS, exit 0. |
+| `nanoda` | PASS, exit 0. |
+| `con-leche` | PASS, exit 0. |
+| `con-ron` | PASS, exit 0. |
+| Strict all-exported axiom audit | PASS over 78,901 exported units. The three axioms were `propext`, `Classical.choice`, and `Quot.sound`. |
+| Independent protected comparison | PASS for `A343099.solution`, `A343099PrimeMassRegistration.matches`, and the two sets of predicate, exception finset, and proposition definitions. |
+| Upstream Lake check and comparator | Both PASS, exit 0. |
+| Receipt and cleanup | `VERIFIED` remote validation, `COMPLETE` run, `PASS` verdict, and `CONFIRMED` native and Modal cleanup. |
+
+The archived commands capture the offline [check-only preview](evidence/full/preview.sh),
+the [reviewed-preview submission](evidence/full/submit.sh) with JSON progress,
+and the [offline inspection](evidence/full/inspect.sh). The inspected result can
+also be checked from repository root with the pinned installed CLI.
+
+```sh
+formal-code inspect verification/prime-mass/evidence/full/result \
+  --request verification/prime-mass/evidence/full/result.expected.json
+```
+
+The [receipt](evidence/full/result/receipt.json), [coverage report](evidence/full/authenticated-readback/coverage-coverage.json),
+[verification summary](evidence/full/verification-summary.json), and
+[authenticated stage records](evidence/full/authenticated-readback/native-result.json)
+make the individual observations available. The two large inspector artifacts
+are losslessly compressed in the repository. Bulk export and original stage
+evidence remain in the Modal Volume under the run ID documented in the
+[selection record](evidence/full/SELECTION.md).
+
+The full operation reserved US$11.401488 within the US$30 cumulative ceiling.
+Known reservations, including the earlier focused runs, total US$19.681416.
+Billing was pending at inspection. The initial full-run launch attempt
+stopped locally because its temporary CLI was missing. The restored
+controller reproduced the source bundle and no duplicate VM was created.
+[Budget policy and attempt history](evidence/full/SELECTION.md)
+
+Claim Closure was outside the selection. odProof records consumer
+acceptance as `NOT_ASSERTED`. The verification here covers the frozen
+Lean proof and statement comparison. The [article and reader guide](../../paper/README.md)
+document the publication draft and its scope.
 
 ## Focused run
 
