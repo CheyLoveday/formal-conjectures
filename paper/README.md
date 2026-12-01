@@ -9,7 +9,9 @@ earlier Open Math Agents proof and the ELEM determinant development.
 
 - [Read the article on GitHub](A343099.md), starting with [Theorem 1](A343099.md#theorem-1).
 - [Read the three-page PDF](A343099.pdf).
+- [Reconstruct the proof with the Lamport-Plus companion](LAMPORT_PLUS.md).
 - [Trace the formal statements and proof suppliers](CROSSWALK.md).
+- [Check the paper against the archived odProof run](ASSURANCE.md).
 - [Inspect the source pins and odProof evidence](../verification/prime-mass/README.md).
 - [Download the independent finite audit](../A343099_finite_complement_audit_2026-12-01.zip).
 
@@ -34,20 +36,22 @@ Make article changes in the Markdown. The crosswalk records the formal
 correspondence independently of article formatting.
 
 The source SHA-256 is
-`e2e5768242e31c2eec046486ed7726a68ef3e2bc67e0303332ba92fa56af8782`.
+`5641a75ee491fc1918accaa47e727f3c0e50572cfccc8f14072aa79e05935ead`.
 The generated PDF SHA-256 is
-`da2a0e60f686043d4a64cbc146ce18f5aad243c6b592b100c3b05de6f44713ca`.
+`a89b44db87fb3c8ffd82f9cad633f381b5d7d4a458f8a46a1e4634ed8cde8510`.
 From the repository root, the recorded build used Pandoc 3.9.0.2 and
 Tectonic 0.16.9 with its TeX bundle already cached. A fresh build with the
 same inputs reproduced the PDF byte for byte.
 
 ```sh
 env SOURCE_DATE_EPOCH=1796083200 pandoc --from=markdown --pdf-engine=tectonic --pdf-engine-opt=--only-cached \
+  --metadata='author=Chey G. A. Loveday' \
+  --metadata='title-meta=Three distinct odd squares through a single-circle prime bound' \
   -V papersize:a4 -V geometry:margin=22mm -V colorlinks=true -V urlcolor:MidnightBlue \
   -o paper/A343099.pdf paper/A343099.md
 ```
 
-The branch carries a review draft. The byline and a publication licence for
-the new article are editorial decisions for a release. The retained source
-attribution and component notices are documented in the [verification
-record](../verification/prime-mass/README.md#frozen-inputs).
+The [v1.0.0 release candidate](RELEASE-v1.0.0.md) includes the byline and
+affiliation used in Shifted Squares. The [licence notice](../LICENSE.md)
+sets out the original-material terms and the upstream rights boundary.
+See [CITATION.cff](../CITATION.cff) for citation details.

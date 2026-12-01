@@ -10,9 +10,10 @@ exceptions in the registration. Its unconditional Lean theorem is
 ## Start here
 
 - **Read the proof:** [GitHub article](paper/A343099.md) or [PDF](paper/A343099.pdf).
-- **Follow the argument:** [reader guide and proof architecture](paper/README.md).
-- **Audit the theorem:** [theorem-to-Lean crosswalk](paper/CROSSWALK.md) and [odProof evidence](verification/prime-mass/README.md).
+- **Follow the argument:** [reader guide](paper/README.md) and [Lamport-Plus companion](paper/LAMPORT_PLUS.md).
+- **Audit the theorem:** [theorem-to-Lean crosswalk](paper/CROSSWALK.md) and [source-matched odProof assurance](paper/ASSURANCE.md).
 - **Inspect the finite evidence:** [independent computational archive](A343099_finite_complement_audit_2026-12-01.zip).
+- **Review the release candidate:** [notes](paper/RELEASE-v1.0.0.md), [licence](LICENSE.md), and [citation](CITATION.cff).
 - **Explore the research history:** [earlier proof map](research/a343099/PROOF_MAP.md) and [erdos-code intake](erdos-code/README.md).
 
 ## Status
