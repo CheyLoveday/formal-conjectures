@@ -1,0 +1,3 @@
+# odProof records bind exact retained bytes.
+* -text
+*.bin -diff

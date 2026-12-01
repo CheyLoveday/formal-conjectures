@@ -1,5 +1,11 @@
 # A343099 — Lamport-Plus proof map after the Open Math scope correction
 
+The later [prime-mass proof](../../verification/prime-mass/README.md) establishes
+the unconditional registered target using the native transport and a different
+cutoff argument. This map records the earlier reduction and its scoped open
+obligations. The [prime-mass derivation](PRIME_MASS_SECOND_PASS_2026-12-01.md)
+records the new route and its external proof suppliers.
+
 ## 0. Scope, status words, and revisions
 
 This is the current dependency map, superseding the target and route summaries in

@@ -1,0 +1,76 @@
+# A343099 prime-mass proof qualification
+
+The proof joins the native single-circle packing and density arguments with a kernel-checked certificate for the finite interval `[10^8, 2^34)`. The determinant and prime-mass arguments are qualification copies of selected external proof terms. The final theorem states the literal 13-exception equivalence. [Proof and numerical review](../../research/a343099/PRIME_MASS_SECOND_PASS_2026-12-01.md)
+
+**Focused verification passed on 1 December 2026.** The unconditional `A343099.solution` builds on Lean 4.35.0 against a literal restatement of the independent registration, and odProof's separate readback records exactly `Classical.choice`, `Quot.sound` and `propext`.
+
+| Module | Obligation |
+| --- | --- |
+| [PrimeMassPacking.lean](PrimeMassPacking.lean) | Translate split roots, prove normalized quaternion witnesses are nonzero modulo the split prime, and obtain the weighted count for `m = (3 / 5) * 2^ω(d)`. |
+| [PrimeMassDensity.lean](PrimeMassDensity.lean) | Prove the corresponding density bound for `d ≥ 2^34`. |
+| [PrimeMassFinite.lean](PrimeMassFinite.lean) | Kernel-check the shortened sieve with total coverage of every hypothetical counterexample. |
+| [PrimeMassInputs.lean](PrimeMassInputs.lean) | Match the total-prime and inert-prime estimates to the exact prime-mass interfaces. |
+| [PrimeMassTarget.lean](PrimeMassTarget.lean) | Supply the native `H2` and consume it in the existing registered-target assembly. |
+
+## Frozen inputs
+
+- Candidate repository `CheyLoveday/formal-conjectures`. The working tree base is `b3726e7de6594ac11662a3d9eea1d0ae673d80c1` plus the then-uncommitted proof drafts. The odProof selection was frozen from 59 modules and a separately hashed reporter. The submitted bundle SHA-256 is `7828e736e15d0157d543778c15f2c493a240b780e68e6edab6a818f2039cc715`. The selection SHA-256 is `d490d92ab61dc33afc4ff8dfb64737fa4009d3edce81fed9bba3e04b43f77ca2`. The source manifest and exact CLI commands are retained in the [focused evidence](evidence/focused/).
+- [prepare.py](prepare.py) verifies the byte hash of the pinned [A004432 donor proof](https://github.com/lefttosolve2/open-math-agents/blob/f819bc658afbbdf8af8329decacc6335d1f13c9d/proofs/oeis-a004432.lean) and lifts the literal statement and predicate definitions from the independently retrieved [A343099 registration](https://github.com/lefttosolve2/open-math-agents/blob/67bdb5b869f286a4459acd597ccc87ab04a6f6de/statements/oeis-a343099.lean) with Git blob `6dfed3675af86c6d6841a2676fbc66831d2e4665`. The generated definitions give a specification for the candidate's type witness. The finite tree, upstream classifications and registered theorem body are outside the selected slices. The determinant slice retains its [ELEM authorship and Apache notice](https://github.com/lefttosolve2/open-math-agents/blob/f819bc658afbbdf8af8329decacc6335d1f13c9d/proofs/oeis-a004432.lean#L7590).
+- Lean `4.35.0` and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. The controller is installed `formal-code`, built from odProof `cecb980fe7c3c7573418027e3a7b05002fdda442` with Python `3.12.16` and Modal SDK `1.6.4`. The image is `im-1eZV5Fu5n17PhqLiUHmIwH`. The prepared Mathlib archive SHA-256 is `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`. The archive's prior use agrees with the exact Mathlib lock. The current run must establish its own environment receipt. [odProof Modal execution](https://github.com/CheyLoveday/odproof/blob/cecb980fe7c3c7573418027e3a7b05002fdda442/docs/MODAL_EXECUTION.md)
+
+## Full verification
+
+The reviewed full odProof operation began on Modal on 1 December 2026 as
+`1d349ad6bc204d10af2f657054f0400c`. It selects six kernel checkers, an
+independent statement comparison and a strict audit of every exported axiom.
+The focused result below is the completed verification evidence at this point.
+
+## Focused run
+
+The planned order checks density, finite coverage, the determinant inputs, packing, classification, and the registered type and axioms. The classification target is `A343099.solution : A343099.RegisteredSpec.MainType` with no mathematical premises in its statement. Its separate literal type witness is `A343099PrimeMassRegistration.matches`. The focused selection permits only `propext`, `Classical.choice` and `Quot.sound` for the final root. Full protected-definition comparison, Claim Closure and six-checker assurance require a separate selection.
+
+The user approved a US$3 ceiling. The reviewed profile requests four CPU cores and 28 GiB in Modal, with 18 GiB for the native leaf and 2 GiB for the supervisor. The proof-stage time inherits the 90-minute lease and the controller's cleanup reserve. At the current published rates the compute reservation is US$1.859976, with US$0.90 reserved for other charges and evidence. These are reservations. Billing remains separately attributable. [Modal Sandbox rates](https://modal.com/pricing)
+
+The source-only preview initially rejected a candidate package name that differed from the retained lock. The corrected first submission reached only the read-only app lookup and failed on the default Modal profile. odProof's `recover --settle-usage` settled that reservation at zero with no VM ID. The CLI required a predecessor VM cleanup record for `--retry-of`, so it rejected that flag on the corrected preview before dispatch. The new installed-CLI submission used the recorded project profile and the same cumulative ledger.
+
+### First focused result
+
+odProof inspected run `2829aedacbb542b44f9dc091a07a7e21` as `VERIFIED` remote evidence with a `FAIL` verification verdict and `CONFIRMED` VM cleanup. That result is bound to candidate archive SHA-256 `dc601a0395cd9b9c6f71d7d01d588bee5fba157d26018e41692108363e7184ea`. The result SHA-256 is `6348d74edd07e7d7a0955067c3b3cc449d988e2de1d6bdeeb1e36a750f1603eb`.
+
+| Check | Outcome | Diagnostic and repair |
+| --- | --- | --- |
+| Density | FAIL | Real multiplicity required a noncomputable definition. The logarithmic scale comparison also failed in `nlinarith`. The repair marks the definition noncomputable and compares the two sides explicitly using the nonnegative product of the two slacks. |
+| Finite | FAIL | Rewriting a residue within a dependent `Fin` argument generated an ill-typed motive. The repair proves the natural-number residue equality before constructing the `Fin` argument. |
+| Determinant | FAIL | The imported proof asked for `MulLeftMono ℝ`. The source port now uses `Finset.one_le_prod₀` and the same proof that each real factor is at least one. The independent prime-mass comparison slice built on this first run. |
+| Packing | BLOCKED | Density prerequisite failed. |
+| Classification | BLOCKED | Finite coverage, determinant inputs and packing remained unavailable. |
+| Registered type and axioms | BLOCKED | Classification prerequisite failed. |
+
+The [local evidence directory](evidence/focused/) retains the original previews, pre-effect settlement, first focused receipt, all three stage logs, expected request and inspection output. `commands.sh` records the exact preview and submission arguments. The repaired draft passed offline preflight with selection SHA-256 `858e538d6aa1127fa006542a140cd46893e80984b6c62930da4b988306901295`. The original ledger still carries a US$2.759976 reservation for the completed VM pending billing. The CLI reports that a second lease does not fit the original US$3 ceiling.
+
+### Second lease and source revisions
+
+The user approved a separate US$3 ceiling for a second run. The reviewed submission enabled same-VM repair with the same budgeted lease, toolchain, dependency environment, allocation, focused selection and literal type witness across revisions. Its preview selection SHA-256 is `2c68710c7d4056722f128ea512ea6870e2c69bd0bf67abc9236a4d0719a4699b`.
+
+The initial action in that lease, run `c759b28d5dbcce1cea46ee8ac2b6df71`, passed density, finite coverage, and determinant compilation. Packing reached Lean and failed on the odd-prime case, the decidable split predicate in the theorem header, the finset coercion in the packing bound and inference in the floor estimates. The failed stage returned 1 with confirmed stage cleanup. Both final target rows were blocked. The next source revision supplies these facts explicitly and retains the typed scratch and the source inventory.
+
+| Same-VM revision | Result |
+| --- | --- |
+| `31f0b71bb5499917df28b2232258bc5c` | The odd-prime and finset types were corrected. Lean reported the remaining real cast of 4 and the orientation of two monotone-addition lemmas. |
+| `1b9c4b180de1896e276260c8940555ea` | Density, finite coverage, determinant and packing all passed. The authenticated classification-stage log records that `PrimeMassTarget` compiled, with `A343099.solution` using exactly the three allowed axioms. The separate registration module used the reserved identifier `matches` unescaped. That module failed and blocked the readback. The inspected archive SHA-256 is `22310d77178bbdfb5c4bbae2ad5e3c602bdac76af6f9e76a454d4157c0bb746b`. |
+| `8212c6dc171ce88ca441044edd1a2100` | Escaped the registration identifier and replayed with the original frozen scratch. After approval for the corrected selection, stopped this replay during packing to avoid paying for two concurrent replays. Its terminal report is incomplete. The stop and subsequent recovery confirmed VM cleanup. |
+
+### Final registered target
+
+The final selection keeps the validated mathematical modules byte-identical. The only source differences from revision `1b9c4b1` quote the registration identifier and place `A343099PrimeMassReadback.frozenType` inside the frozen scratch, where odProof's readback requires it. The literal type still comes from the independent registration blob above. The target-only selection rebuilds the classification with all its Lean dependencies and then checks its elaborated type and transitive axioms separately.
+
+| Exact check | Result |
+| --- | --- |
+| `build-classification` | PASS, exit 0. Built the native cutoff and unconditional classification, then checked `A343099PrimeMassRegistration.matches` at the independently pinned literal type. |
+| `scratch-registered-type-and-axioms` | PASS, exit 0. Elaborated the frozen witness and printed the final root and its axioms. |
+| `axioms-registered-type-and-axioms` | PASS, exit 0. Verified the witness type and independently read back `Classical.choice`, `Quot.sound` and `propext`. |
+| Retained receipt inspection | `VERIFIED` remote validation, `COMPLETE` run, `PASS` focused verdict and `CONFIRMED` VM cleanup. |
+
+Run `b4117deeddb9ccf1a2338f10d2fc93ba`, archive SHA-256 `224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705`, selection SHA-256 `fd40b5accb76b6a1c075a51960dadb8d2804a2199441bb5b1b5936d7f04f75cf` and result SHA-256 `56309be325255fc875f61d17e3540e6486993c641df47e4a41a35d776cbbc00d`. The total authorised ceiling was US$10 across the three launch policies. Observed reservations for the three VMs total US$8.279928. The app lookup settled at zero. Billing remains pending.
+
+The [final inspection](evidence/focused/revised-readback/inspection.json), expected request, preview, receipt, allocation and source manifest are in the [registered-readback evidence](evidence/focused/revised-readback/). Full six-checker verification, strict all-exported axiom auditing, protected comparison and Claim Closure were outside this focused selection. The result makes no publication decision.

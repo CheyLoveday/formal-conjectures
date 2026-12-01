@@ -1,0 +1,44 @@
+⚠ [1205/1318] Built A343099.Target (869ms)
+warning: A343099/Target.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/Target.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [9048/9048] Building PrimeMassFinite (74s)
+warning: PrimeMassFinite.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/packages/Cli/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/batteries/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/Qq/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/aesop/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/proofwidgets/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/importGraph/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/plausible/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/mathlib/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/PrimeMassFinite.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassFinite.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassFinite.ilean -c /inputs/proofs/candidate/.lake/build/ir/PrimeMassFinite.c --setup /inputs/proofs/candidate/.lake/build/ir/PrimeMassFinite.setup.json --json
+error: PrimeMassFinite.lean:96:55: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => GoodResidue row.prime ↑⟨_a, ⋯⟩
+Error: Application type mismatch: The argument
+  Nat.mod_lt b (Nat.Prime.pos hp)
+has type
+  b % row.prime < row.prime
+but is expected to have type
+  _a < row.prime
+in the application
+  ⟨_a, ⋯⟩
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+d modulus : ℕ
+row : WheelRow
+residues : List ℕ
+hv : WheelValid row
+ha : d % modulus ∈ residues
+hg : GoodResidue row.prime (d % row.prime)
+hp : Nat.Prime row.prime
+j : ℕ := d / modulus % row.prime
+b : ℕ := d % (modulus * row.prime)
+hdecompose : b = d % modulus + j * modulus
+hmod : b % row.prime = d % row.prime
+⊢ GoodResidue row.prime ↑⟨b % row.prime, ⋯⟩
+warning: PrimeMassFinite.lean:103:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PrimeMassFinite.lean:315:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: PrimeMassFinite.lean:365:0: 'A343099.PrimeMass.finite_no_bad' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- PrimeMassFinite

@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "id": "classification",
+      "module": "PrimeMassRegistered",
+      "requires": []
+    },
+    {
+      "id": "registered-type-and-axioms",
+      "requires": [
+        "classification"
+      ],
+      "scratch": "scratch/RegisteredAudit.lean",
+      "sha256": "946d60dfa823db5c31e74a9f107436c8d04b5d1ecc7b9158e6469d279debf7d9",
+      "axioms": {
+        "A343099.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.solution": "A343099PrimeMassReadback.frozenType"
+      }
+    }
+  ]
+}

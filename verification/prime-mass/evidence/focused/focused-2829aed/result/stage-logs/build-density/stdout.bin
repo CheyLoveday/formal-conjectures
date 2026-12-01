@@ -1,0 +1,75 @@
+⚠ [1205/1246] Built A343099.Target (2.4s)
+warning: A343099/Target.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/Target.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [9048/9048] Building PrimeMassDensity (3.8s)
+warning: PrimeMassDensity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/packages/Cli/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/batteries/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/Qq/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/aesop/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/proofwidgets/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/importGraph/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/plausible/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/mathlib/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/PrimeMassDensity.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassDensity.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassDensity.ilean -c /inputs/proofs/candidate/.lake/build/ir/PrimeMassDensity.c --setup /inputs/proofs/candidate/.lake/build/ir/PrimeMassDensity.setup.json --json
+error: PrimeMassDensity.lean:20:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.instDivInvMonoid', which is 'noncomputable'
+warning: PrimeMassDensity.lean:55:10: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'̵
+warning: PrimeMassDensity.lean:69:10: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'̵
+error: PrimeMassDensity.lean:129:4: linarith failed to find a contradiction
+d a : ℕ
+m : ℝ
+ha : 17 ≤ a
+hd : 2 ^ (2 * a) ≤ d
+hm : 0 ≤ m
+hend : 64 * m * ((2 + 2 * ↑a) * (7 / 10)) ≤ 2 ^ a
+base : ℝ := 2 ^ a
+ratio : ℝ := √↑d / base
+hbase : 0 < base
+hdLower : 2 ^ (2 * a) ≤ ↑d
+hdPos : 0 < ↑d
+hbaseSq : base ^ 2 ≤ ↑d
+hbaseLe : base ≤ √↑d
+hratio : 1 ≤ ratio
+hratioPos : 0 < ratio
+hrecompose : base * ratio = √↑d
+hproduct : 4 * ↑d = 4 * base ^ 2 * ratio ^ 2
+hlogFour : Real.log 4 = 2 * Real.log 2
+hlogBase : Real.log (4 * base ^ 2) = (2 + 2 * ↑a) * Real.log 2
+haReal : 17 ≤ ↑a
+hlogLower : 2 ≤ Real.log (4 * base ^ 2)
+hlogUpper : Real.log (4 * base ^ 2) ≤ (2 + 2 * ↑a) * (7 / 10)
+hslack : 0 ≤ (ratio - 1) * (Real.log (4 * base ^ 2) - 2)
+a✝ : ratio * Real.log (4 * base ^ 2) < Real.log (4 * base ^ 2) + ↑2 * Real.log ratio
+⊢ False
+failed
+warning: PrimeMassDensity.lean:170:59: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:173:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:180:70: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:186:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:194:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:170:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassDensity.lean:173:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassDensity.lean:180:70: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassDensity.lean:186:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassDensity.lean:194:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: PrimeMassDensity.lean:196:0: 'A343099.PrimeMass.density_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- PrimeMassDensity

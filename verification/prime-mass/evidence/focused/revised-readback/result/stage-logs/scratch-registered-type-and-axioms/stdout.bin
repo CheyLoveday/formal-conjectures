@@ -1,0 +1,3 @@
+A343099.solution : A343099.RegisteredSpec.MainType
+A343099PrimeMassRegistration.matches : A343099PrimeMassRegistration.Target
+'A343099.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

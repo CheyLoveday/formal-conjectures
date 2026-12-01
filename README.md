@@ -1,14 +1,31 @@
-# A343099: verified reduction and finite arithmetic
+# A343099: sums of three distinct odd squares
 
-Both proof developments are on this branch. Start with the [proof map and erdos-code sources](erdos-code/README.md).
+The prime-mass development proves the registered characterization for every
+natural number congruent to 3 modulo 8. A number in that class is a sum of
+three distinct positive odd squares exactly when it lies outside the thirteen
+exceptions in the registration. Its unconditional Lean theorem is
+`A343099.solution`, in the source-bound prime-mass verification project.
+[Registered statement](https://github.com/lefttosolve2/open-math-agents/blob/67bdb5b869f286a4459acd597ccc87ab04a6f6de/statements/oeis-a343099.lean)
 
-This is a Lean 4/Mathlib development for the characterization attached as
-`A343099 — closure analysis.txt`.
+## Start here
+
+- [Prime-mass Lean proof and verification evidence](verification/prime-mass/README.md)
+- [Mathematical proof outline and source qualification](research/a343099/PRIME_MASS_SECOND_PASS_2026-12-01.md)
+- [Earlier proof map and conditional developments](research/a343099/PROOF_MAP.md)
+- [Earlier erdos-code source intake](erdos-code/README.md)
+- [Independent finite computation archive](A343099_finite_complement_audit_2026-12-01.zip)
 
 ## Status
 
-**The exact final equivalence is conditional; the unconditional theorem is not
-claimed.** The two strongest exact statement reductions are
+The prime-mass proof uses the native quaternion transport and finite coverage
+with explicitly attributed determinant and prime-mass lemmas. The focused
+run verified its literal registered type and the three standard axioms.
+The [verification record](verification/prime-mass/README.md) gives the scope
+of the separate full run.
+
+## Earlier MathCode reduction
+
+The two strongest exact statement reductions are
 
 * `OMA.S_oeis_a343099.main_of_gauss_and_comparison`, whose only inputs are
   `OneSidedGauss` and `BadSquarefreeClassNumberComparison`;
@@ -29,9 +46,8 @@ Thus the finite computation is no longer a hypothesis.
 `Classical.choice`, and `Quot.sound`. No `sorry`, custom axioms,
 `native_decide`, or original-placeholder dependency is used.
 
-The full unconditional characterization still requires the structural
-Gauss/form-counting inputs and the effective analytic comparison. OMA admission
-was not run.
+This route retains the structural Gauss/form-counting inputs and the effective
+analytic comparison as premises. OMA admission was outside the verification scope.
 
 ## Files
 
