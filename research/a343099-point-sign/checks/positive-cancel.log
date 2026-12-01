@@ -1,0 +1,4 @@
+'A343099.PositiveCancel.rpow_gap_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PositiveCancel.finite_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PositiveCancel.Lreal_one_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PositiveCancel.gap_rhs_ge_half' depends on axioms: [propext, Classical.choice, Quot.sound]

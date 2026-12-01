@@ -1,5 +1,54 @@
 # Analytic components
 
+## Native real differentiability
+
+`RealDifferentiability.lean` proves `hasDerivAt_Lreal_of_pos`,
+`differentiableAt_Lreal_of_pos`, and `differentiableOn_Lreal_Ioi`: the actual
+native `Lreal` for `d % 8 = 3` is real differentiable at every positive real point,
+with derivative `(deriv (complexCharacter d).LFunction (s:ℂ)).re`.
+The proof uses the exact positive-real continued-function identity and real
+restriction of scalars; it does not establish a magnitude or sign. The focused
+replay has only the standard foundational axioms.
+
+`RealMVT.lean` and `RealMVTCorollaries.lean` add a real segment variation bound
+and its native derivative versions. Their gate separately requires an endpoint
+positive lower bound $A_d$ and a derivative bound $B_d$ fitting
+$B_d/\log X(d)\le A_d$. Neither an analytic magnitude nor that arithmetic
+comparison has been obtained yet; the moving-point sign remains open.
+
+`PointCounterAudit.lean` shows a negative selected value entails a real zero
+strictly right of the selected point, while a zero at that point does not refute
+the nonstrict target. `ClassNumberGap.lean` proves the point lies strictly left
+of EKN Lemma 3's near-one interval on the actual domain, and also includes the
+generic classical-threshold comparison for `$c \le 1/2$`. These are adverse
+arithmetic/domain controls, not zero-free results. `TargetAudit08.lean` preserves
+exact cast, point-range and local-RegisteredSpec checks; it is not an OMA
+admission or proof of the upstream target.
+
+## Pintz negative allowance and explicit adverse controls
+
+`PintzMargin.lean` generalizes the selected-point argument: a lower bound
+$-0.008502/\log X(M)\le L(\operatorname{signPoint}M)$ still gives the same
+generic endpoint conclusion. The extra upper-bound loss is exactly
+$\delta/(1-\beta)$, and the numerical gate is
+$2(1.4356-0.008502)=2.854196$. `PintzMarginExport.lean` instantiates this at
+the actual native character and defines the universal native condition
+`PintzCutoff.NegativeAllowance`. Its theorem
+`lOneLower_of_negative_allowance` remains conditional on that unproved input;
+`nonneg_implies_negativeAllowance` makes the original nonnegative point
+condition a special case. Neither theorem proves the point sign or `LOneLower`.
+
+`SourceEst03.lean` preserves the logarithmic-scale and $\kappa\ge1$ arithmetic
+controls for quadratic-log derivative envelopes. It is **not** a bound on the
+actual derivative or a positive endpoint result. In the checked EKN and Saad
+Eddin sources, the near-one nonvanishing interval is not supplied, the selected
+point is strictly to its left, and the Laurent--Stieltjes theorem explicitly
+excludes the first derivative. `PositiveCancel.lean` proves an explicit gap
+between the native finite approximations and shows that this particular
+cutoff-wise absolute-value estimate always loses at least $1/2$ on the tested
+margin scale. It does not rule out a different cancellation argument or any
+other analytic method.
+
 ## Scope-corrected registry and banked interfaces
 
 The authority for target identity, remaining dependencies and bounded attacks is

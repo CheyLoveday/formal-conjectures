@@ -65,8 +65,8 @@ no `sorry`, custom axiom or `native_decide` as proof of an obligation.
 
 ### Declaration-inventory coverage
 
-`DECLARATIONS.json` indexes **338 files and 2,974 declaration sites**: 390 in
-the native candidate, 1,268 in the main `A343099` tree, and 1,316 in
+`DECLARATIONS.json` indexes **348 files and 3,017 declaration sites**: 390 in
+the native candidate, 1,268 in the main `A343099` tree, and 1,359 in
 `verification`. `MODULES.tsv` records each file's SHA-256. `inventory.py`
 regenerates this index. The lanes are deliberately separate; source names are
 not merged when their text coincides. This is a declaration index, not an
@@ -169,9 +169,12 @@ quaternion assembly below requires none of it.
 ## 3. Locally established suppliers — **⟨1⟩**
 
 The source path is always part of the identity. All the following have prior
-coordinator replay and standard-axiom receipts. A later fresh replay is being
-run for the expanded banked analytic set; it does not manufacture proof of
-`LOneLower`.
+coordinator replay and standard-axiom receipts. The subsequent expanded
+native/main replay completed exit 0 in **9:29.24 seconds**, producing **813**
+reports restricted to the three permitted foundational axioms. Its consolidated
+scan found no nonstandard axiom, `sorryAx`, `ofReduceBool`, `native_decide`,
+Lean error or failed module; see `research/a343099-point-sign/checks/`.
+That does not manufacture proof of `LOneLower`.
 
 **⟨2⟩1 — Common finite/arithmetical reduction: BANKED.**
 
@@ -287,8 +290,8 @@ remaining input is therefore now exactly
 still open. It is weaker than the old full-interval supply because for the
 range the selected point lies in $[19/20,1)$, so the old
 `OddIntervalSign` implies it. That implication is not turned into a claimed
-equivalence or a proof of the point sign. No negative-tolerance premise or
-moving-point proof by fiat was admitted; the sign really is consumed by the
+equivalence or a proof of the point sign. No moving-point proof by fiat was
+admitted; the sign really is consumed by the
 kernel-checked head/upper-bound arguments. The complete conditional wrappers
 `A343099.PointClosure.target_of_pintzPoint` and
 `A343099.PointClosure.registered_of_pintzPoint` are also now verified. They
@@ -296,6 +299,33 @@ consume this same point sign and yield the corresponding target or registered
 local OMA proposition. They retain the open hypothesis by construction and are
 not unconditional OMA or L-one proofs. See the standalone receipt
 `research/a343099-point-sign/README.md`.
+
+**⟨2⟩2a — A strictly weaker one-sided allowance: BANKED conditional consumer.**
+
+`verification/analytic/PintzMargin.lean` replaces the point hypothesis
+`0 ≤ L β` by `-δ ≤ L β` with `0 ≤ δ` and adds exactly `δ/(1-β)` to the
+generic upper estimate. At the frozen point this loss is `log X*δ`.
+The numerical budget certifies the unchanged endpoint conclusion whenever
+`log X*δ ≤ 0.008502`; in particular,
+`pintzLowerBound_of_negative_allowance` uses only
+`-0.008502/log X ≤ L(signPoint M)`. It has the same point, coefficients,
+size condition and endpoint conclusion as before.
+
+`verification/analytic/PintzMarginExport.lean` discharges all other native
+coefficient hypotheses and obtains
+`PintzCutoff.lOneLower_of_negative_allowance : NegativeAllowance → LOneLower`.
+The new universal native `NegativeAllowance` remains **OPEN**. So do the
+original nonnegative point and `LOneLower`; neither is supplied by weakening
+the implication. Nonnegativity implies the allowance. No new target wrapper,
+OMA admission, no-zero hypothesis or unconditional L-one result is claimed.
+
+The current attack also banks real differentiability (`RealDifferentiability`),
+the generic MVT gate (`RealMVT`, `RealMVTCorollaries`), and adverse
+arithmetic/domain controls (`ClassNumberGap`, `PointCounterAudit`,
+`TargetAudit08`). These establish regularity and the exact missing
+inequalities, not a uniform derivative magnitude, a positive endpoint margin,
+or a moving-point sign. `SourceEst03` and `PositiveCancel` are explicitly only
+failure controls for the checked quadratic-log and cutoff estimates.
 
 **⟨2⟩3 — Stronger optional zero results.**
 
@@ -393,12 +423,13 @@ The following cards were active under the recorded bounded run (see `SWARM.md` f
   exact signed-triple/multiset decomposition and genus arithmetic, with
   stopping conditions ruling out a disguised repeat of the Gauss criterion or
   numerical-only classification.
-* `ATK-MOVING-POINT-DERIVATIVE-01` (REGISTERED, not run): source-first
-  derivative/endpoint-margin bound at the exact `signPoint M`, with at most two
-  primary sources, 45 minutes, 20 model calls. Stop on an actual constant deficit,
-  required absent zero-free interval, or lack of character/class-number source
-  correspondence. Outcome and instructions registered only; no proof of this
-  margin or moving-point sign was returned in the wrapper campaign.
+* `ATK-MOVING-POINT-DERIVATIVE-01` (COMPLETED PARTIAL-RETURN in `smx44bych`):
+  eight bounded, independently replayed directions establish real
+  differentiability, the generic MVT gate, exact target/domain/counterexample
+  controls, the generic and native negative allowance, and two explicit
+  arithmetic/source obstructions. The near-one region omission, missing actual
+  derivative/endpoint magnitudes and still-open negative allowance are recorded
+  in `research/a343099-point-sign/notes.md`. None is called mathematical closure.
 No numerical grid search, further equivalent analytic formulation, donor-wide rebuild,
 or claim of proving the registered target by importing its existing upstream
 solution will substitute for one of these objectives. One Lean build at a time

@@ -42,6 +42,35 @@ stronger zero-free hypothesis.
    conditional suppliers are separately recorded. The interrupted first replay
    is not counted as successful; it was rerun to completion.
 
-The replay confirms the derivative attack was outlined only and has not been
-executed here. Its exact source-first plan and stopping criteria are in `notes.md`
-and `attack-cards/ATK-MOVING-POINT-DERIVATIVE-01.md`.
+That original wrapper replay confirms only the conditional connection; the later
+source-first plan and stopping criteria are in `notes.md` and the moving-point
+attack card. The current stage's outcomes and final replay command are summarized
+in [proof.md](proof.md).
+
+## Later moving-point work
+
+`smx44bych` completed eight checked partial directions, reviewed independently
+and accepted only at their scoped claims. The most substantive new result is the
+generic and native negative allowance at the *same* frozen point:
+`PintzCutoff.lOneLower_of_negative_allowance` derives `LOneLower` when the
+selected native value is at least `-0.008502/log X(d)` on every `LargeBad d`.
+The old nonnegative condition implies this allowance, but **neither condition is
+proved for the native function**. Real differentiability, the real MVT gate and
+exact adverse source/cutoff controls are also preserved; none supplies the actual
+sign, derivative magnitude and positive endpoint margin. The swarm's solved
+administrative status means only that all eight partial directions were accepted.
+
+The expanded inventory has **348 files and 3,017 declaration sites**, including
+zero declared axiom sites. `PintzMargin.lean`, `PintzMarginExport.lean`,
+`SourceEst03.lean`, `PositiveCancel.lean` and the earlier six checked attack
+sources are registered in `verification/build_native_additions.py`. Detailed
+focused timings, hashes and the adapter repair are in `work/INTEGRATION-09.md`.
+
+The complete expanded replay `python3 verification/build_native_additions.py`
+finished **exit 0 in 9:29.24 seconds**, peak RSS **7,216,136 KiB**. Both native and
+separate main lanes completed. The saved axiom scan reports **813 axiom reports**
+and **zero nonstandard reports**, with zero occurrences of `sorryAx`,
+`ofReduceBool`, `native_decide`, Lean errors or failed modules. Raw log, timing
+and scan receipts are `checks/expanded-replay.log`, `expanded-replay.time`, and
+`expanded-axioms.log`. The Siege gate nevertheless remains **NOT YET**, because
+the selected-point sign and the new native allowance are still analytic inputs.

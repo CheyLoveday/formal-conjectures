@@ -1,0 +1,11 @@
+command=python3 verification/build_native_additions.py
+exit_status=0
+completion=Separate native and main replays completed
+axiom_reports=813
+allowed_foundation_set=propext,Classical.choice,Quot.sound
+nonstandard_reports=0
+sorryAx=0
+ofReduceBool=0
+native_decide=0
+errors=0
+failed_modules=0

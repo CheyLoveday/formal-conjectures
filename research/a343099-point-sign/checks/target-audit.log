@@ -1,0 +1,48 @@
+'A343099.TargetAudit08.signPoint_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.TargetAudit08.one_sub_signPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.TargetAudit08.largeBad_mod_eight' depends on axioms: [propext]
+'A343099.TargetAudit08.largeBad_signPoint_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+PintzCutoff.lOneLower_of_pintzPoint : (∀ (d : ℕ), LargeBad d → 0 ≤ Lreal d (PintzPoint.signPoint ↑d)) →
+  PintzCutoff.LOneLower
+PointClosure.target_of_pintzPoint : (∀ (d : ℕ), LargeBad d → 0 ≤ Lreal d (PintzPoint.signPoint ↑d)) → Target
+PointClosure.registered_of_pintzPoint : (∀ (d : ℕ), LargeBad d → 0 ≤ Lreal d (PintzPoint.signPoint ↑d)) →
+  RegisteredSpec.MainType
+StatementAudit.target_matches_registration : Target = RegisteredSpec.MainType
+@StatementAudit.representation_implies_domain : ∀ {n : ℕ}, RegisteredSpec.IsSumThreeDistinctOddSquares n → n % 8 = 3
+'A343099.PintzCutoff.lOneLower_of_pintzPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointClosure.target_of_pintzPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointClosure.registered_of_pintzPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.StatementAudit.target_matches_registration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.StatementAudit.representation_implies_domain' depends on axioms: [propext, Quot.sound]
+@DirichletCharacter.differentiable_LFunction : ∀ {N : ℕ} [inst : NeZero N] {χ : DirichletCharacter ℂ N},
+  χ ≠ 1 → Differentiable ℂ (DirichletCharacter.LFunction χ)
+JacobiCharacter.continuous_real_line : ∀ (d : ℕ) [inst : NeZero d],
+  d % 8 = 3 → Continuous fun s => DirichletCharacter.LFunction (JacobiCharacter.complexCharacter d) ↑s
+SubOneContinuation.Lreal_eq_LFunction_complex_of_pos : ∀ (d : ℕ) [inst : NeZero d],
+  d % 8 = 3 → ∀ {s : ℝ}, 0 < s → ↑(Lreal d s) = DirichletCharacter.LFunction (JacobiCharacter.complexCharacter d) ↑s
+SubOneContinuation.continuousOn_Lreal_Ioi : ∀ (d : ℕ), d % 8 = 3 → ContinuousOn (Lreal d) (Set.Ioi 0)
+'A343099.SubOneContinuation.Lreal_eq_LFunction_complex_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.SubOneContinuation.continuousOn_Lreal_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZeroSymmetry.isQuadratic_primitiveCharacter : ∀ (d : ℕ) [inst : NeZero d],
+  MulChar.IsQuadratic (JacobiCharacter.complexCharacter d).primitiveCharacter
+ZeroSymmetry.inv_primitiveCharacter : ∀ (d : ℕ) [inst : NeZero d],
+  (JacobiCharacter.complexCharacter d).primitiveCharacter⁻¹ = (JacobiCharacter.complexCharacter d).primitiveCharacter
+@ZeroSymmetry.LFunction_zero_one_sub : ∀ {N : ℕ} [inst : NeZero N] {ψ : DirichletCharacter ℂ N},
+  ψ.IsPrimitive →
+    ψ⁻¹ = ψ →
+      ∀ {β : ℝ}, 0 < β → β < 1 → DirichletCharacter.LFunction ψ ↑β = 0 → DirichletCharacter.LFunction ψ ↑(1 - β) = 0
+@ZeroSymmetry.LFunction_zero_iff_one_sub : ∀ {N : ℕ} [inst : NeZero N] {ψ : DirichletCharacter ℂ N},
+  ψ.IsPrimitive →
+    ψ⁻¹ = ψ →
+      ∀ {β : ℝ}, 0 < β → β < 1 → (DirichletCharacter.LFunction ψ ↑β = 0 ↔ DirichletCharacter.LFunction ψ ↑(1 - β) = 0)
+@ZeroSymmetry.Lreal_zero_iff_one_sub : ∀ {d : ℕ} [NeZero d],
+  d % 8 = 3 → ∀ {β : ℝ}, 0 < β → β < 1 → (Lreal d β = 0 ↔ Lreal d (1 - β) = 0)
+'A343099.ZeroSymmetry.inv_primitiveCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ZeroSymmetry.LFunction_zero_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ZeroSymmetry.Lreal_zero_iff_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.R_oeis_a343099_R1.H1 : Prop
+OMA.R_oeis_a343099_R1.H2 : Prop
+OMA.R_oeis_a343099_R1.H3 : Prop
+OMA.R_oeis_a343099_R1.H4 : Prop

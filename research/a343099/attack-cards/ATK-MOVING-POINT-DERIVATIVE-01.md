@@ -21,3 +21,15 @@ Its log is recorded in `checks/wrapper-lean.log`. The full native/main replay is
 separately required for the final integration and may take several minutes on
 this 4 CPU/15 GiB VM. No performance optimization is being confused with proof
 source closure; no dedicated `lean-elaboration` experiment has been run here.
+
+## Bounded-run return
+
+The card was subsequently executed as `smx44bych` from
+`b3726e7de6594ac11662a3d9eea1d0ae673d80c1`. Its eight directions were accepted
+only after independent coordinator replay and statement/source review. The
+outcome is recorded in `research/a343099-point-sign/notes.md`: native real
+differentiability and MVT machinery, exact domain and target audits, a strictly
+weaker negative-allowance Pintz consumer, and source/cutoff-specific arithmetic
+obstructions. It does **not** supply the moving-point sign, the new allowance,
+`LOneLower`, Gauss, or the registered theorem. The next genuinely new analytic
+step must provide a native analytic inequality rather than another wrapper.

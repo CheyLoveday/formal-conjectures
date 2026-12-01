@@ -36,5 +36,40 @@ independent quaternion target, and introduce no extra axiom or hidden premise.
 Focus replay and the full native/main additions replay both completed; the latter
 exited 0 in 449.33 s with 764 standard-axiom reports and no forbidden axiom
 occurrences. The raw log, a self statement audit, skills used, and the still-open
-sign obligation are in `research/a343099-point-sign/`. No attack on that sign was
-run during that wrapper check; the derivative-margin card is registered only.
+sign obligation are in `research/a343099-point-sign/`. No further mathematical point-sign attack was run during that wrapper check.
+The derivative-margin card was then registered separately. The subsequent
+bounded run was `smx44bych`, with eight members using
+`moonshotai/kimi-k3.1-pro` at maximum reasoning.
+
+## Moving-point attack results from `smx44bych`
+
+The original six scoped returns are preserved in `verification/analytic/`:
+
+| direction | preserved result | boundary |
+|---|---|---|
+| REAL-DERIV-01 | `RealDifferentiability.lean` proves real differentiability of the actual native `Lreal` at positive reals and identifies its derivative with the real part of the continued complex derivative. | Regularity only; no magnitude, endpoint value, sign or nonvanishing. |
+| REAL-MVT-02 | `RealMVT.lean` and `RealMVTCorollaries.lean` prove the real segment-variation bounds and their native corollaries. | A derivative bound and an independent positive endpoint bound must still satisfy the displayed margin inequality. Neither is supplied. |
+| CLASSNUM-EST-05 / POINT-COUNTER-07 | `ClassNumberGap.lean`, `PointCounterAudit.lean` prove the selected point is strictly left of the checked near-one threshold and that a negative selected value entails a zero strictly to its right. | These are domain/counterexample controls, not a proof of a zero-free interval. A zero exactly at the point remains compatible with the nonstrict target. |
+| TARGET-AUDIT-08 | `TargetAudit08.lean` audits the exact casts, point range, local registered predicate and conditional wrappers. | No upstream/OMA admission or native unconditional classification. |
+| PINTZ-MARGIN-04 | `PintzMargin.lean`, `PintzMarginExport.lean` prove `NegativeAllowance → LOneLower`, with point allowance exactly `-0.008502/log X` at the same `signPoint`. | The negative allowance is not proved. This is a genuinely weaker sufficient input, not the original point sign or an unconditional L-one theorem. |
+| SOURCE-EST-03 / POSITIVE-CANCEL-06 | `SourceEst03.lean` and `PositiveCancel.lean` preserve exact logarithmic and finite-gap arithmetic obstructions. | The compiled $\kappa\ge1$ quadratic-log screen is not itself a derivative estimate. The cutoff bound loses at least $1/2$ for each cutoff in its intended margin test; different cancellation methods are not ruled out. |
+
+The two primary estimates examined by SOURCE-EST-03 were Elsenhans--Klüners--Nicolae,
+[arXiv:1803.02056v1, Lemma 3](https://arxiv.org/abs/1803.02056v1), and Sumaia
+Saad Eddin, [arXiv:1705.03596v1, Theorem 1 and Application A](https://arxiv.org/abs/1705.03596v1).
+Their exact read excerpts are retained in `research/a343099-point-sign/work/`.
+The first has an unproved near-one nonvanishing hypothesis and does not cover
+the point. The second concerns Laurent--Stieltjes coefficients for $n\ge2$;
+it supplies no first-derivative bound. Neither supplies the actual endpoint
+and derivative magnitudes needed here. No no-Siegel-zero or GRH premise was
+introduced. The successful compiled controls do not constitute a sign proof,
+`LOneLower`, Gauss, or OMA `main`.
+
+The preserved expanded source inventory now contains **348 files and 3,017
+declaration sites**, with zero axiom declaration sites. The repaired native
+export and all original additions were included in a complete replay of
+`verification/build_native_additions.py`: exit 0 in **9:29.24 seconds**,
+peak RSS **7,216,136 KiB**, and **813 axiom reports with zero nonstandard
+reports**. The compiler log, timing and standalone error/axiom scan are under
+`research/a343099-point-sign/checks/`. The append-only point-sign ledger still
+reports **NOT YET: goal #1 is open**.

@@ -1,0 +1,5 @@
+'A343099.PointCounterAudit.exists_zero_right_of_signPoint_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.PointCounterAudit.log_signPointScale_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointCounterAudit.signPoint_lt_classical_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 {
-  "baseline": "845abc8887c59bc81e59d1f8143d8230c1092f5c",
+  "baseline": "b3726e7de6594ac11662a3d9eea1d0ae673d80c1",
   "scope": [
     "native candidate (excluding scratch)",
     "A343099 main",
@@ -12,8 +12,8 @@
     "downloaded upstream"
   ],
   "peer_distinguishing_warning": "Do not equate declarations by matching names. Inspect the module and type. See PROOF_MAP.md.",
-  "declaration_sites": 2974,
-  "files": 338,
+  "declaration_sites": 3017,
+  "files": 348,
   "declarations": [
     {
       "lane": "native",
@@ -13281,6 +13281,22 @@
     },
     {
       "lane": "verification",
+      "module": "verification/analytic/ClassNumberGap.lean",
+      "line": 11,
+      "kind": "theorem",
+      "declaration": "signPoint_lt_tatuzawa_start",
+      "qualified_name": "A343099.ClassNumberGap.signPoint_lt_tatuzawa_start"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/ClassNumberGap.lean",
+      "line": 73,
+      "kind": "theorem",
+      "declaration": "signPoint_lt_tatuzawa_start_of_largeBad",
+      "qualified_name": "A343099.ClassNumberGap.signPoint_lt_tatuzawa_start_of_largeBad"
+    },
+    {
+      "lane": "verification",
       "module": "verification/analytic/ClassicalWindow.lean",
       "line": 38,
       "kind": "abbrev",
@@ -15081,6 +15097,62 @@
     },
     {
       "lane": "verification",
+      "module": "verification/analytic/PintzMargin.lean",
+      "line": 12,
+      "kind": "theorem",
+      "declaration": "head_bound_of_lower",
+      "qualified_name": "A343099.PintzPoint.head_bound_of_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMargin.lean",
+      "line": 153,
+      "kind": "theorem",
+      "declaration": "G_upper_of_lower",
+      "qualified_name": "A343099.PintzPoint.G_upper_of_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMargin.lean",
+      "line": 198,
+      "kind": "theorem",
+      "declaration": "pintzLowerBound_of_lower",
+      "qualified_name": "A343099.PintzPoint.pintzLowerBound_of_lower"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMargin.lean",
+      "line": 465,
+      "kind": "theorem",
+      "declaration": "pintzLowerBound_of_negative_allowance",
+      "qualified_name": "A343099.PintzPoint.pintzLowerBound_of_negative_allowance"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMarginExport.lean",
+      "line": 20,
+      "kind": "def",
+      "declaration": "NegativeAllowance",
+      "qualified_name": "A343099.PintzCutoff.NegativeAllowance"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMarginExport.lean",
+      "line": 27,
+      "kind": "theorem",
+      "declaration": "lOneLower_of_negative_allowance",
+      "qualified_name": "A343099.PintzCutoff.lOneLower_of_negative_allowance"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PintzMarginExport.lean",
+      "line": 61,
+      "kind": "theorem",
+      "declaration": "nonneg_implies_negativeAllowance",
+      "qualified_name": "A343099.PintzCutoff.nonneg_implies_negativeAllowance"
+    },
+    {
+      "lane": "verification",
       "module": "verification/analytic/PintzPoint.lean",
       "line": 31,
       "kind": "theorem",
@@ -15465,6 +15537,62 @@
     },
     {
       "lane": "verification",
+      "module": "verification/analytic/PointCounterAudit.lean",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "exists_zero_right_of_signPoint_neg",
+      "qualified_name": "A343099.PointCounterAudit.exists_zero_right_of_signPoint_neg"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PointCounterAudit.lean",
+      "line": 33,
+      "kind": "theorem",
+      "declaration": "log_signPointScale_le",
+      "qualified_name": "A343099.PointCounterAudit.log_signPointScale_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PointCounterAudit.lean",
+      "line": 94,
+      "kind": "theorem",
+      "declaration": "signPoint_lt_classical_threshold",
+      "qualified_name": "A343099.PointCounterAudit.signPoint_lt_classical_threshold"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PositiveCancel.lean",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "rpow_gap_le",
+      "qualified_name": "A343099.PositiveCancel.rpow_gap_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PositiveCancel.lean",
+      "line": 63,
+      "kind": "theorem",
+      "declaration": "finite_gap_bound",
+      "qualified_name": "A343099.PositiveCancel.finite_gap_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PositiveCancel.lean",
+      "line": 123,
+      "kind": "theorem",
+      "declaration": "Lreal_one_gap_bound",
+      "qualified_name": "A343099.PositiveCancel.Lreal_one_gap_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/PositiveCancel.lean",
+      "line": 155,
+      "kind": "theorem",
+      "declaration": "gap_rhs_ge_half",
+      "qualified_name": "A343099.PositiveCancel.gap_rhs_ge_half"
+    },
+    {
+      "lane": "verification",
       "module": "verification/analytic/RealAbelSign.lean",
       "line": 68,
       "kind": "theorem",
@@ -15681,6 +15809,118 @@
     },
     {
       "lane": "verification",
+      "module": "verification/analytic/RealDifferentiability.lean",
+      "line": 13,
+      "kind": "theorem",
+      "declaration": "hasDerivAt_Lreal_of_pos",
+      "qualified_name": "A343099.SubOneContinuation.hasDerivAt_Lreal_of_pos"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealDifferentiability.lean",
+      "line": 27,
+      "kind": "theorem",
+      "declaration": "differentiableAt_Lreal_of_pos",
+      "qualified_name": "A343099.SubOneContinuation.differentiableAt_Lreal_of_pos"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealDifferentiability.lean",
+      "line": 32,
+      "kind": "theorem",
+      "declaration": "differentiableAt_Lreal_of_pos'",
+      "qualified_name": "A343099.SubOneContinuation.differentiableAt_Lreal_of_pos'"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealDifferentiability.lean",
+      "line": 38,
+      "kind": "theorem",
+      "declaration": "differentiableOn_Lreal_Ioi",
+      "qualified_name": "A343099.SubOneContinuation.differentiableOn_Lreal_Ioi"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 20,
+      "kind": "theorem",
+      "declaration": "abs_average_variation_le",
+      "qualified_name": "A343099.PointMVT.abs_average_variation_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 33,
+      "kind": "theorem",
+      "declaration": "abs_variation_le",
+      "qualified_name": "A343099.PointMVT.abs_variation_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 46,
+      "kind": "theorem",
+      "declaration": "one_sub_signPoint",
+      "qualified_name": "A343099.PointMVT.one_sub_signPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 55,
+      "kind": "theorem",
+      "declaration": "Lreal_average_variation_le",
+      "qualified_name": "A343099.PointMVT.Lreal_average_variation_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 62,
+      "kind": "theorem",
+      "declaration": "Lreal_average_variation_log_le",
+      "qualified_name": "A343099.PointMVT.Lreal_average_variation_log_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 73,
+      "kind": "theorem",
+      "declaration": "nonnegative_of_variation_le",
+      "qualified_name": "A343099.PointMVT.nonnegative_of_variation_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVT.lean",
+      "line": 81,
+      "kind": "theorem",
+      "declaration": "Lreal_signPoint_nonneg_of_margin",
+      "qualified_name": "A343099.PointMVT.Lreal_signPoint_nonneg_of_margin"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVTCorollaries.lean",
+      "line": 23,
+      "kind": "theorem",
+      "declaration": "Lreal_average_variation_le_of_mod",
+      "qualified_name": "A343099.PointMVT.Lreal_average_variation_le_of_mod"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVTCorollaries.lean",
+      "line": 35,
+      "kind": "theorem",
+      "declaration": "Lreal_average_variation_le_of_complex_bound",
+      "qualified_name": "A343099.PointMVT.Lreal_average_variation_le_of_complex_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/RealMVTCorollaries.lean",
+      "line": 51,
+      "kind": "theorem",
+      "declaration": "Lreal_signPoint_nonneg_of_complex_margin",
+      "qualified_name": "A343099.PointMVT.Lreal_signPoint_nonneg_of_complex_margin"
+    },
+    {
+      "lane": "verification",
       "module": "verification/analytic/ScalarBudget.lean",
       "line": 23,
       "kind": "theorem",
@@ -15814,6 +16054,78 @@
       "kind": "theorem",
       "declaration": "sign_iff_of_continuousOn_ne_zero",
       "qualified_name": "A343099.SignObligations.sign_iff_of_continuousOn_ne_zero"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 15,
+      "kind": "def",
+      "declaration": "pointArgument",
+      "qualified_name": "A343099.PointSignSource.pointArgument"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 19,
+      "kind": "theorem",
+      "declaration": "log_pointArgument_le",
+      "qualified_name": "A343099.PointSignSource.log_pointArgument_le"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 76,
+      "kind": "theorem",
+      "declaration": "sixteen_le_log_of_large",
+      "qualified_name": "A343099.PointSignSource.sixteen_le_log_of_large"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 88,
+      "kind": "theorem",
+      "declaration": "log_pointArgument_pos",
+      "qualified_name": "A343099.PointSignSource.log_pointArgument_pos"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 101,
+      "kind": "theorem",
+      "declaration": "log_pointArgument_lt_four_mul_log",
+      "qualified_name": "A343099.PointSignSource.log_pointArgument_lt_four_mul_log"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 110,
+      "kind": "theorem",
+      "declaration": "signPoint_lt_tatuzawa_window_start",
+      "qualified_name": "A343099.PointSignSource.signPoint_lt_tatuzawa_window_start"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 123,
+      "kind": "theorem",
+      "declaration": "ekn_margin_fails",
+      "qualified_name": "A343099.PointSignSource.ekn_margin_fails"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 153,
+      "kind": "theorem",
+      "declaration": "target_scale_margin_fails",
+      "qualified_name": "A343099.PointSignSource.target_scale_margin_fails"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/SourceEst03.lean",
+      "line": 183,
+      "kind": "theorem",
+      "declaration": "largeBad_signPoint_lt_tatuzawa_window_start",
+      "qualified_name": "A343099.PointSignSource.largeBad_signPoint_lt_tatuzawa_window_start"
     },
     {
       "lane": "verification",
@@ -16078,6 +16390,38 @@
       "kind": "theorem",
       "declaration": "candidateSign_of_LFunction_strip",
       "qualified_name": "A343099.SubOneContinuation.candidateSign_of_LFunction_strip"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/TargetAudit08.lean",
+      "line": 12,
+      "kind": "theorem",
+      "declaration": "signPoint_expand",
+      "qualified_name": "A343099.TargetAudit08.signPoint_expand"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/TargetAudit08.lean",
+      "line": 18,
+      "kind": "theorem",
+      "declaration": "one_sub_signPoint",
+      "qualified_name": "A343099.TargetAudit08.one_sub_signPoint"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/TargetAudit08.lean",
+      "line": 26,
+      "kind": "theorem",
+      "declaration": "largeBad_mod_eight",
+      "qualified_name": "A343099.TargetAudit08.largeBad_mod_eight"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/analytic/TargetAudit08.lean",
+      "line": 29,
+      "kind": "theorem",
+      "declaration": "largeBad_signPoint_range",
+      "qualified_name": "A343099.TargetAudit08.largeBad_signPoint_range"
     },
     {
       "lane": "verification",

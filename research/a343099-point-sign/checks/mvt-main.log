@@ -1,0 +1,7 @@
+'A343099.PointMVT.abs_average_variation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.abs_variation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.one_sub_signPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.Lreal_average_variation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.Lreal_average_variation_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.nonnegative_of_variation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointMVT.Lreal_signPoint_nonneg_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

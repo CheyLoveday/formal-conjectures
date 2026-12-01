@@ -1,0 +1,4 @@
+'A343099.ClassNumberGap.signPoint_lt_tatuzawa_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ClassNumberGap.signPoint_lt_tatuzawa_start_of_largeBad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

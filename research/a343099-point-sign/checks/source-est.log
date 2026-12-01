@@ -1,0 +1,8 @@
+'A343099.PointSignSource.log_pointArgument_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointSignSource.log_pointArgument_lt_four_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointSignSource.signPoint_lt_tatuzawa_window_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointSignSource.largeBad_signPoint_lt_tatuzawa_window_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.PointSignSource.ekn_margin_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PointSignSource.target_scale_margin_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

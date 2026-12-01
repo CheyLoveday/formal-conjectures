@@ -1,0 +1,32 @@
+.ultramath/smx44bych/m3/PintzMargin.lean:67:56: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const, Nat.card_Icc, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+.ultramath/smx44bych/m3/PintzMargin.lean:67:71: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const, Nat.card_Icc, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+.ultramath/smx44bych/m3/PintzMargin.lean:140:58: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const, Nat.card_Icc, mul_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+.ultramath/smx44bych/m3/PintzMargin.lean:140:73: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const, Nat.card_Icc, mul_comm, mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A343099.PintzPoint.pintzLowerBound_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzPoint.pintzLowerBound_of_negative_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzPoint.head_bound_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.PintzPoint.G_upper_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

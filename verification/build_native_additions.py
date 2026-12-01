@@ -115,7 +115,16 @@ for label, relative in [
     ("PintzExport", "verification/analytic/PintzExport.lean"),
     ("PintzPoint", "verification/analytic/PintzPoint.lean"),
     ("PintzPointExport", "verification/analytic/PintzPointExport.lean"),
+    ("PintzMargin", "verification/analytic/PintzMargin.lean"),
+    ("PintzMarginExport", "verification/analytic/PintzMarginExport.lean"),
+    ("ClassNumberGap", "verification/analytic/ClassNumberGap.lean"),
+    ("PointCounterAudit", "verification/analytic/PointCounterAudit.lean"),
     ("SubOneContinuation", "verification/analytic/SubOneContinuation.lean"),
+    ("RealDifferentiability", "verification/analytic/RealDifferentiability.lean"),
+    ("RealMVT", "verification/analytic/RealMVT.lean"),
+    ("RealMVTCorollaries", "verification/analytic/RealMVTCorollaries.lean"),
+    ("SourceEst03", "verification/analytic/SourceEst03.lean"),
+    ("PositiveCancel", "verification/analytic/PositiveCancel.lean"),
     ("ZeroSymmetry", "verification/analytic/ZeroSymmetry.lean"),
     ("ClassicalWindow", "verification/analytic/ClassicalWindow.lean"),
     ("ExceptionalZero", "verification/analytic/ExceptionalZero.lean"),
@@ -129,6 +138,7 @@ for label, relative in [
 ]:
     build(label, ROOT / relative, NATIVE_OUT, NATIVE_ENV)
 build("InterfaceAudit", NATIVE / "InterfaceAudit.lean", NATIVE_OUT, NATIVE_ENV)
+build("TargetAudit08", ROOT / "verification/analytic/TargetAudit08.lean", NATIVE_OUT, NATIVE_ENV)
 
 # The main and native trees both declare A343099.Bad; never merge their oleans.
 for module, source in MAIN_ADDITIONS.items():

@@ -91,3 +91,49 @@ name it separately rather than folding it into the closure theorem as a premise.
 `REPORTED` state: wrapper verified. Attack outline registered, not claimed
 completed. Exact next outcome statuses: SOURCE-VERIFIED MARGIN, COMPILED GENERIC
 MARGIN, POINT SIGN PROVED, or STOPPED WITH EXACT DEFICIT.
+
+## Outcome of the subsequent bounded run, `smx44bych`
+
+The eight directions have all been independently reviewed, replayed and accepted
+as **scoped partial results**. They do not solve the moving-point goal or assert
+mathematical closure of the registered theorem.
+
+1. Real differentiability of the actual native `Lreal` is proved on the positive
+   real axis, using `HasDerivAt.real_of_complex` and the exact positive-real
+   continuation identity. This supplies regularity, not a magnitude or sign.
+   See `work/REAL-DERIV-01.md`.
+2. The real mean-value argument and native derivative corollaries are proved.
+   The remaining gate is a uniform derivative bound $B_d$ and an independently
+   obtained endpoint lower bound $A_d$ with $B_d/\log X(d)\le A_d$.
+   See `work/REAL-MVT-02.md`.
+3. Exact target/cast, selected-point range, counterexample and zero-right
+   controls are proved. A negative selected value forces a zero strictly right
+   of the selected point; a zero exactly at the point is compatible with the
+   nonstrict target. See `work/POINT-COUNTER-07.md` and
+   `work/TARGET-AUDIT-08.md`.
+4. The selected point is strictly left of the EKN interval start
+   $1-1/(4\log d)$ on `LargeBad`. EKN's separate no-zero premise and the actual
+   native primitive class-number correspondence are not supplied. See
+   `work/CLASSNUM-EST-05.md`.
+5. The generic Pintz proof has been genuinely relaxed. At the same frozen point,
+   a value merely at least $-0.008502/\log X$ suffices for the unchanged
+   quantitative endpoint conclusion. All other native hypotheses are discharged
+   in `PintzMarginExport.lean`, proving `NegativeAllowance → LOneLower`.
+   **The new allowance is still open.** The old sign condition is a special case.
+   The precise loss is $\delta/(1-\beta)$, and the residual numerical budget is
+   exactly $2(1.4356-0.008502)=2.854196$. See `work/PINTZ-MARGIN-04.md`.
+6. The checked EKN/Saad Eddin derivative-source route stops with exact source
+   and arithmetic obstructions. EKN assumes near-one nonvanishing away from the
+   selected point; Saad Eddin's theorem excludes the first derivative ($n\ge2$).
+   The compiled margin screen applies to $\kappa\ge1$ quadratic-log envelopes,
+   not to every conceivable derivative estimate. See `work/SOURCE-EST-03.md`.
+7. An explicit finite Dirichlet-polynomial gap and its native `Lreal` bound are
+   proved. For every cutoff $N$, the particular absolute-value cutoff RHS is at
+   least $1/2$ in the intended LargeBad margin test. This is an exact deficiency
+   of this estimate, not an impossibility theorem for cancellation approaches.
+   See `work/POSITIVE-CANCEL-06.md`.
+
+The independent ledger records the output: #17 is the conditional relaxed native
+consumer, #19/#21 are the checked arithmetic controls, #24 records their failure
+to supply the derivative/endpoint pair, and #25 is the optional still-open
+native allowance. The main goal #1 remains open, and the gate remains `NOT YET`.
