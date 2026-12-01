@@ -34,9 +34,9 @@ Make article changes in the Markdown. The crosswalk records the formal
 correspondence independently of article formatting.
 
 The source SHA-256 is
-`857405351dbc11e9feffc34f25ca6eae7c220b88519bc3ccd777f018a438fe9e`.
+`e2e5768242e31c2eec046486ed7726a68ef3e2bc67e0303332ba92fa56af8782`.
 The generated PDF SHA-256 is
-`208d4a3f082578cb06c847c6587c74167ef8f10873be1653b8d7e7a2944ab428`.
+`da2a0e60f686043d4a64cbc146ce18f5aad243c6b592b100c3b05de6f44713ca`.
 From the repository root, the recorded build used Pandoc 3.9.0.2 and
 Tectonic 0.16.9 with its TeX bundle already cached. A fresh build with the
 same inputs reproduced the PDF byte for byte.
