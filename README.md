@@ -9,11 +9,11 @@ exceptions in the registration. Its unconditional Lean theorem is
 
 ## Start here
 
-- [Prime-mass Lean proof and verification evidence](verification/prime-mass/README.md)
-- [Mathematical proof outline and source qualification](research/a343099/PRIME_MASS_SECOND_PASS_2026-12-01.md)
-- [Earlier proof map and conditional developments](research/a343099/PROOF_MAP.md)
-- [Earlier erdos-code source intake](erdos-code/README.md)
-- [Independent finite computation archive](A343099_finite_complement_audit_2026-12-01.zip)
+- **Read the proof:** [GitHub article](paper/A343099.md) or [PDF](paper/A343099.pdf).
+- **Follow the argument:** [reader guide and proof architecture](paper/README.md).
+- **Audit the theorem:** [theorem-to-Lean crosswalk](paper/CROSSWALK.md) and [odProof evidence](verification/prime-mass/README.md).
+- **Inspect the finite evidence:** [independent computational archive](A343099_finite_complement_audit_2026-12-01.zip).
+- **Explore the research history:** [earlier proof map](research/a343099/PROOF_MAP.md) and [erdos-code intake](erdos-code/README.md).
 
 ## Status
 
