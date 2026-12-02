@@ -4,6 +4,8 @@ Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive
 [Original tackle list](../formal-conjectures-tackle-list-2026-12-02.md) ·
 [Upstream catalogue snapshot](https://github.com/google-deepmind/formal-conjectures/tree/339eb89fa3ccad70e71e864ec31b33ec5810345e)
 
+[Start a Codex chat with an attack card](#start-a-codex-chat)
+
 ## Research repositories
 
 | Repository | What to reuse | Pinned starting point |
@@ -73,27 +75,72 @@ Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive
 
 ## Using ODskills and SnakeMath
 
-The installed ODskills experimental package
-`0.1.0-experimental.h0583c640a97e` supplies the bounded-round brief, the
-common-witness checks from `derive-structural-invariants`, and the map-first
-closure runbook used for #365 and #942. For a formal transfer,
-`audit-lean-correspondence` calls for checking the exact target predicate
-and its proof evidence separately. [ODskills project](https://github.com/CheyLoveday/odskills-public) ·
-[Source and witness guidance](https://github.com/CheyLoveday/odskills-public/tree/1a8b3d1ce993b4cc1f9e07fea90f1a088d78b105/skills/mathematics/derive-structural-invariants)
+### Start a Codex chat
 
-1. **Choose one implication.** Give the card’s named ODskill its exact statement, source pin, hypotheses, witness and adverse example. Ask for the first inference that needs an additional premise. For a finite check, specify the covered range and what a missing or failed row would mean.
-2. **Prepare the mathematical evidence.** Use the card’s existing project checker or the proposed custom calculation. Retain its inputs, outputs and a second check via the original definitions. For a universal argument, record the proof and the exact finite or imported premises it uses. The P2 example binds a check to its eligible prefix. P3 keeps the trajectories that ended before an answer was known.
-3. **Select and inspect the evidence.** Use a campaign-v1 Mathfile with the claim’s revision and scope. Put each selected file’s byte length and SHA-256 in `members`; point a derivation at its evidence digest. When premises concern the same original object, give the joined facts the same witness identity. A simple starting example is the SPROUT count panel. [Example Mathfile](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/examples/sprout-counts/Mathfile.yaml)
+Open a Codex chat in the **Formal Conjectures** project and select
+`$run-snakemath`. Give the agent the exact Lean declaration and source
+revision, the first attack to try, its stopping bound, and the evidence to
+return. For one of the sixteen cards, give its path and say which step you
+want run. The following prompt selects a worked example from SnakeMath.
 
-From the directory containing that Mathfile, the installed SnakeMath `0.1.0a1` supports these planning commands.
+> Use `$run-snakemath` and ODskills on `OeisA38771.conjecture2` at
+> `fd5737c67684dc91279cdb2d54f7627e5e924b3c`. Test whether the least
+> composite offset is below $2p^2$, where $p$ is the next prime. Check
+> $n=0$–$9$ and $124$–$150$ in one 240-second local attempt.
+> Independently verify minimality and retain the journal and verified packet.
 
-```sh
-snakemath --mathfile Mathfile.yaml validate
-snakemath --mathfile Mathfile.yaml plan
-snakemath --mathfile Mathfile.yaml run --dry-run
+### Which component does what
+
+| Component | Responsibility | What it produces or checks |
+| --- | --- | --- |
+| Codex with `$run-snakemath` | Select the project Mathfile, invoke the installed CLI, and report the actual evidence scope. | The selected commands, attempt outcome, and packet verification receipt. |
+| ODskills | Turn the exact source statement into a bounded attack and identify the implications, witness keys, and controls. Use `audit-computational-evidence` to check the computation’s scope and `audit-lean-correspondence` for a Lean transfer. | A scoped brief and the conditions that evidence must satisfy. |
+| Project driver | Check the source revisions and hashes, record the reservation before launching the producer, enforce the shared deadline, compare the independent check, and record the terminal event. | The attempt `Mathfile.yaml`, SQLite journal, stage logs and verdict. |
+| Producer and independent checker | The producer works on the card’s exact domain. The checker starts from the same pinned inputs and uses its own derivation, enumeration, or certificate check. | Literal witnesses or covered cases, control decisions, and unresolved rows or arguments. |
+| SnakeMath and Snakemake | SnakeMath validates selections, journals attempts, assesses admitted evidence, and verifies packets. Snakemake executes the installed packaging workflow. | The evidence Mathfile selection, `plan.json`, `assessment.json`, and `research.zip`. |
+
+For a new attack, use the card’s producer and checker if they exist. Otherwise the agent supplies them and a driver for the chosen scope. Use `snakemath init` for a starter Mathfile and replace its example with the actual statement, revision, scope, and budget. Select evidence files by byte length and SHA-256. When premises concern one original object, bind them to the same witness identity. Use `snakemath validate`, `snakemath plan`, or `snakemath run --dry-run` to inspect the selection. Put `--mathfile PATH` before the subcommand when selecting a specific file. [ODskills project](https://github.com/CheyLoveday/odskills-public) · [SnakeMath campaign format and journal protocol](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/docs/campaigns.md) · [Example evidence Mathfile](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/examples/sprout-counts/Mathfile.yaml)
+
+### Worked example from Formal Conjectures
+
+1. **Pin the claim and reduce the window.** For P4, let $Q$ be the product of the first $n$ primes and $p$ the next prime. If $Q+c$ is prime, a prime factor of $c$ below $p$ would also divide $Q$ and hence divide $Q+c$ properly. So a qualifying composite in $c<2p^2\le p^3$ has exactly two prime factors counted with multiplicity. A witness in this window and exclusions of all earlier eligible products certify the true minimum at that index. An exhausted window without a witness leaves larger offsets open. [Pinned Lean declaration](https://github.com/google-deepmind/formal-conjectures/blob/fd5737c67684dc91279cdb2d54f7627e5e924b3c/FormalConjectures/OEIS/38771.lean) · [P4 mathematical reduction](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/campaigns/formal-conjectures/p4-followup/README.md#why-the-window-certifies-a-global-minimum-at-each-tested-index)
+2. **Reserve and run.** The driver pins the Lean source and OEIS input, writes the attempt Mathfile, and records a `reserve` event with `snakemath ingest`. The producer scans composites with PARI/GP. The checker independently constructs the prime-pair menu, rules out earlier sums, and verifies a primality certificate for each winner. At $n=5$ it rejects the valid later offset $247$ because $221$ already works. [P4 driver and controls](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/campaigns/formal-conjectures/p4-followup/run.py)
+3. **Package and close the attempt.** The driver writes checked evidence and its local admission policy. `snakemath run` calls Snakemake to assemble the packet. The driver verifies the archive and records the terminal journal event. The top-level Mathfile selects the attempt and its budget. `packet-input/Mathfile.yaml` selects the checked evidence, so use it to verify `research.zip`. A packet verifies the evidence selection and bytes. The checker establishes mathematical minimality. [P4 replay guide](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/campaigns/formal-conjectures/p4-followup/README.md#reproduce-and-inspect)
+
+For a fresh attempt on Chey’s machine, use the pinned SnakeMath checkout
+and its existing `work/p4-inputs` files. Have `snakemath`, `python3` and
+`gp` on PATH. The documented PARI/GP version is 2.17.3. The driver checks
+both input hashes before running. See the P4 replay guide if the inputs need
+to be fetched.
+
+```bash
+cd /Users/chey/Coding_Projects/formal-conjectures
+sm=/Users/chey/Coding_Projects/SnakeMath
+trial=$(mktemp -d)
+out="$trial/p4"
+
+python3 "$sm/campaigns/formal-conjectures/p4-followup/run.py" \
+  --inputs "$sm/work/p4-inputs" --out "$out"
+
+snakemath -m "$out/Mathfile.yaml" status --journal "$out/attempts.sqlite"
+snakemath -m "$out/packet-input/Mathfile.yaml" packet verify "$out/research.zip"
 ```
 
-When a round has produced its evidence, `snakemath --mathfile Mathfile.yaml run` writes a plan, an assessment and a research ZIP. Pass the resulting archive path to `snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP`. This checks the packet against the selected files. Correctness of the arithmetic, the proof and its transfer to the conjecture is established at the indicated steps on the card. The default policy admits zero derivations. This review inspected sources, checked specific implications and controls, and checked the installed command interface. Campaign execution and Lean replay remain future work.
-[SnakeMath campaign format](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/docs/campaigns.md) ·
+To inspect the retained attempt without rerunning the arithmetic, replay
+the two journal events into a temporary database and verify the packet and
+process streams. Run this from the same Formal Conjectures checkout.
+
+```bash
+sm=/Users/chey/Coding_Projects/SnakeMath
+retained="$sm/campaigns/formal-conjectures/p4-followup/results/2026-12-02-r1"
+python3 -B "$sm/campaigns/formal-conjectures/p2-followup/readback.py" "$retained"
+```
+
+The retained P4 attempt certified minima for all **37 selected indices** in
+52.4 seconds of its 240-second reservation. The readback checked 12 process
+streams and two journal events. The packet retains the results and
+verification counts. A fresh attempt reruns the PARI certificate checks.
+The universal semiprimality theorem remains open.
+[Retained results and timing](https://github.com/CheyLoveday/SnakeMath/blob/7193d3fdc544944446141f6ed0bb982537f57fef/campaigns/formal-conjectures/p4-followup/results/2026-12-02-r1/summary.json) ·
 [P2 first-hitting-time example](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/campaigns/formal-conjectures/p2-followup/README.md) ·
 [P3 bounded-orbit example](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/campaigns/formal-conjectures/p3-followup/README.md)
