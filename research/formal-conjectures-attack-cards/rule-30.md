@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Rule30.centerColumn_not_eventually_periodic` at `339eb89`.
+
 1. **Lead.** Pin the catalogue and Prize Kit sideways theorem. Freeze the black-first phase and finite control right halves $R=\varnothing,\{1\},\{2\}$, with centre time and left depth through $7$. Give each forced test the witness key `(right-half support, phase, boundary convention, left row)`. Keep the catalogue single seed as a distinct witness in `inputs.json`.
 2. **Producer.** Emit `strips.json` with the driven column, reconstruction and direct centre trace for each keyed case. The catalogue seed must give `11011100` at times $0$ through $7$. With the first seven left bits forced correctly, each reconstructed centre prefix must be `10101010`. In each forced case, flip a single left bit first at depth $1$ or $7$. The first centre mismatch must occur at that time. Keep the right half and phase fixed.
 3. **Independent check.** Replay the same cases with a separate unwrapped light-cone implementation and verify the key and expected first mismatch for each perturbation. Return `review.md` with a matched finite panel or its first contradiction, and `suffix-obligation.md` with the first exact obstacle to a uniform empty/singleton theorem. Stop after that panel and obligation. A candidate finite left half requires verification of its coupled row and a separate seed reachability check.
@@ -38,6 +40,10 @@ The prize kit records a proof excluding eventually constant columns and reductio
 Use ODskills' source and quotient checks to review the sideways reconstruction under the kit's phase and coordinate conventions. Start with the empty right half and a right half containing exactly one black cell at arbitrary positive distance from the centre. Use the kit's driven column at position 1 at odd times, whose complement supplies the free bits of $\Psi(R)$. Check whether its existing absorption implication can apply. Otherwise seek a suffix recurrence for $\Psi(R)$ that certifies an unbounded sequence of black sites for every singleton distance. Carry the full local rule at the cone boundary and the common time phase across the strip.
 
 The first round concerns only those two right-half shapes and the exact reconstruction law used to join adjacent strips. Stop with an induction or recurrence target and its required boundary hypotheses. If the symbolic transition retains unbounded context, record the first dependence that prevents a finite-state description.
+
+### Strategy to test
+
+**Exploit the light cone before looking for a suffix law.** At time $t$ the centre depends only on initial positions $[-t,t]$. With centre and right half fixed, the update is bijective in its left input, so the next forced centre bit determines the next initial left bit uniquely once the earlier ones are fixed. Hence a singleton at distance $d>t$ and the empty right half must force identical left prefixes through depth $t$. Check that equality before the cone reaches the singleton, then compare the two driven strips starting at time $d$. Agreement can persist after contact. A claim that all later behaviour depends on a finite boundary state needs a transition proof valid for every allowed continuation. Return two continuations that separate a proposed state if it fails.
 
 ## Intermediate checks
 

@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos686.erdos_686.variants.four` at `339eb89`.
+
 1. **Lead.** Freeze the pinned ratio-4 declaration, length $k=5$, and the
    unbounded source domain $x,y\in\mathbb Z$, $y\ge3$, $x\ge y+5$,
    where $(x,y)=(m+3,n+3)$. The corresponding rational model has
@@ -60,6 +62,16 @@ applicable. The discriminating output is a justified route to exhaust the
 source lifts, or the first missing completeness input. Bound the first round
 to this curve and length.
 
+### Strategy to test
+
+**Filter on the integer source before a rank computation.** Write $x=hs,\ y=ht$ with $h=\gcd(x,y)$ and $\gcd(s,t)=1$. Direct expansion of $P(hs)=4P(ht)$ gives
+
+$$
+h^4(s^5-4t^5)-5h^2(s^3-4t^3)+4(s-4t)=0.
+$$
+
+Hence $h^2\mid4(s-4t)$. Also $P(v)/v^5=(1-v^{-2})(1-4v^{-2})$ increases for $v\ge3$, so $1<s/t<4^{1/5}$. Since $x-y\ge5$, this forces $y\ge16$. Try the square-divisor and ratio filters on each rational-point lift before pursuing the Jacobian. Check the lower bound by comparing $20^5$ with $4\cdot15^5$. The smooth genus-two model already implies qualitative finiteness by Faltings. The length-five decision still requires either one admissible lift or an effective exclusion of them all. [Faltings, *Endlichkeitssätze für abelsche Varietäten über Zahlkörpern*](https://doi.org/10.1007/BF01388432)
+
 ## Intermediate checks
 
 1. **Check the source rewrite.** The centred product is $P(t)$ for both
@@ -107,9 +119,14 @@ completeness obligation. From the local packet directory run
 `snakemath --mathfile Mathfile.yaml validate`,
 `snakemath --mathfile Mathfile.yaml plan` and
 `snakemath --mathfile Mathfile.yaml run --dry-run`. The arithmetic producer
-and direct checker are custom steps. Once their selected artifacts are
-ready, `snakemath --mathfile Mathfile.yaml run --directory results` packages
-them. Read back with `snakemath --mathfile Mathfile.yaml packet verify results/research.zip`.
+and direct checker are custom steps. Package the checked model and verify the returned archive.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
+
 [SnakeMath campaign format](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/docs/campaigns.md) · [Local campaign commands](README.md#using-odskills-and-snakemath)
 
 ## Handoff

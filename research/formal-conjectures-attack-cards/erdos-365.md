@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos365.erdos_365.parts.ii` at `339eb89`.
+
 1. **Lead.** First freeze the finite pilot $(X,B,E)=(12167,23,2)$, closed source shell $[X,2X]$, ratio interval $11\le b/d\le12$, and moduli $5,7,11$. Use the literal oriented box and both product cutoffs from the pinned compact predicate. This pilot tests edge inclusion. For an asymptotic comparison, separately select one original smooth factor interval with its exact guards and existing bound.
 2. **Producer.** Enumerate the finite positive squarefree kernel ranges and multiplier ranges implied by the endpoint caps. Retain both orientations behind each candidate edge. Apply the selected necessary residue tests and write `edges.jsonl` and `cover.json`, keyed by the shell, ratio interval, $D=bd$ and the sorted multiplier pair.
 3. **Independent checker.** Enumerate starts directly and factor $n,n+1$. The frozen pilot has one qualifying start, $12167$, with edge $(46,(1,39))$. Independently reconstruct the candidate-edge predicate and check the cover against all its edges. Return `review.md` with the cover size, inclusion check and baseline comparison. Stop the uniform argument at the first unproved interval coverage or exponent cost.
@@ -19,6 +21,10 @@ With gap one and distinct kernels, ASA’s guarded Pell returns supply a control
 ## First attack
 
 Test whether a cover by kernel and multiplier labels gives a savings on one original smooth factor interval of a compact box. Freeze the interval and its signed source rows before comparing counts. Construct a necessary-edge graph keeping $D$ and the sorted pair $(u,v)$. Use the original box and product guards and a relaxation of $(2n+1)^2=1+4D^3u^2v^2$ by residue tests. Keep the orientation and common source index available to audit the edge map. Obtain a vertex cover or a matching-size bound on this graph and compare it with the original per-interval baseline. Charge the cost of summing all intervals before proposing any bound for the box. [Exact compact predicate](https://github.com/CheyLoveday/erdos-365-counting/blob/bb63b6d02333cd3a22db8d56e34e367b1289971c/qualification/m1-87-400/lean/E365M1/Complements.lean)
+
+### Strategy to test
+
+**Price the graph before adding residue tests.** On the frozen pilot, compute a matching and a vertex cover in the relaxed bipartite graph. A matching of size $k$ certifies that every cover needs at least $k$ vertices. A cover of the same size certifies optimality by direct edge membership. This distinguishes a weak choice of cover from a graph whose best possible cover already costs the interval baseline. In the latter case, pick a matched false edge, retain both endpoint orientations, and seek a necessary congruence that removes it while preserving the Golomb edge. Repeat the cover comparison on the same vertex universe. An improvement confined to this pilot is a reason to study the filter's uniform cost.
 
 ## Intermediate checks
 
@@ -41,14 +47,15 @@ From an isolated round directory, create the selection with `snakemath init`
 if needed. Replace its example with this card’s exact claim and revision.
 Include the source manifest, exact controls and checker output by byte
 length and SHA-256. After the producer and checker supply the members,
-run the following. Use the archive path returned by `run` for verification.
+run the following. Use the output directory returned by `run` for verification.
 
 ```sh
 snakemath --mathfile Mathfile.yaml validate
 snakemath --mathfile Mathfile.yaml plan
 snakemath --mathfile Mathfile.yaml run --dry-run
-snakemath --mathfile Mathfile.yaml run
-snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
 ```
 
 ## Handoff

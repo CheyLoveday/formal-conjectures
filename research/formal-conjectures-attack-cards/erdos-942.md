@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos942.erdos_942` at `339eb89`.
+
 1. **Lead.** Pin the SPRoUT checker and its retained JSON below. Freeze $X=32768$, $K=8$, widths $1,1/2,1/4$, four-kernel tiles, list orders 2–5 and moment orders 1–4. The witness key is the actual $(b_0,A,\mathrm{side})$ with the sorted interval indices and one exact companion row per selected interval.
 2. **Producer.** Emit `pivot-rows.jsonl` from the guarded reconstruction and `moments.json` for the two sides of identity (5). Keep cross-side or different-pivot rows in the rejected controls. Read the finite fixture counts against the retained output.
 3. **Independent checker.** Reconstruct companions by direct integer enumeration and count the subsets independently. Compare literal rows as well as aggregate counts. Then examine one symbolic halving split and return `review.md` with either a bound uniform in the source order or the first missing arithmetic estimate. The finite panel is complete at the stated widths and orders only.
@@ -19,6 +21,16 @@ ASA’s companion counts marked unions in original square cells and tracks marki
 ## First attack
 
 For each fixed $b_0$ and side, keep the actual multiplier set $S_j$ for each occupied kernel interval $j$ under the source cost filter. If $L$ is the number of occupied intervals at an actual signed pivot, write $F_\ell=\sum\binom L\ell$. Audit one split $\ell\mapsto s=\lfloor\ell/2\rfloor$ in the exact extension identity. Seek a bound $F_\ell\le(\log X)^{C(\ell-s)}F_s$ with $C$ uniform through the source order $m$. In the extension sum, reconstruct actual convergents and impose the same $A$, side, cost and square-lift checks. Record any dependence on $\ell$ and charge it through the full chain. Alternatively, a direct $F_{\lceil m/32\rceil}\le X^{D+o(1)}$ with fixed $D$ pays this sector through the existing transfer inequality. [Exact extension identity and budget](https://github.com/CheyLoveday/sprout/blob/9586b2759c872fe6549219b192b74fa389328f94/research/p0942/EQUAL_DENOMINATOR_PROOFS.md#higher-order-closure)
+
+### Strategy to test
+
+**Locate the pivots that would consume the moment bound.** At the same signed pivots define $T(k)$ to be the number occupying at least $k$ eligible intervals. For $q=\lceil m/32\rceil\ge1$, summing Pascal's identity at each pivot gives
+
+$$
+F_q=\sum_{k\ge q}\binom{k-1}{q-1}T(k).
+$$
+
+Return the contributions by occupancy range beside the existing finite moments. Check $q=1$ against the total number of incidences and replay the abstract one-pivot concentration control. If a few high occupancies dominate, try a bound on their frequency via the simultaneous predecessor congruences at the same $A$ and side. Charge it against the displayed weights for growing $q$. An unweighted tail estimate or a fixed-order fit can miss the whole cost.
 
 ## Intermediate checks
 
@@ -42,14 +54,15 @@ From an isolated round directory, create the selection with `snakemath init`
 if needed. Replace its example with this card’s exact claim and revision.
 Include the source manifest, exact controls and checker output by byte
 length and SHA-256. After the producer and checker supply the members,
-run the following. Use the archive path returned by `run` for verification.
+run the following. Use the output directory returned by `run` for verification.
 
 ```sh
 snakemath --mathfile Mathfile.yaml validate
 snakemath --mathfile Mathfile.yaml plan
 snakemath --mathfile Mathfile.yaml run --dry-run
-snakemath --mathfile Mathfile.yaml run
-snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
 ```
 
 ## Handoff

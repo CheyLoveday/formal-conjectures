@@ -2,12 +2,20 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos364.erdos_364` at `339eb89`.
+
 1. **Source reviewer.** Freeze the catalogue statement, the erdos-code 607 archive and 683 follow-up linked below, and both original 403-label rosters. Take $m>0$ with $m\equiv\pm284178891,\pm4797086531\pmod{12556175860}$ and $F=(T_{31m}(12151)+3)/2$. Require $F$ powerful with exact depths 3 at 59 and 103, exactly six coefficient primes at most 100,000, and 683 present with 227, 293, 443 and 607 omitted from the coefficient. Save the revision, archive and input digests and the coverage map as `source-lock.json` and `coverage.json`.
-2. **Arithmetic producer.** Freeze both nonzero 683 digits on each signed pair. Emit `phase-contacts.json` and `residuals.json` with the selected 40-probe vectors, every exclusion, and all four finite search counts. A local phase key is `source revision, signed representative, original m phase, anchor digit`. A full-hit support must lift to one common positive $m$ and the corresponding literal $F$. A proposed triple uses the same integer at each shared vertex, keyed by the original start and recovered endpoints.
-3. **Independent checker.** Recompute the periods and roots from modular Pell powering, independently rebuild the 40-coordinate targets, and check full complements and omissions. A planted five-letter sum must survive. A changed late digit must fail the full-vector check. A 683 contact with depth three at 227 must fail the phase rules. Keep the attempted 293 cube-only control and its actual outcome. Write `independent-check.json`.
+2. **Arithmetic producer.** Freeze both nonzero 683 digits on each signed pair. Emit `phase-contacts.json` and `residuals.json` with the selected 40-probe vectors, every exclusion, and coverage for all four cells (full search counts or a checked projection exclusion). A local phase key is `source revision, signed representative, original m phase, anchor digit`. A full-hit support must lift to one common positive $m$ and the corresponding literal $F$. A proposed triple uses the same integer at each shared vertex, keyed by the original start and recovered endpoints.
+3. **Independent checker.** Recompute the periods and roots from modular Pell powering, independently rebuild the 40-coordinate targets, and check each exclusion by projection or by the full complement search. Account for omissions. A planted five-letter sum must survive. A changed late digit must fail the full-vector check. A 683 contact with depth three at 227 must fail the phase rules. Keep the attempted 293 cube-only control and its actual outcome. Write `independent-check.json`.
 4. **Reviewer.** Stop with `sector-verdict.md`. Four complete empty residuals and a checked all-height source map support an exclusion of the guarded 683 sector. A full match goes to common-index reconstruction. An uncovered phase or unresolved lift stays open. A factorised triple with all three original marks gives a counterexample to the catalogue statement.
 
-From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. Once the project-owned producer and checker have supplied the selected evidence, use `snakemath --mathfile Mathfile.yaml run` and `snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP`. The finite search and the implication covering all multiplier heights have their own evidence.
+From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. Once the project-owned producer and checker have supplied the selected evidence, use the packaging commands below. The finite search and the implication covering all multiplier heights have their own evidence.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
 
 ## Closure target
 
@@ -24,6 +32,10 @@ ASA’s C10 localises a hypothetical triple in one consecutive-prime segment. Wi
 Can the four marked progressions $m\equiv\pm284178891,\pm4797086531\pmod{12556175860}$ exclude the case with 683 present? Retain a positive original multiplier $m$, a powerful upper value $F=(T_{31m}(12151)+3)/2$, and the exact marks $v_{59}(F)=v_{103}(F)=3$. In the canonical representation $F=c_+^2 z^3$ with $c_+$ cube-free, require exactly six distinct coefficient primes, all at most 100,000. Require $683\mid c_+$ and omit 227, 293, 443 and 607 from $c_+$. Their depths in $F$ may still be positive multiples of three. [Retained 607 source and archive](https://github.com/CheyLoveday/erdos-code/blob/f1a1be593acbcfe16fca87429d4e314f0e7dac27/docs/research/e364-d93-six-607-round-20261122/ROUND.md)
 
 Pin the 403-label rosters, their original divisibility roots and the preceding 607 packet. Verify that the new branch is still uncovered and that every original source in scope supplies an entry in the proposed signed-pair and nonzero-digit residuals. Use ODskills' joint-source method to retain the literal midpoint, the original multiplier and each signed pair through the modular filters. Produce a coverage map, followed by a branch-specific exclusion or an exact survivor record. A survivor of necessary conditions needs reconstruction and all three powerfulness marks before it can qualify as a counterexample. [Exact follow-up domain and phase splits](https://github.com/CheyLoveday/erdos-code/blob/f1a1be593acbcfe16fca87429d4e314f0e7dac27/docs/research/e364-d93-six-607-round-20261122/NEXT.md)
+
+### Strategy to test
+
+**Try to reject a sector with fewer coordinates.** For one signed pair and one 683 digit, project the exact target and all legal companion vectors onto a subset of the 40 probes. Keep every admissible five-companion choice, including each permitted digit. If no permitted projected sum equals the projected target, the checker can certify emptiness from those probes alone. A projected match selects a candidate for the remaining probes. Use the planted full match as a control, then choose a wrong target that agrees on the retained coordinates and differs on an omitted one. That mutation must survive projection and fail the full check. Record the probes that actually rejected each cell before allocating work to the rest.
 
 ## Intermediate checks
 

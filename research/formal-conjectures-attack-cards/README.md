@@ -4,7 +4,21 @@ Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive
 [Original tackle list](../formal-conjectures-tackle-list-2026-12-02.md) ·
 [Upstream catalogue snapshot](https://github.com/google-deepmind/formal-conjectures/tree/339eb89fa3ccad70e71e864ec31b33ec5810345e)
 
-[Start a Codex chat with an attack card](#start-a-codex-chat)
+[Choose the next attack](#which-attack-to-run-next) · [Start a Codex chat with an attack card](#start-a-codex-chat)
+
+## Which attack to run next
+
+| If you want… | Start with | What the first round can establish |
+| --- | --- | --- |
+| A direct attempt on a full conjecture using existing data | [#137, Ledger’s 46 gap-one pairs](erdos-137.md#strategy-to-test) | One fully certified product settles the existence question. A single verified prime of exponent one retires an individual row. After a witness-free census, an extension of this search needs new pairs. |
+| A short symbolic argument with a precise remaining case | [#366, descend to the two half-factors](erdos-366.md#strategy-to-test) | For a least source of index three, test the smaller consecutive pair. Focus on depth one in the left half at 3 or depth one or two in the right half. |
+| A reusable formal result | [Andrews–Curtis, forward move correspondence](andrews-curtis.md#strategy-to-test) | Transport the three source moves and the ordered endpoints. A checked forward bridge would carry the existing rank-two theorem for every family parameter. |
+| A new counting argument using the powerful-number work | [#943, cross-divisibility at one sum](erdos-943.md#strategy-to-test) | A shared prime has exact depth 2 or 3 in the reduced sum. Test whether grouping by those primes gives a uniform estimate for the kernel pairs that remain. |
+| A way to avoid duplicating prior work | [#935(iii), Bennett’s fixed-coefficient theorem](erdos-935.md#first-attack) | The selected square-cofactor slice has the unique start 8. Spend the next round on which other square classes can satisfy the defect conditions. |
+
+For a longer analytic attack, [#933](erdos-933.md#strategy-to-test) admits any unbounded improvement over the reciprocal-height scale. For [#938](erdos-938.md#strategy-to-test), it suffices to show that the large kernels eliminate fewer indices than survive the small kernels, with a strict density margin on the same orbit. Both cards specify the inequality that would justify moving beyond the finite controls.
+
+The 15 catalogue source files used here were unchanged between the original pin and the upstream revision checked on 2 December. The sixteenth card, #634, uses the proposed tiling predicate in open PR #8021. Each card’s **Strategy to test** identifies a calculation, test or transfer to try and the remaining mathematical obligation. [Checked catalogue revision](https://github.com/google-deepmind/formal-conjectures/tree/c6ed9003eae3683c41ecf9834e6c5f5d44d1b48d) · [#634 statement PR](https://github.com/google-deepmind/formal-conjectures/pull/8021)
 
 ## Research repositories
 
@@ -23,7 +37,7 @@ Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive
 | [Erdős #686](erdos-686.md) | Which length-five points, if any, lift to positive disjoint blocks at ratio 4? |
 | [Erdős #938](erdos-938.md) | Can large-kernel interlopers be bounded along the same Pell orbit as the candidate progressions? |
 | [Erdős #137](erdos-137.md) | Does the exact length-three join on retained gap-one pairs yield a certified witness? |
-| [Erdős #935(iii)](erdos-935.md) | Siegel’s theorem gives finiteness on the selected simultaneous Pell slice. Which integral points lift to the fixed defect profile `(1,1,10)`? |
+| [Erdős #935(iii)](erdos-935.md) | Which further square classes can occur at fixed defects $(1,1,10)$ after Bennett’s theorem settles the square-cofactor slice? |
 
 ## Continue existing work
 
@@ -57,6 +71,7 @@ Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive
   into an ordered powerful-to-cube-full pair. A global exclusion for #366
   would therefore settle #364. The planned index-three test has a narrower
   domain. [LAB square lift](https://github.com/CheyLoveday/erdos-364-lab/blob/d1815fc11077a30268515ce39f795eb42627a7d5/Erdos364/Related/Erdos366/PowerfulTripleSquareLift.lean#L143-L153)
+- **#367, #938 and #364.** At a #938 orbit index, the extra endpoint $x_j^2-1$ is the middle in #367. If it is powerful, $x_j^2-2,x_j^2-1,x_j^2$ give a #364 triple. Keep that endpoint as a separately reported event when checking adjacency. [Orbit window](erdos-938.md#strategy-to-test) · [Middle-factor budget](erdos-367.md#strategy-to-test)
 - **#365 and #942.** The smooth modular chart is a candidate supplier for
   one conic determinant step. Its receiving rows, columns and good-prime
   guards must agree before import. The growing-order moment in the #942 card

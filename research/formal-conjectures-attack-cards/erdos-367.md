@@ -2,12 +2,20 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos367.erdos_367.parts.i` at `339eb89`.
+
 1. **Source reviewer.** Freeze the $k=3$ instance of the catalogue target and the positive $D=7$ Pell orbit in the pinned #938 source. Work on every $j\ge0$ in this one orbit for the analytic question. Freeze $j\in\{0,97,98\}$ and primes $\{2,197\}$ for finite valuation controls, with the separate window $(8,9,10)$ for the product convention. Save the source and scopes in `source-lock.json`.
 2. **Arithmetic analyst.** In `valuation-budget.md` express the shortfall as $\log B_2(x_j^2-1)=o(j)$ and account for local factors with the key `orbit revision, j, x_j, middle x_j^2-1, prime`. For `split-valuations.json` use the custom producer with $x_0=11427$, $x_1=2984191388685$ and $x_{j+2}=261152656x_{j+1}-x_j$. Keep both adjacent factors and the unresolved prime contribution on the same index.
 3. **Independent checker.** Reconstruct the selected Pell states by modular norm-one powering, then compute each prime valuation directly on the middle and on its two factors. The 197-adic depths must be $1,1,2$ at $j=0,97,98$, respectively. At $j=0$ the full middle factorisation gives powerful part 8. The window $(8,9,10)$ must give individual-product 72 and whole-product 144. Write `independent-check.json`.
 4. **Reviewer.** Stop with `orbit-verdict.md`. A uniform subpower estimate pays this length-three orbit. A power-sized middle contribution on an unbounded subsequence refutes #367(i). Finite controls certify the stated rows, and an uncovered large-prime estimate stays open with its needed bound.
 
-From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After the valuation producer and independent checks supply their files, use `snakemath --mathfile Mathfile.yaml run` and `snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP`. The packet binds the finite rows. Any unbounded conclusion needs the orbit argument.
+From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After the valuation producer and independent checks supply their files, use the packaging commands below. The packet binds the finite rows. Any unbounded conclusion needs the orbit argument.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
 
 ## Closure target
 
@@ -20,6 +28,10 @@ The SPRoUT work records the exact coordinate $d(m)=\prod_{v_p(m)=1}p$, so $B_2(m
 ## First attack
 
 Can the exact factorisation of $x_j^2-1=(x_j-1)(x_j+1)$ supply $\log B_2(x_j^2-1)=o(j)$ on the retained Pell orbit? Since $\log x_j$ grows linearly in $j$, this is the local budget for the subpower bound. Use ODskills' theorem-budget method to write the two factor contributions, the allocation at the common prime 2, and the residual from primes outside the panel with proved valuation laws. Keep all valuations on the same $j$. Compare the available bounds with the required budget and name the first unbounded prime contribution that remains. A proof of the orbit estimate would pay the corresponding length-three sector.
+
+### Strategy to test
+
+**Try one square-divisor bound in place of many valuation bounds.** For $m=x_j^2-1$, let $s_j$ be the largest integer with $s_j^2\mid m$. Prime by prime, $s_j^2\le B_2(m)\le s_j^3$, since $2\lfloor e/2\rfloor\le e\le3\lfloor e/2\rfloor$ for $e\ge2$. The orbit target is therefore equivalent to $\log s_j=o(j)$. At $j=0$ the checker gets $s_0=2$ and $B_2(m)=8$, with equality in the upper bound. Try to bound the *product* of all square divisors contributed by the two flanks, using the exact allocation at 2. A bound for the largest individual prime square leaves that product open. A fully powerful middle would also give a triple for #364. [Shared orbit and endpoint test](erdos-938.md)
 
 ## Intermediate checks
 

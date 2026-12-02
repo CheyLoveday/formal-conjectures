@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos943.erdos_943` at `339eb89`.
+
 1. **Lead.** Pin the catalogue statement, Chojecki's Proposition 3.1 and the original ordered positive normal form. Set the finite controls to sums $2,8,12,13,40,80$. Give each row the witness key `(n,a,b)`, in that order, and retain its own $g,d$ and cross-gcds. Freeze this scope in `inputs.json`.
 2. **Producer.** Write `transfer.md` with both maps and their divisor budget. Use a local normal-form enumerator to emit `controls.json` with the actual ordered summands, reduced tuple and reconstruction. The positive-pair counts for the six sums are $1,1,2,2,4,4$. Adding zero gives three pairs at sum $8$. The rows $40=8+32$ and $80=16+64$ both reduce to $5=1+4$ with $(g,d)=(2,1)$ and $(1,4)$ respectively. Keep both source keys. At $12=8+4$, both coordinate gcds are one and the two summands have gcd four.
 3. **Independent check.** Enumerate the same antidiagonals directly by prime valuations, compare each ordered row and replay both reconstruction maps. Return `review.md` with the first failed guard or a matched finite table. Stop after this table and the support–fibre implication. If the maps pass, return one unbounded support estimate to investigate. A finite pass only covers those six sums.
@@ -38,6 +40,10 @@ The Ledger works with exact square-cube normal forms of literal powerful pairs. 
 Use ODskills' source-preserving counting comparison to specify a dyadic incidence model that can accept shared primes. Start from $n=u^3x^2+v^3y^2$ with positive integers and squarefree $u,v$. Compare this original equation with the equation after removing $g=\gcd(u,v)$ from both kernels and $d=\gcd(x,y)$ from both multipliers. Keep $g,d$, the divisibility $g^3d^2\mid n$, exact reconstruction, and the cross-divisibility data between a reduced kernel and the opposite multiplier.
 
 The round asks whether a uniform $O_\varepsilon(N^\varepsilon)$ realized-kernel support estimate in the reduced equation at $N=n/(g^3d^2)$ would pay for the full count after summing the divisor choices. Write the transfer and its required uniformity on paper. Compare its domain with the coprime dyadic model in section 10 and isolate the first class of shared-prime incidences that the coprime guards discard. Stop with that class and a precise sufficient counting statement. The first round covers the representation and its transfer.
+
+### Strategy to test
+
+**Read cross-divisibility from the reduced sum.** Write the reduced equation as $N=U^3X^2+V^3Y^2$. If $p\mid U$ and $p\mid Y$, then $p\nmid V X$ and $v_p(U)=1$. The summands have depths $3$ and $2v_p(Y)$, always distinct. Consequently $v_p(N)=2$ if $v_p(Y)=1$, and $v_p(N)=3$ if $v_p(Y)\ge2$. The same calculation applies with the summands reversed. Test the second depth after the original six-sum replay. The controls $12=8+4$ and $24=8+16$ give depths 2 and 3 respectively at $p=2$. A possible strategy is to sum over assignments of the primes of exact depth 2 or 3 in $N$ to either cross-gcd or neither. There are at most $3^{\omega(N)}\le\tau(N)^2$ assignments, where $\omega$ counts distinct prime factors. The remaining task is a uniform support estimate inside an assignment, including its divisibility and exact square lifts.
 
 ## Intermediate checks
 

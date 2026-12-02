@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `AndrewsCurtis.andrews_curtis_conjecture` at `339eb89`.
+
 1. **Lead.** Pin the catalogue and ac-code declarations and their Lean versions. Freeze the family $m\ge1$ at rank two and finite control cases $m=1,2$. Identify each control by the rank, $m$, and the ordered interpreted source tuple. Put these bindings in `source-lock.json`.
 2. **Producer.** Write `correspondence.md` with the three constructor matches, closure induction and catalogue-form family endpoint. Emit `word-traces.json` for $m=1,2$ using the pinned signed-word inputs and move schedule. The two schedules have lengths $13$ and $15$, and both ordered targets are `([1],[2])`. A self-multiplication attempt must fail the distinct-index guard. A noncommuting input with first relator $x$ and second $y$ must distinguish $xy$ from $yx$.
 3. **Independent check.** Recompute reduced words and every affected relator at each step, compare both endpoints in order, and read the proposed closure proof against the exact source relation. Return `review.md` with the first mismatch or the matched constructors and traces. Stop at the family correspondence. If a selected Lean profile is available, retain its receipt separately. Finite traces certify only their named parameters.
@@ -38,6 +40,10 @@ The ac-code construction establishes `fin2_reachable_ge_one` for every $m\ge1$, 
 Prepare a Lean correspondence plan for the single rank-two family `fin2Initial m`. Both tuple types are already `Fin 2 → FreeGroup (Fin 2)` before considering toolchain compatibility. Reuse `AC.Checker.rel` for the signed-word input and check generator signs and index conventions at that interface. Write one proposed bridge per ac-code step constructor and one induction on the source `ReflTransGen` sequence. Compose the bridge with `fin2_reachable_ge_one` and check that `AC.standard 2` becomes `standardRelators 2` in the same order. The output target is a family theorem in catalogue terms for all $m\ge1$.
 
 The first round is bounded by the three source constructors, the closure induction and the one family application. A general translation from presented-group triviality to catalogue normal generation is an additional obligation if a later argument needs both problem statements. The selected positive family already supplies a route to the basis.
+
+### Strategy to test
+
+**Test the move bridge before importing the family.** State the reusable implication at arbitrary fixed rank as $\mathrm{AC.Step}(r,s)\Rightarrow\mathrm{AndrewsCurtis.Move}(r,s)$. Case-split on the source move. Both definitions use the same updated coordinate, multiplication order and conjugate $w\,r_i\,w^{-1}$. Then map each source edge into the generated equivalence and compose along the forward path. The empty path must produce reflexivity, and a one-step conjugation by a distinct generator must preserve the untouched relator. If the two projects cannot elaborate together, identify the first incompatible dependency. The finite traces can still check word conventions. A successful one-way bridge transfers the family without deriving swaps or the converse relation.
 
 ## Intermediate checks
 

@@ -2,16 +2,18 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos137.erdos_137` at `339eb89`.
+
 1. **Lead.** Freeze length three with even first factor $a>0$ and the
    46 distinct literal gap-one pairs in the pinned Ledger audit.
    Deduplicate by ordered endpoints and retain every source locator.
 2. **Producer.** Apply the two completion branches below. In
    `completion-rows.jsonl`, key each row by the ordered pair and record its
-   literal triple, odd half and verified factorization or unresolved
-   entry. The controls $(8,9)$ and $(675,676)$
+   literal triple, odd half, and either a rejection prime, a full positive
+   certificate or the unresolved cofactor. The controls $(8,9)$ and $(675,676)$
    must give odd halves $5$ and $337$, respectively.
 3. **Independent check.** Reconstruct the factors directly from each pair,
-   then combine independently verified prime powers for the full product.
+   then check a rejection prime or combine verified prime powers for a positive witness.
    The control products must have 2-adic valuations $4$ and $3$ and fail
    at exponent-one primes $5$ and $337$, respectively. One person may
    perform both passes if the checker works from the original factors.
@@ -56,6 +58,10 @@ the computational-evidence audit for factorization and corpus coverage.
 Stop after every distinct retained gap-one pair has a witness, rejection,
 or explicit unverified factorization.
 
+### Strategy to test
+
+**Try a short rejection certificate first.** For each odd half $u$, a single prime $\ell$ with $\ell\mid u$ and $\ell^2\nmid u$ settles that row. At the two controls, $\ell=5,337$ respectively. An odd prime cannot divide either of the other two entries, so the checker can also test $\ell\mid P$ and $\ell^2\nmid P$ directly on the literal triple product $P$. This lets the producer stop factoring a rejected row immediately. If no such prime is found, retain the cofactor and seek a complete powerfulness certificate. Handle $u=1$ by the empty prime factorization.
+
 ## Intermediate checks
 
 1. **Check the valuation equivalence.** An odd prime can divide at most
@@ -68,9 +74,9 @@ or explicit unverified factorization.
    endpoint is divisible by four, use the corresponding branch, and
    convert the reconstructed start to the Lean variable $n=a-1$.
    Verify both $a>0$ and that the three factors match the same source row.
-3. **Check completion and coverage.** Verify odd-half and source-pair
-   factorizations, then independently reconstruct the prime powers of the
-   original product. Reconcile accepted, rejected and unresolved rows to
+3. **Check completion and coverage.** Verify a failing prime directly on each rejected product. For a proposed witness,
+   check the full odd-half and source-pair factorizations and independently
+   reconstruct the prime powers of the original product. Reconcile accepted, rejected and unresolved rows to
    the 46 distinct pairs. A complete census covers this retained roster.
 
 ## Controls and decision
@@ -79,8 +85,8 @@ or explicit unverified factorization.
   $u=5$, and $(675,676)$ must generate $(674,675,676)$ with $u=337$.
   In each case the product's 2-adic valuation must be at least two.
 - Adverse controls for the decision. The first triple must fail at 5 and the
-  second at 337. A mixed endpoint pair or an unverified factorization must remain
-  distinct from a certified rejection.
+  second at 337. Reject joins with mixed endpoints. If neither a rejection
+  prime nor a complete positive certificate has been verified, keep the row open.
 - A fully factored powerful product answers #137 affirmatively. Exhaustion
   without a witness records the result for the frozen roster. Missing
   endpoints or factorizations leave their cases unresolved. An odd-start or
@@ -94,8 +100,9 @@ certificate. Pin the Lean target at `339eb89`, the criterion PR head at
 `4679d6b9a985dcf761068fa610d08e7ea5782eaa`, and the Ledger sources and
 prepared rows by `INPUTS.json` plus their own byte counts and hashes.
 The proposed custom producer returns one decision row per literal pair.
-An independent checker re-factors or verifies certified prime powers of
-the three original factors and rejects a changed prime exponent.
+For a rejection, the checker verifies the prime and its exact depth in the
+original product. For a positive result it verifies the complete factorizations
+of all three factors. A changed prime exponent must fail.
 [Criterion source at reviewed head](https://github.com/google-deepmind/formal-conjectures/blob/4679d6b9a985dcf761068fa610d08e7ea5782eaa/FormalConjectures/ErdosProblems/137.lean)
 
 Use a later `snakemath/campaign-v1` selection with the roster's finite claim
@@ -104,14 +111,18 @@ From the local packet directory use
 `snakemath --mathfile Mathfile.yaml validate`,
 `snakemath --mathfile Mathfile.yaml plan` and
 `snakemath --mathfile Mathfile.yaml run --dry-run`. The roster join and
-factorization need their own adapter. Once its checked row decisions and
-open rows are ready, `snakemath --mathfile Mathfile.yaml run --directory results`
-packages them. Read back with
-`snakemath --mathfile Mathfile.yaml packet verify results/research.zip`.
+factorization need their own adapter. Package the checked decisions and unresolved rows with the returned output directory.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
+
 [SnakeMath separate producer and checker example](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/campaigns/formal-conjectures/p3-followup/README.md#replay-and-skills) · [Local campaign commands](README.md#using-odskills-and-snakemath)
 
 ## Handoff
 
 Return a table of original pair locators, completed triples, odd halves,
-factorizations or failing primes, and unavailable inputs. Preserve an
+factorizations or verified failing primes, and unavailable inputs. Preserve an
 independently verified certificate if any row gives a witness.

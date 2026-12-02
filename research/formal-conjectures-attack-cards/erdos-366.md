@@ -2,12 +2,20 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos366.erdos_366` at `339eb89`.
+
 1. **Source reviewer.** Freeze the catalogue statement and the LAB trace declarations linked below. The first round covers hypothetical globally least strict starts whose retained fundamental Pell trace has actual index 3. Its $A$ ranges over the admissible odd fundamental real coordinates $A>1$ with no height cutoff. Freeze the exact source guards and the finite arithmetic controls $A\in\{3,5,7\}$ in `source-lock.json`.
 2. **Arithmetic analyst.** Build `index-three-cases.md` from the left and right Chebyshev factorizations. Partition the possible common support at 3, carry the 2-adic and private-prime conditions, and keep the original source key `revision, N, radicand, fundamental unit, index = 3` on every row. A descent also needs a literal $N'$ with $0<N'<N$ and certified full marks at $N'$ and $N'+1$.
 3. **Independent checker.** Reconstruct $N$ from the direct Chebyshev recurrence and factor both endpoints for the three controls. At $A=3,5,7$ the endpoint pairs must be $(49,50)$, $(242,243)$, and $(675,676)$ respectively. Only $A=5$ passes the right mark, and its left mark fails at 2. An index-one copy of the original candidate must fail the strict decrease check. Treat these values as algebraic controls of the split, with their own predicate checks. Write `independent-check.json`.
 4. **Reviewer.** Stop with `index-three-verdict.md` after the case coverage and each descent guard have a disposition. Complete coverage can exclude index 3 for a least strict source. A certified strict ordered pair would answer the catalogue's existence question. Record any surviving row by its unbounded parameter and first missing obligation.
 
-From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After preparing the custom control data and independent checks, use `snakemath --mathfile Mathfile.yaml run` and `snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP`. The engine packages the finite controls. The exhaustive symbolic case analysis carries the all-$A$ conclusion.
+From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After preparing the custom control data and independent checks, use the packaging commands below. The engine packages the finite controls. The exhaustive symbolic case analysis carries the all-$A$ conclusion.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
 
 ## Closure target
 
@@ -20,6 +28,10 @@ LAB attaches a marked source to a Pell orbit. Its real coordinate at the retaine
 ## First attack
 
 Consider a hypothetical globally least strict start whose retained fundamental Pell trace has index $3$. This leaves its fundamental real coordinate $A$ unbounded. Use the actual left and right factorizations to split by the allocation and depth of 3, retaining the constraints at 2 and at every prime outside 3. For each row, identify a deficient prime on an original endpoint or a candidate smaller start. A descent must give a strictly positive smaller start and verify both full marks there. Seek a complete case table for index 3 or the first exact unbounded residual.
+
+### Strategy to test
+
+**Try the descent already present in the factorization.** The consecutive pair $(L,H)$ lies strictly below $(N,N+1)$ for odd $A>1$. At every prime other than 3, the full endpoint marks force $L$ to be 2-full and $H$ to be 3-full at that prime. Thus the descent $N'=L$ works whenever $v_3(L)\ne1$ and $v_3(H)\notin\{1,2\}$. In particular it works throughout $3\mid A$. The only rows that need a different argument have $v_3(L)=1$ or $v_3(H)\in\{1,2\}$. These rows are disjoint since $H=L+1$. Use $A=5$ to exercise the second row and require the checker to detect the independent failure at 2. Record the failed depth before proposing another descent.
 
 ## Intermediate checks
 

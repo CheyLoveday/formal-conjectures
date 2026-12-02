@@ -2,12 +2,20 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos933.erdos_933` at `339eb89`.
+
 1. **Source reviewer.** Freeze the catalogue and the two erdos-code derivations linked below. The analytic target is $N(H)>0$ for arbitrarily large integer $H$, using the actual $1\le a,b\le H$ and radius $H^{-3/2}$. Freeze a finite replay on the full square $1\le a,b\le512$ at $H=512$, with `source-lock.json` recording the revisions and integer threshold.
 2. **Arithmetic analyst.** Give `modulus-and-length.md` the exact discrepancy hypotheses and compare them with the nested powers of 3 and the available prefix lengths. A custom finite producer should emit `endpoint-panel.json` with keys `source revision, H, a, b` and values $u,d$ and threshold result. Join carry data only across its literal adjacent indices. Reconstruct each passing row's two starts from its own $u$ and $B=3^b$.
 3. **Independent checker.** Recompute inverse residues with extended Euclid for the finite replay. Check the squared integer threshold and both CRT orientations. The panel must give 46 hits, while $(a,b)=(1,1)$ gives $u=2$ and starts 3 and 2. A mutated residue must fail $2^a u\equiv1\pmod{3^b}$. The published $5^m$ grid comparison is a separate adverse test of the qualitative-distribution inference. Write `independent-check.json`.
 4. **Reviewer.** Stop with `endpoint-verdict.md` and the exact unchecked hypothesis or uniform margin. The finite replay supports only the selected panel. A proof of hits at arbitrarily large $H$ for this shrinking rate gives an affirmative answer. A strictly positive uniform lower bound on the original endpoint score would give a negative one.
 
-From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After the producer and independent replay supply the panel, use `snakemath --mathfile Mathfile.yaml run` and `snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP`. The engine packages the scoped integer evidence. The discrepancy proof carries the implication at unbounded $H$.
+From the local evidence directory, use `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan`, and `snakemath --mathfile Mathfile.yaml run --dry-run`. After the producer and independent replay supply the panel, use the packaging commands below. The engine packages the scoped integer evidence. The discrepancy proof carries the implication at unbounded $H$.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
 
 ## Closure target
 
@@ -26,6 +34,10 @@ The existing shrinking-target record gives exact finite counts, and the joint dy
 ## First attack
 
 Use the existing sufficient target $N(H)>0$ for unbounded integer $H$, where $N(H)$ counts $1\le a,b\le H$ satisfying $d^2 H^3\le B^2$. Ask whether the actual carry rules can give a lower bound for hits on these short prefixes. Start from the integer endpoint indicator, bracket the rows where the unit grid permits a hit, and compare it with one available discrepancy estimate using the same $3^b$ moduli and the same exponent range. Use ODskills' bottleneck framing to record any loss from short prefixes or correlations between nested rows. Stop at a source-matched estimate or its first failed hypothesis. A bound giving $N(H)>0$ at unbounded $H$ sends the score to zero through the retained reconstruction.
+
+### Strategy to test
+
+**Use the weakest shrinking target that pays the theorem.** Set $H=\max(a,b)$. Since $H\log 2\le\log(2^a3^b)\le H\log 6$, the endpoint infimum vanishes exactly when for every integer $q\ge1$ there are pairs with $qHd\le3^b$. As $q$ grows these pairs necessarily leave each finite box. Compare a proposed estimate against this integer test first. A gain such as $d/3^b\le1/(H\log H)$ on an unbounded sequence would suffice even if the $H^{-3/2}$ target fails. As a control, the catalogue family $n=2^{3^r}$ has exponents $(3^r,r+1)$ and gives the constant ratio $3/\log 2$ for $r\ge1$. Its infinitely many hits above one never make the ratio diverge. [Catalogue lower-bound construction](https://github.com/google-deepmind/formal-conjectures/blob/339eb89fa3ccad70e71e864ec31b33ec5810345e/FormalConjectures/ErdosProblems/933.lean)
 
 ## Intermediate checks
 

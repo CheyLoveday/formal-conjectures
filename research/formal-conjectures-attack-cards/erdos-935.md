@@ -2,23 +2,11 @@
 
 ## Run directive
 
-1. **Lead.** Freeze exactly the profile $(1,1,10)$ inside the Mahler
-   family $n=8y^2$, $n+1=x^2$, $n+2=10z^2$ with $x,y,z$ positive
-   integers and $\gcd(z,10)=1$. The first-round domain has no height
-   cutoff. Its objective is effective coverage of this already finite
-   slice, using the retained genus-one reduction.
-2. **Producer.** Return the quartic and guarded inverse in `quartic.md`
-   and the controls in `lifts.json`. Key a source row by the literal start
-   $n$ and $(x,y,z)$, and keep any unresolved quartic point by $(y,Y)$.
-   Record the scope of any effective completeness result. The valid row $(x,y,z)=(3,1,1)$ must give
-   $(y,Y)=(1,15)$ and literal defects $(1,1,10)$.
-3. **Independent check.** Recover positive integer square roots and
-   factor the three literal sites. The $y=6,x=17$ control gives
-   $(288,289,290)$ and $(n+2)/10=29$, so it fails the square lift and
-   has third defect $290$. One person may use both paths if the checker
-   uses direct factorization and substitution. Return `review.md` with a complete
-   list of starts for this slice or the first missing effective
-   completeness input.
+**Catalogue declaration** · `Erdos935.erdos_935.parts.iii` at `339eb89`.
+
+1. **Lead.** Pin the catalogue declaration, Bennett's Theorem 1.2 and the erdos-code application below. Select the Mahler family $n=8y^2$, $n+1=x^2$, with positive integers $x,y$ and exact third defect $d(n+2)=10$. Use $(8,9,10)$ and $(288,289,290)$ as the controls. Keep the literal start and ordered square classes on each row.
+2. **Producer.** Write the substitution into Bennett's equations in `transfer.md`. In `lifts.json`, record the squarefree class of $(n+2)/10$ when integral, its square multiplier, and the exact defect of the original third term. Return the decisions for classes $1$ and $29$ and formulate one necessary condition on the varying class.
+3. **Independent checker.** Reconstruct the literal integers by substitution, check the two unit differences in Bennett's order, and factor the original terms. Stop after the two labelled controls and a statement of what would bound the remaining classes. Record the cited theorem, finite arithmetic and open family claim separately in `review.md`.
 
 ## Closure target
 
@@ -53,15 +41,11 @@ ASA’s guarded Pell return can carry the anchor $(8,9)$ and the valuation-one m
 
 ## First attack
 
-Choose the realized profile $(1,1,10)$ and the original Mahler Pell family
-$n=8y^2$, $n+1=x^2$, $x^2-8y^2=1$ with $y>0$. Ask whether the case
-where $(n+2)/10=z^2$ admits an explicit list of all starts. The equations are $x^2-8y^2=1$ and
-$5z^2-4y^2=1$, retaining $\gcd(z,10)=1$ and positivity. Apply the
-ODskills structural-invariants and bottleneck methods to reconstruct the
-literal $n$ and compare the two orbit descriptions before choosing a complete
-point method. Stop at a checked model and its first missing arithmetic
-obligation for this specific slice. Other kernels of $(n+2)/10$ and other
-pair families stay as quantified parts of the original fixed-profile target.
+Apply the fixed-coefficient uniqueness theorem before doing any point search. For the selected slice $n+2=10z^2$ with $\gcd(z,10)=1$, substitute $(a,b,c)=(10,1,2)$ and $(X,Y,Z)=(z,x,2y)$ into $aX^2-bY^2=bY^2-cZ^2=1$. Bennett's Theorem 1.2 gives at most one positive solution for these fixed coefficients. The start $8$ gives $(X,Y,Z)=(1,3,2)$ and passes the defect guard. This lists every start in the slice. The earlier quartic $W^2=5(8y^2+1)(4y^2+1)$, with $W=5xz$, remains a check on the substitution. [Bennett, Theorem 1.2](https://personal.math.ubc.ca/~bennett/paper14.pdf) · [erdos-code application to complete square-class labels](https://github.com/CheyLoveday/erdos-code/blob/f1a1be593acbcfe16fca87429d4e314f0e7dac27/docs/research/e364-global-closure-20261119/REPORT.md#35-bennett-uniqueness-is-a-real-global-constraint-with-a-sharp-limit)
+
+### Strategy to test
+
+For exact third defect 10 write $n+2=10s^3t^2$ with $s$ squarefree and $\gcd(st,10)=1$. Indeed the cofactor after removing the exponent-one primes is powerful and coprime to 10. Now use $(a,b,c)=(10s,1,2)$ and $(X,Y,Z)=(st,x,2y)$. Each fixed $s$ still allows at most one positive point. A known point with $s\nmid X$ rules out that entire label for this profile. Try this first on $s=29$. Then ask what condition on the actual Mahler orbit would force the set of *admitted* $s$ to be finite. Uniqueness per label alone allows infinitely many different labels.
 
 ## Intermediate checks
 
@@ -75,55 +59,27 @@ pair families stay as quantified parts of the original fixed-profile target.
    Bounded product defect on an unbounded sequence therefore allows a
    fixed triple of individual defects by finite pigeonhole. Conversely
    each fixed individual triple bounds the product defect.
-3. **Check the selected Pell slice.** Lift simultaneous solutions with
-   $x,y,z>0$ and $\gcd(z,10)=1$ to the literal triple
-   $(8y^2,x^2,10z^2)$. Verify the two equations recover consecutiveness
-   and that the last term has defect exactly 10. The reverse direction
-   uses the chosen Mahler form and the square assumption on the last
-   cofactor. Classify this guarded slice before testing different kernels
-   or defect triples.
-4. **Separate finiteness from listing the starts.** Put $Y=5xz$. The control $(x,y,z)=(3,1,1)$ maps to $(y,Y)=(1,15)$. The two equations give $Y^2=5(8y^2+1)(4y^2+1)$. The quadratic factors have simple, disjoint roots, so the smooth completion of this double cover has genus one. Siegel’s theorem gives finitely many integral $(y,Y)$, and a fixed positive $y$ determines at most one positive $(x,z)$. This already supplies finiteness for the selected slice. Listing its starts requires an effective completeness argument and the reverse checks in step 3. The larger profile still allows other powerful cofactors. [Siegel’s theorem for integral points](https://www.math.canterbury.ac.nz/~f.voloch/Pdfs/siegelams.pdf)
+3. **Check the reverse map.** For a fixed positive squarefree $s$ coprime to 10, a point of the two Bennett equations gives an admitted start if $Z$ is even, $s\mid X$ and $\gcd(X,10)=1$. Put $y=Z/2,\ t=X/s,\ x=Y$. Then $n=2Z^2=8y^2$, $n+1=Y^2$ and $n+2=10s^3t^2$ has exactly the two exponent-one primes 2 and 5. Positivity fixes the signs.
+4. **Distinguish a bound on labels from a bound on points.** By uniqueness and the inverse, finitely many admitted $s$ give finitely many starts here. Infinitely many admitted labels give distinct starts since $s$ is the unique squarefree class of $(n+2)/10$. Such a family refutes part (iii) at length three. Finiteness on this Mahler family leaves the other fixed profiles and pair families to be covered.
 
 ## Controls and decision
 
-- Positive control. $(x,y,z)=(3,1,1)$ must reconstruct $(8,9,10)$, with
-  individual defects $(1,1,10)$ and exact product defect 5.
-- Adverse control. The next Pell pair $(288,289)$ completes to 290, whose
-  third defect is 290. An adapter that only tests divisibility by 10 would
-  wrongly accept this completion.
-- Qualitative finiteness on this slice follows from intermediate check 4. An explicit
-  classification identifies its starts. An
-  unbounded family with the original fixed profile refutes part (iii).
-  A single occurrence or an incomplete point list records a finite
-  result. A failed guard exposes a mismatch to fix before reuse.
+- **Positive.** At $s=1$ the unique point $(1,3,2)$ gives $(8,9,10)$ with defects $(1,1,10)$, product defect 5 and quartic control $(y,W)=(1,15)$.
+- **Adverse.** At $s=29$, $(X,Y,Z)=(1,17,12)$ gives the two differences $290-289=289-288=1$. The point fails $29\mid X$, and $290=2\cdot5\cdot29$ has defect 290. Bennett's uniqueness excludes any alternative point at that label, including one with the required divisibility.
+- **Decision.** Record one admitted start at label 1 and an all-height rejection at label 29. A proposed filter on further labels must preserve every original start with third defect 10. Supply the first unbounded label condition that it leaves open.
 
 ## Using ODskills and SnakeMath
 
-Use `lamport-plus` to record the two reductions and their downstream
-quantifiers, `derive-structural-invariants` to check the simultaneous
-Pell lift and its map to the quartic, and `audit-computational-evidence` for any integral-point
-certificate. Pin `935.lean` and its `367.lean` dependency at `339eb89`.
-A custom producer would consume the two guarded equations and return
-point candidates, excluded cases and the proof or missing input for
-coverage. The independent checker verifies consecutiveness and factors
-the three source integers directly. Keep the $(8,9,10)$ and
-$(288,289,290)$ decisions with the replay.
+Use `lamport-plus` for the quantified reduction and `derive-structural-invariants` for the ordered coefficients and inverse. Use `audit-computational-evidence` on the two factorization rows. Pin `935.lean` and its `367.lean` dependency at `339eb89`. For a local SnakeMath round, the producer writes the two rows and the checker reads the original triples. Bind both outputs, `transfer.md`, the source revision and evidence hashes to the selected Mathfile. The two arithmetic controls have finite scope. The all-height verdict per fixed label uses the published theorem and its checked substitution.
 
-In a later `snakemath/campaign-v1` Mathfile, bind the exact slice revision
-and hash the model, checker readback and certificate as members.
-From the local packet directory use
-`snakemath --mathfile Mathfile.yaml validate`,
-`snakemath --mathfile Mathfile.yaml plan` and
-`snakemath --mathfile Mathfile.yaml run --dry-run`. The Pell arithmetic
-requires a custom adapter. Package a bounded roster as finite evidence.
-A reviewed argument for an explicit list of all starts requires its own
-claim and coverage check. Once the selected checked artifacts are ready,
-`snakemath --mathfile Mathfile.yaml run --directory results` packages them.
-Read back with `snakemath --mathfile Mathfile.yaml packet verify results/research.zip`.
-[SnakeMath evidence scope and packaging](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/docs/campaigns.md) · [Local campaign commands](README.md#using-odskills-and-snakemath)
+Run `snakemath --mathfile Mathfile.yaml validate`, `snakemath --mathfile Mathfile.yaml plan` and `snakemath --mathfile Mathfile.yaml run --dry-run`. To package the checked files, use the commands below and verify the ZIP in the returned directory. [SnakeMath evidence scope and packaging](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/docs/campaigns.md) · [Local campaign commands](README.md#using-odskills-and-snakemath)
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
 
 ## Handoff
 
-Return the fixed-profile coverage argument, the two-way simultaneous Pell
-lift, and either a complete classification of the chosen slice or its first
-missing input. Record the unaddressed profiles and pair families.
+Return the coefficient-to-start map, controls for labels 1 and 29, and the remaining estimate on varying $s$. Keep the other starting families and defect profiles visible in the statement of scope.

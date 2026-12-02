@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Catalogue declaration** · `Erdos938.erdos_938` at `339eb89`.
+
 1. **Lead.** Lock the pinned norm-two orbit and half-open windows $I_j$.
    Use the finite panel $0\le j\le299$ and squarefree $2\le b\le5000$,
    excluding $b=7$. Label each surviving index with its coverage ceiling.
@@ -63,6 +65,10 @@ error is missing. The fixed-$M$ lower
 density of $G_M$ is a separate obligation. Use the existing finite panel only
 to check that both methods count the same events.
 
+### Strategy to test
+
+**Count only interlopers that could change the answer.** Within the true adjacency interval, test $(x_j-2)^2<b^3u^2<x_j^2-2$ for the additional kernels. Compute the enlarged-window indicator alongside it for comparison with the retained panel. Their only possible extra integer is $x_j^2-1$ after the two known endpoints are assigned to kernels 1 and 7. If that integer is powerful, the three consecutive integers starting at $x_j^2-2$ are all powerful, furnishing an immediate #364 witness once factored. For a density proof using the existing $G_M$, try bounding $|G_M\cap T_M\cap[0,J)|$ directly. Interlopers at an index already killed by a small kernel cost nothing. Compare its upper density with the lower density of $G_M$ before attempting the larger unconditional tail estimate. [#364](erdos-364.md) · [Middle factor on the same orbit](erdos-367.md)
+
 ## Intermediate checks
 
 1. **Bind the orbit.** Lock $x_0=11427$, $x_1=2984191388685$ and
@@ -112,9 +118,14 @@ From the local packet directory use
 `snakemath --mathfile Mathfile.yaml validate`,
 `snakemath --mathfile Mathfile.yaml plan` and
 `snakemath --mathfile Mathfile.yaml run --dry-run`. The orbit producer
-and checker are custom steps. Once their selected artifacts are ready,
-`snakemath --mathfile Mathfile.yaml run --directory results` packages them.
-Read back with `snakemath --mathfile Mathfile.yaml packet verify results/research.zip`.
+and checker are custom steps. Package the checked rows and verify the returned archive.
+
+```sh
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
+```
+
 [SnakeMath bounded trajectories and censored rows](https://github.com/CheyLoveday/SnakeMath/blob/8c11144ec3721eb75d8a26b8869f28c35eb83f28/campaigns/formal-conjectures/p3-followup/README.md) · [Local campaign commands](README.md#using-odskills-and-snakemath)
 
 ## Handoff

@@ -2,6 +2,8 @@
 
 ## Run directive
 
+**Statement in PR #8021** · `Erdos634.erdos_634` at `7d2784d`. The selected proposition is `¬ Erdos634.Triangle.IsCongruentTriangleTileable 284`.
+
 1. **Lead.** Freeze the Lean predicate, the 284-board reduction and one contact relation. For the control pair use the pinned 1,475-tile fixture at $Q=7$, with the intact and missing-origin inputs. Identify a contact by fixture, exact tile placements, directed side, corner or edge point, and grid scale.
 2. **Producer.** Write `contact-bridge.md` with the exact implication from a through-edge contact to admitted mesh witnesses. Record the axial anchor, displacement and both floor/ceiling shifts in `contact-controls.json`. Keep the $9,20,25$ fixture and the $10,21,25$ target templates distinct in these inputs.
 3. **Independent checker.** Recover one genuine T-junction from the exact fixture geometry, then check the cell indices from its literal placements. Compare the intact and deleted-origin outcomes below. Return `review.md` listing the checked contact case, every missing template or sweep premise, and which declaration needs the next bridge. An unresolved geometric premise stops the corresponding transfer.
@@ -17,6 +19,10 @@ The reviewed computer-assisted argument reduces count 284 under the cited classi
 ## First attack
 
 Write a declaration-level crosswalk for the implication from one real tiling of the remaining board to one surviving mesh candidate for each actual tile. Start with initialization and one straight contact component. Spell out the normalization by similarity, vertex ordering or reflection, the directed edge, the real anchor and its floor cell, and the inclusive wall positions. Formulate the one-way condition needed by the sweep. Every real tile must be represented, and every necessary support used by a real tile must have a representative in the next sweep. Check the contact rule at an actual T-junction before writing a generic induction. Freeze the mesh revision, templates, parameters and reference replay used by the receiving statement. [Exact mesh argument](https://github.com/CheyLoveday/erdos-code/blob/4083a536af91aa9eda851e8e08f2729f4a18b012/docs/research/2026-11-28-e634-284/frozen/decisive/MESH-284.md)
+
+### Strategy to test
+
+**Prove the rounding rule on one coordinate first.** For a true anchor $a$ and shift $s$, put $f=Qa-\lfloor Qa\rfloor$. The cell displacement equals $\lfloor f+Qs\rfloor$. Writing $Qs=k+\theta$ with $0\le\theta<1$, it is $k$ when $f<1-\theta$ and $k+1$ otherwise. At $\theta=0$ only $k$ occurs. Test the signed boundary $Qs=-1/2$ at $f=1/4,1/2,3/4$, which must give $-1,0,0$. Use the same actual anchor for every support of the chosen tile and apply the rule to each coordinate. Prove that the mesh admits those witnesses at each sweep. If a fixture survives only by allowing extra rounded neighbours, it can still test preservation; its survival alone cannot establish a real tiling.
 
 ## Intermediate checks
 
@@ -39,14 +45,15 @@ From an isolated round directory, create the selection with `snakemath init`
 if needed. Replace its example with this card’s exact claim and revision.
 Include the source manifest, exact controls and checker output by byte
 length and SHA-256. After the producer and checker supply the members,
-run the following. Use the archive path returned by `run` for verification.
+run the following. Use the output directory returned by `run` for verification.
 
 ```sh
 snakemath --mathfile Mathfile.yaml validate
 snakemath --mathfile Mathfile.yaml plan
 snakemath --mathfile Mathfile.yaml run --dry-run
-snakemath --mathfile Mathfile.yaml run
-snakemath --mathfile Mathfile.yaml packet verify PATH_TO_RESEARCH_ZIP
+snakemath --mathfile Mathfile.yaml run --directory results > packaging.json &&
+  packet_dir=$(python3 -c 'import json; print(json.load(open("packaging.json"))["directory"])') &&
+  snakemath --mathfile Mathfile.yaml packet verify "$packet_dir/research.zip"
 ```
 
 ## Handoff
