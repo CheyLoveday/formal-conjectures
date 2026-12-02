@@ -1,0 +1,19 @@
+{
+  "catalogue": "Matched all 1,276 discriminants, their maximality and the two tabulated exponents.",
+  "seven": {
+    "branches": 353,
+    "first_prime": 701,
+    "last_prime": 3391,
+    "survivors": 0,
+    "trace_positions": 429810068955587
+  },
+  "six": {
+    "branches": 110,
+    "first_prime": 2069,
+    "last_prime": 2909,
+    "survivors": 0,
+    "trace_positions": 2792824812301
+  },
+  "snakemake": "9.20.0",
+  "snakemath_source_revision": "ebd4ca7a74b3e6739f82da404ded960a776e873d"
+}

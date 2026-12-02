@@ -1,0 +1,100 @@
+{
+  "attempts": [
+    {
+      "identity": "existence-a",
+      "lane": "existence",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "integral-a",
+      "lane": "integral",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "arithmetic-a",
+      "lane": "arithmetic",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "analytic-a",
+      "lane": "analytic",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "concentration-a",
+      "lane": "concentration",
+      "reserved": 14400,
+      "state": "qualified"
+    }
+  ],
+  "budget": {
+    "per_lane": 4,
+    "seconds_per_attempt": 14400,
+    "total_attempts": 20,
+    "total_seconds": 288000
+  },
+  "campaign": "Ordinary-mod-four-single-ordinate-intake",
+  "campaign_sha256": "49da7c822664749529557accefcafe3a54cef62593fee48694221c3f3f1c22ba",
+  "dispatch": "NOT_REQUESTED",
+  "execution_engine": "Snakemake",
+  "lanes": [
+    {
+      "lane": "existence",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+        "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "integral",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour-ordinate/questions/integral",
+        "revision": "0dd5a54365795de4bb889bfad64706d4073e8326a9c33b4ee416f92de8d01883",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "arithmetic",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour-ordinate/questions/arithmetic",
+        "revision": "32c8586555fb7613961b0f84976b6d0d8c62b99b18ec68ddfb0661fadaa4dd5b",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "analytic",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour-ordinate/questions/analytic",
+        "revision": "7abf39261b4c51c4ffc5bfa297f0bb44680a249f5fa78722c89b7c716e92ecdc",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "concentration",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour-ordinate/questions/concentration",
+        "revision": "ef7ce30c330878dd2210bc5c16d25028f764a9f16d5a034e1da59f2a0efb5fb4",
+        "scope": "universal",
+        "witness": null
+      }
+    }
+  ],
+  "owner_acceptance": "NOT_REQUESTED",
+  "provider_budget_usd": 0,
+  "recorded_events": 10,
+  "schema": "snakemath/status-v1"
+}

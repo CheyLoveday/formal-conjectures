@@ -1,0 +1,7 @@
+[
+  "controls passed",
+  "Exponent 7: all 353 primes 701..3391, 429810068955587 nonnegative traces before sieving, zero survivors.",
+  "exponent 6, known trace 122958, direct hits 873\nexponent 7, known trace 459199, direct hits 1001",
+  "Exponent 6: all 110 primes 2069..2909, 2792824812301 nonnegative traces before sieving, zero survivors.",
+  "prime branches 353\nEuler criterion comparisons 13982330\nword-bit comparisons 16130688\nwheel residues checked 19399380"
+]

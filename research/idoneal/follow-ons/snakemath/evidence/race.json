@@ -1,0 +1,25 @@
+{
+  "census_count": 3130,
+  "duplicate_bracket_control": "rejected",
+  "finite_certificate": "FLINT 3.4.0: certified all 3130 positive beta-zero brackets below height 3000; baseline < 0.15557.",
+  "minimum_pair_center_gap_units": 12864,
+  "minimum_pair_to_zero_gap_units": 1646330,
+  "nonpositive_mass_upper": "295277/6250000",
+  "pair_frequencies": 1957201,
+  "positive_lower_log_density": "5954723/6250000",
+  "positive_ordinates": 1399,
+  "scale": 4398046511104,
+  "smaller_direct_crosscheck": {
+    "census_count": null,
+    "finite_certificate": "FLINT 3.4.0: 203 disjoint beta-zero brackets, 41209 signed positive pair-frequency exclusions, baseline < 0.15557.",
+    "minimum_pair_center_gap_units": 1143865,
+    "minimum_pair_to_zero_gap_units": null,
+    "nonpositive_mass_upper": "5806139/100000000",
+    "pair_frequencies": 41209,
+    "positive_lower_log_density": "94193861/100000000",
+    "positive_ordinates": 203,
+    "scale": 4398046511104,
+    "variance_upper": "62349/400000"
+  },
+  "variance_upper": "62349/400000"
+}

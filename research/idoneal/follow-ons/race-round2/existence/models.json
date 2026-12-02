@@ -1,0 +1,9 @@
+{
+  "high_multiple_extensions": 63,
+  "last_cost_upper": "97/79228162514264337593543950336",
+  "logarithmic_cost_bounds": 12,
+  "midpoint_control": "nonextreme",
+  "scope": "synthetic arithmetic controls",
+  "signed_progression_rows": 63,
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "centers_sha256": "00805cf2f60300b456a4d04a504dfc09398da071b6f2fc8bb986ab9c1454921e",
+  "coefficient_height": 362678528,
+  "critical_time_interval": [
+    "0.00133666944130",
+    "0.00133666944240"
+  ],
+  "dyadic_bits": 2304,
+  "kernel_order": 500001,
+  "ordinates": 64,
+  "required_height": 1000001,
+  "strict_endpoint_margin": "1e-11"
+}

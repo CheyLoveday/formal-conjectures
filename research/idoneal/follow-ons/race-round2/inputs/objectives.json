@@ -1,0 +1,6 @@
+{
+  "existence": "theorem rubinstein_sarnak_unconditional_chebyshev_bias :\n    \u2203 \u03b4 : \u211d, (1 : \u211d) / 2 < \u03b4 \u2227 \u03b4 < 1 \u2227 Set.HasLogDensity chebyshevModFourLeadSet \u03b4 ",
+  "lead": "Under Dirichlet GRH, bound the lower logarithmic density of the strict ordinary mod-four prime race by a certified constant greater than 0.95275568.",
+  "reverse": "Under Dirichlet GRH, bound the lower logarithmic density of the strict reverse ordinary mod-four prime race by an explicit positive constant.",
+  "spectrum": "Certify bounded integer independence for the first 32 positive Dirichlet beta-zero ordinates, and quantify the corresponding distributional comparison."
+}

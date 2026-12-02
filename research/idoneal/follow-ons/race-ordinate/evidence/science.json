@@ -1,0 +1,450 @@
+{
+  "analytic": {
+    "cantelli_strict_lead_lower_a_le_one": "3600000000/5855767987",
+    "derivative_parameter_interval": [
+      "1/4",
+      "1"
+    ],
+    "first_ordinate_lower": "413756458185/68719476736",
+    "negative_derivative_lower": "495676429/1442500000",
+    "parameter_averaged_small_ball_factor": 6,
+    "positive_certified_ordinates": 3130,
+    "round2_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+    "weighted_variance_upper_a_le_one": "2255767987/14400000000"
+  },
+  "arithmetic": {
+    "census_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+    "centers": 31,
+    "dyadic_maximum_denominator": 2147483648,
+    "fresh_primes": [
+      1000003,
+      1000381
+    ],
+    "matched_dyadic_pairs": 15,
+    "maximum_native_error_fresh_and_dyadic": [
+      "13156632091183/4399317546545709056",
+      "658283174388303/576460752303423488"
+    ],
+    "missing_partner_control": "index strictly greater than one",
+    "scope": "rational controls using finite beta-bracket centers as target locations",
+    "tested_suffixes": 28
+  },
+  "atom": {
+    "atom_and_gap_strict_upper": "48281791/1562500000",
+    "interval_half_width": "1/20000",
+    "interval_mass_strict_upper": "30908511/1000000000",
+    "negative_haar_mass_strict_lower": "1/100000000",
+    "tilt_mean_upper": "17/500000"
+  },
+  "concentration": {
+    "adverse_control": "rejected",
+    "atom_upper": "30913/1000000",
+    "beyond_census_variance_upper": "909873431/1000000000000",
+    "census_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+    "group_ends": [
+      1,
+      5,
+      100,
+      2713
+    ],
+    "head_cutoff": 2650,
+    "head_polynomial_second_moment_upper": "23542240351/1000000000000",
+    "head_residual_variance_upper": "1014715931/1000000000000",
+    "high_pair_energy_upper": "409929/250000000000",
+    "high_plus_high_pairs_reaching_3000": 1658763,
+    "nonpositive_mass_upper": "30913/1000000",
+    "ordinary_density_gap_upper": "30913/1000000",
+    "spectral_check": {
+      "initial_block": 100,
+      "linear_block": 2613,
+      "matched_singletons": 2713,
+      "minimum_mode_margin": 27,
+      "minimum_zero_margin": 16506,
+      "positive_modes": 93629782
+    },
+    "strict_lead_lower": "969087/1000000",
+    "unknown_covariance_abs_upper": "60491249/1000000000000",
+    "variance_upper": "77785103/500000000",
+    "witness_rows_10000": [
+      [
+        12484,
+        9337,
+        9853,
+        9946,
+        11230,
+        -7078,
+        -11445,
+        -10663,
+        -4777,
+        -8811,
+        -4026
+      ],
+      [
+        1263,
+        3313,
+        4652,
+        3801,
+        -4328,
+        -1509,
+        6125,
+        5411,
+        3386,
+        5686,
+        2272
+      ],
+      [
+        1768,
+        8223,
+        2992,
+        2726,
+        -3430,
+        5009,
+        8583,
+        8128,
+        515,
+        1063,
+        389
+      ]
+    ],
+    "witness_scale_10000": 26362
+  },
+  "order": {
+    "first_tie": 5,
+    "integrated_lower": "92221601/50000000",
+    "integrated_upper": "107778399/50000000",
+    "last_checked_tie": 26921,
+    "nonempty_ties_after_prime": 10,
+    "prime_limit": 500000,
+    "uniform_derivative_margin_above_half": "772317641/1602050000000"
+  },
+  "ordinate": {
+    "coarse_one": {
+      "attaining_indices": [
+        51
+      ],
+      "competitors": 3129,
+      "first_witness": {
+        "absolute_grid_residual": 277609,
+        "denominator": 548044,
+        "index": 51,
+        "left": [
+          3063,
+          50941
+        ],
+        "numerator": 32953,
+        "radius_units": 580997,
+        "right": [
+          29890,
+          497103
+        ]
+      },
+      "minimum_compatible_denominator": 548044,
+      "next_competitor_denominator": 1234645
+    },
+    "farey_table_sha256": "92ce5086d8dce53b455c5efa08af32b5cd5daa1a5b804c5648b60e5d9da19ce7",
+    "fine_bits": 256,
+    "fine_one": {
+      "attaining_indices": [
+        129
+      ],
+      "competitors": 3129,
+      "first_witness": {
+        "absolute_grid_residual": 10051035191287988767554689340694797970,
+        "denominator": 65922662871381649324737538388517234423,
+        "index": 129,
+        "left": [
+          1715307473138889427285618149100070479,
+          59062624934216925176826186179472659846
+        ],
+        "numerator": 1914537939999123546776056537843245983,
+        "radius_units": 67837200811380772871513594926360480406,
+        "right": [
+          199230466860234119490438388743175504,
+          6860037937164724147911352209044574577
+        ]
+      },
+      "minimum_compatible_denominator": 65922662871381649324737538388517234423,
+      "next_competitor_denominator": 130529712365180289187803007395413592378
+    },
+    "fine_sha256": "9b99791d70911f248691fd07b6a2697c92736f59552831783dba7b69398f6ba6",
+    "global": {
+      "census_alone_global_one": 498,
+      "census_alone_global_two_positive": 499,
+      "hardy_abs_lower": "2^-40",
+      "known_zero_control": "rejected",
+      "one_checks": {
+        "enclosures": 10163,
+        "negative": 5078,
+        "positive": 5085
+      },
+      "one_k_cap": 4096,
+      "two_positive_checks": {
+        "enclosures": 8402,
+        "negative": 4115,
+        "positive": 4287
+      },
+      "two_positive_k_cap": 544
+    },
+    "parent_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+    "positive_zero_count": 3130,
+    "seed_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+    "two": {
+      "cap": 640,
+      "discarded_margin_lower": 13240206660640,
+      "mixed": {
+        "candidate_pairs": 4608598991,
+        "hits": 0,
+        "margin_units": 1386,
+        "witness_k_i_j_a_b_distance": [
+          375,
+          2667,
+          686,
+          52,
+          -163,
+          1976
+        ]
+      },
+      "plus": {
+        "candidate_pairs": 46238964,
+        "hits": 0,
+        "margin_units": 172751,
+        "witness_k_i_j_a_b_distance": [
+          386,
+          14,
+          2153,
+          4,
+          1,
+          173142
+        ]
+      }
+    }
+  },
+  "positive": {
+    "adverse_controls": "three distinct, three repeated, and near-singletons on both sides detected",
+    "direct_control": {
+      "full_multisets_including_empty": 992596,
+      "gap_lower_units": "277241950862145561129957",
+      "gap_upper_units": "277241950862145561130025",
+      "guard_bits": 14,
+      "max_multiplier": 32
+    },
+    "dyadic_bits": 96,
+    "global_gap_lower": "228069072140315/39614081257132168796771975168",
+    "global_gap_upper": "114034536070225/19807040628566084398385987584",
+    "multiplier_interval": [
+      1,
+      112
+    ],
+    "positive_sum_guard": "1/4294967296",
+    "refined_centers_including_sentinel": 544,
+    "refined_centers_sha256": "e285e94af28c65ddaca2bd3d69be8b0c239c0900eb1eeae728984b0198d1d24f",
+    "round2_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+    "search": {
+      "eligible_other_ordinates": 542,
+      "gap_lower_units": "456138144280630",
+      "gap_upper_units": "456138144280900",
+      "indexed_probes_including_wrap": 17469302,
+      "maximum_terms_within_guard": 65,
+      "screen_hits_in_range": 841596,
+      "streamed_half_sums": 885580231,
+      "witness_multiplier": 111,
+      "witness_ordinate_indices": [
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10,
+        10,
+        13,
+        13,
+        15,
+        17,
+        32,
+        36
+      ]
+    }
+  },
+  "signed": {
+    "attaining_multiplier": 91,
+    "brute_force_control": "17 choices to fourth power at seven targets",
+    "competitors": 3129,
+    "dyadic_precision_bits": 48,
+    "integer_center_distances_by_k": [
+      10221,
+      12012,
+      34842,
+      36858,
+      16634,
+      19102,
+      4500,
+      10021,
+      10758,
+      5879,
+      57980,
+      18506,
+      5380,
+      12638,
+      3980,
+      9477,
+      50343,
+      35424,
+      28348,
+      83010,
+      3279,
+      42616,
+      9163,
+      6591,
+      17232,
+      6409,
+      6523,
+      6571,
+      2210,
+      15247,
+      16829,
+      14536,
+      17209,
+      3486,
+      12226,
+      2440,
+      23007,
+      15695,
+      5882,
+      38351,
+      1413,
+      2215,
+      35326,
+      2483,
+      17558,
+      3329,
+      10643,
+      4215,
+      11385,
+      10553,
+      10346,
+      943,
+      16788,
+      28058,
+      27275,
+      22489,
+      19099,
+      17952,
+      16239,
+      16469,
+      58033,
+      63879,
+      35547,
+      16138,
+      1094,
+      370,
+      27752,
+      22862,
+      4645,
+      17649,
+      5735,
+      6120,
+      37147,
+      24770,
+      7253,
+      24686,
+      9155,
+      7957,
+      15542,
+      7104,
+      8820,
+      28982,
+      921,
+      26813,
+      8544,
+      5643,
+      32907,
+      27618,
+      56787,
+      24256,
+      152,
+      17228,
+      9892,
+      10860,
+      7619,
+      12324,
+      55813,
+      18699,
+      22910,
+      11083,
+      57069,
+      25540,
+      7037,
+      4013,
+      12519,
+      3911,
+      22896,
+      18105,
+      11240,
+      50725,
+      48590,
+      38824,
+      11930,
+      76646,
+      23235,
+      59685,
+      7065,
+      32149,
+      25073,
+      17410,
+      11608,
+      13348,
+      72081,
+      12975,
+      32160,
+      32200,
+      17913,
+      2687
+    ],
+    "maximum_number_of_signed_summands": 4,
+    "minimum_interval_margin_units": 57,
+    "pair_entries": 9793771,
+    "planted_mixed_relation": "detected",
+    "refined_census_sha256": "9b99791d70911f248691fd07b6a2697c92736f59552831783dba7b69398f6ba6",
+    "target_multipliers": [
+      1,
+      128
+    ]
+  },
+  "source": {
+    "commit": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+    "previous_campaign": {
+      "byte_identical_exports": true,
+      "mutation_rejected": true,
+      "native_state": "VERIFIED",
+      "output_digests": {
+        "assessment.json": "914d53d66cec8b1b5924964bda8780179199a3cf3be6124c07f9e33f4fa590d2",
+        "plan.json": "e9d5229c59dacab30fbc3b53b4b6d54f353025a9342976d51a78136f4643196a",
+        "research.zip": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d"
+      },
+      "scientific_outputs": 8
+    },
+    "signature_sha256": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87"
+  },
+  "translations": {
+    "after_axis_deletion_has_low_vertex": true,
+    "axis_block_sizes": [
+      2,
+      96
+    ],
+    "exact_hulls_checked": 190,
+    "full_spectrum_has_low_vertex_control": false,
+    "integer_group_deletion_checks": 385,
+    "model": "rank two axis and line, and finite rational cyclic controls"
+  }
+}

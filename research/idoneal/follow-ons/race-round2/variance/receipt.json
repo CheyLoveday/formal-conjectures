@@ -1,0 +1,6 @@
+{
+  "cutoff": 24000000,
+  "linear_sum_upper": "155567980/1000000000",
+  "multiplicity_excess_upper": "13416001914301/6028800000000000000",
+  "variance_upper": "155570206/1000000000"
+}

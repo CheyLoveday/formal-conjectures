@@ -1,0 +1,66 @@
+"""Two-target local research campaign. The working directory receives replay evidence."""
+import os
+import subprocess
+import sys
+import json
+from pathlib import Path
+from snakemake.utils import min_version
+min_version("9.20.0")
+HERE = Path(workflow.basedir)
+REPO = Path(os.environ.get("FORMAL_CONJECTURES_SOURCE") or HERE.parents[3]).resolve()
+SM = Path(os.environ["SNAKEMATH_SOURCE"]).resolve()
+sys.path.insert(0, str(SM / "src"))
+from snakemath.adapters.formal_conjectures import declaration
+from snakemath.core.wire import encode
+from snakemath import application
+
+MATHFILE = str(HERE / "Mathfile.yaml")
+SOURCE = str(HERE / "source-lock.json")
+CPP = str(HERE / "replication/verify.cpp")
+BANDS = str(HERE / "class-bands/bands.py")
+EDGES = (701, 1500, 1800, 2050, 2250, 2425, 2575, 2700, 2825, 2950, 3050, 3140, 3230, 3310, 3401)
+
+rule all:
+    input: "trace-summary.json", "bands.json"
+
+rule intake:
+    input: MATHFILE, SOURCE
+    output: "intake.json"
+    run:
+        plan = application.load_campaign(Path(input[0]))
+        selection = application.selected_files(plan)
+        result = declaration(REPO, json.loads(selection["source-lock.json"]))
+        Path(output[0]).write_bytes(encode({"declaration":result,"plan":application.plan(plan,())}))
+
+rule build:
+    input: CPP, "intake.json"
+    output: "trace-check"
+    run:
+        subprocess.run(["clang++","-O3","-std=c++17",input[0],"-o",output[0]],check=True)
+
+rule traces:
+    input: "trace-check"
+    output: "trace/{i}.csv"
+    wildcard_constraints: i="[0-9]+"
+    run:
+        i = int(wildcards.i)
+        with open(output[0],"w") as f:
+            subprocess.run(["./"+input[0],"7",str(EDGES[i]),str(EDGES[i+1]-1)],stdout=f,check=True)
+
+rule bands:
+    input: BANDS, "intake.json"
+    output: "bands.json"
+    run:
+        with open(output[0],"w") as f:
+            subprocess.run([sys.executable,"-B",input[0]],stdout=f,check=True)
+
+rule collect:
+    input: expand("trace/{i}.csv", i=range(len(EDGES)-1))
+    output: "trace-summary.json"
+    run:
+        from math import isqrt
+        rows=[list(map(int,line.split(","))) for name in input for line in Path(name).read_text().splitlines()]
+        qs=[q for q in range(701,3401) if all(q%d for d in range(2,isqrt(q)+1))]
+        if len(qs)!=353 or [r[0] for r in rows]!=qs or any(len(r)!=3 or r[1]!=isqrt(4*r[0]**7-31*10**19) or r[2]!=0 for r in rows):
+            raise ValueError("Incomplete partition, incorrect trace limit, or surviving trace")
+        Path(output[0]).write_bytes(encode({"exponent":7,"rows":rows,"primes":len(qs),"survivors":0}))

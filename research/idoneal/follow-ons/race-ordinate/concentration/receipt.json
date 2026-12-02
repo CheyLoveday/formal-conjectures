@@ -1,0 +1,72 @@
+{
+  "adverse_control": "rejected",
+  "atom_upper": "30913/1000000",
+  "beyond_census_variance_upper": "909873431/1000000000000",
+  "census_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+  "group_ends": [
+    1,
+    5,
+    100,
+    2713
+  ],
+  "head_cutoff": 2650,
+  "head_polynomial_second_moment_upper": "23542240351/1000000000000",
+  "head_residual_variance_upper": "1014715931/1000000000000",
+  "high_pair_energy_upper": "409929/250000000000",
+  "high_plus_high_pairs_reaching_3000": 1658763,
+  "nonpositive_mass_upper": "30913/1000000",
+  "ordinary_density_gap_upper": "30913/1000000",
+  "spectral_check": {
+    "initial_block": 100,
+    "linear_block": 2613,
+    "matched_singletons": 2713,
+    "minimum_mode_margin": 27,
+    "minimum_zero_margin": 16506,
+    "positive_modes": 93629782
+  },
+  "strict_lead_lower": "969087/1000000",
+  "unknown_covariance_abs_upper": "60491249/1000000000000",
+  "variance_upper": "77785103/500000000",
+  "witness_rows_10000": [
+    [
+      12484,
+      9337,
+      9853,
+      9946,
+      11230,
+      -7078,
+      -11445,
+      -10663,
+      -4777,
+      -8811,
+      -4026
+    ],
+    [
+      1263,
+      3313,
+      4652,
+      3801,
+      -4328,
+      -1509,
+      6125,
+      5411,
+      3386,
+      5686,
+      2272
+    ],
+    [
+      1768,
+      8223,
+      2992,
+      2726,
+      -3430,
+      5009,
+      8583,
+      8128,
+      515,
+      1063,
+      389
+    ]
+  ],
+  "witness_scale_10000": 26362
+}

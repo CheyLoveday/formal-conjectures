@@ -1,0 +1,9 @@
+{
+  "degree": 22,
+  "ordinates": 9,
+  "spectral_vectors": 2300409629,
+  "bernstein_leaves": 58,
+  "maximum_subdivision_depth": 17,
+  "negative_weighted_mean_lower": "3/2500000",
+  "strict_reverse_lower": "1/100000000"
+}

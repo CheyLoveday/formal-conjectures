@@ -1,0 +1,49 @@
+{
+  "declaration": {
+    "commit": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+    "declaration": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+    "file_sha256": "2d34c2d0bcf01e146f811107ece5dceedf94325834c308e148d6d935d7e4f17b",
+    "owner": "CheyLoveday/formal-conjectures",
+    "path": "FormalConjectures/Wikipedia/ChebyshevBias.lean",
+    "signature": "theorem rubinstein_sarnak_unconditional_chebyshev_bias :\n    \u2203 \u03b4 : \u211d, (1 : \u211d) / 2 < \u03b4 \u2227 \u03b4 < 1 \u2227 Set.HasLogDensity chebyshevModFourLeadSet \u03b4 ",
+    "signature_sha256": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+    "source_category": "research open"
+  },
+  "plan": {
+    "attempts": [],
+    "budget": {
+      "per_lane": 3,
+      "seconds_per_attempt": 14400,
+      "total_attempts": 6,
+      "total_seconds": 86400
+    },
+    "campaign": "Idoneal-exponent7-and-prime-race",
+    "campaign_sha256": "97c0e406c436b1bcc71813ba4dcafe31adcf8059c9a549f1b417fc0104cbbbed",
+    "dispatch": "NOT_REQUESTED",
+    "execution_engine": "Snakemake",
+    "lanes": [
+      {
+        "lane": "field",
+        "stop": null,
+        "target": {
+          "claim": "fundamental/exponent-seven",
+          "revision": "24e953a52fa2892362b97a95c1994ef83e6bcbf1e2abcaea195257ce25220834",
+          "scope": "universal",
+          "witness": null
+        }
+      },
+      {
+        "lane": "race",
+        "stop": null,
+        "target": {
+          "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+          "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+          "scope": "universal",
+          "witness": null
+        }
+      }
+    ],
+    "provider_budget_usd": 0,
+    "schema": "snakemath/plan-v1"
+  }
+}

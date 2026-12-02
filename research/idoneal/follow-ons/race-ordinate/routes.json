@@ -1,0 +1,155 @@
+[
+  {
+    "evidence": "inputs/round2.zip",
+    "kind": "reviewed_argument",
+    "lane": "inputs",
+    "premises": [],
+    "scope": "universal",
+    "statement": "The retained ordinary beta explicit formula, Dirichlet GRH hypothesis, zero-census and moment inputs are those of the pinned previous packet."
+  },
+  {
+    "evidence": "translations/README.md",
+    "kind": "reviewed_argument",
+    "lane": "tail",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "Any Haar atom of mass p forces integral tail index at most floor(1/p) at every cutoff and eventual stabilization of those subgroups."
+  },
+  {
+    "evidence": "translations/README.md",
+    "kind": "reviewed_argument",
+    "lane": "masked",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "An extreme signed ordinate after deleting finitely many fixed rational subspaces suffices for atomlessness, provided the surviving spectrum is nonempty."
+  },
+  {
+    "evidence": "arithmetic/README.md",
+    "kind": "reviewed_argument",
+    "lane": "annular",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "If there is an atom of mass p, every subpower lower cutoff eventually gives finite-band index at most floor(1/p)."
+  },
+  {
+    "evidence": "arithmetic/README.md",
+    "kind": "reviewed_argument",
+    "lane": "models",
+    "premises": [
+      "inputs",
+      "tail"
+    ],
+    "scope": "universal",
+    "statement": "Smooth counting and the stated correlation tests admit perturbed spectra with identical finite prefix and opposite tail index behavior."
+  },
+  {
+    "evidence": "ordinate/receipt.json",
+    "kind": "finite_check",
+    "lane": "one",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "finite",
+    "statement": "In the 3130-ordinate census the least denominator compatible with a first-to-other positive ordinate ratio interval is 65922662871381649324737538388517234423."
+  },
+  {
+    "evidence": "ordinate/receipt.json",
+    "kind": "finite_check",
+    "lane": "two",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "finite",
+    "statement": "The signed two-competitor first-ordinate test through height 3000 excludes every k at most 640."
+  },
+  {
+    "evidence": "ordinate/README.md",
+    "kind": "reviewed_argument",
+    "lane": "global-small",
+    "premises": [
+      "one",
+      "two",
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "The first beta ordinate has no one-competitor dominant relation at k at most 4096 or two-positive-competitor dominant relation at k at most 544 anywhere in the spectrum."
+  },
+  {
+    "evidence": "positive/README.md",
+    "kind": "reviewed_argument",
+    "lane": "global-positive",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "The first beta ordinate admits no nonnegative integral representation of k times itself by other positive ordinates for any k from 1 through 112."
+  },
+  {
+    "evidence": "concentration/README.md",
+    "kind": "reviewed_argument",
+    "lane": "ordinary-lead",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "The strict ordinary mod-four lead has lower logarithmic density at least 0.969087 under the retained hypotheses."
+  },
+  {
+    "evidence": "concentration/ATOM.md",
+    "kind": "reviewed_argument",
+    "lane": "atom-bound",
+    "premises": [
+      "inputs",
+      "ordinary-lead"
+    ],
+    "scope": "universal",
+    "statement": "The Haar atom at zero and the gap between upper and lower strict-lead densities are strictly less than 0.03090034624."
+  },
+  {
+    "evidence": "analytic/README.md",
+    "kind": "reviewed_argument",
+    "lane": "weights",
+    "premises": [
+      "inputs"
+    ],
+    "scope": "universal",
+    "statement": "Under the stated arithmetic inputs all but countably many weights p^theta for theta greater than minus one half have atomless limiting logarithmic laws."
+  },
+  {
+    "evidence": "analytic/README.md",
+    "kind": "reviewed_argument",
+    "lane": "jump",
+    "premises": [
+      "weights"
+    ],
+    "scope": "universal",
+    "statement": "The ordinary zero atom is the jump at theta zero between the one-sided limits of the weighted lead probabilities."
+  },
+  {
+    "evidence": "analytic/ORDINARY.md",
+    "kind": "reviewed_argument",
+    "lane": "integral-order",
+    "premises": [
+      "inputs",
+      "weights"
+    ],
+    "scope": "universal",
+    "statement": "The normalized integral of the ordinary count difference lies strictly between 1.844432020 and 2.155567980 at every sufficiently large x, under the analytic inputs."
+  },
+  {
+    "evidence": "signed/README.md",
+    "kind": "finite_check",
+    "lane": "signed-four",
+    "premises": [
+      "one"
+    ],
+    "scope": "finite",
+    "statement": "The first 128 multiples of the first beta ordinate are separated by at least 57 times 2^-48 from every sum of at most four signed other ordinates in the height 3000 census."
+  }
+]

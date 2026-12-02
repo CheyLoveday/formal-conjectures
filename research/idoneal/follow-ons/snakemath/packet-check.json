@@ -1,0 +1,116 @@
+{
+  "assessment": {
+    "admission_policy_sha256": "16efd5de97091dc3cca538af0f686bf1f1c24ebb26ee57985abd2ee6a3fac855",
+    "blocked": {
+      "2dd45d60fc44c9249c74b579070fe7732650ae25a8f8c4a50eaf27dcdc607750": "ADMISSION_MISSING",
+      "48566426e0c353dd6645059a26272369ef07dd05676ae339409843a2bd278709": "ADMISSION_MISSING",
+      "50a850c282964bb11ad87f3274bdb414f1bb3aa53e8ae9b67cd8d43e62c2ce13": "ADMISSION_MISSING",
+      "5fc1582981a409d3186645d6591c5ac1193636db79255a0a2b8200d12faa5063": "ADMISSION_MISSING",
+      "6bc4d40e26623f9644f225537c876686f691cfe4b000304af255453b6f951402": "ADMISSION_MISSING",
+      "84480141e746b9631c4b0673b12c54a9fa7fec9859383125cb97c00eab10c500": "ADMISSION_MISSING",
+      "8ce554528641b2b787e3f99d4f585bf87d3bb68f3b5bb3f9f9954ad4f6ebd25b": "ADMISSION_MISSING",
+      "8edc95249b1954feda1118e793d5f0d5bbda0849ffe2acd53db856c84bea229a": "ADMISSION_MISSING",
+      "a4adbf12508425100612bf552f6d9206523eac4e4e82d94693434bc1afa40b68": "ADMISSION_MISSING",
+      "a7519c6c00b5283f00ec0c3cf96f9c00fdfb629908c795b48f81521805964a36": "ADMISSION_MISSING",
+      "a9cd119e30f607ded5ab78a050da9d6f0feb8f00757f85b1aab5f7a82a807bf8": "ADMISSION_MISSING",
+      "c4b2fb15d369ffbb0ff12b752ac450f4893bd003248da41a1d0ca4c4275b5717": "ADMISSION_MISSING",
+      "db9a8854baffe993af30216307e4f21d69213c7db0a66ba90c8bbac8aeafdcb5": "ADMISSION_MISSING",
+      "f6d77d7d281e412f2f3894646cf330de73eba057d016418498d0485b7d7d9fef": "ADMISSION_MISSING",
+      "f8eff971e5d458321ee838488ee01aa98de92133eb98b1f7908ed306229ad16b": "ADMISSION_MISSING"
+    },
+    "campaign_sha256": "ae72a46be0d9b8763e8374f37caa418c410237d5e446e8e769a46017e19f85d9",
+    "claims": [
+      {
+        "grounded": false,
+        "lane": "six-traces"
+      },
+      {
+        "grounded": false,
+        "lane": "seven-traces"
+      },
+      {
+        "grounded": false,
+        "lane": "positive-list"
+      },
+      {
+        "grounded": false,
+        "lane": "class-bands"
+      },
+      {
+        "grounded": false,
+        "lane": "race-zeros"
+      },
+      {
+        "grounded": false,
+        "lane": "ekn"
+      },
+      {
+        "grounded": false,
+        "lane": "yu-six"
+      },
+      {
+        "grounded": false,
+        "lane": "yu-seven"
+      },
+      {
+        "grounded": false,
+        "lane": "order-reduction"
+      },
+      {
+        "grounded": false,
+        "lane": "race-analysis"
+      },
+      {
+        "grounded": false,
+        "lane": "field-six"
+      },
+      {
+        "grounded": false,
+        "lane": "field"
+      },
+      {
+        "grounded": false,
+        "lane": "orders-six"
+      },
+      {
+        "grounded": false,
+        "lane": "orders-seven"
+      },
+      {
+        "grounded": false,
+        "lane": "race-lower"
+      },
+      {
+        "grounded": false,
+        "lane": "race"
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v1",
+    "supported": []
+  },
+  "byte_identical": true,
+  "export": {
+    "archive_sha256": "c452d2827d33f1676c0964fca8f6fa661dea6798ec036eb6ffbf0bcdbe1ef297",
+    "bytes": 297779,
+    "campaign_sha256": "ae72a46be0d9b8763e8374f37caa418c410237d5e446e8e769a46017e19f85d9",
+    "operation": "export",
+    "release": "NOT_REQUESTED",
+    "schema": "snakemath/packet-result-v1"
+  },
+  "global_prime_race_closing_routes": 0,
+  "independent_exports": 2,
+  "one_byte_mutation": "rejected",
+  "schema": "idoneal/local-return-check-v1",
+  "selected_files": 51,
+  "selection_sha256": "0b26949446f6f356059913d9ea6a422a3688b9d164bf4c14a4b0c0198ece5d5e",
+  "snakemath_revision": "ebd4ca7a74b3e6739f82da404ded960a776e873d",
+  "validation": {
+    "campaign": "Idoneal-research-return",
+    "campaign_sha256": "ae72a46be0d9b8763e8374f37caa418c410237d5e446e8e769a46017e19f85d9",
+    "claims": 16,
+    "git_source": "NOT_RUN",
+    "schema": "snakemath/validation-v1",
+    "verified_packet_members": 52
+  }
+}

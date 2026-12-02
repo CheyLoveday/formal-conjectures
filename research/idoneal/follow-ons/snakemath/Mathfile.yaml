@@ -1,0 +1,30 @@
+schema: snakemath/campaign-v1
+campaign: Idoneal-exponent7-and-prime-race
+claims:
+- lane: field
+  claim: fundamental/exponent-seven
+  revision: 24e953a52fa2892362b97a95c1994ef83e6bcbf1e2abcaea195257ce25220834
+  scope: universal
+- lane: race
+  claim: ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias
+  revision: add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87
+  scope: universal
+budget:
+  per_lane: 3
+  total_attempts: 6
+  seconds_per_attempt: 14400
+  total_seconds: 86400
+derivations: []
+members:
+  targets.json:
+    bytes: 774
+    sha256: cbbc6fbfcbd2e87784385ccd8e514809b8f6e0513f8a3a728380b10df09d8f29
+  source-lock.json:
+    bytes: 733
+    sha256: 95303c79484e1e2b9ec1a6b8b14397152bbca0c16d656e11105da8f0539884fa
+  replication/verify.cpp:
+    bytes: 4265
+    sha256: 5f5612d9ddf3303ae60551ca56d55502947e3a0f97bc1bed6e80b70cb73e01f5
+  class-bands/bands.py:
+    bytes: 4397
+    sha256: 055b8a4205337ba59ed26c8b72feeb9dfce64e9b35e0ed5c6db0ad0785dec0ee

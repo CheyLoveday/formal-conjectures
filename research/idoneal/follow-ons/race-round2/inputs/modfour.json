@@ -1,0 +1,15 @@
+{
+  "commit": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+  "path": "FormalConjectures/Wikipedia/ChebyshevBias.lean",
+  "source_owner": "CheyLoveday/formal-conjectures",
+  "declaration": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+  "bytes": 5657,
+  "sha256": "2d34c2d0bcf01e146f811107ece5dceedf94325834c308e148d6d935d7e4f17b",
+  "git_blob": "460b5a1079d76a9bd226aef57bb1bcaad3fe7b6e",
+  "signature_bytes_half_open": [
+    4607,
+    4761
+  ],
+  "signature_utf8": "theorem rubinstein_sarnak_unconditional_chebyshev_bias :\n    ∃ δ : ℝ, (1 : ℝ) / 2 < δ ∧ δ < 1 ∧ Set.HasLogDensity chebyshevModFourLeadSet δ ",
+  "signature_sha256": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87"
+}
