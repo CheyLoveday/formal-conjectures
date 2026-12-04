@@ -1,0 +1,90 @@
+{
+  "D": 6,
+  "curve_label": "576i3",
+  "sage_version": "10.9",
+  "affine_point_count": 9,
+  "rows": [
+    {
+      "point": [
+        0,
+        0
+      ],
+      "rejection": "x/D is not the square of an odd u >= 5"
+    },
+    {
+      "point": [
+        4,
+        -20
+      ],
+      "rejection": "x/D is not a nonnegative integer"
+    },
+    {
+      "point": [
+        4,
+        20
+      ],
+      "rejection": "x/D is not a nonnegative integer"
+    },
+    {
+      "point": [
+        6,
+        0
+      ],
+      "rejection": "x/D is not the square of an odd u >= 5"
+    },
+    {
+      "point": [
+        54,
+        0
+      ],
+      "rejection": "x/D is not the square of an odd u >= 5"
+    },
+    {
+      "point": [
+        81,
+        -405
+      ],
+      "rejection": "x/D is not a nonnegative integer"
+    },
+    {
+      "point": [
+        81,
+        405
+      ],
+      "rejection": "x/D is not a nonnegative integer"
+    },
+    {
+      "point": [
+        150,
+        -1440
+      ],
+      "n": 1,
+      "u": 5,
+      "v": 2,
+      "product": 24,
+      "powerful": false
+    },
+    {
+      "point": [
+        150,
+        1440
+      ],
+      "n": 1,
+      "u": 5,
+      "v": 2,
+      "product": 24,
+      "powerful": false
+    }
+  ],
+  "distinct_positive_starts": [
+    1
+  ],
+  "powerful_positive_starts": [],
+  "controls": {
+    "n_0_rejected": true,
+    "n_1_rejected_at_exponent_one_prime": 3,
+    "powerful_criterion_accepts_216": true,
+    "changed_y_rejected": true,
+    "missing_nonlift_point_rejected": true
+  }
+}

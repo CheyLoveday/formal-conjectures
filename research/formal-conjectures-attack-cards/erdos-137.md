@@ -1,5 +1,9 @@
 # Erdős #137 · A powerful product of consecutive integers
 
+The [four-factor follow-up](erdos-137-four-factors/README.md) classifies
+all product square classes dividing 6 and verifies every integral point
+of the selected curve. This card covers the separate length-three search.
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos137.erdos_137` at `339eb89`.
