@@ -1,0 +1,142 @@
+{
+  "matched_cases": [
+    {
+      "M": 112,
+      "depth": 0,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 223,
+      "seed_length": 3,
+      "shared_chain": [
+        112
+      ],
+      "smallest_half_guard": 112
+    },
+    {
+      "M": 224,
+      "depth": 2,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 447,
+      "seed_length": 3,
+      "shared_chain": [
+        168,
+        196,
+        224
+      ],
+      "smallest_half_guard": 113
+    },
+    {
+      "M": 800,
+      "depth": 2,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 1599,
+      "seed_length": 64,
+      "shared_chain": [
+        600,
+        700,
+        800
+      ],
+      "smallest_half_guard": 401
+    },
+    {
+      "M": 2688,
+      "depth": 5,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 5375,
+      "seed_length": 128,
+      "shared_chain": [
+        1728,
+        1920,
+        2112,
+        2304,
+        2496,
+        2688
+      ],
+      "smallest_half_guard": 769
+    },
+    {
+      "M": 18528,
+      "depth": 10,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 37055,
+      "seed_length": 512,
+      "shared_chain": [
+        10808,
+        11580,
+        12352,
+        13124,
+        13896,
+        14668,
+        15440,
+        16212,
+        16984,
+        17756,
+        18528
+      ],
+      "smallest_half_guard": 3089
+    },
+    {
+      "M": 80808,
+      "depth": 24,
+      "next_pair": [
+        5,
+        11
+      ],
+      "record": 161615,
+      "seed_length": 1024,
+      "shared_chain": [
+        43512,
+        45066,
+        46620,
+        48174,
+        49728,
+        51282,
+        52836,
+        54390,
+        55944,
+        57498,
+        59052,
+        60606,
+        62160,
+        63714,
+        65268,
+        66822,
+        68376,
+        69930,
+        71484,
+        73038,
+        74592,
+        76146,
+        77700,
+        79254,
+        80808
+      ],
+      "smallest_half_guard": 6217
+    }
+  ],
+  "old_family_first_shortage": {
+    "available": 2,
+    "positions": [
+      64,
+      67,
+      75
+    ],
+    "required": 3,
+    "source_index": 75,
+    "value": 46
+  }
+}

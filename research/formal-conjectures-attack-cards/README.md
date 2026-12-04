@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**A399995 governed rounds.** A large child supplied by 2 can never emit 5 from that arrival onward. A dangerous child supplied by 3 requires at least 802,615 prior visits to 2. Three reviewed rounds narrowed both possible visit types. The all-index exclusions remain open. [Proofs, controls and governed packet](a399995-governed-rounds/README.md)
+
 **A399995 first visits.** All 802,499 known positive parents are permanently excluded as sources of 5. Four rounds established the record bound through position 1,502,039 and isolated the first-visit and return terms needed for an all-index proof. [Proofs, counterexamples, continuation and SnakeMath packet](a399995-first-visits/README.md)
 
 **Erdős #467.** The reserve-completion theorem is Lean-checked. Only the team without 2 can use a reserve prime for two holes. The wheel certificates exclude every $x\le20{,}000$. [Matching proof, eight strategies and checked certificates](erdos-467-reserve/README.md)

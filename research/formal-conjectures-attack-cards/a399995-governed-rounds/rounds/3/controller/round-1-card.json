@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "plan_commit": "6f6f0514b86f6ecc1b5643bb0837f715060d0223",
+  "plan_sha256": "a420adc8f15c03da1d8fce9f41c8f6be25a921d15454c23df5e8cea7482bca13",
+  "source": "OeisA399995.five_and_nine_never_occur",
+  "imported_archive_sha256": "718ff1ec275e6da60e8dc4e215f868e70307d5ddf7d124f04eac24d9795c57b6",
+  "prior_inputs": {
+    "controller/board.json": "f8ae6de43614c410343e92d8897da234c5474738f0b27a7f7e15e87f844c07f4",
+    "cards/child-6f7886bb8a69a397dbdbcd87b974162205f6c3f880ddcffd2e9138c2012c5b66.json": "bf81ff0f9f61163d77f5d2658df04bc400c9ec1a16609fbb3538ec6a175f513a",
+    "audit/HYBRID_FAMILY_PROOF.md": "7263c165d95ba45e6447a6e41b08cf439743a716ee4c8db841eb7b7f80828199",
+    "audit/check_seed_certificates.py": "1e8ebdcc8c7547b73b9cc5d5b8ba6701f9ee5e3e3e558bb8af2921d1f8b619b8"
+  },
+  "question": "At a genuinely new record, what exactly must fail for a newly crossed sum to have at most three old positive position pairs?",
+  "proof": "Derive an exact partition into occupied complementary value pairs, empty reflection slots, excess positional multiplicity and midpoint multiplicity. Give odd and even endpoint controls and distinguish deficient coverage at the crossing from a later actual output of 5.",
+  "adversary": "Replay the two relaxed histories with outputs 5 and 11. Check the s=183 witness and compare the exact coverage partition against direct position-pair counts on a bounded histogram box, including absent and repeated midpoints.",
+  "root": "Replay all 97,936 explicit seed witnesses with the supplied checker and independently review fresh returns.",
+  "stop": "One exact proof or surviving defect and the stated finite controls. Retain any mismatch, larger claim and source reachability as separate questions.",
+  "decision_rule": "If support failure alone is compatible with full interval coverage, direct the next round to source chronology for the surviving exact deficits. A genuine source counterexample goes directly to independent recurrence replay.",
+  "method": [
+    "ODskills/run-bounded-math-round",
+    "ODskills/derive-structural-invariants",
+    "ODskills/attack-mathematical-claim"
+  ],
+  "roles": {
+    "controller": "governed_controller",
+    "proof": "governed_proof",
+    "adversary": "governed_adverse",
+    "independent_review": "root"
+  },
+  "execution": "Workers wait for the native reservation and the controller go-ahead."
+}

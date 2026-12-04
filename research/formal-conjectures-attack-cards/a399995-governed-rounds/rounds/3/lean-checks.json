@@ -1,0 +1,41 @@
+{
+  "version": "Lean 4.35.0 eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "compile_with_warnings_as_errors": true,
+  "kernel_replayed": [
+    "SmallRows",
+    "ComplementSlots"
+  ],
+  "source_model_definitions_verified": [
+    "pairCount",
+    "prefixValues",
+    "a"
+  ],
+  "source_sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+  "modules": {
+    "FirstVisits": "2ba38217de4e2751dfad06c9ff2300cb536ec29bd627a86ee687a2303e5b79b4",
+    "SmallRows": "d7fe83ed27a795b582220a71b807c2dfe8c5984e2a3d2fd04054606c07f4a226",
+    "ComplementSlots": "75b2b65e485bf3f5d37c4f68597716a53e90b24149d58658cb42724f3bf30582"
+  },
+  "axioms": {
+    "A399995.ComplementSlots.complement_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OeisA399995.SmallRows.prefix_low": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OeisA399995.SmallRows.two_three_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OeisA399995.SmallRows.departures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_index_five_and_nine": "OPEN",
+  "official_project_build": "NOT_RUN"
+}

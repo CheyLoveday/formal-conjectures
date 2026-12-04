@@ -1,0 +1,51 @@
+{
+  "first_visit": {
+    "minimum_hazardous_parent": 2123334,
+    "offset_ceiling": 1061666,
+    "positive_pair_budget": 3,
+    "stages": [
+      {
+        "certified_even_offsets_through": 4,
+        "earlier_children_of_3": 208407,
+        "maximum_nonconsecutive_empty_offsets": 208403,
+        "minimum_total_visits_to_2": 644855,
+        "prior_min_visits_to_2": 2,
+        "required_new_visits_to_2_in_that_span": 644853
+      },
+      {
+        "certified_even_offsets_through": 1061666,
+        "earlier_children_of_3": 129527,
+        "maximum_nonconsecutive_empty_offsets": 129523,
+        "minimum_total_visits_to_2": 802615,
+        "prior_min_visits_to_2": 644855,
+        "required_new_visits_to_2_in_that_span": 802613
+      }
+    ]
+  },
+  "frozen_visits_to_2": 2,
+  "maximum": 1063287,
+  "second_visit": {
+    "minimum_hazardous_parent": 2123674,
+    "offset_ceiling": 1061836,
+    "positive_pair_budget": 1,
+    "stages": [
+      {
+        "certified_even_offsets_through": 4,
+        "earlier_children_of_3": 208488,
+        "maximum_nonconsecutive_empty_offsets": 208486,
+        "minimum_total_visits_to_2": 644863,
+        "prior_min_visits_to_2": 2,
+        "required_new_visits_to_2_in_that_span": 644861
+      },
+      {
+        "certified_even_offsets_through": 1061836,
+        "earlier_children_of_3": 129599,
+        "maximum_nonconsecutive_empty_offsets": 129597,
+        "minimum_total_visits_to_2": 802641,
+        "prior_min_visits_to_2": 644863,
+        "required_new_visits_to_2_in_that_span": 802639
+      }
+    ]
+  },
+  "through": 1500000
+}

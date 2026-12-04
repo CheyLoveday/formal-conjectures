@@ -1,0 +1,37 @@
+{
+  "round": 2,
+  "parent": "record-slots",
+  "parent_controller_card_sha256": "ea2a4f20f201d2ce5d1e06c7e073ec2fe3ba8e11c43c2ae82572debf39197d42",
+  "review_inputs": {
+    "proof/round1.md": "989ef354e22c3b2812fd8c00e9178e0cfcf3d7b16306e2642946065ce8ca5413",
+    "proof/round1_checks.json": "c64403858fa8a323118e3a4de709285eb1720abaf5a05d6ac90787aa651ba94e",
+    "proof/round1_checks.py": "ae8f2688aef7f76b001a12a4fc35fa45638f11174b2e6f4ea3ef8635fd72f175",
+    "adverse/round1.json": "ae73b98064b650cfc64fb9569b950959503d8b3a42525380fcaa0db0412e0103",
+    "adverse/round1.md": "735fc60c5c3bf0774d50fb7c0fbdca0636871ef56ec1576182bd41c89ce2b4b7",
+    "adverse/round1.py": "b278918e1cb5b16b397fc104bdc5ad977b8ddc3381ddcc159b8007431ccc501c"
+  },
+  "finding": {
+    "kind": "missing_lemma",
+    "claim": "history",
+    "detail": "Can exact ordered departures and two incoming transitions bound the repeat loss by the first-visit gap minus seven on the surviving crossing strip, and can they distinguish the matched high-endpoint histories that emit 5 and 11? Include unguarded predecessors."
+  },
+  "decision": "The exact crossing strip locates the risk in specific positions. Equal frequency profiles, the same support and the same record can lead to outputs 5 and 11 on relaxed suffixes. Retain the times of the pair births and the order of the predecessor rows.",
+  "proof": "At a checkpoint retain every specified departure from each parent. Assign new positive pairs to disjoint birth intervals on each target sum. Include fresh-parent records and test the genuine loss of 854 at position 706264. Attempt the seven-point inequality and give a strict comparison with the aggregate bound or the exact place the derivation stops.",
+  "adversary": "Enumerate the exact preceding transitions for both matched histograms, without suppressing the half-maximum complement. Preserve ordered departures and all recurrence constraints within each reported suffix. Test position 66 and the historical one-edge control. Seek an arbitrarily deep common legal suffix or give a bounded exhaustive menu and its unfixed prehistory.",
+  "positive_controls": [
+    "loss 854 at record position 706264",
+    "genuine child at 66 is 48"
+  ],
+  "adverse_controls": [
+    "child 47 at 66",
+    "the original one-half-guarded edge",
+    "matched 5/11 histories with equal multiplicity profile"
+  ],
+  "stop": "A source proof, a counterexample to its exact premises or an explicit remaining common-history obstruction, after the symbolic attempt and stated finite menus.",
+  "decision_rule": "If seven closes, use the seed and move to fifteen. Otherwise specialize the third round to first- and second-visit outputs of 5, using the actual residual history discovered here.",
+  "method": [
+    "ODskills/derive-structural-invariants for the order of pair births",
+    "ODskills/attack-mathematical-claim for matched exact histories",
+    "SnakeMath qualified parent finding, native child, separate reservation, submissions and independent review"
+  ]
+}

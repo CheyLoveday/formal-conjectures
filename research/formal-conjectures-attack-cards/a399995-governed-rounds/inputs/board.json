@@ -1,0 +1,212 @@
+{
+  "schema": "a399995/controller-board-v1",
+  "target_status": "OPEN",
+  "executed_controller_cycles": 2,
+  "workflow_dispatch": "MANUAL_COLLABORATION",
+  "native_adaptive_proposals": "EXECUTED",
+  "snakemake_scheduling": "NOT_RUN",
+  "nodes": [
+    {
+      "id": "CTRL-C1-ADVERSE-v1",
+      "parent": [
+        "RETRO-R3"
+      ],
+      "status": "COMPLETED_RELAXED_REPAIR_REFUTATION",
+      "evidence": [
+        "adversary/cycle1.md",
+        "adversary/cycle1_half_guard.json"
+      ],
+      "representations": [
+        {
+          "kind": "PROSPECTIVE",
+          "file": "cards/CTRL-C1-ADVERSE-v1.json",
+          "sha256": "85027c68264e8a462e30ee799dea156d03715a9ae004a8a83ef939a17b27bf44"
+        },
+        {
+          "kind": "NATIVE_PARENT",
+          "file": "cards/CTRL-C1-ADVERSE-v1.native.json",
+          "sha256": "a4fb8616a4d451ed904caeb88addc130df1e756c37cb4685b0896331ae12a676"
+        }
+      ]
+    },
+    {
+      "id": "CTRL-C1-PROOF-v1",
+      "parent": [
+        "RETRO-R3"
+      ],
+      "status": "COMPLETED_CONDITIONAL_BRIDGES",
+      "evidence": [
+        "proof/cycle1.md"
+      ],
+      "representations": [
+        {
+          "kind": "PROSPECTIVE",
+          "file": "cards/CTRL-C1-PROOF-v1.json",
+          "sha256": "f0c173be3db4b806fdc6d5faf75fee06ddff8dffc127f444518f40ec2028cf64"
+        },
+        {
+          "kind": "NATIVE_PARENT",
+          "file": "cards/CTRL-C1-PROOF-v1.native.json",
+          "sha256": "d4036b89c6bd13f81a57e3d60951698cc108bd5ff3bd6deaa6ae5ce901246772"
+        }
+      ]
+    },
+    {
+      "id": "RETRO-R1",
+      "parent": [],
+      "status": "RECONSTRUCTED",
+      "representations": [
+        {
+          "kind": "RETROSPECTIVE",
+          "file": "cards/RETRO-R1.json",
+          "sha256": "1db9643b09953152e397f0752071a2f12b0e4e8fd756815f5101d36087e4b861"
+        }
+      ]
+    },
+    {
+      "id": "RETRO-R2",
+      "parent": [
+        "RETRO-R1"
+      ],
+      "status": "RECONSTRUCTED",
+      "representations": [
+        {
+          "kind": "RETROSPECTIVE",
+          "file": "cards/RETRO-R2.json",
+          "sha256": "5cfb61cde7499f021ab21b9268906a5edc4d9d2e527b30e6da24de2a1ed5fed8"
+        }
+      ]
+    },
+    {
+      "id": "RETRO-R3",
+      "parent": [
+        "RETRO-R2"
+      ],
+      "status": "RECONSTRUCTED",
+      "representations": [
+        {
+          "kind": "RETROSPECTIVE",
+          "file": "cards/RETRO-R3.json",
+          "sha256": "9340f656fa07e08dd15feb894193e2b87e3e37aa9b09ccea1ef1de90c5f8064f"
+        }
+      ]
+    },
+    {
+      "id": "child-6f7886bb8a69a397dbdbcd87b974162205f6c3f880ddcffd2e9138c2012c5b66",
+      "parent": "CTRL-C1-ADVERSE-v1",
+      "status": "DEFERRED_NOT_RUN",
+      "evidence": [],
+      "representations": [
+        {
+          "kind": "NATIVE_PROPOSAL",
+          "file": "cards/child-6f7886bb8a69a397dbdbcd87b974162205f6c3f880ddcffd2e9138c2012c5b66.json",
+          "sha256": "bf81ff0f9f61163d77f5d2658df04bc400c9ec1a16609fbb3538ec6a175f513a"
+        }
+      ]
+    },
+    {
+      "id": "child-84a750a2aef0421bd016d4d5bf2dda8059a3b3e49cc65d481f7f31e4be768b06",
+      "parent": "CTRL-C1-PROOF-v1",
+      "status": "COMPLETED_STRICT_CERTIFICATE_GAIN",
+      "evidence": [
+        "adversary/cycle2_hybrid.json",
+        "adversary/cycle2.md",
+        "proof/cross_review.md",
+        "controller/HYBRID_FAMILY_REVIEW.md"
+      ],
+      "representations": [
+        {
+          "kind": "NATIVE_PROPOSAL",
+          "file": "cards/child-84a750a2aef0421bd016d4d5bf2dda8059a3b3e49cc65d481f7f31e4be768b06.json",
+          "sha256": "cd2bdd5d380c7740fd21043a64b38c02bcfb0bbdcd6c3c2aac627a8cc7c85064"
+        }
+      ]
+    },
+    {
+      "id": "child-edd8ed29a2059e3eedacffcc2b7533e12804502c8e89455534ca76dee91335d4",
+      "parent": "CTRL-C1-PROOF-v1",
+      "status": "COMPLETED_NO_RESCUE",
+      "evidence": [
+        "proof/cycle2.json",
+        "proof/cycle2.md",
+        "adversary/deadline_witnesses.json"
+      ],
+      "representations": [
+        {
+          "kind": "NATIVE_PROPOSAL",
+          "file": "cards/child-edd8ed29a2059e3eedacffcc2b7533e12804502c8e89455534ca76dee91335d4.json",
+          "sha256": "d0b5309fd60fc5e9d637a7c7e3b0b01bb444e570ddd0f89c3c2266b951cd0635"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "CTRL-C1-PROOF-v1": {
+      "status": "COMPLETED_CONDITIONAL_BRIDGES",
+      "evidence": [
+        "proof/cycle1.md"
+      ],
+      "evidence_hashes": {
+        "proof/cycle1.md": "0f01fa3f5f1e6fddfc27730ef0496868844b7ff778a63608028c580d65fbe6f2"
+      }
+    },
+    "CTRL-C1-ADVERSE-v1": {
+      "status": "COMPLETED_RELAXED_REPAIR_REFUTATION",
+      "evidence": [
+        "adversary/cycle1.md",
+        "adversary/cycle1_half_guard.json"
+      ],
+      "evidence_hashes": {
+        "adversary/cycle1.md": "ca07d763e4a017fe4f9221e00161bcfcc1adeb82a7229c31470c413441ecc232",
+        "adversary/cycle1_half_guard.json": "4e0cc5b0180f45f59aacb5b7e961ac2fc6e3cecf287ac6c2838380a02de6600d"
+      }
+    },
+    "child-edd8ed29a2059e3eedacffcc2b7533e12804502c8e89455534ca76dee91335d4": {
+      "status": "COMPLETED_NO_RESCUE",
+      "evidence": [
+        "proof/cycle2.json",
+        "proof/cycle2.md",
+        "adversary/deadline_witnesses.json"
+      ],
+      "evidence_hashes": {
+        "proof/cycle2.json": "c8674f79a0136eef6154554bde7177408f74e7a6f4714cb83d56af11c7057fff",
+        "proof/cycle2.md": "73b5187d641dd654dc96d50fcfc65505419cf7469ca3994c4d2baf23306f8748",
+        "adversary/deadline_witnesses.json": "99f34784379593ae757a6e4679e69a2b1e04d32ddb75d3ecf516c95679330a65"
+      }
+    },
+    "child-84a750a2aef0421bd016d4d5bf2dda8059a3b3e49cc65d481f7f31e4be768b06": {
+      "status": "COMPLETED_STRICT_CERTIFICATE_GAIN",
+      "evidence": [
+        "adversary/cycle2_hybrid.json",
+        "adversary/cycle2.md",
+        "proof/cross_review.md",
+        "controller/HYBRID_FAMILY_REVIEW.md"
+      ],
+      "evidence_hashes": {
+        "adversary/cycle2_hybrid.json": "a0e2a40607d4689bbe206583a901151291644f23073c63668975a0a2bc761f42",
+        "adversary/cycle2.md": "0f2ee0e285163bfb7518bece0c264bcbbcc8727e583d0eb079408061692989a2",
+        "proof/cross_review.md": "3c7a4bea69c7614b62113a9bb7b5baf19ee5dc32474f565e7c5904134f537e3c",
+        "controller/HYBRID_FAMILY_REVIEW.md": "3f8dfa66703b423c4e89b61deed0153259c5043c947dd6eaa5ce9b7b54adea11"
+      }
+    },
+    "child-6f7886bb8a69a397dbdbcd87b974162205f6c3f880ddcffd2e9138c2012c5b66": {
+      "status": "DEFERRED_NOT_RUN",
+      "evidence": [],
+      "evidence_hashes": {}
+    }
+  },
+  "external_audits": [
+    {
+      "file": "audit/check_card_propagation.py",
+      "sha256": "ede4a4808c2f54a289cc26284f8be352eb7b42af1a10f586a9430ca41bbe91d3"
+    },
+    {
+      "file": "audit/card_propagation_verification.json",
+      "sha256": "45a4b350400a6a557130c9938c8f1f6efa7acd58d8dd7b9aacbbc46f98901423"
+    },
+    {
+      "file": "audit/HYBRID_FAMILY_PROOF.md",
+      "sha256": "7263c165d95ba45e6447a6e41b08cf439743a716ee4c8db841eb7b7f80828199"
+    }
+  ]
+}

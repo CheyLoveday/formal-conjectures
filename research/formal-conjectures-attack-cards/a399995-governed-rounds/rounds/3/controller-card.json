@@ -1,0 +1,38 @@
+{
+  "round": 3,
+  "parent": "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32",
+  "parent_controller_card_sha256": "1c7f1b312aa368a24c30f2566cabb8fc81c3147914ec01b6d06ff8fe03e9f648",
+  "review_inputs": {
+    "proof/round2.md": "ff007a067ec38337fc2a3cc31cda15da49f16b3a799df03b214b55add943b4a6",
+    "proof/round2_checks.json": "28c1d0f91be9c1dd586e5cb71c51d3711768b42aeb2d43abb1d0bb2d45ad2d65",
+    "proof/round2_checks.py": "981f166ca0da80c546b194998c9dd99c205466f9948fe9128f11490f662918ce",
+    "adverse/round2.json": "bb7284a7bc6c0937f7d425b847bd4285e9d6bc3c4a7d7b95f71f5273a8c95428",
+    "adverse/round2.md": "71f489d7e4ea92abe638449bf347297283fb067fa08003167d37e39516ed6f72",
+    "adverse/round2.py": "1926445beedc43a18ec2fc84575b2fe8235cf6a374f8b49cc80372de9d9bd319",
+    "root/GUARDED-SUFFIX.md": "f4e3d55e6da7fcaa46506d598ee6a95a84369f357e5f67d1495b3bd705b45d21",
+    "root/guarded_suffix.py": "89be06a4a953bdeee481390a33e1667aee97394920b505f2f352757a5aa89bf0",
+    "root/guarded-suffix.json": "bf88e3faab237fa97ad0edf64d512c123c7f84eb0e72c3e0599a2671349edb9c",
+    "controller/guarded-suffix-review.json": "2082e8d7f4ab1e3c121dc25bfcbd23dace5bb574b50534c19542a61f0f83cb68"
+  },
+  "finding": {
+    "kind": "missing_lemma",
+    "claim": "five-history",
+    "detail": "At a genuine departure emitting s, can the earlier children z of that same predecessor supply the one or three missing pairs via z+(s-z), together with the forced 2 or 3 after a first visit when testing a second-visit 5? Classify the resulting source cases and test a surviving case against complete row histories."
+  },
+  "decision": "The pooled upper bound has no uniform source proof. Dense histories with all selected suffix-parent rows legal can have different terminal outputs. The dense family fails the source by position 75; a second construction survives any fixed checked prefix and finite guarded depth when off-path filler rows remain free. Select the actual supplier of the dangerous first or second visit and enforce earlier births at its child labels.",
+  "proof": "Use earlier incoming-parent children z as partners for their differences s-z. Prove a multiplicity lower bound with distinct slots, the stable-last-two-interval case and the whole source subclass with incoming parent 2. Try to extend the bound to parent 3 and the two possible visit ranks at 5. Preserve source widening and all quantifiers.",
+  "adversary": "Check the two exact second-visit routes, first child 2 or 3. Try to realize or rule out a legal complete excursion leading to 5 on the second s, and check the supplier histories of any low child. Challenge the reflected-row inequality and expose the restrictive source condition in every artificial example.",
+  "controls": [
+    "s−2 and s−4 occupy distinct reflected slots for s>47",
+    "for s→2→s, no pair of sum s can be born from the first 2-child when the initial pair count was zero and an old 2 is present",
+    "R(2)=0 because the unique 1 cannot pair with itself",
+    "root fixed-depth common-guarded suffix with unconstrained filler"
+  ],
+  "root": "Independently review the true-source implication and any relaxed counterexample, then verify the sealed campaign.",
+  "method": [
+    "ODskills/derive-structural-invariants on sorted earlier children of the same parent",
+    "ODskills/attack-mathematical-claim on the rank-two echo and missing older rows",
+    "SnakeMath triage of the R2 finding, third reservation, returned proofs and separate review"
+  ],
+  "stop": "A source proof, counterexample or strict unconditional subclass plus a precise surviving branch. Promote the all-index bound fifteen only after five closes."
+}

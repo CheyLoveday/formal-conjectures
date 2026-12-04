@@ -1,0 +1,69 @@
+{
+  "even_intervals_checked": 73,
+  "row_panel": {
+    "controls": {
+      "earlier_row_protects": {
+        "all_positive_pairs": 43,
+        "child": 55,
+        "child_position": 76,
+        "parent": 46,
+        "prior_children": [
+          44,
+          48
+        ],
+        "protection": 4,
+        "row_slots": [
+          [
+            7,
+            48,
+            2
+          ],
+          [
+            11,
+            44,
+            2
+          ]
+        ]
+      },
+      "earlier_row_still_insufficient": {
+        "all_positive_pairs": 64,
+        "child": 85,
+        "child_position": 108,
+        "parent": 67,
+        "prior_children": [
+          68,
+          83
+        ],
+        "protection": 3,
+        "row_slots": [
+          [
+            2,
+            83,
+            2
+          ],
+          [
+            17,
+            68,
+            1
+          ]
+        ]
+      }
+    },
+    "counts": {
+      "first_arrivals": 8700,
+      "first_protected_eight": 796,
+      "first_protected_four": 1958,
+      "first_two_flat_debts": 5,
+      "first_with_prior_incoming_parent_child": 4173,
+      "second_arrivals": 4772,
+      "second_protected_eight": 541,
+      "second_protected_four": 1156,
+      "second_two_flat_debts": 3,
+      "second_with_prior_incoming_parent_child": 2218
+    },
+    "last_index": 16384,
+    "scope": "t>=64, s>47, visit of s at t+1 is first or second"
+  },
+  "table_sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b",
+  "two_arrival_budgets_checked": 11520
+}

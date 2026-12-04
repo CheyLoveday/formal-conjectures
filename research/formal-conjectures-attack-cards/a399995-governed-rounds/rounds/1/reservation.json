@@ -1,0 +1,12 @@
+{
+  "schema": "snakemath/attempt-event-v2",
+  "campaign_sha256": "e694dd79abb2f12bbe90d3906a2706ca4097ebdc2243b232a3d42c0d917b6056",
+  "event": {
+    "event_id": "coordinator.reserve.1",
+    "attempt": "round-1",
+    "lane": "record-slots",
+    "revision": "22a08960e81064321e8181abe0bc9c8f4244a7f5736f585ebff52ddf3f6d26c5",
+    "action": "reserve",
+    "seconds": 3600
+  }
+}

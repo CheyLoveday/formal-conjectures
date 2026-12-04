@@ -1,0 +1,260 @@
+[
+  {
+    "A": 53,
+    "B": 61,
+    "hazard": {
+      "before_record_length": 299,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 55,
+        "required": 46
+      },
+      "new_record": 175,
+      "next": 5,
+      "position_pairs": [
+        [
+          67,
+          194
+        ],
+        [
+          68,
+          194
+        ],
+        [
+          69,
+          194
+        ]
+      ],
+      "verified_departures": {
+        "2": 53,
+        "3": 61
+      }
+    },
+    "mate": {
+      "before_record_length": 299,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 55,
+        "required": 46
+      },
+      "new_record": 175,
+      "next": 11,
+      "position_pairs": [
+        [
+          67,
+          194
+        ],
+        [
+          68,
+          194
+        ],
+        [
+          69,
+          194
+        ],
+        [
+          70,
+          194
+        ],
+        [
+          71,
+          194
+        ],
+        [
+          72,
+          194
+        ],
+        [
+          73,
+          194
+        ],
+        [
+          74,
+          194
+        ],
+        [
+          75,
+          194
+        ]
+      ],
+      "verified_departures": {
+        "2": 53,
+        "3": 61
+      }
+    }
+  },
+  {
+    "A": 55,
+    "B": 120,
+    "hazard": {
+      "before_record_length": 421,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 57,
+        "required": 46
+      },
+      "new_record": 295,
+      "next": 5,
+      "position_pairs": [
+        [
+          67,
+          312
+        ],
+        [
+          68,
+          312
+        ],
+        [
+          69,
+          312
+        ]
+      ],
+      "verified_departures": {
+        "2": 55,
+        "3": 120
+      }
+    },
+    "mate": {
+      "before_record_length": 421,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 57,
+        "required": 46
+      },
+      "new_record": 295,
+      "next": 11,
+      "position_pairs": [
+        [
+          67,
+          312
+        ],
+        [
+          68,
+          312
+        ],
+        [
+          69,
+          312
+        ],
+        [
+          70,
+          312
+        ],
+        [
+          71,
+          312
+        ],
+        [
+          72,
+          312
+        ],
+        [
+          73,
+          312
+        ],
+        [
+          74,
+          312
+        ],
+        [
+          75,
+          312
+        ]
+      ],
+      "verified_departures": {
+        "2": 55,
+        "3": 120
+      }
+    }
+  },
+  {
+    "A": 103,
+    "B": 170,
+    "hazard": {
+      "before_record_length": 617,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 105,
+        "required": 46
+      },
+      "new_record": 443,
+      "next": 5,
+      "position_pairs": [
+        [
+          67,
+          412
+        ],
+        [
+          68,
+          412
+        ],
+        [
+          69,
+          412
+        ]
+      ],
+      "verified_departures": {
+        "2": 103,
+        "3": 170
+      }
+    },
+    "mate": {
+      "before_record_length": 617,
+      "first_unmatched_edge": {
+        "departure": 66,
+        "parent": 48,
+        "proposed": 105,
+        "required": 46
+      },
+      "new_record": 443,
+      "next": 11,
+      "position_pairs": [
+        [
+          67,
+          412
+        ],
+        [
+          68,
+          412
+        ],
+        [
+          69,
+          412
+        ],
+        [
+          70,
+          412
+        ],
+        [
+          71,
+          412
+        ],
+        [
+          72,
+          412
+        ],
+        [
+          73,
+          412
+        ],
+        [
+          74,
+          412
+        ],
+        [
+          75,
+          412
+        ]
+      ],
+      "verified_departures": {
+        "2": 103,
+        "3": 170
+      }
+    }
+  }
+]
