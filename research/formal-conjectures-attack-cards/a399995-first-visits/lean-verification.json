@@ -1,0 +1,24 @@
+{
+  "axiom_readback": [
+    "'OeisA399995.FirstVisits.departure' depends on axioms: [propext, Quot.sound]",
+    "'OeisA399995.FirstVisits.fresh_gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OeisA399995.FirstVisits.bad_departure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OeisA399995.FirstVisits.return_gain' depends on axioms: [propext, Quot.sound]",
+    "'OeisA399995.FirstVisits.five_safe_parent' depends on axioms: [propext, Quot.sound]",
+    "'OeisA399995.FirstVisits.nine_safe_parent' depends on axioms: [propext, Quot.sound]"
+  ],
+  "compile_with_warnings_as_errors_exit": 0,
+  "definitions": [
+    "OeisA399995.pairCount",
+    "OeisA399995.prefixValues",
+    "OeisA399995.a"
+  ],
+  "exact_copied_block_sha256": "1146e81ea1248ce6f6ef016adb16c8c88264ca172180dedae5222f7e0e7fdff7",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "leanchecker_replay_exit": 0,
+  "module_sha256": "2ba38217de4e2751dfad06c9ff2300cb536ec29bd627a86ee687a2303e5b79b4",
+  "source_revision": "4a79bdd806e91fa43e1c941ed45da245305c145e",
+  "universal_declaration": "OPEN",
+  "upstream_4_33_1_build": "NOT_RUN",
+  "upstream_source_sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+}

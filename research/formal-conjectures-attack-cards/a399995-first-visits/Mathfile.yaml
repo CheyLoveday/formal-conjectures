@@ -1,0 +1,114 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 60,
+    "total_attempts": 1,
+    "total_seconds": 60
+  },
+  "campaign": "a399995-first-visits-finite",
+  "claims": [
+    {
+      "claim": "A399995/first-visit-finite-checks",
+      "lane": "finite",
+      "revision": "716ae3bf5712881c4aed97ba1a1dbd367f063978f667eef3a59e8ef425b7310f",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "A399995/first-visit-finite-checks",
+        "revision": "716ae3bf5712881c4aed97ba1a1dbd367f063978f667eef3a59e8ef425b7310f",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "833fb37869349dbdd62817227475aa35aaf2abf9d7b2646f828029400741cefc",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    }
+  ],
+  "members": {
+    "FirstVisits.lean": {
+      "bytes": 7350,
+      "sha256": "2ba38217de4e2751dfad06c9ff2300cb536ec29bd627a86ee687a2303e5b79b4"
+    },
+    "README.md": {
+      "bytes": 15520,
+      "sha256": "a766ec3272b5f043307f4ab6297f6320c30029fa3bf2215311b178238780ef5e"
+    },
+    "attempt-Mathfile.yaml": {
+      "bytes": 1001,
+      "sha256": "a295064c06dd9adfc046618cb11ceafd445890b4dbf47173be502861607e751c"
+    },
+    "checks.json": {
+      "bytes": 9766,
+      "sha256": "833fb37869349dbdd62817227475aa35aaf2abf9d7b2646f828029400741cefc"
+    },
+    "common_child.py": {
+      "bytes": 4145,
+      "sha256": "9d223f4938eeb356903e01a9b7423c3f8cf49ae711a1b3f42188b297e0703312"
+    },
+    "continuation.txt.gz": {
+      "bytes": 2316097,
+      "sha256": "056aa4dd5f6ee3bac55f6eb8b8156ff7891602b6ab4a6fc3583974a761c8e91c"
+    },
+    "continue.cpp": {
+      "bytes": 1857,
+      "sha256": "1e2e3d2b7363ef7af065afc2b02b89d5bf14b00d147d9b1856b527d723051ccc"
+    },
+    "direct_visits.py": {
+      "bytes": 6461,
+      "sha256": "8874d331e07139f249c7d333902a4a46eee95d88428861a521fb7c429de0449e"
+    },
+    "epochs.json": {
+      "bytes": 5185,
+      "sha256": "e062311e56134d4a557b3adc2b99989ae2a05f1f97a5ade218ea36d9a89911a1"
+    },
+    "first_arrivals.py": {
+      "bytes": 8740,
+      "sha256": "eb277559c7f6384a45c5dc3a2afb81e4487b81982b825659f7589312afe86549"
+    },
+    "first_record.py": {
+      "bytes": 4273,
+      "sha256": "14dfa4238691e3da17508b421d775fcb6b40cbfef30e738f5a9df2897a37c1f2"
+    },
+    "followup/Mathfile.yaml": {
+      "bytes": 603,
+      "sha256": "3ed8aa94ca121a651100d6ae87a7d985f508a2e387fd83700b8e7e8ca15cef3b"
+    },
+    "followup/attempts.sqlite": {
+      "bytes": 20480,
+      "sha256": "4a1fd6a12235f993b8413023112225b3bfb8d5ab2769f2755cba61ec0544d3db"
+    },
+    "followup/followup-scope.json": {
+      "bytes": 821,
+      "sha256": "5a9d5b685b2e329cee60fef54c2b4b5dba0488cf00e308d36230a353c0368d01"
+    },
+    "lean-verification.json": {
+      "bytes": 1322,
+      "sha256": "5a64f520d236107f74d257adb463b6e6c37b9ed4136db2850289349afe4f7882"
+    },
+    "prefix.py": {
+      "bytes": 1106,
+      "sha256": "d8c19a656a3d4ce94a72af23d89c442539276dafaf41eb7782cd2b000f835074"
+    },
+    "repeat_controls.py": {
+      "bytes": 8514,
+      "sha256": "1cea521dbaf67a6dcd34181fed89909308cbd0ed0ecbfc91c8f486700a8c6c46"
+    },
+    "scope.json": {
+      "bytes": 941,
+      "sha256": "5420e1f3fe2ed8dc1bb5ecaf325d3849b619ce55baddb6bc754f260b0ca1629d"
+    },
+    "universal-attempts.sqlite": {
+      "bytes": 20480,
+      "sha256": "20e0642aae64f4a638ed67528904a8c8de4c51a2351b4ae5573ae08d0f0649fd"
+    },
+    "verify_tail.py": {
+      "bytes": 4395,
+      "sha256": "73d20016d860e458898666858b5faf708bd6a06847f42c72dc559ed74bc9174c"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

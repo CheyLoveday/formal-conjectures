@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**A399995 first visits.** All 802,499 known positive parents are permanently excluded as sources of 5. Four rounds established the record bound through position 1,502,039 and isolated the first-visit and return terms needed for an all-index proof. [Proofs, counterexamples, continuation and SnakeMath packet](a399995-first-visits/README.md)
+
 **Erdős #467.** The reserve-completion theorem is Lean-checked. Only the team without 2 can use a reserve prime for two holes. The wheel certificates exclude every $x\le20{,}000$. [Matching proof, eight strategies and checked certificates](erdos-467-reserve/README.md)
 
 **A399995 repeat-count attack.** A new record criterion isolates repeat–repeat pairs on the jumps that the 64-term seed cannot protect. The million-term prefix also proves exclusion of 5 and 9 through index 1,002,336. [Proof, controls and SnakeMath packet](a399995-repeat-records/README.md)

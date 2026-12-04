@@ -1,0 +1,14 @@
+{
+  "basis": {
+    "record-checks.json": "b9f27da0b9ca430ebcc6fb7adca030c94766ccabe645d6a7e7547fb282879590",
+    "repeat-checks.json": "c046814e48cbc9bc2bf76cd7b1ac2adaf6ea49820427bee73bc2bcb3182f7882",
+    "tail-final.json": "e060963c48ba01b33c72ae59936734c925b2df4524f27afd9dbd0cb2fdafcf64"
+  },
+  "member_subjects": {
+    "record-checks.json": "first-anchor record accounting",
+    "repeat-checks.json": "hostile controls retaining first visits",
+    "tail-final.json": "verified 500000-term extension and forward bound"
+  },
+  "question": "Do forced copies of a common child constrain all parent visits, including returns? Prove or refute a necessary joint budget, test positive cohorts and a case missed by separate caps. Try to transfer to the 7 and 15 record thresholds.",
+  "target": "A399995/record-gap-seven"
+}

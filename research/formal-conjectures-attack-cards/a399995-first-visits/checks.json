@@ -1,0 +1,550 @@
+{
+  "changed_continuation_control": "rejected at index 1000001 by verify_tail.py",
+  "common_child": {
+    "changed_repeat": {
+      "deficits": [
+        -1
+      ],
+      "forced": 0,
+      "passes": false,
+      "unrestricted": 0,
+      "upper": 0
+    },
+    "genuine_groups": {
+      "all": 436,
+      "child also a parent": 25,
+      "multiple parents": 128,
+      "repeat since checkpoint": 144,
+      "strict improvement": 118
+    },
+    "proposed_group": {
+      "actual_children": [
+        45,
+        61,
+        52
+      ],
+      "deficits": [
+        70,
+        62,
+        80
+      ],
+      "forced": 2,
+      "parents": [
+        55,
+        49,
+        63
+      ],
+      "passes": false,
+      "positions": [
+        76,
+        79,
+        82
+      ],
+      "proposed_child": 104,
+      "separate_upper": [
+        99,
+        147,
+        204
+      ],
+      "unrestricted": 255,
+      "upper": 210
+    }
+  },
+  "continuation_sha256": "056aa4dd5f6ee3bac55f6eb8b8156ff7891602b6ab4a6fc3583974a761c8e91c",
+  "epochs_sha256": "e062311e56134d4a557b3adc2b99989ae2a05f1f97a5ade218ea36d9a89911a1",
+  "first_anchor": {
+    "counts": {
+      "anchor gap decreased": 876,
+      "first visit": 3315,
+      "return": 3307,
+      "return with previously seen child": 118
+    },
+    "examples": {
+      "largest_loss": {
+        "added_positive_pairs": 4708,
+        "additional_visits": 1,
+        "first_child": 496409,
+        "first_parent_index": 702638,
+        "gap": 254583,
+        "index": 706264,
+        "initial_gap": 255437,
+        "loss_from_anchor": 854,
+        "old_children": 1,
+        "other_new": 1928,
+        "parent": 499106,
+        "record": 501119
+      },
+      "largest_old_child_count": {
+        "added_positive_pairs": 2,
+        "additional_visits": 1,
+        "first_child": 46,
+        "first_parent_index": 66,
+        "gap": 26,
+        "index": 69,
+        "initial_gap": 30,
+        "loss_from_anchor": 4,
+        "old_children": 1,
+        "other_new": 0,
+        "parent": 48,
+        "record": 50
+      },
+      "smallest_gap": {
+        "added_positive_pairs": 0,
+        "additional_visits": 0,
+        "first_child": 61,
+        "first_parent_index": 79,
+        "gap": 25,
+        "index": 80,
+        "initial_gap": 25,
+        "loss_from_anchor": 0,
+        "old_children": 0,
+        "other_new": 0,
+        "parent": 49,
+        "record": 61
+      }
+    },
+    "records": 6622,
+    "through": 1500000
+  },
+  "literal_full_replay": {
+    "last": 1060885,
+    "maximum": 1063287,
+    "recomputed": 1500000,
+    "records_after_64": 6622
+  },
+  "literal_full_replay_command_source": "../round-2026-12-04/check_a399995_recurrence.cpp with its sole bound literal changed to 1500000",
+  "literal_full_replay_source_sha256": "5e34af41504279e96a3adfad7efd8adfbb4091ec9f70f5697b04a4d35ae6d01f",
+  "return_controls": {
+    "controls": {
+      "5": {
+        "D": 45,
+        "M": 70,
+        "exact_record": 108,
+        "exact_successor": 5,
+        "first_alteration_index_parent_actual_exact": [
+          66,
+          44,
+          47,
+          48
+        ],
+        "gap": -18,
+        "parent": 53,
+        "positive_position_pairs_at_record_sum": [
+          [
+            56,
+            93
+          ],
+          [
+            67,
+            93
+          ],
+          [
+            75,
+            90
+          ]
+        ],
+        "repeat_departures_with_omissions": 18,
+        "t": 95
+      },
+      "9": {
+        "D": 42,
+        "M": 53,
+        "exact_record": 97,
+        "exact_successor": 9,
+        "first_alteration_index_parent_actual_exact": [
+          66,
+          44,
+          47,
+          48
+        ],
+        "gap": -13,
+        "parent": 53,
+        "positive_position_pairs_at_record_sum": [
+          [
+            59,
+            90
+          ],
+          [
+            64,
+            68
+          ],
+          [
+            64,
+            73
+          ],
+          [
+            64,
+            88
+          ],
+          [
+            64,
+            89
+          ],
+          [
+            65,
+            90
+          ],
+          [
+            69,
+            90
+          ]
+        ],
+        "repeat_departures_with_omissions": 19,
+        "t": 90
+      }
+    },
+    "repeat_credits": {
+      "gap_decreasing": 158,
+      "gap_nondecreasing": 1255,
+      "minimum_example": {
+        "additional_visits": 1,
+        "earlier_record_index": 532770,
+        "index": 533691,
+        "new_positive_pairs": 1193,
+        "other_new_labels": 481,
+        "parent": 377565
+      },
+      "minimum_gap_change": -231,
+      "post_seed_records": 5289,
+      "same_parent_as_prior_post_seed_record": 1413
+    }
+  },
+  "tail": {
+    "distinct": 802499,
+    "extension": 500000,
+    "first_sum_with_less_than_eight_pairs_from_ten": 2123118,
+    "first_sum_with_less_than_four_pairs_from_ten": 2123334,
+    "forward": {
+      "15": {
+        "ceiling": 1604328,
+        "last_h": 2038,
+        "last_safe_index": 1502039,
+        "next_ceiling": 1605103
+      },
+      "7": {
+        "ceiling": 1604328,
+        "last_h": 2038,
+        "last_safe_index": 1502039,
+        "next_ceiling": 1605103
+      },
+      "exclude_5": {
+        "ceiling": 2123127,
+        "frontier": 2123334,
+        "last_h": 2869,
+        "last_safe_index": 1502871,
+        "next_ceiling": 2123496
+      },
+      "exclude_9": {
+        "ceiling": 2122041,
+        "frontier": 2123118,
+        "last_h": 2868,
+        "last_safe_index": 1502870,
+        "next_ceiling": 2123127
+      }
+    },
+    "last": 1060885,
+    "maximum": 1063287,
+    "maximum_multiplicity": 10,
+    "maximum_pairs": 1063749,
+    "minimum": 702633,
+    "minimum_new_record_gap": [
+      360480,
+      1000124
+    ],
+    "new_records": 1333,
+    "positions": 1500000,
+    "value_digest_i64le": "79133630abaca049c35db9f6367e202ae5d20e902d1ff97162d22274e4ab7444"
+  },
+  "visits_final": {
+    "first_descent_after_seed_forced_values": {
+      "5": {
+        "2": [
+          2,
+          6
+        ],
+        "3": [
+          3,
+          6
+        ],
+        "4": [
+          4,
+          8
+        ],
+        "5": [
+          5,
+          6
+        ]
+      },
+      "9": {
+        "2": [
+          2,
+          6,
+          16
+        ],
+        "3": [
+          3,
+          6,
+          15
+        ],
+        "4": [
+          4,
+          8,
+          18
+        ],
+        "5": [
+          5,
+          6,
+          15
+        ],
+        "6": [
+          6,
+          14
+        ],
+        "7": [
+          7,
+          10
+        ],
+        "8": [
+          8,
+          16
+        ],
+        "9": [
+          9,
+          10
+        ]
+      }
+    },
+    "first_sum_at_least_10_with_at_most_r_frozen_pairs": {
+      "0": 2123799,
+      "1": 2123674,
+      "2": 2123518,
+      "3": 2123334,
+      "4": 2123242,
+      "5": 2123231,
+      "6": 2123128,
+      "7": 2123118
+    },
+    "future_9_from_3_c3_c2": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "future_9_from_4_c4_c3_c2": [
+      [
+        3,
+        2,
+        2
+      ]
+    ],
+    "literal_controls": 3125,
+    "positive_parent_count": 802499,
+    "prefix_length": 1500000,
+    "small_first_departures_parent_index_child_next_lower": [
+      [
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        2,
+        4,
+        2,
+        6
+      ],
+      [
+        4,
+        6,
+        3,
+        8
+      ],
+      [
+        3,
+        7,
+        4,
+        6
+      ],
+      [
+        6,
+        9,
+        6,
+        14
+      ],
+      [
+        8,
+        11,
+        7,
+        16
+      ],
+      [
+        7,
+        12,
+        6,
+        10
+      ],
+      [
+        11,
+        15,
+        6,
+        10
+      ],
+      [
+        15,
+        20,
+        8,
+        19
+      ]
+    ]
+  },
+  "visits_million": {
+    "first_descent_after_seed_forced_values": {
+      "5": {
+        "2": [
+          2,
+          6
+        ],
+        "3": [
+          3,
+          6
+        ],
+        "4": [
+          4,
+          8
+        ],
+        "5": [
+          5,
+          6
+        ]
+      },
+      "9": {
+        "2": [
+          2,
+          6,
+          16
+        ],
+        "3": [
+          3,
+          6,
+          15
+        ],
+        "4": [
+          4,
+          8,
+          18
+        ],
+        "5": [
+          5,
+          6,
+          15
+        ],
+        "6": [
+          6,
+          14
+        ],
+        "7": [
+          7,
+          10
+        ],
+        "8": [
+          8,
+          16
+        ],
+        "9": [
+          9,
+          10
+        ]
+      }
+    },
+    "first_sum_at_least_10_with_at_most_r_frozen_pairs": {
+      "0": 1416074,
+      "1": 1415870,
+      "2": 1415781,
+      "3": 1415687,
+      "4": 1415641,
+      "5": 1415572,
+      "6": 1415530,
+      "7": 1415502
+    },
+    "future_9_from_3_c3_c2": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "future_9_from_4_c4_c3_c2": [
+      [
+        3,
+        2,
+        2
+      ]
+    ],
+    "literal_controls": 3125,
+    "positive_parent_count": 534915,
+    "prefix_length": 1000000,
+    "small_first_departures_parent_index_child_next_lower": [
+      [
+        1,
+        3,
+        2,
+        4
+      ],
+      [
+        2,
+        4,
+        2,
+        6
+      ],
+      [
+        4,
+        6,
+        3,
+        8
+      ],
+      [
+        3,
+        7,
+        4,
+        6
+      ],
+      [
+        6,
+        9,
+        6,
+        14
+      ],
+      [
+        8,
+        11,
+        7,
+        16
+      ],
+      [
+        7,
+        12,
+        6,
+        10
+      ],
+      [
+        11,
+        15,
+        6,
+        10
+      ],
+      [
+        15,
+        20,
+        8,
+        19
+      ]
+    ]
+  }
+}

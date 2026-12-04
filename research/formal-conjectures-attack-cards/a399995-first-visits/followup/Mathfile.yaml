@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 480,
+    "total_attempts": 1,
+    "total_seconds": 480
+  },
+  "campaign": "a399995-common-child-followup",
+  "claims": [
+    {
+      "claim": "A399995/record-gap-seven",
+      "lane": "common-child",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "followup-scope.json": {
+      "bytes": 821,
+      "sha256": "5a9d5b685b2e329cee60fef54c2b4b5dba0488cf00e308d36230a353c0368d01"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}
