@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**Full-closure pick.** Start with A399995. One bound on new records would exclude both 5 and 9 at every index. All 315 length-three candidates from the retained #137 pair roster have since been rejected. [Full-closure review and evidence](full-closure-review/README.md)
+
 **4 December selection.** The closest ready theorem connects #367(i) and #935(i). The #137 centre lemma also opens an even-exponent case of #936, and a bound on new A399995 records would exclude both forbidden values. The new review ranks these against #398, the mod-four prime race and the other matches. [Which problems can use our existing mathematics?](reuse-review-2026-12-04.md) · [Two solution sketches](solution-sketches-a399995-erdos936.md) · [Executed ODskills round](round-2026-12-04/README.md)
 
 **Erdős #393.** The width-one $O(X^{4/5})$ transfer extends to every fixed width. Counting witnesses with the same number of factors also gives a logarithmic deficit from $n$ on a set of natural density one. [Proof and exact controls](erdos-393.md)
@@ -18,7 +20,7 @@ The sixteen cards below were reviewed on 2 December 2026. Each of the sixteen ca
 
 | If you want… | Start with | What the first round can establish |
 | --- | --- | --- |
-| A direct attempt on a full conjecture using existing data | [#137, Ledger’s 46 gap-one pairs](erdos-137.md#strategy-to-test) | One fully certified product settles the existence question. A single verified prime of exponent one retires an individual row. After a witness-free census, an extension of this search needs new pairs. |
+| A direct proof attempt on a full conjecture | [A399995, the record bound](full-closure-review/README.md) | A uniform bound on record jumps and the verified seed would exclude 5 and 9 at every index. |
 | A short symbolic argument with a precise remaining case | [#366, descend to the two half-factors](erdos-366.md#strategy-to-test) | For a least source of index three, test the smaller consecutive pair. Focus on depth one in the left half at 3 or depth one or two in the right half. |
 | A reusable formal result | [Andrews–Curtis, forward move correspondence](andrews-curtis.md#strategy-to-test) | Transport the three source moves and the ordered endpoints. A checked forward bridge would carry the existing rank-two theorem for every family parameter. |
 | A new counting argument using the powerful-number work | [#943, cross-divisibility at one sum](erdos-943.md#strategy-to-test) | A shared prime has exact depth 2 or 3 in the reduced sum. Test whether grouping by those primes gives a uniform estimate for the kernel pairs that remain. |

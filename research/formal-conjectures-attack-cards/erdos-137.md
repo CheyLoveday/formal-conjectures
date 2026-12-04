@@ -4,6 +4,8 @@ The [four-factor follow-up](erdos-137-four-factors/README.md) classifies
 all product square classes dividing 6 and verifies every integral point
 of the selected curve. This card covers the separate length-three search.
 
+The retained length-three population is now exhausted. Each of its 46 gap-one completions and 269 gap-two triples has a verified prime of exponent one. [Rejection certificates and scope](full-closure-review/README.md#why-the-erdős-shortlist-ranks-lower-for-full-closure)
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos137.erdos_137` at `339eb89`.
