@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 480,
+    "total_attempts": 1,
+    "total_seconds": 480
+  },
+  "campaign": "a399995-record-repeat-dec04",
+  "claims": [
+    {
+      "claim": "OeisA399995.five_and_nine_never_occur",
+      "lane": "records",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "scope.json": {
+      "bytes": 920,
+      "sha256": "3a0ec9c313182b46abdd5e3f2bde1a2f622a733523f18cbbd19f9e17bf70bc95"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

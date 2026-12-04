@@ -1,0 +1,119 @@
+{
+  "attempt_events": [
+    {
+      "campaign_sha256": "be1a7751fcca9c6e480bfe418c8f383e7b80f81772fc1c3f4936e4867e555ebf",
+      "event": {
+        "action": "reserve",
+        "attempt": "a399995-record-repeat-dec04-1",
+        "event_id": "a399995-record-repeat-dec04-reserve",
+        "lane": "records",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "be1a7751fcca9c6e480bfe418c8f383e7b80f81772fc1c3f4936e4867e555ebf",
+      "event": {
+        "action": "no_progress",
+        "attempt": "a399995-record-repeat-dec04-1",
+        "event_id": "a399995-record-repeat-dec04-close",
+        "lane": "records",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    }
+  ],
+  "attempt_status": {
+    "allocation_scope": "PROJECT_LOCAL_LEGACY",
+    "attempts": [
+      {
+        "identity": "a399995-record-repeat-dec04-1",
+        "lane": "records",
+        "reserved": 480,
+        "state": "no_progress"
+      }
+    ],
+    "budget": {
+      "per_lane": 1,
+      "seconds_per_attempt": 480,
+      "total_attempts": 1,
+      "total_seconds": 480
+    },
+    "campaign": "a399995-record-repeat-dec04",
+    "campaign_sha256": "be1a7751fcca9c6e480bfe418c8f383e7b80f81772fc1c3f4936e4867e555ebf",
+    "dispatch": "NOT_REQUESTED",
+    "execution_engine": "Snakemake",
+    "lanes": [
+      {
+        "lane": "records",
+        "stop": "ATTEMPT_BUDGET",
+        "target": {
+          "claim": "OeisA399995.five_and_nine_never_occur",
+          "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+          "scope": "universal",
+          "witness": null
+        }
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "provider_budget_usd": 0,
+    "recorded_events": 2,
+    "schema": "snakemath/status-v1"
+  },
+  "changed_packet_rejected": {
+    "exit": 1,
+    "reason": "snakemath: archive differs from the independently selected campaign bytes"
+  },
+  "finite_assessment": {
+    "admission_policy_sha256": "f2d9fdcebeaeef057541b7161c04d0aa81b23f5783e51fc82fddb6b3b0c19027",
+    "blocked": {},
+    "campaign_sha256": "0609516f85bbfac6bf2818e640b7123a94352074b13bcef40eb6c4dff413433c",
+    "claims": [
+      {
+        "grounded": true,
+        "lane": "records-and-forward-exclusion"
+      }
+    ],
+    "evidence": {
+      "ceaae0cbbe10cbdc784ed6223b90be1f58cdadb0647c4fb4fa541086a3be45cf": {
+        "availability": "AVAILABLE",
+        "integrity": "MATCHED",
+        "members": [
+          "checks.json"
+        ],
+        "qualification": "POLICY_SELECTED",
+        "scope": "finite",
+        "sha256": "dfc4911670d33332fab838f123ce711df2d32d3974a47fc324ba94cebfe0ff04"
+      }
+    },
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v2",
+    "supported": [
+      "ceaae0cbbe10cbdc784ed6223b90be1f58cdadb0647c4fb4fa541086a3be45cf"
+    ]
+  },
+  "journal_sha256": "74cdafd5586929bc649ded0c138b33bfe21607a6a7849a749cda43ef94d9cc9e",
+  "lean": "NOT_RUN",
+  "odskills": "odskills-public/0.1.0-experimental.h246b3c12c125",
+  "packet_verification": {
+    "archive_sha256": "e9c326bb67a2c50ae6be256f73b3b19d8d380aba9bbb176c4f654c1928298585",
+    "bytes": 188993,
+    "campaign_sha256": "0609516f85bbfac6bf2818e640b7123a94352074b13bcef40eb6c4dff413433c",
+    "operation": "verify",
+    "release": "NOT_REQUESTED",
+    "schema": "snakemath/packet-result-v1"
+  },
+  "scope_statement": "All 5289 post-seed records through one million pass the seed test or K >= 28. The first million terms and the indicated 2336-term continuation avoid 5 and 9.",
+  "snakemath_version": "snakemath 0.1.0a1",
+  "universal_outcome": "OPEN",
+  "workflow": {
+    "outputs": {
+      "assessment.json": "a3f752677ccd5d8a824a820d154c20d52024e47fddf522eab9b06def8848355a",
+      "plan.json": "bdb817e46be0070765d064723f912c0cae27d14235d99d4fd17fabc748dbe240",
+      "research.zip": "e9c326bb67a2c50ae6be256f73b3b19d8d380aba9bbb176c4f654c1928298585"
+    },
+    "state": "VERIFIED"
+  }
+}

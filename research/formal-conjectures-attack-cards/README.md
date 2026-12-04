@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**A399995 repeat-count attack.** A new record criterion isolates repeat–repeat pairs on the jumps that the 64-term seed cannot protect. The million-term prefix also proves exclusion of 5 and 9 through index 1,002,336. [Proof, controls and SnakeMath packet](a399995-repeat-records/README.md)
+
 **Full-closure pick.** Start with A399995. One bound on new records would exclude both 5 and 9 at every index. All 315 length-three candidates from the retained #137 pair roster have since been rejected. [Full-closure review and evidence](full-closure-review/README.md)
 
 **4 December selection.** The closest ready theorem connects #367(i) and #935(i). The #137 centre lemma also opens an even-exponent case of #936, and a bound on new A399995 records would exclude both forbidden values. The new review ranks these against #398, the mod-four prime race and the other matches. [Which problems can use our existing mathematics?](reuse-review-2026-12-04.md) · [Two solution sketches](solution-sketches-a399995-erdos936.md) · [Executed ODskills round](round-2026-12-04/README.md)
