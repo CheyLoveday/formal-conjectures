@@ -1,6 +1,8 @@
 # Formal Conjectures attack cards
 
-Reviewed 2 December 2026. Each of the sixteen cards opens with a **Run directive** that identifies the input domain, witness, owner of each step and stopping point. The card then states the full conjecture, checks the intermediate implications, and gives positive and adverse controls with expected outcomes. It includes its own ODskills and SnakeMath instructions.
+**4 December selection.** The closest ready theorem connects #367(i) and #935(i). The #137 centre lemma also opens an even-exponent case of #936, and A399995 has six explicit states left to exclude. The new review ranks these against #398, the mod-four prime race and the other matches. [Which problems can use our existing mathematics?](reuse-review-2026-12-04.md)
+
+The sixteen cards below were reviewed on 2 December 2026. Each of the sixteen cards opens with a **Run directive** that identifies the input domain, witness, owner of each step and stopping point. The card then states the full conjecture, checks the intermediate implications, and gives positive and adverse controls with expected outcomes. It includes its own ODskills and SnakeMath instructions.
 [Original tackle list](../formal-conjectures-tackle-list-2026-12-02.md) ·
 [Upstream catalogue snapshot](https://github.com/google-deepmind/formal-conjectures/tree/339eb89fa3ccad70e71e864ec31b33ec5810345e)
 
@@ -44,7 +46,7 @@ The 15 catalogue source files used here were unchanged between the original pin 
 | Card | First decision to make |
 | --- | --- |
 | [Erdős #364](erdos-364.md) | Do the four marked progressions exclude the guarded coefficient-683 sector at $D=93$? |
-| [Erdős #365(ii)](erdos-365.md) | Does a checked graph cover improve the count on one original compact-box interval? |
+| [Erdős #365(ii)](erdos-365.md) | Which term at the current global exponent $792193/3973536$ would an improved interval estimate lower? |
 | [Erdős #366](erdos-366.md) | Can the odd connector meet the cube-full requirement after exact valuation screening? |
 | [Erdős #367(i)](erdos-367.md) | Is the middle powerful part subpower on the selected length-three Pell windows? |
 | [Erdős #933](erdos-933.md) | Can the inverse-residue endpoint condition be forced at the required scale along unbounded moduli? |
