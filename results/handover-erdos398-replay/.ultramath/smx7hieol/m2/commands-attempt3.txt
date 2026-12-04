@@ -1,0 +1,2 @@
+python3 -m py_compile control.py: exit 0
+python3 control.py: exit 1

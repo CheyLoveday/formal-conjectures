@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Strict v2 normalization lineage receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "schedule_sha256", "roster_sha256", "launch_context_sha256", "persisted_plan_sha256", "current_plan_sha256", "raw_report_sha256", "candidate", "started_at_ms", "observed_at_ms", "wall_ms", "return_sha256"],
+  "properties": {
+    "schema": {"const": "snakemath-ultramath/normalization-receipt-v2"},
+    "schedule_sha256": {"$ref": "#/$defs/sha256"},
+    "roster_sha256": {"$ref": "#/$defs/sha256"},
+    "launch_context_sha256": {"$ref": "#/$defs/sha256"},
+    "persisted_plan_sha256": {"$ref": "#/$defs/sha256"},
+    "current_plan_sha256": {"$ref": "#/$defs/sha256"},
+    "raw_report_sha256": {"$ref": "#/$defs/sha256"},
+    "candidate": {
+      "type": "object", "additionalProperties": false,
+      "required": ["swarm", "member", "direction", "artifact_root"],
+      "properties": {
+        "swarm": {"type": "string", "minLength": 1},
+        "member": {"type": "string", "minLength": 1},
+        "direction": {"type": "string", "minLength": 1},
+        "artifact_root": {"type": "string", "minLength": 1}
+      }
+    },
+    "started_at_ms": {"type": "integer", "minimum": 0},
+    "observed_at_ms": {"type": "integer", "minimum": 0},
+    "wall_ms": {"type": "integer", "minimum": 0},
+    "return_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

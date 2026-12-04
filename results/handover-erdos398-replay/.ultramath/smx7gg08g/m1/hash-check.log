@@ -1,0 +1,16 @@
+$ sha256sum -c SHA256SUMS
+proof.md: OK
+audit_bounds.py: OK
+source.txt: OK
+provenance.log: OK
+final-control-run.log: OK
+replay.log: OK
+audit_bounds_first_failed.py: OK
+control-run.log: OK
+audit_bounds_stage2.py: OK
+exit=0
+$ wc -l proof.md audit_bounds.py source.txt
+  176 proof.md
+   88 audit_bounds.py
+  435 source.txt
+  699 total

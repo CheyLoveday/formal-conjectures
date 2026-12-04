@@ -1,0 +1,48 @@
+{
+  "chebyshev_upper_domain_checked_numerically_not_source_proof": [
+    2,
+    100
+  ],
+  "rational_upper_certificates": {
+    "squarefree": "301675037589205913293829308024618531180171/4646261251262772486026035200000000000000",
+    "prime_power": "503663845714183485388579999/77118184636416000000000",
+    "seven_free": "4287287937211642612516391153769722590767775425586744384662171216898558240746758156101728288434844626042957759516549260798391753922323351671494987080840810963924711016466985228147/20198990906945116994565036205600496392476928419003364830808936548568001226543820681433565015292451620236615432620443840177766400000000000000000000000000000000000000000000",
+    "m1_strict_upper": "195786801/100000"
+  },
+  "prime_power_real_decimal": "6531.0645926520996841603742912923407622920371105625",
+  "sympy_square_domain": [
+    1,
+    6531
+  ],
+  "hits": [
+    {
+      "n": 4,
+      "x": 5,
+      "prime_power_signs": [
+        1
+      ],
+      "squarefree_signs": [
+        -1
+      ]
+    },
+    {
+      "n": 5,
+      "x": 11,
+      "prime_power_signs": [],
+      "squarefree_signs": [
+        1
+      ]
+    },
+    {
+      "n": 7,
+      "x": 71,
+      "prime_power_signs": [],
+      "squarefree_signs": [
+        1
+      ]
+    }
+  ],
+  "exact_divisor_pairs_checked": 637,
+  "small_consecutive_allocations_checked": 3,
+  "controls": "rational strict inequalities use independently proved upper bounds for radicals and a Taylor/geometric estimate e<2.7185; no member imports"
+}

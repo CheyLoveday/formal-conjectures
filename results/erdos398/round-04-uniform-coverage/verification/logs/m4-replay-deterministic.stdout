@@ -1,0 +1,55 @@
+ROUTE D EXACT CONTROLS
+python 3.12.14 (main, Sep  2 2026, 23:27:36) [GCC 15.3.0]
+
+[1] Rational constants (no floating-point cutoffs)
+e_upper = 1193556233/439084800 approximately 2.7182818284759573
+e_upper < 11/4; 4*e_upper < 11
+8*11^4 = 117128 < 20^4 = 160000 ; e_upper*(20/11) < 5
+
+[2] Complete-block and p^2 <= 3^(p-1) checks
+q_p^2 <= 3^n verified for every complete odd block, 4 <= n <= 150
+p^2 <= 3^(p-1) verified for every odd integer 3 <= p <= 9999
+
+[3] MITM versus direct enumeration, and exact surviving family
+MITM and direct all-subsets enumeration agree for every 4 <= n <= 40
+n= 4 odd_blocks= 1 h= 1 targets= 2 nonempty= 1 exact= 1 entries= [(0, 1, 1, False), (1, 3, 1, True)]
+n= 5 odd_blocks= 2 h= 1 targets= 4 nonempty= 3 exact= 1 entries= [(0, 1, 1, False), (1, 3, 1, False), (2, 5, 1, True), (3, 15, 1, False)]
+n= 6 odd_blocks= 2 h= 2 targets= 4 nonempty= 3 exact= 0 entries= [(0, 1, 1, False), (1, 9, 1, False), (2, 5, 1, False), (3, 45, 1, False)]
+n= 7 odd_blocks= 3 h= 2 targets= 8 nonempty= 7 exact= 1 entries= [(0, 1, 1, False), (1, 9, 1, False), (2, 5, 1, False), (3, 45, 1, False), (4, 7, -1, False), (5, 63, -1, False), (6, 35, -1, True), (7, 315, -1, False)]
+n= 8 odd_blocks= 3 h= 5 targets= 2 nonempty= 1 exact= 0 entries= [(0, 1, 1, False), (5, 63, -1, False)]
+For every 9 <= n <= 150: only the empty subset hits +/-1; it is not exact
+All exact subset solutions with 4 <= n <= 150: [(4, 5), (5, 11), (7, 71)]
+Aggregate over 4 <= n <= 150: {'targets': 162, 'nonempty': 15, 'exact': 3}
+
+[4] Adverse modular controls and collisions through n=70
+n= 4 h= 1 subsets= 2 distinct_residues= 1 collision_excess= 1
+n= 5 h= 1 subsets= 4 distinct_residues= 1 collision_excess= 3
+n= 6 h= 2 subsets= 4 distinct_residues= 1 collision_excess= 3
+n= 7 h= 2 subsets= 8 distinct_residues= 2 collision_excess= 6
+n= 15 h= 9 subsets= 32 distinct_residues= 28 collision_excess= 4
+n= 19 h= 14 subsets= 128 distinct_residues= 126 collision_excess= 2
+Complete collision domain: collision n's in [4,70] are [4, 5, 6, 7, 15, 19]
+n=8 adverse target: S=9*7=63, T=5, modulus=32, difference=97;
+all eight subset residues are distinct, so injectivity does not rule it out
+n=15 collision: 5-block 125 and 7,13-block product 637 differ by 512
+Their residues agree modulo 512, but the only +/-1 target mask is empty
+
+[5] Positive solutions through n=8018 and conditional omega classifications
+Exhaustive square test for every positive n <= 8018: [(4, 5), (5, 11), (7, 71)]
+(n,x,d)= (4, 5, 4) factorization= [(2, 2)] omega= 1 uniform_rhs= 11
+(n,x,d)= (4, 5, 6) factorization= [(2, 1), (3, 1)] omega= 2 uniform_rhs= 33
+(n,x,d)= (5, 11, 10) factorization= [(2, 1), (5, 1)] omega= 2 uniform_rhs= 33
+(n,x,d)= (5, 11, 12) factorization= [(2, 2), (3, 1)] omega= 2 uniform_rhs= 33
+(n,x,d)= (7, 71, 70) factorization= [(2, 1), (5, 1), (7, 1)] omega= 3 uniform_rhs= 99
+(n,x,d)= (7, 71, 72) factorization= [(2, 3), (3, 2)] omega= 2 uniform_rhs= 33
+For each fixed r=1,...,7, the theorem reduces the existential-sign
+omega<=r classification to n < 11*3^(r-1) <= 8019, searched above.
+All three hits have a sign with omega<=2, hence qualify for every r>=2;
+only (4,5) qualifies for r=1.
+
+[6] Additional sign/product controls
+n=5: x-1=10 squarefree, x+1=12 not squarefree (no both-sign K upgrade)
+n=4: omega(x-1)=1 but omega(x+1)=2
+n=7: 71 mod 15 is 11 , neither composite-modulus sign
+n=6,x=5: gcd/sign algebra holds locally but (x-1)(x+1)=24 != 6!
+

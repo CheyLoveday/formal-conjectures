@@ -1,0 +1,10 @@
+a1647c69e860ffc6149a29885d4b691acc2a06d68f740a839e2ac571f70f1349  results/erdos398/round-01-invariants/candidates/m2/m2-structural-proof.md
+bc6b8eb1f171be8afe2e781cce9301ad7405d2d6a844bfd52e5eaf5d3bf26438  results/erdos398/round-02-analytic/candidates/m2/report.md
+d748329861c69604fdda04a15f743d7b48f04a009a33a12df6a68c941ea32c72  results/erdos398/round-03-synthesis/candidates/m1/synthesis.md
+5318c7ed7290a5c50d9f8efceac6d266059ce98ae06f6c596725498a54186693  results/erdos398/round-04-uniform-coverage/candidates/m1/proof.md
+729e40af0c53c7ad6c604c1052dad0a73f4c7455e77cf79f6e05c74911c1873b  results/erdos398/round-04-uniform-coverage/candidates/m2/proof.md
+f6056a5055f2d33e295c80453a2f65132e084c2af02cc19da9e47090b3377759  results/erdos398/round-04-uniform-coverage/candidates/m3/proof.md
+4612472bb7a12571989538ffd767e87e44c08473504f776100cb61fe887d6c58  results/erdos398/round-04-uniform-coverage/candidates/m4/route-d.md
+57d0801eaf450b3729195a31cd7884b89c54cc927367abe86feda04388be5008  results/erdos398/round-04-uniform-coverage/candidates/m5/route-e-pell.md
+8f42a27b9fcc7e812077d771a22a59a5e08f1643beba0e105f995fbf0c6190fd  results/erdos398/round-04-uniform-coverage/candidates/m6/proof.md
+ba80a3feef776e66891ab22598441ef297df9ea091b9f8d09c7c1e9eb4272a5b  results/erdos398/round-04-uniform-coverage/candidates/shadow/shadow_report.md

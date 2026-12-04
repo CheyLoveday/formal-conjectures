@@ -1,0 +1,4 @@
+PASS exact square hits through 64: [(4, 5), (5, 11), (7, 71)]
+PASS source lower comparison: 4*(5/2)^2*9^8 = 25*9^8 = 1076168025 > 1e9
+PASS complement: (6,4) is a solution presentation; (2,12) has difference 10
+PASS composite modulus: 71 mod 15 = 11, neither +1 nor -1

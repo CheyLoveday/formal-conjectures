@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ultramath v2 actual launch and ensemble roster",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "schedule_sha256", "attempt", "active_member_cap", "externally_active_members", "external_allocations", "launches"],
+  "properties": {
+    "schema": {"const": "snakemath-ultramath/launch-roster-v2"},
+    "schedule_sha256": {"$ref": "#/$defs/sha256"},
+    "attempt": {"$ref": "#/$defs/token"},
+    "active_member_cap": {"type": "integer", "minimum": 1},
+    "externally_active_members": {"type": "integer", "minimum": 0},
+    "external_allocations": {"type": "array", "items": {"$ref": "#/$defs/external"}},
+    "launches": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/launch"}}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "token": {"type": "string", "minLength": 1, "pattern": "^\\S(?:[\\s\\S]*\\S)?$"},
+    "external": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["attempt", "swarm", "role", "members", "liveness"],
+      "properties": {
+        "attempt": {"$ref": "#/$defs/token"},
+        "swarm": {"$ref": "#/$defs/token"},
+        "role": {"enum": ["primary", "shadow", "monitor", "external"]},
+        "members": {"type": "integer", "minimum": 1},
+        "liveness": {"enum": ["ACTIVE", "UNKNOWN"]}
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["members", "minutes", "member_steps", "model"],
+      "properties": {
+        "members": {"type": "integer", "minimum": 1, "maximum": 16},
+        "minutes": {"type": "integer", "minimum": 5, "maximum": 1440},
+        "member_steps": {"type": "integer", "minimum": 10, "maximum": 500},
+        "model": {"$ref": "#/$defs/token"}
+      }
+    },
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["member", "direction", "artifact_root", "status"],
+      "properties": {
+        "member": {"$ref": "#/$defs/token"},
+        "direction": {"$ref": "#/$defs/token"},
+        "artifact_root": {"$ref": "#/$defs/token"},
+        "status": {"enum": ["RUNNING", "SUBMITTED", "ENDED"]}
+      }
+    },
+    "actual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["swarm", "members", "minutes", "member_steps", "model", "started_at_ms", "members_detail"],
+      "properties": {
+        "swarm": {"$ref": "#/$defs/token"},
+        "members": {"type": "integer", "minimum": 1, "maximum": 16},
+        "minutes": {"type": "integer", "minimum": 5, "maximum": 1440},
+        "member_steps": {"type": "integer", "minimum": 10, "maximum": 500},
+        "model": {"$ref": "#/$defs/token"},
+        "started_at_ms": {"type": "integer", "minimum": 0},
+        "members_detail": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/member"}}
+      }
+    },
+    "launch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "requested", "actual"],
+      "properties": {
+        "role": {"enum": ["primary", "shadow", "monitor"]},
+        "requested": {"$ref": "#/$defs/limits"},
+        "actual": {"$ref": "#/$defs/actual"}
+      }
+    }
+  }
+}

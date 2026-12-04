@@ -1,0 +1,62 @@
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job       count
+------  -------
+plan          1
+assess        1
+packet        1
+all           1
+total         4
+
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:34:53 2026]
+localrule plan:
+    output: plan.json
+    jobid: 1
+    reason: Missing output files: plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 11:34:54 2026]
+Finished jobid: 1 (Rule: plan)
+1 of 4 steps (25%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:34:54 2026]
+localrule assess:
+    input: plan.json
+    output: assessment.json
+    jobid: 2
+    reason: Missing output files: assessment.json; Input files updated by another job: plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 11:34:56 2026]
+Finished jobid: 2 (Rule: assess)
+2 of 4 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:34:56 2026]
+localrule packet:
+    input: plan.json, assessment.json
+    output: research.zip
+    jobid: 3
+    reason: Missing output files: research.zip; Input files updated by another job: assessment.json, plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 11:34:57 2026]
+Finished jobid: 3 (Rule: packet)
+3 of 4 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Thu Dec  3 11:34:57 2026]
+localrule all:
+    input: plan.json, assessment.json, research.zip
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/tmp
+[Thu Dec  3 11:34:58 2026]
+Finished jobid: 0 (Rule: all)
+4 of 4 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos398/round-02-analytic/work/334ed47d899053b779c508b907a9213485f886eb9db24d2755db8a4a8169540f/.snakemake/log/2026-12-03T113453.395221.snakemake.log

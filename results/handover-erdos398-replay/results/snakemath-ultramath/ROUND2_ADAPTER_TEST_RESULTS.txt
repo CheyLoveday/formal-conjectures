@@ -1,0 +1,43 @@
+test_adapter_command_line_workflow (test_adapter.AdapterFixture.test_adapter_command_line_workflow) ... ok
+test_late_report_cannot_exceed_reservation (test_adapter.AdapterFixture.test_late_report_cannot_exceed_reservation) ... ok
+test_normalize_binds_artifacts_and_review (test_adapter.AdapterFixture.test_normalize_binds_artifacts_and_review) ... ok
+test_real_snakemath_qualifies_packet_and_adaptive_followup (test_adapter.AdapterFixture.test_real_snakemath_qualifies_packet_and_adaptive_followup) ... ok
+test_schedule_is_deterministic_and_brief_is_self_contained (test_adapter.AdapterFixture.test_schedule_is_deterministic_and_brief_is_self_contained) ... ok
+test_scheduler_accounts_for_external_ultramath_members (test_adapter.AdapterFixture.test_scheduler_accounts_for_external_ultramath_members) ... ok
+test_scheduler_accounts_for_parallel_wall_reservations (test_adapter.AdapterFixture.test_scheduler_accounts_for_parallel_wall_reservations) ... ok
+test_scheduler_defers_sub_five_minute_cards (test_adapter.AdapterFixture.test_scheduler_defers_sub_five_minute_cards) ... ok
+test_schema_rejects_unknown_fields (test_adapter.AdapterFixture.test_schema_rejects_unknown_fields) ... ok
+test_self_review_cannot_qualify (test_adapter.AdapterFixture.test_self_review_cannot_qualify) ... ok
+test_tampering_and_stale_bindings_fail_closed (test_adapter.AdapterFixture.test_tampering_and_stale_bindings_fail_closed) ... ok
+test_artifact_size_limit_preserves_legitimate_neighbor (__main__.ArtifactAndBriefTests.test_artifact_size_limit_preserves_legitimate_neighbor) ... ok
+test_brief_boundary_aggregate_and_utf8_limits (__main__.ArtifactAndBriefTests.test_brief_boundary_aggregate_and_utf8_limits) ... ok
+test_identical_bytes_in_wrong_member_root_fail (__main__.ArtifactAndBriefTests.test_identical_bytes_in_wrong_member_root_fail) ... ok
+test_lead_artifact_and_final_provenance_limits (__main__.ArtifactAndBriefTests.test_lead_artifact_and_final_provenance_limits) ... ok
+test_legacy_brief_has_no_default_count_limit_but_v2_does (__main__.ArtifactAndBriefTests.test_legacy_brief_has_no_default_count_limit_but_v2_does) ... ok
+test_model_raw_snapshot_and_tampered_artifact_fail (__main__.ArtifactAndBriefTests.test_model_raw_snapshot_and_tampered_artifact_fail) ... ok
+test_normalization_binds_root_raw_report_and_observed_wall (__main__.ArtifactAndBriefTests.test_normalization_binds_root_raw_report_and_observed_wall) ... ok
+test_safe_brief_encodes_instructions_as_data (__main__.ArtifactAndBriefTests.test_safe_brief_encodes_instructions_as_data) ... ok
+test_symlinked_member_root_and_raw_report_are_rejected (__main__.ArtifactAndBriefTests.test_symlinked_member_root_and_raw_report_are_rejected) ... ok
+test_cli_launch_brief_normalize_review_preflight_and_log (__main__.EndToEndTests.test_cli_launch_brief_normalize_review_preflight_and_log) ... ok
+test_real_snakemath_dry_run_apply_and_idempotent_recheck (__main__.EndToEndTests.test_real_snakemath_dry_run_apply_and_idempotent_recheck) ... ok
+test_alteration_truncate_and_rewrite_detected_by_old_head (__main__.GateLogTests.test_alteration_truncate_and_rewrite_detected_by_old_head) ... ok
+test_command_output_payloads_are_retained_and_hash_checked (__main__.GateLogTests.test_command_output_payloads_are_retained_and_hash_checked) ... ok
+test_denied_event_details_are_bounded (__main__.GateLogTests.test_denied_event_details_are_bounded) ... ok
+test_gate_order_denial_and_external_head (__main__.GateLogTests.test_gate_order_denial_and_external_head) ... ok
+test_authority_recomputation_detects_stale_supplied_plan (__main__.PreflightTests.test_authority_recomputation_detects_stale_supplied_plan) ... ok
+test_default_limit_incident_is_denied_and_logged (__main__.PreflightTests.test_default_limit_incident_is_denied_and_logged) ... ok
+test_duplicate_launch_and_unknown_member_status_fail_closed (__main__.PreflightTests.test_duplicate_launch_and_unknown_member_status_fail_closed) ... ok
+test_idempotent_recorded_delivery_only (__main__.PreflightTests.test_idempotent_recorded_delivery_only) ... ok
+test_launch_reconciles_actual_limits_and_plan (__main__.PreflightTests.test_launch_reconciles_actual_limits_and_plan) ... ok
+test_requested_only_stage_rejects_missing_limits_before_launch (__main__.PreflightTests.test_requested_only_stage_rejects_missing_limits_before_launch) ... ok
+test_schedule_and_roster_cap_must_align (__main__.PreflightTests.test_schedule_and_roster_cap_must_align) ... ok
+test_stale_current_plan_is_rejected_at_launch_and_ingestion (__main__.PreflightTests.test_stale_current_plan_is_rejected_at_launch_and_ingestion) ... ok
+test_author_stale_check_and_nonzero_check_fail (__main__.VerificationManifestTests.test_author_stale_check_and_nonzero_check_fail) ... ok
+test_complete_non_author_manifest_produces_review (__main__.VerificationManifestTests.test_complete_non_author_manifest_produces_review) ... ok
+test_manifest_must_be_lead_owned_and_logs_exact (__main__.VerificationManifestTests.test_manifest_must_be_lead_owned_and_logs_exact) ... ok
+test_partial_derivation_coverage_is_rejected (__main__.VerificationManifestTests.test_partial_derivation_coverage_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 26.897s
+
+OK

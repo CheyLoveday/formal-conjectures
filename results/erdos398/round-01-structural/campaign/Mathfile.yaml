@@ -1,0 +1,52 @@
+schema: snakemath/campaign-v2
+campaign: erdos398-structural-invariants-r1
+claims:
+- lane: main
+  claim: integration/erdos398_r1
+  revision: d13f5db119e2c2858f314580ef9a7715a8614d13b53d8d13966c9af5995b4015
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 1200
+  total_seconds: 1200
+members:
+  statement.md:
+    bytes: 225
+    sha256: 836254c7cd8caffde8768b1505530ef44d1346cc6a7ffe3593cad21e17fb0f92
+research:
+  source:
+    owner: erdos398 structural baseline
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: FormalConjectures/ErdosProblems/398.lean
+    member: statement.md
+    sha256: d13f5db119e2c2858f314580ef9a7715a8614d13b53d8d13966c9af5995b4015
+  allocation:
+    id: v2-stress-control
+    authority_sha256: e02c3bda5e32f006a4d4c2fad236397e1ab85a2a7d800201eedefdc5b43f051b
+  cards:
+  - id: erdos398-r1-invariants
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: factorization_invariants
+    representation: Lean 4 source and bounded exact computation
+    preservation: exact statement revisions and no reinterpretation of the full conjecture
+    method: Find and validate elementary factorization invariants of n!=(m-1)(m+1),
+      then perform exact small-domain and boundary checks.
+    inputs:
+    - d13f5db119e2c2858f314580ef9a7715a8614d13b53d8d13966c9af5995b4015
+    conclusions:
+    - main
+    adverse: Do not infer the full set equality from finite checking or elementary
+      identities. Reject invalid stronger claims and altered n,m scopes.
+    stop: Stop after an independently reviewed bounded structural result or when no
+      defensible additional inference remains within 1200 seconds.
+    reentry: Resume the same first unresolved factorization obligation, not a new
+      unrelated attack.
+    return_contract: A compiling Lean lemma or rigorous UTF-8 argument with exact
+      code/hash/checks and enumerated boundary coverage. No proof of the whole conjecture
+      unless independently established.
+    seconds: 1200
+    parent: null

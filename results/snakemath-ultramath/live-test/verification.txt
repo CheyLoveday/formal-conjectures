@@ -1,0 +1,6 @@
+Independent lead check: lean /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx76vzmv/m1/add_two_mul.lean
+Exit code: 0
+stdout bytes: 0
+stderr bytes: 0
+Compiler: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Proof SHA-256: f47dcad9d8e2135f312811f60f347f716a6cf34964eefb51475f26f9a771213c

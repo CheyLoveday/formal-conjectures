@@ -1,0 +1,43 @@
+{
+  "schema": "snakemath-ultramath/accepted-integration-reviews-v1",
+  "swarm_state": "SOLVED (4 accepted)",
+  "review_execution": "READ_ONLY; proposed acceptance checks NOT_RUN",
+  "reports": [
+    {
+      "role": "architecture",
+      "source": ".ultramath/smx77vsqa/m1/integration-architecture-review.md",
+      "artifact": "results/snakemath-ultramath/integration-reviews/architecture.md",
+      "swarm": "smx77vsqa",
+      "member": "m1",
+      "verdict": "ACCEPTED",
+      "sha256": "b5d59401d5f26c06371d5092942d3b3f8da3bd9b5460dd91d326bfdedabdc503"
+    },
+    {
+      "role": "assurance",
+      "source": ".ultramath/smx77vsqa/m2/assurance-integration-review.md",
+      "artifact": "results/snakemath-ultramath/integration-reviews/assurance.md",
+      "swarm": "smx77vsqa",
+      "member": "m2",
+      "verdict": "ACCEPTED",
+      "sha256": "f37779aed3e6ad1056e328613693ad9465c6951db9866cd72729e258068f761e"
+    },
+    {
+      "role": "development-rollout",
+      "source": ".ultramath/smx77vsqa/m3/rollout-review.md",
+      "artifact": "results/snakemath-ultramath/integration-reviews/development-rollout.md",
+      "swarm": "smx77vsqa",
+      "member": "m3",
+      "verdict": "ACCEPTED",
+      "sha256": "85c0c4c4b64c4e6ba622dd0b130f1205c40f9ba716a47c925b0eb8592efbe227"
+    },
+    {
+      "role": "discovery-proof",
+      "source": ".ultramath/smx77vsqa/m4/discovery-proof-integration-review.md",
+      "artifact": "results/snakemath-ultramath/integration-reviews/discovery-proof.md",
+      "swarm": "smx77vsqa",
+      "member": "m4",
+      "verdict": "ACCEPTED",
+      "sha256": "d2f148fa64ad704ea3bcea8c554a2bf2781f2462a6aea0f0a4833013f99026f1"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Strict non-author verification evidence for one final return",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "return_sha256", "candidate", "reviewer", "basis", "toolchain", "checks", "limitations", "release", "owner_acceptance"],
+  "properties": {
+    "schema": {"const": "snakemath-ultramath/verification-manifest-v2"},
+    "return_sha256": {"$ref": "#/$defs/sha256"},
+    "candidate": {
+      "type": "object", "additionalProperties": false,
+      "required": ["swarm", "member", "direction"],
+      "properties": {
+        "swarm": {"$ref": "#/$defs/token"},
+        "member": {"$ref": "#/$defs/token"},
+        "direction": {"$ref": "#/$defs/token"}
+      }
+    },
+    "reviewer": {
+      "type": "object", "additionalProperties": false,
+      "required": ["identity", "role", "independence_basis"],
+      "properties": {
+        "identity": {"$ref": "#/$defs/token"},
+        "role": {"enum": ["lead", "shadow"]},
+        "swarm": {"$ref": "#/$defs/token"},
+        "member": {"$ref": "#/$defs/token"},
+        "independence_basis": {"$ref": "#/$defs/token"}
+      }
+    },
+    "basis": {"const": "INDEPENDENT_CHECK"},
+    "toolchain": {"$ref": "#/$defs/token"},
+    "checks": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/check"}},
+    "limitations": {"$ref": "#/$defs/token"},
+    "release": {"const": "NOT_REQUESTED"},
+    "owner_acceptance": {"const": "NOT_REQUESTED"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "token": {"type": "string", "minLength": 1, "pattern": "^\\S(?:[\\s\\S]*\\S)?$"},
+    "target": {
+      "type": "object", "additionalProperties": false,
+      "required": ["artifact", "sha256"],
+      "properties": {
+        "artifact": {"$ref": "#/$defs/token"},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "check": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "command", "exit_code", "outcome", "evidence_status", "target", "stdout", "stderr", "derivation_ids"],
+      "properties": {
+        "id": {"$ref": "#/$defs/token"},
+        "kind": {"enum": ["compile", "axiom_audit", "semantic_comparison", "witness_check", "exact_replay"]},
+        "command": {"$ref": "#/$defs/token"},
+        "exit_code": {"type": "integer"},
+        "outcome": {"enum": ["PASS", "FAIL", "NOT_RUN"]},
+        "evidence_status": {"enum": ["CURRENT", "SUPPLIED", "HISTORICAL"]},
+        "target": {"$ref": "#/$defs/target"},
+        "stdout": {
+          "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+          "properties": {"path": {"$ref": "#/$defs/token"}, "sha256": {"$ref": "#/$defs/sha256"}}
+        },
+        "stderr": {
+          "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+          "properties": {"path": {"$ref": "#/$defs/token"}, "sha256": {"$ref": "#/$defs/sha256"}}
+        },
+        "derivation_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/sha256"}}
+      }
+    }
+  }
+}

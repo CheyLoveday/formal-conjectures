@@ -1,0 +1,146 @@
+{
+  "algebraic_replay": "PASS: e < 11/4 by an exact Taylor/geometric-tail estimate\nPASS: (1000/e)^750 > (4000/11)^750 > 2*9^2000\nCONCLUSION: the displayed intermediate inequality is not valid general algebra\nSCOPE: n=1000 is not asserted to solve Brocard; this audits the inference, not (B)\nPASS: corrected rearrangement exponent identities\n",
+  "canonical_contains_sorry": true,
+  "canonical_sha256": "bad00332795365b3d3b95594b1b169f4f88b51bd70bf71edd8227bec27bdf26a",
+  "frozen_hashes_match": true,
+  "monitor_adverse": "PASS exact square hits through 64: [(4, 5), (5, 11), (7, 71)]\nPASS source lower comparison: 4*(5/2)^2*9^8 = 25*9^8 = 1076168025 > 1e9\nPASS complement: (6,4) is a solution presentation; (2,12) has difference 10\nPASS composite modulus: 71 mod 15 = 11, neither +1 nor -1\n",
+  "observed_at": "2026-12-03T11:58:44.430384+00:00",
+  "r1": {
+    "accepted_observer": "smx7dvbkr/m1",
+    "accepted_partial_candidate": "smx7druae/m2 nested structural proof",
+    "accepted_shadow": false,
+    "journal_events": 0,
+    "last_gate_error": "elapsed wall time exceeds the scheduled card reservation",
+    "observed_wall_ms": 2631412,
+    "overrun_ms": 1431412,
+    "owner_acceptance": "NOT_REQUESTED",
+    "release": "NOT_REQUESTED",
+    "reservation_ms": 1200000,
+    "round": "r1",
+    "schema": "snakemath-ultramath/round-result-v2",
+    "source_problem_status": "OPEN with sorry unchanged",
+    "state": "OPERATIONAL_FAILED_WALL_BUDGET",
+    "workflow_state": "NOT_INGESTED"
+  },
+  "r2_assessment": {
+    "admission_policy_sha256": "3e7ce7f0a51349df8b91881bbf4d9a4615873c314e3f56fa37b4920295b7f665",
+    "blocked": {
+      "073c62fbf1cadd4a6813415b6e0c6784130abbee1c4a2e7c9faf68aea439e960": "ADMISSION_MISSING"
+    },
+    "campaign_sha256": "51de69a147e82ebdbfd453b6eea5a0064ebc48571eceeab60bbbe5c7fac5d0e4",
+    "claims": [
+      {
+        "disposition": "OPEN",
+        "grounded": false,
+        "lane": "main",
+        "refutations": []
+      }
+    ],
+    "evidence": {},
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v2",
+    "supported": []
+  },
+  "r2_receipt": {
+    "candidate": {
+      "artifact_root": ".ultramath/smx7fgh1w/m2",
+      "direction": "I will reconstruct an elementary p-adic valuation/factor-cofactor bound for n!+1=m^2, independently of other members. Focus: for each prime p|m compare v_p(n!)+/- via lifting-the-exponent only after writing m^2-1=(m-1)(m+1), quantify primes p<=n versus p>n, and derive rigorous finite exclusions under explicit few-prime-factor or k-free-cofactor hypotheses. Test endpoint/false applications computationally and identify why local valuations cannot force the global Brocard contradiction. I will keep scripts and a self-contained report in m2, with exact residuals and hashes.",
+      "member": "m2",
+      "swarm": "smx7fgh1w"
+    },
+    "current_plan_sha256": "d7ef691d4a51ed59465f7b6227c838f69e1727dc473ec1fc9eae057ce6e2760e",
+    "launch_context_sha256": "0f88345d4bcd68b082b773e82e6dd528611746d5d1604f1fb5a26a41c18f87e4",
+    "observed_at_ms": 1796296877593,
+    "persisted_plan_sha256": "d7ef691d4a51ed59465f7b6227c838f69e1727dc473ec1fc9eae057ce6e2760e",
+    "raw_report_sha256": "ca88cc19358ac4ab775c31aec03c8e10827ff155d32496904f47be024531b2e9",
+    "return_sha256": "28641aa67b37dd3879992d974a0b63d359ffe3946af4af7d8c50fb1e389d0c63",
+    "roster_sha256": "8c39181e31bd0323c11d68194b595f996e2581838b4b47656c37cbbfc68546ca",
+    "schedule_sha256": "c2dfc814fdb71680619bdca746867360da10d2d6352873fc6d5417ecf40fae6c",
+    "schema": "snakemath-ultramath/normalization-receipt-v2",
+    "started_at_ms": 1796294653319,
+    "wall_ms": 2224274
+  },
+  "r2_result": {
+    "apply": "VERIFIED",
+    "dry_run": "VERIFIED",
+    "retry_mode": "IDEMPOTENT_RECORDED",
+    "workflow_state": "VERIFIED"
+  },
+  "r2_review": {
+    "basis": "INDEPENDENT_CHECK",
+    "decision": "QUALIFIED",
+    "derivations": [
+      "073c62fbf1cadd4a6813415b6e0c6784130abbee1c4a2e7c9faf68aea439e960"
+    ],
+    "findings": "v2 verification manifest sha256=27b2530d415b0d5a4964e982cf5cae168cec05b664af463e8203293b9f4cfd55; checks=['lead-exact-independent-controls', 'lead-semantic-crosswalk', 'm2-exact-snapshot-replay', 'm2-source-and-artifact-hashes']; scope=1 derivations",
+    "return_sha256": "28641aa67b37dd3879992d974a0b63d359ffe3946af4af7d8c50fb1e389d0c63",
+    "reviewer": "lead-current-conversation"
+  },
+  "r3_member_report_summary": {
+    "kind": "proof_candidate",
+    "member": "m2",
+    "residual": "Uniform fixed-k/r cofactor coverage for all large solutions is unproved; no global finiteness, full Brocard proof, formal Chebyshev/Stirling proof or new large search is supplied.",
+    "scope": "conditional_shared_witness_synthesis",
+    "stop_reason": "SCOPED_SYNTHESIS_AND_ADVERSARIAL_CHECKS_COMPLETE",
+    "swarm": "smx7hieol"
+  },
+  "r3_missing_terminal_files": [
+    "result.json",
+    "review.json",
+    "closeout.md"
+  ],
+  "r3_receipt": {
+    "candidate": {
+      "artifact_root": ".ultramath/smx7hieol/m2",
+      "direction": "Adversarial common-witness and invariant coverage audit: test whether the preserved fixed-cofactor valuations can be realized by one integer n satisfying all required coprimality and cofactor conditions, construct complementary-subset and boundary obstructions, and distinguish existential same-witness conclusions from prohibited uniform fixed-r/k upgrades. I will build an independent exact table/check and a scoped synthesis that preserves the all-subsets characterization.",
+      "member": "m2",
+      "swarm": "smx7hieol"
+    },
+    "current_plan_sha256": "76cb5526f5ccd9216a08c6e865fb71ca4a43e0089834db0cced63fce01dc9876",
+    "launch_context_sha256": "0f8043bacb13618f20448fbfdd958e398f23a35ad2e05d5c3194c7f1901bb129",
+    "observed_at_ms": 1796298753555,
+    "persisted_plan_sha256": "76cb5526f5ccd9216a08c6e865fb71ca4a43e0089834db0cced63fce01dc9876",
+    "raw_report_sha256": "ed9b49da2d40a25ba4383a47debbe697134d4a64417c47c4c1f89badfccee2c1",
+    "return_sha256": "77b0b82894f65a9dc8360cc3abb82bdca8bde472ccb7bd82bf49263345901477",
+    "roster_sha256": "7b023596667aaec9ef4b2a9157233a1d6f06e6c0aecd8a1762ee8f7bfc9f1fd4",
+    "schedule_sha256": "4bcf58abcd417cef6178cc09f96b7271757ca6303c67c9d862d8f94765803c19",
+    "schema": "snakemath-ultramath/normalization-receipt-v2",
+    "started_at_ms": 1796298102792,
+    "wall_ms": 650763
+  },
+  "r3_return_sha256_verified": "77b0b82894f65a9dc8360cc3abb82bdca8bde472ccb7bd82bf49263345901477",
+  "r3_selected_candidate_sha256": "52c07bc3e87f5977396ae66812b08f9e658d07cd5be09c357058ce21a6d6e41d",
+  "r3_source_metadata_observation": {
+    "path": "results/erdos398/round-02-analytic/candidates/m2/report.md",
+    "path_actual_sha256": "bc6b8eb1f171be8afe2e781cce9301ad7405d2d6a844bfd52e5eaf5d3bf26438",
+    "r3_statement_actual_sha256": "637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad",
+    "recorded_sha256": "637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad"
+  },
+  "replay_status": "primary-m1 exit=0 script_sha256=8686a00b24140540082e9fbd4ac0b5281947860a3baadc813b1c5047ed886a7d\nprimary-m2 exit=0 script_sha256=4cbb5a8c1a1b65c3ba0f614b8523d73192bc9cc3c6df2a70276bade54333aad0\nshadow-m1 exit=0 script_sha256=3d53619f1f7522a1d58db7c39608cb5973d45c30cd0c29ab55b056a94398d8d1\n",
+  "roster_actual_members": 4,
+  "submission_tool_calls": {
+    "smx7hieol/m1": [
+      {
+        "paths": [
+          ".ultramath/smx7hieol/m1/synthesis.md",
+          ".ultramath/smx7hieol/m1/exact_control.py",
+          ".ultramath/smx7hieol/m1/exact-control.stdout",
+          ".ultramath/smx7hieol/m1/SHA256SUMS.txt"
+        ],
+        "report": "Complete scoped R3 source-bound synthesis delivered. It crosswalks exact R1/R2/PDF evidence and statuses; proves the one-witness consecutive-coprime, odd-prime-block, and 2-adic invariants; states fixed-k and arbitrary-a/fixed-r bounds with existential signs; and gives quantitative/classification tables. It preserves the a=4 squarefree n<=64 and prime-power n<=6531 results and also the stronger preserved a=8,r=1 conclusion n<=1957. The n=4 complementary-subset failure (6,4) versus (2,12), sign counterexamples, and false source 4e^2*9^8<1e9 comparison are explicit without rejecting the all-subsets theorem. Independent exact Python control exited 0, empty stderr: rational cutoff certificates, square search 0..6531, and all 2890 subset candidates through n=29. SHA256SUMS passes; synthesis hash d748329861c69604fdda04a15f743d7b48f04a009a33a12df6a68c941ea32c72. Residual: no uniform fixed-k/r cofactor coverage or global Archimedean bound; no Brocard/ABC/1e9/formal/admission claim. Lean and legacy author-script replays are named NOT_RUN."
+      }
+    ],
+    "smx7hieol/m2": [
+      {
+        "paths": [
+          "candidate.md",
+          "control.py",
+          "control.stdout",
+          "SHA256SUMS"
+        ],
+        "report": "Complete scoped common-witness synthesis/obstruction candidate. It derives the consecutive-coprime, odd-prime-block, unique 2-adic-sign and all-subsets connections; states fixed-k and fixed-r bounds including general integer a>2, a=8 prime-power n<2000, squarefree n<=64, and a=4 prime-power n<=6531; and preserves exact filtered classifications. Adversarial cases prove existential != both signs, epsilon need not equal delta, composite uniform signs fail, and (4,5) complement (6,4)->(2,12) fails without rejecting all subsets. It rejects a=2, variable-parameter coverage, source 4e^2*9^8<1e9, and any Brocard/ABC/new-1e9 claim. Residual is uniform fixed-k/r coverage or a new global bound. Standalone exact control and py_compile both exit 0 (stdout/stderr retained); source hashes and final manifest all pass. Failed drafts are retained, unrun checks named. Candidate sha256 52c07bc3e87f5977396ae66812b08f9e658d07cd5be09c357058ce21a6d6e41d."
+      }
+    ],
+    "smx7hjp6p/m1": []
+  }
+}

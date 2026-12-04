@@ -1,0 +1,5 @@
+fe35d2dd45820c5141285fb94bb5943f6d2dfd95669e9b776c9ff550af5f1b80  ../../../results/erdos398/round-04-uniform-coverage/brief.md
+d748329861c69604fdda04a15f743d7b48f04a009a33a12df6a68c941ea32c72  ../../../results/erdos398/round-03-synthesis/candidates/m1/synthesis.md
+89dda863b7792cf6616369fbcc5324373dd20f6e98350bf0c7a8d55cd4277d2a  ../../../results/erdos398/round-03-synthesis/superseded/01-m2-algebraic-gap/lead-disposition.md
+e6ef9c6a417f4d65e76aecaa2885846da3a89a51d0b888743b5f6048c1956d43  ../../../.skill/run-bounded-math-round/SKILL.md
+8548f7b8e04e81bf6dc5f8a6420781822be4aa48f43f54e8ab3de0aa445e7e59  ../../../.skill/reframe-mathematical-bottleneck/SKILL.md

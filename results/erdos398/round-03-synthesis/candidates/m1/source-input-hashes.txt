@@ -1,0 +1,6 @@
+a1647c69e860ffc6149a29885d4b691acc2a06d68f740a839e2ac571f70f1349  ../../../results/erdos398/round-01-invariants/candidates/m2/m2-structural-proof.md
+7acabc9b3d3bf3d025fc6dbfc4d552e345b3ce82862b030b41256e04c065d794  ../../../.ultramath/smx7fgh1w/m1/proof.md
+bc6b8eb1f171be8afe2e781cce9301ad7405d2d6a844bfd52e5eaf5d3bf26438  ../../../results/erdos398/round-02-analytic/candidates/m2/report.md
+d3cad55f3bba2b0c93305e79bead81a346cd2ced7cdbbfabc1d3d8eff6146b7c  ../../../results/erdos398/round-02-analytic/verification/lead-review.md
+717d69067d7b460fde0352594b9c6d73be753acceab42020642cc85da15cf776  ../../../.ultramath/smx7ghtf8/m1/audit.md
+5140d5f9df63b52e9555098fe5216fc230730efe932f9f8912ea45f7fe51fa31  ../../../results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf

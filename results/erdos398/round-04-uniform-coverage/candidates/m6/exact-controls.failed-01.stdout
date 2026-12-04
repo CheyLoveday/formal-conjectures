@@ -1,0 +1,7 @@
+KNOWN ORIGINAL SOLUTION CONTROLS
+(4, 5) x-1 [(2, 2)] (2, 1) x+1 [(2, 1), (3, 1)] (1, 2)
+(5, 11) x-1 [(2, 1), (5, 1)] (1, 2) x+1 [(2, 2), (3, 1)] (2, 2)
+(7, 71) x-1 [(2, 1), (5, 1), (7, 1)] (1, 3) x+1 [(2, 3), (3, 2)] (3, 2)
+Square scan n=1..100: exactly [(4, 5), (5, 11), (7, 71)]
+
+SHARP HEIGHT-WINDOW ADVERSE MODEL

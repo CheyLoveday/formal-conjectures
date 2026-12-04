@@ -1,0 +1,206 @@
+## validate
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority validate
+exit=0
+stdout:
+{"campaign":"ultramath-ensemble-control-02","campaign_sha256":"8c60a88c0af12c26d619d61ece7b8764996dc5e9ebd0aebb0d7793e1d36e0301","claims":1,"git_source":"NOT_RUN","schema":"snakemath/validation-v1","verified_packet_members":2}
+
+stderr:
+
+
+## dry-run
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority run --round r1 --submissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/submissions --reviews /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/reviews --directory /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work --dry-run
+exit=0
+stdout:
+{"directory":"/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work/9550d640e5c7ded79228bae0a101e000779f4566bee36c35df1a094df4bb1533","outputs":{},"schema":"snakemath/workflow-run-v1","state":"DRY_RUN","workflow":"round"}
+
+stderr:
+host: ubuntu
+Building DAG of jobs...
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+
+[Thu Dec  3 07:35:28 2026]
+rule card:
+    output: refute-odd-successor-prime.receipt
+    jobid: 1
+    reason: Missing output files: refute-odd-successor-prime.receipt
+    wildcards: card=refute-odd-successor-prime
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:28 2026]
+rule all:
+    input: refute-odd-successor-prime.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all
+    output files have to be generated:
+        card
+    run or shell but no output:
+        all
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
+
+
+## apply
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority run --round r1 --submissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/submissions --reviews /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/reviews --directory /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work
+exit=0
+stdout:
+{"directory":"/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work/6f7f5e8cd672b861d27b80322d866eed20d6eeb19edfb115961f5ca2e6231c64","outputs":{"assessment.json":"1a964e5b6afe5dd45d76c0d18caab69c4398b6c4b6d0a5a48e6505bdca9ab5ea","plan.json":"99e7e9fa1a1b554894b91aa84dd7b9777ce515221c1960b9a3dd2580c0f95a37","research.zip":"17ab8ebdbdc88e49b881b21e603b9ce70a8b6a35dbf8f06793a345cfcf45d5f6"},"schema":"snakemath/workflow-run-v1","state":"VERIFIED","workflow":"campaign"}
+
+stderr:
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:28 2026]
+localrule card:
+    output: refute-odd-successor-prime.receipt
+    jobid: 1
+    reason: Missing output files: refute-odd-successor-prime.receipt
+    wildcards: card=refute-odd-successor-prime
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:30 2026]
+Finished jobid: 1 (Rule: card)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:30 2026]
+localrule all:
+    input: refute-odd-successor-prime.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:31 2026]
+Finished jobid: 0 (Rule: all)
+2 of 2 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work/9550d640e5c7ded79228bae0a101e000779f4566bee36c35df1a094df4bb1533/.snakemake/log/2026-12-03T073528.824976.snakemake.log
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job       count
+------  -------
+plan          1
+assess        1
+packet        1
+all           1
+total         4
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:32 2026]
+localrule plan:
+    output: plan.json
+    jobid: 1
+    reason: Missing output files: plan.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:33 2026]
+Finished jobid: 1 (Rule: plan)
+1 of 4 steps (25%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:33 2026]
+localrule assess:
+    input: plan.json
+    output: assessment.json
+    jobid: 2
+    reason: Missing output files: assessment.json; Input files updated by another job: plan.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:34 2026]
+Finished jobid: 2 (Rule: assess)
+2 of 4 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:34 2026]
+localrule packet:
+    input: plan.json, assessment.json
+    output: research.zip
+    jobid: 3
+    reason: Missing output files: research.zip; Input files updated by another job: plan.json, assessment.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:36 2026]
+Finished jobid: 3 (Rule: packet)
+3 of 4 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 07:35:36 2026]
+localrule all:
+    input: plan.json, assessment.json, research.zip
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02
+[Thu Dec  3 07:35:37 2026]
+Finished jobid: 0 (Rule: all)
+4 of 4 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/ensemble-test-02/work/6f7f5e8cd672b861d27b80322d866eed20d6eeb19edfb115961f5ca2e6231c64/.snakemake/log/2026-12-03T073531.979637.snakemake.log
+
+
+## assess without admissions
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority assess
+exit=0
+stdout:
+{"admission_policy_sha256":"036a2534c5a622a21ba6135466b659f786dbfb6c34bcae2da073cff7d9dabe8f","blocked":{},"campaign_sha256":"8c60a88c0af12c26d619d61ece7b8764996dc5e9ebd0aebb0d7793e1d36e0301","claims":[{"disposition":"REFUTED","grounded":false,"lane":"main","refutations":["172210569d5c97c8772c6c58b8f992094e6989ed02641eed2be475cb9cc64d5d"]}],"evidence":{},"owner_acceptance":"NOT_REQUESTED","schema":"snakemath/assessment-v2","supported":[]}
+
+stderr:
+
+
+## refuted packet export without admissions
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority packet export /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/snakemath-ultramath/ensemble-test-02/research.zip
+exit=0
+stdout:
+{"archive_sha256":"17ab8ebdbdc88e49b881b21e603b9ce70a8b6a35dbf8f06793a345cfcf45d5f6","bytes":17171,"campaign_sha256":"8c60a88c0af12c26d619d61ece7b8764996dc5e9ebd0aebb0d7793e1d36e0301","operation":"export","release":"NOT_REQUESTED","schema":"snakemath/packet-result-v1"}
+
+stderr:
+
+
+## refuted packet verify without admissions
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority packet verify /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/snakemath-ultramath/ensemble-test-02/research.zip
+exit=0
+stdout:
+{"archive_sha256":"17ab8ebdbdc88e49b881b21e603b9ce70a8b6a35dbf8f06793a345cfcf45d5f6","bytes":17171,"campaign_sha256":"8c60a88c0af12c26d619d61ece7b8764996dc5e9ebd0aebb0d7793e1d36e0301","operation":"verify","release":"NOT_REQUESTED","schema":"snakemath/packet-result-v1"}
+
+stderr:
+
+
+## status
+$ snakemath --mathfile <scratch>/campaign/Mathfile.yaml --authority <scratch>/authority status
+exit=0
+stdout:
+{"allocation":{"authority_sha256":"ebaf53db2792b1084d9174603f63330cc0a14ce3197448707ea0cba569437340","id":"ensemble-control-02"},"attempts":[{"identity":"um-ff497df9ab89c1d17a194092524b84617ef8e2f11c49f4957738ba525a80dadb","lane":"refute-odd-successor-prime","reserved":1800,"state":"qualified"}],"budget":{"per_lane":1,"seconds_per_attempt":1800,"total_attempts":1,"total_seconds":1800},"campaign":"ultramath-ensemble-control-02","campaign_sha256":"8c60a88c0af12c26d619d61ece7b8764996dc5e9ebd0aebb0d7793e1d36e0301","cards":[{"adverse":"An antecedent violation, primality error, bounded no-hit, timeout, or repaired theorem is not a counterexample to the original claim.","card_sha256":"ab73d88493eb284d7b1d7d4dae6a85e3d9105846051c478e99b87f21ac3a7838","claim_revision":"8525c9247ac6bec4862f12bbb53c88506422459cfa68efafca7b0f4c72520a13","conclusions":["main"],"gap":"open_premise","id":"refute-odd-successor-prime","inputs":["8525c9247ac6bec4862f12bbb53c88506422459cfa68efafca7b0f4c72520a13"],"method":"Find and independently verify an exact natural-number witness to the negation of the original universal claim.","obligation":"main","parent":null,"preservation":"exact original statement revision","reentry":"Resume only the same unfinished attempt after reconciling the persisted ensemble manifest.","representation":"standalone Lean counterexample witness","return_contract":"Standalone Lean source importing Mathlib and proving both the antecedent and negated primality conclusion for one explicit witness, plus replacement-substitution explanation.","round":"r1","route":"counterexample","seconds":1800,"stop":"Stop all roles within 1800 seconds after an exact witness and independent shadow check; otherwise return the bounded residual.","stop_reason":"QUALIFIED_RETURN"}],"checkpoint_sha256":"0fe7f3947fccd41e0866303b1d31911f1c6089c55076f6227d8f0c7992d3489e","owner_acceptance":"NOT_REQUESTED","provider_budget_usd":0,"recorded_events":3,"schema":"snakemath/status-v2","source":{"commit":"7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc","member":"statement.md","owner":"local controlled ensemble","path":"results/snakemath-ultramath/ensemble-test-02/ensemble.json","sha256":"8525c9247ac6bec4862f12bbb53c88506422459cfa68efafca7b0f4c72520a13"}}
+
+stderr:
+

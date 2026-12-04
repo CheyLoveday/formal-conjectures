@@ -1,0 +1,8 @@
+Date (UTC): 2026-12-03T11:54:30Z
+Python: Python 3.12.14
+Executed: PYTHONDONTWRITEBYTECODE=1 python3 exact_control.py > exact-control.stdout 2> exact-control.stderr
+Exit: 0
+stderr bytes: 0
+stdout sha256: 2a624eb706d3778d5b52d65ac5a63d7feae3830d7437bb4c8af4e61b1818ac64
+Lean formal check: NOT_RUN (prose proof only)
+External 1e9 replay: NOT_RUN

@@ -1,0 +1,14 @@
+{
+  "schema": "snakemath-ultramath/operational-run-result-v2",
+  "state": "OPERATIONAL_FAILED_WALL_BUDGET",
+  "mathematical_status": "candidate accepted but not qualified or ingested",
+  "workflow_state": "NOT_INGESTED",
+  "observed_wall_ms": 1061142,
+  "reservation_ms": 900000,
+  "overrun_ms": 161142,
+  "last_gate_error": "elapsed wall time exceeds the scheduled card reservation",
+  "preservation": "Earlier unapplied receipt and review moved to superseded/01; raw member artifacts retained in their .ultramath directories.",
+  "journal_events": 0,
+  "release": "NOT_REQUESTED",
+  "owner_acceptance": "NOT_REQUESTED"
+}

@@ -1,0 +1,6 @@
+PASS exact positive control: (n,x,epsilon,y,l)=(4,5,1,4,2)
+PASS source-error control: 4e^2*9^8 > 25*9^8 = 1076168025 > 10^9
+PASS repaired l=2 gate: 2e^2*9^8 < 18*9^8 = 774840978 < 10^9
+REJECT invalid l=3 strengthening: 2e^2*13^12 > (25/2)*13^12 = 582452128062025/2 > 10^9
+PASS estimator threshold: sub-10^9 certificates at l=1,2; sampled l=3..32 fail
+ALL EXACT CONTROLS PASSED

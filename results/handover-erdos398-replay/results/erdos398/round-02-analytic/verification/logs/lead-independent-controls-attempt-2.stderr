@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos398/round-02-analytic/verification/lead_controls.py", line 16, in <module>
+    assert squarefree_hi < 65
+           ^^^^^^^^^^^^^^^^^^
+AssertionError

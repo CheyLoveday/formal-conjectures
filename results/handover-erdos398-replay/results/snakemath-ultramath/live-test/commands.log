@@ -1,0 +1,185 @@
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority validate
+exit=0
+stdout={"campaign":"live-ultramath-adapter-control","campaign_sha256":"c27a111b0e911814700f59152b04c716a256e8ac53173c0e82c76104441b8f4e","claims":1,"git_source":"NOT_RUN","schema":"snakemath/validation-v1","verified_packet_members":2}
+
+stderr=
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority run --round r1 --submissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/submissions --reviews /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/reviews --directory /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work --dry-run
+exit=0
+stdout={"directory":"/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work/d5a8836773b5ba4bd3e8478befc58f62fb9f35576bd7dd8db63a1f6267b638cf","outputs":{},"schema":"snakemath/workflow-run-v1","state":"DRY_RUN","workflow":"round"}
+
+stderr=host: ubuntu
+Building DAG of jobs...
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+
+[Thu Dec  3 06:56:42 2026]
+rule card:
+    output: prove-add-two-mul.receipt
+    jobid: 1
+    reason: Missing output files: prove-add-two-mul.receipt
+    wildcards: card=prove-add-two-mul
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:42 2026]
+rule all:
+    input: prove-add-two-mul.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all
+    output files have to be generated:
+        card
+    run or shell but no output:
+        all
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
+
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority run --round r1 --submissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/submissions --reviews /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/reviews --directory /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work
+exit=0
+stdout={"directory":"/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work/1b247c4b657b720aaf3e4ae2b7d453748221cc9d666fb9e9922a2e9f77fc5e10","outputs":{"assessment.json":"78b942e322116cb76b3a34a13ae5753faec184c24035cfe1888335410ffc5e4c","plan.json":"365a34176a0bf913ada2800922b38e0872b043288a5ea0dbd7b55c3affbf722a","research.zip":"69824fbe02b8dcc927d2f66deb9298f6f2298d8927e0e917250277dfe557f37e"},"schema":"snakemath/workflow-run-v1","state":"VERIFIED","workflow":"campaign"}
+
+stderr=Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:42 2026]
+localrule card:
+    output: prove-add-two-mul.receipt
+    jobid: 1
+    reason: Missing output files: prove-add-two-mul.receipt
+    wildcards: card=prove-add-two-mul
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:44 2026]
+Finished jobid: 1 (Rule: card)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:44 2026]
+localrule all:
+    input: prove-add-two-mul.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:45 2026]
+Finished jobid: 0 (Rule: all)
+2 of 2 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work/d5a8836773b5ba4bd3e8478befc58f62fb9f35576bd7dd8db63a1f6267b638cf/.snakemake/log/2026-12-03T065642.645313.snakemake.log
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job       count
+------  -------
+plan          1
+assess        1
+packet        1
+all           1
+total         4
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:45 2026]
+localrule plan:
+    output: plan.json
+    jobid: 1
+    reason: Missing output files: plan.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:47 2026]
+Finished jobid: 1 (Rule: plan)
+1 of 4 steps (25%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:47 2026]
+localrule assess:
+    input: plan.json
+    output: assessment.json
+    jobid: 2
+    reason: Missing output files: assessment.json; Input files updated by another job: plan.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:48 2026]
+Finished jobid: 2 (Rule: assess)
+2 of 4 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:48 2026]
+localrule packet:
+    input: plan.json, assessment.json
+    output: research.zip
+    jobid: 3
+    reason: Missing output files: research.zip; Input files updated by another job: plan.json, assessment.json
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:49 2026]
+Finished jobid: 3 (Rule: packet)
+3 of 4 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 06:56:49 2026]
+localrule all:
+    input: plan.json, assessment.json, research.zip
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests
+[Thu Dec  3 06:56:51 2026]
+Finished jobid: 0 (Rule: all)
+4 of 4 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/work/1b247c4b657b720aaf3e4ae2b7d453748221cc9d666fb9e9922a2e9f77fc5e10/.snakemake/log/2026-12-03T065645.801945.snakemake.log
+
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority assess --admissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/admissions.json
+exit=0
+stdout={"admission_policy_sha256":"de8d1722c8880dc19c217b4c28d5d1f041c8cb3ffc92c5b142a656f3ccf64ddf","blocked":{},"campaign_sha256":"c27a111b0e911814700f59152b04c716a256e8ac53173c0e82c76104441b8f4e","claims":[{"disposition":"GROUNDED","grounded":true,"lane":"main","refutations":[]}],"evidence":{"d75c0c6fbe2129ac8ef510829aa7bafa2ad1fe3e1deaf614c6230923cc1937e9":{"availability":"AVAILABLE","integrity":"MATCHED","members":["retained research return"],"qualification":"REVIEW_BOUND","scope":"universal","sha256":"f47dcad9d8e2135f312811f60f347f716a6cf34964eefb51475f26f9a771213c"}},"owner_acceptance":"NOT_REQUESTED","schema":"snakemath/assessment-v2","supported":["d75c0c6fbe2129ac8ef510829aa7bafa2ad1fe3e1deaf614c6230923cc1937e9"]}
+
+stderr=
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority packet export /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/research.zip --admissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/admissions.json
+exit=0
+stdout={"archive_sha256":"042883b42374727935f565a6dd9ed45c4a6eb2d3d24497d7c07eb61795c593a6","bytes":11423,"campaign_sha256":"c27a111b0e911814700f59152b04c716a256e8ac53173c0e82c76104441b8f4e","operation":"export","release":"NOT_REQUESTED","schema":"snakemath/packet-result-v1"}
+
+stderr=
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority packet verify /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/research.zip --admissions /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/snakemath-ultramath-tests/tmp5jq1gv1v/admissions.json
+exit=0
+stdout={"archive_sha256":"042883b42374727935f565a6dd9ed45c4a6eb2d3d24497d7c07eb61795c593a6","bytes":11423,"campaign_sha256":"c27a111b0e911814700f59152b04c716a256e8ac53173c0e82c76104441b8f4e","operation":"verify","release":"NOT_REQUESTED","schema":"snakemath/packet-result-v1"}
+
+stderr=
+
+$ snakemath --mathfile <scratch>/Mathfile.yaml --authority <scratch>/authority status
+exit=0
+stdout={"allocation":{"authority_sha256":"b6598b56234c57e33d23629ab74880c81f5ef19d1a15092c41248383d9ac432b","id":"live-adapter-test"},"attempts":[{"identity":"um-cdac0b0426eb2a7dbde513ccbe7af3273e054e942e77ab6dd392ea67d951cb49","lane":"prove-add-two-mul","reserved":1800,"state":"qualified"}],"budget":{"per_lane":1,"seconds_per_attempt":1800,"total_attempts":1,"total_seconds":1800},"campaign":"live-ultramath-adapter-control","campaign_sha256":"c27a111b0e911814700f59152b04c716a256e8ac53173c0e82c76104441b8f4e","cards":[{"adverse":"A proof of a different algebraic identity or an unchecked report does not qualify.","card_sha256":"531790994ff18ead8cd6298bd211a13d3daf757f2580bfba41b9127bc750ee6d","claim_revision":"e0d32893a03bf34d9180d7f02ab99e8c183fa7d576c46442be522d3243198870","conclusions":["main"],"gap":"open_premise","id":"prove-add-two-mul","inputs":["e0d32893a03bf34d9180d7f02ab99e8c183fa7d576c46442be522d3243198870"],"method":"Prove or refute the exact controlled identity using independent directions.","obligation":"main","parent":null,"preservation":"exact statement revision","reentry":"Re-enter only the same unfinished attempt.","representation":"Lean 4 source","return_contract":"A standalone Lean file importing Mathlib and declaring the exact theorem.","round":"r1","route":"missing_lemma","seconds":1800,"stop":"Stop within 1800 seconds or once a checked candidate is selected.","stop_reason":"QUALIFIED_RETURN"}],"checkpoint_sha256":"d168e4ec19fa6f6ea6fd4d325fb1e0dd98e966e42cfe23d46ccd496977ee02d2","owner_acceptance":"NOT_REQUESTED","provider_budget_usd":0,"recorded_events":3,"schema":"snakemath/status-v2","source":{"commit":"7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc","member":"statement.md","owner":"local live integration fixture","path":"results/snakemath-ultramath/live-test/member-report.json","sha256":"e0d32893a03bf34d9180d7f02ab99e8c183fa7d576c46442be522d3243198870"}}
+
+stderr=

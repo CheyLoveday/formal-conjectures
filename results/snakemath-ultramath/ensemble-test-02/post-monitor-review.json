@@ -1,0 +1,22 @@
+{
+  "schema": "snakemath-ultramath/post-monitor-review-v1",
+  "monitor": "smx78fmrv/m1",
+  "verdict": "ACCEPTED",
+  "monitor_log_sha256": "0c994c817150f8096c59f651aa91df049506fccbafb95cde8d318119fb33a76b",
+  "mathematical_result": "REFUTED",
+  "derivations": [],
+  "artifact_lineage": "VERIFIED",
+  "process_findings": [
+    {
+      "actor": "shadow smx78ex1t/m1",
+      "observation": "Attempted fs_create at .ultramath/smx78ea8l-INVALID; permission_denied and target absent. Mathematical candidate accepted independently, but role-compliance is not claimed clean."
+    },
+    {
+      "actor": "monitor smx78fmrv/m1",
+      "observation": "Initial relative-path fs_create monitor-log.md denied before full in-directory path used; no external file created."
+    }
+  ],
+  "interpretation": "Denied out-of-scope attempts are process violations and targets for launch/brief/path preflight tests, not successful evidence tampering.",
+  "accidental_default_launch": "smx78ei51 excluded; all 8 stopped immediately; no accepted evidence",
+  "independence": "Transcript order corroborates independent artifacts; access-control proof remains unavailable."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "stage": "REQUESTED_INITIALIZATION",
+    "outcome": "DENIED_NO_HOST_EFFECT",
+    "error": "ValueError: unknown obligation gap",
+    "detail": "The initial draft used gap=uniform_cofactor_coverage, which SnakeMath 0.1.0a1 does not accept. The card label was corrected to uniform_bound without changing the mathematical statement, budget, roles or model. No launch-request, schedule, roster, safe brief, gate event or host agent was created by the failed call. Campaign initialization files and an empty authority directory were created.",
+    "retry_policy": "Run requested-only preflight once on the corrected card; this is not a repeated host launch."
+  }
+]

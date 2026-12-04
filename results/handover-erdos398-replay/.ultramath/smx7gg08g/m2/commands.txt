@@ -1,0 +1,25 @@
+# Executed from .ultramath/smx7gg08g/m2/ (source reads; writes only here).
+P=$(realpath ../../..)
+cp "$P/results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf" naciri-2025-brocard-ramanujan.pdf
+pdftotext -layout naciri-2025-brocard-ramanujan.pdf naciri-2025-brocard-ramanujan.txt
+pdfinfo naciri-2025-brocard-ramanujan.pdf | tee pdfinfo.txt
+sha256sum naciri-2025-brocard-ramanujan.pdf "$P/results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf"
+# Both PDF hashes were 5140d5f9df63b52e9555098fe5216fc230730efe932f9f8912ea45f7fe51fa31.
+python3 boundary_checks.py | tee boundary_checks.out
+# Exit status 0; final output line: ALL EXACT CONTROLS PASSED.
+python3 - <<'PY'
+from pathlib import Path
+s = Path('boundary_analysis.md').read_text()
+assert '4e^2 9^8 > 25' in s
+assert '2≤n≤774,840,977' in s
+assert len(s.encode()) < 12000
+print('report UTF-8/readback OK:', len(s.encode()), 'bytes')
+PY
+# The readback check exited 0 (5222 bytes at time of execution).
+# Read-only primary inspection after the independent checks:
+ls -laR ../../smx7fgh1w
+(cd ../../smx7fgh1w/m1 && sha256sum -c SHA256SUMS.txt)
+(cd ../../smx7fgh1w/m2 && sha256sum -c SHA256SUMS)
+# Both manifest checks exited 0 and reported every listed file OK.
+# No primary script was executed and no primary file was written.
+sha256sum -c SHA256SUMS

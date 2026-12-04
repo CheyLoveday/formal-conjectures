@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx7hieol/m2/control.py", line 188, in <module>
+    assert 8 % factorial(4) == 0 and vp(8, 2) == 3 > Fraction(4, 2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

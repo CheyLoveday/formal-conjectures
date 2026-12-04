@@ -1,0 +1,116 @@
+{
+  "m1": {
+    "copied_missing": [
+      "source-inputs.sha256"
+    ],
+    "entries": 10,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "m2": {
+    "copied_missing": [
+      "control-fail-01.exitcode",
+      "control-fail-01.stderr",
+      "control-fail-01.stdout",
+      "source-check.exitcode",
+      "source-check.stderr",
+      "source-check.stdout",
+      "source/brief.md",
+      "source/evertse-2011-linforms.pdf",
+      "source/evertse-2011-linforms.txt",
+      "source/evertse-page3.html",
+      "source/ledger-proof.md",
+      "source/matveev-2000-russian.pdf",
+      "source/matveev-2000-russian.txt",
+      "source/matveev-download.stderr",
+      "source/matveev-pdftotext.stderr",
+      "source/r3-rejected-m2-disposition.md",
+      "source/r3-synthesis.md",
+      "source/reframe-mathematical-bottleneck.md",
+      "source/reverse-engineer-theorem-budgets.md",
+      "source/run-bounded-math-round.md",
+      "source_check.sh"
+    ],
+    "entries": 26,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "m3": {
+    "copied_missing": [],
+    "entries": 5,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "m4": {
+    "copied_missing": [
+      "source-input-hashes.txt"
+    ],
+    "entries": 6,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "m5": {
+    "copied_missing": [],
+    "entries": 5,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "m6": {
+    "copied_missing": [
+      "exact-controls.failed-01.stdout",
+      "exact-controls.failed-01.stderr",
+      "exact-controls.failed-01.exitcode"
+    ],
+    "entries": 8,
+    "manifest": "SHA256SUMS.txt"
+  },
+  "shadow": {
+    "copied_missing": [
+      "audit_primary_m3.exitcode",
+      "audit_primary_m3.py",
+      "audit_primary_m3.stderr",
+      "audit_primary_m3.stdout",
+      "audit_primary_m4.exitcode",
+      "audit_primary_m4.py",
+      "audit_primary_m4.stderr",
+      "audit_primary_m4.stdout",
+      "audit_primary_m5.exitcode",
+      "audit_primary_m5.py",
+      "audit_primary_m5.stderr",
+      "audit_primary_m5.stdout",
+      "live_m5_route.diff",
+      "live_primary_drift.stderr",
+      "live_primary_drift.stdout",
+      "primary_m3_replay.diff",
+      "primary_m3_replay.exitcode",
+      "primary_m3_replay.stderr",
+      "primary_m3_replay.stdout",
+      "primary_m4_original.nontime",
+      "primary_m4_replay.diff",
+      "primary_m4_replay.exitcode",
+      "primary_m4_replay.nontime",
+      "primary_m4_replay.stderr",
+      "primary_m4_replay.stdout",
+      "primary_m5_replay.diff",
+      "primary_m5_replay.exitcode",
+      "primary_m5_replay.stderr",
+      "primary_m5_replay.stdout",
+      "primary_snapshot_m3/PRIMARY_ORIGINAL_SHA256.txt",
+      "primary_snapshot_m3/SNAPSHOT_SHA256.txt",
+      "primary_snapshot_m3/modular-controls.exitcode",
+      "primary_snapshot_m3/modular-controls.stderr",
+      "primary_snapshot_m3/modular-controls.stdout",
+      "primary_snapshot_m3/modular_controls.py",
+      "primary_snapshot_m4/PRIMARY_ORIGINAL_SHA256.txt",
+      "primary_snapshot_m4/SNAPSHOT_SHA256.txt",
+      "primary_snapshot_m4/mod_explore.exitcode",
+      "primary_snapshot_m4/mod_explore.py",
+      "primary_snapshot_m4/mod_explore.stderr",
+      "primary_snapshot_m4/mod_explore.stdout",
+      "primary_snapshot_m5/PRIMARY_ORIGINAL_SHA256.txt",
+      "primary_snapshot_m5/SNAPSHOT_SHA256.txt",
+      "primary_snapshot_m5/pell-control.exitcode",
+      "primary_snapshot_m5/pell-control.stderr",
+      "primary_snapshot_m5/pell-control.stdout",
+      "primary_snapshot_m5/pell_control.py",
+      "primary_snapshot_m5/route-e-pell.md"
+    ],
+    "entries": 58,
+    "manifest": "SHA256SUMS.final"
+  }
+}

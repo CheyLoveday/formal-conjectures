@@ -1,0 +1,9 @@
+PASS kernels D*y^2=n!: all 4<=n<=50 (47 values)
+PASS exact fixed-K prime-interval/remainder decompositions: 280 pairs; domain 4<=n<=100, odd K with n>(K+1)^2
+SCOPE: this checks partition algebra only; PNT limits are mathematical inputs
+Pell positive control {'n': 4, 'D': 6, 'y': 2, 'fundamental': (5, 2), 'j': 1, 'a,b': (2, 3)}
+Pell positive control {'n': 5, 'D': 30, 'y': 2, 'fundamental': (11, 2), 'j': 1, 'a,b': (5, 6)}
+Pell positive control {'n': 7, 'D': 35, 'y': 12, 'fundamental': (6, 1), 'j': 2, 'a,b': (35, 36)}
+PASS discriminant adverse model U_5=104005: congruence/even-valuation upgrades blocked
+ALL INDEPENDENT m5 EXACT CONTROLS PASSED
+NOT COMPUTED: PNT, general Pell existence, Carmichael theorem, or any asymptotic

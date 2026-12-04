@@ -1,0 +1,10 @@
+Final lead verification summary for controlled ensemble test 01.
+Selected primary source: .ultramath/smx782l1e/m1/mul_add_two.lean
+Selected primary SHA-256: a2f1b710cf0e2bee516f5855c12fc2c90735c06082b02cc3eca2cffa44572f9f
+Lead exact-byte compilation: exit 0. Lead #check reproduced the exact target.
+Lead #print axioms: no axioms.
+Non-author shadow smx782zgr/m1 independently compiled a prior calc candidate and then the selected primary unchanged; exit 0, exact target, no axioms.
+Non-author shadow smx782zgr/m2 independently compiled a prior ring candidate and then both primaries unchanged; exit 0; selected primary exact target, no axioms.
+Shadow m1 review SHA-256: e57368c20eac5fc5bb2a744c98b6c2ea38d4fa1a2863234de4e7cd986221b196
+Shadow m2 review SHA-256: 22e25ca8aea8ac8d7228061b78d2200dc94c1ed6c5c2c92a68e993c353edd0a2
+Reviewer sources and process limits are bound in review-manifest.json after normalization.

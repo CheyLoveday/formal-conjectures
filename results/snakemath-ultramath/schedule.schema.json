@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/snakemath-ultramath/schedule-v1.schema.json",
+  "title": "Proposed Ultramath assignments from a SnakeMath checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "mathfile",
+    "source_plan_sha256",
+    "campaign_sha256",
+    "checkpoint_sha256",
+    "limits",
+    "assignments",
+    "deferred"
+  ],
+  "properties": {
+    "schema": {"const": "snakemath-ultramath/schedule-v1"},
+    "mathfile": {"type": "string", "minLength": 1},
+    "source_plan_sha256": {"$ref": "#/$defs/sha256"},
+    "campaign_sha256": {"$ref": "#/$defs/sha256"},
+    "checkpoint_sha256": {"$ref": "#/$defs/sha256"},
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["active_member_cap", "max_swarms", "members_per_swarm", "member_steps", "externally_active_members"],
+      "properties": {
+        "active_member_cap": {"type": "integer", "minimum": 2},
+        "max_swarms": {"type": "integer", "minimum": 1},
+        "members_per_swarm": {"type": "integer", "minimum": 2, "maximum": 16},
+        "member_steps": {"type": "integer", "minimum": 10, "maximum": 500},
+        "externally_active_members": {"type": "integer", "minimum": 0}
+      }
+    },
+    "assignments": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/assignment"}
+    },
+    "deferred": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["card_id", "reason"],
+        "properties": {
+          "card_id": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "directions": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "card_id",
+        "card_sha256",
+        "attempt",
+        "round",
+        "seconds",
+        "members",
+        "minutes",
+        "member_steps",
+        "suggested_directions"
+      ],
+      "properties": {
+        "card_id": {"type": "string", "minLength": 1},
+        "card_sha256": {"$ref": "#/$defs/sha256"},
+        "attempt": {"type": "string", "minLength": 1},
+        "round": {"type": "string", "minLength": 1},
+        "seconds": {"type": "integer", "minimum": 300},
+        "members": {"type": "integer", "minimum": 2, "maximum": 16},
+        "minutes": {"type": "integer", "minimum": 5, "maximum": 1440},
+        "member_steps": {"type": "integer", "minimum": 10, "maximum": 500},
+        "suggested_directions": {"$ref": "#/$defs/directions"},
+        "card": {"type": "object"},
+        "input_returns": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/sha256"},
+          "additionalProperties": {"type": "object"}
+        }
+      }
+    }
+  }
+}

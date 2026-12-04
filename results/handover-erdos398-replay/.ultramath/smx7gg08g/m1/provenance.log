@@ -1,0 +1,25 @@
+$ sha256sum results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf
+5140d5f9df63b52e9555098fe5216fc230730efe932f9f8912ea45f7fe51fa31  ../../../../repo/results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf
+$ pdfinfo ...
+Creator:         TeX
+Producer:        pdfTeX-1.40.26
+CreationDate:    Fri Aug 15 11:57:21 2025 UTC
+ModDate:         Fri Aug 15 11:57:21 2025 UTC
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           8
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       294154 bytes
+Optimized:       no
+PDF version:     1.5
+$ pdftotext -layout ... source.txt
+exit=0
+$ sha256sum source.txt
+e5fd318b0089ef8d298f11224acfe29b2651f856cadf4288331e444a144a6815  source.txt

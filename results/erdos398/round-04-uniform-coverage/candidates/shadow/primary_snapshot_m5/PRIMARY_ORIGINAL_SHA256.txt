@@ -1,0 +1,5 @@
+a02a1f5694c3cf89f0ddf6cb62d1d1b9a35f0d08b350728ef560d0a274440426  ../../../.ultramath/smx7qu942/m5/route-e-pell.md
+6dc3e790d14e5bb5a5645036c6629a89901b52eeb8b8e5c3fe2008bd4c2f0ae7  ../../../.ultramath/smx7qu942/m5/pell_control.py
+1f1d685228212781d41d5979fab17099e92f7c77e4b9902b45f465edc890f3b1  ../../../.ultramath/smx7qu942/m5/pell-control.stdout
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ../../../.ultramath/smx7qu942/m5/pell-control.stderr
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  ../../../.ultramath/smx7qu942/m5/pell-control.exitcode

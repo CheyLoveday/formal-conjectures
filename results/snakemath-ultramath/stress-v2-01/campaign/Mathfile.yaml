@@ -1,0 +1,49 @@
+schema: snakemath/campaign-v2
+campaign: v2-operational-harness-control
+claims:
+- lane: main
+  claim: integration/add_three_mul
+  revision: 836254c7cd8caffde8768b1505530ef44d1346cc6a7ffe3593cad21e17fb0f92
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 900
+  total_seconds: 900
+members:
+  statement.md:
+    bytes: 225
+    sha256: 836254c7cd8caffde8768b1505530ef44d1346cc6a7ffe3593cad21e17fb0f92
+research:
+  source:
+    owner: project-controlled-v2-harness
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: results/snakemath-ultramath/harness_v2.py
+    member: statement.md
+    sha256: 836254c7cd8caffde8768b1505530ef44d1346cc6a7ffe3593cad21e17fb0f92
+  allocation:
+    id: v2-stress-control
+    authority_sha256: d2bd3e889c272306ff7836536b040897d9d5e27b550c362068cf26d1b02c5216
+  cards:
+  - id: prove-add-three-mul
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: Lean 4 source
+    preservation: exact statement revision
+    method: Prove the exact identity with independent shadow checks and monitored
+      execution.
+    inputs:
+    - 836254c7cd8caffde8768b1505530ef44d1346cc6a7ffe3593cad21e17fb0f92
+    conclusions:
+    - main
+    adverse: Wrong root, changed statement, missing receipt or unverified report is
+      not qualified.
+    stop: Stop at 900 seconds or after a checked candidate and shadow checking.
+    reentry: Resume the same attempt only after roster/current-state reconciliation.
+    return_contract: Standalone Lean file importing Mathlib and declaring add_three_mul
+      exactly.
+    seconds: 900
+    parent: null

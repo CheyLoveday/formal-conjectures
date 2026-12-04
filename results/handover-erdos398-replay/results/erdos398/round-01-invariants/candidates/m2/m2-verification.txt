@@ -1,0 +1,36 @@
+Working directory: .ultramath/smx7druae/m2
+
+$ lean results/erdos398/round-01-invariants/m2-normalized-invariants.lean
+(no output)
+[exit 0]
+
+$ /opt/math/bin/python3 results/erdos398/round-01-invariants/m2-bounded-check.py
+n= 0  n!+1=        2  solution m=-
+n= 1  n!+1=        2  solution m=-
+n= 2  n!+1=        3  solution m=-
+n= 3  n!+1=        7  solution m=-
+n= 4  n!+1=       25  solution m=5
+n= 5  n!+1=      121  solution m=11
+n= 6  n!+1=      721  solution m=-
+n= 7  n!+1=     5041  solution m=71
+n= 8  n!+1=    40321  solution m=-
+n= 9  n!+1=   362881  solution m=-
+n=10  n!+1=  3628801  solution m=-
+n=11  n!+1= 39916801  solution m=-
+n=12  n!+1=479001601  solution m=-
+PASS: exhaustive n=0..12 via math.isqrt; solutions exactly (4,5),(5,11),(7,71)
+PASS: normalized, gcd, 2-adic, and prime-power invariants on bounded solutions
+PASS: adverse controls; finite output makes no claim for n>=13
+[exit 0]
+
+SHA256  a1647c69e860ffc6149a29885d4b691acc2a06d68f740a839e2ac571f70f1349  results/erdos398/round-01-invariants/m2-structural-proof.md
+SHA256  2cc9f629261911041497fdb4d7db4052cf7993fd1a8de184c2c36d0035a1a957  results/erdos398/round-01-invariants/m2-normalized-invariants.lean
+SHA256  8c32d16f741568676dbbd15ca581f964c7ddcdfa082f6a0fc574b1aa7e78e5c3  results/erdos398/round-01-invariants/m2-bounded-check.py
+
+Scope: general elementary proof plus exhaustive n=0..12; no claim for n>=13.
+
+$ sha256sum -c results/erdos398/round-01-invariants/m2-SHA256SUMS
+results/erdos398/round-01-invariants/m2-structural-proof.md: OK
+results/erdos398/round-01-invariants/m2-normalized-invariants.lean: OK
+results/erdos398/round-01-invariants/m2-bounded-check.py: OK
+[exit 0]

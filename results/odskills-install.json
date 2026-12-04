@@ -1,0 +1,141 @@
+{
+  "schema": "openmathos/odskills-install-v1",
+  "release": "v0.1.0-alpha.6",
+  "archive": "attachments/pls-sintall-wheel-yes-9j5a/odskills-public-v0.1.0-alpha.6.zip",
+  "archive_sha256": "495da20cb8d4fccf178db0b86b10afdc28bebda625180360fb4baddfbc4c9897",
+  "archive_root": "CheyLoveday-odskills-public-d599f53/",
+  "destination": ".skill",
+  "skills": [
+    {
+      "name": "attack-mathematical-claim",
+      "source": "skills/mathematics/attack-mathematical-claim",
+      "destination": ".skill/attack-mathematical-claim"
+    },
+    {
+      "name": "audit-computational-evidence",
+      "source": "skills/mathematics/audit-computational-evidence",
+      "destination": ".skill/audit-computational-evidence"
+    },
+    {
+      "name": "audit-lean-correspondence",
+      "source": "skills/mathematics/audit-lean-correspondence",
+      "destination": ".skill/audit-lean-correspondence"
+    },
+    {
+      "name": "audit-mathematical-claim",
+      "source": "skills/mathematics/audit-mathematical-claim",
+      "destination": ".skill/audit-mathematical-claim"
+    },
+    {
+      "name": "chey-skill-creator",
+      "source": "skills/skill-engineering/chey-skill-creator",
+      "destination": ".skill/chey-skill-creator"
+    },
+    {
+      "name": "debug-code-systematically",
+      "source": "skills/development/debug-code-systematically",
+      "destination": ".skill/debug-code-systematically"
+    },
+    {
+      "name": "derive-structural-invariants",
+      "source": "skills/mathematics/derive-structural-invariants",
+      "destination": ".skill/derive-structural-invariants"
+    },
+    {
+      "name": "design-computational-strategy",
+      "source": "skills/development/design-computational-strategy",
+      "destination": ".skill/design-computational-strategy"
+    },
+    {
+      "name": "discover-cross-project-connections",
+      "source": "skills/mathematics/discover-cross-project-connections",
+      "destination": ".skill/discover-cross-project-connections"
+    },
+    {
+      "name": "discover-mathlib",
+      "source": "skills/mathematics/discover-mathlib",
+      "destination": ".skill/discover-mathlib"
+    },
+    {
+      "name": "functional-core-design",
+      "source": "skills/development/functional-core-design",
+      "destination": ".skill/functional-core-design"
+    },
+    {
+      "name": "lamport-plus",
+      "source": "skills/mathematics/lamport-plus",
+      "destination": ".skill/lamport-plus"
+    },
+    {
+      "name": "link-management",
+      "source": "skills/development/link-management",
+      "destination": ".skill/link-management"
+    },
+    {
+      "name": "plan-development-work",
+      "source": "skills/development/plan-development-work",
+      "destination": ".skill/plan-development-work"
+    },
+    {
+      "name": "prepare-development-handover",
+      "source": "skills/development/prepare-development-handover",
+      "destination": ".skill/prepare-development-handover"
+    },
+    {
+      "name": "profile-hotspot",
+      "source": "skills/development/profile-hotspot",
+      "destination": ".skill/profile-hotspot"
+    },
+    {
+      "name": "profile-lean-kernel",
+      "source": "skills/development/profile-lean-kernel",
+      "destination": ".skill/profile-lean-kernel"
+    },
+    {
+      "name": "reframe-mathematical-bottleneck",
+      "source": "skills/mathematics/reframe-mathematical-bottleneck",
+      "destination": ".skill/reframe-mathematical-bottleneck"
+    },
+    {
+      "name": "review-code-change",
+      "source": "skills/development/review-code-change",
+      "destination": ".skill/review-code-change"
+    },
+    {
+      "name": "run-bounded-math-round",
+      "source": "skills/mathematics/run-bounded-math-round",
+      "destination": ".skill/run-bounded-math-round"
+    },
+    {
+      "name": "select-code-tests",
+      "source": "skills/development/select-code-tests",
+      "destination": ".skill/select-code-tests"
+    },
+    {
+      "name": "skill-tester",
+      "source": "skills/skill-engineering/skill-tester",
+      "destination": ".skill/skill-tester"
+    },
+    {
+      "name": "write-lean-proofs",
+      "source": "skills/mathematics/write-lean-proofs",
+      "destination": ".skill/write-lean-proofs"
+    }
+  ],
+  "verification": {
+    "archive_crc": "PASS",
+    "unsafe_archive_paths": 0,
+    "package_bytes": {
+      "status": "PASS",
+      "skills": 23,
+      "files": 128,
+      "scope": "package_bytes_only"
+    },
+    "open_math_os_discovery": {
+      "status": "PASS",
+      "skills": 23
+    },
+    "behavior": "NOT_RUN",
+    "optional_helper_dependencies": "NOT_INSTALLED"
+  }
+}

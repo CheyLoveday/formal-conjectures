@@ -1,0 +1,11 @@
+--- primary_snapshot_m5/route-e-pell.md	2026-12-03 16:15:25.125236668 +0000
++++ ../../../.ultramath/smx7qu942/m5/route-e-pell.md	2026-12-03 16:15:35.084805115 +0000
+@@ -116,7 +116,7 @@
+  v_p(n!)=v_p(D)+2v_p(y)=2v_p(y)\ge2.
+ $$
+ 
+-If $2p>n$, then Legendre's formula would give $v_p(n!)\le1$ (indeed $p^2>n$ when $p>n/2\ge2$), a contradiction. Therefore $2p\le n$. Finally $p\equiv\pm1\pmod j$ gives $p\ge j-1$, so $j\le p+1\le n/2+1$.
++If $2p>n$, then $p^2\ge2p>n$ and Legendre's formula would give $v_p(n!)=\lfloor n/p\rfloor\le1$, a contradiction. Therefore $2p\le n$. Finally $p\equiv\pm1\pmod j$ gives $p\ge j-1$, so $j\le p+1\le n/2+1$.
+ 
+ If $n\ge22$, the alternative $j\le12$ also gives $j\le\lfloor n/2\rfloor+1$; if $j>12$, the displayed primitive-divisor bound applies. The maximum form for all $n$ follows in the same way. $\square$
+ 

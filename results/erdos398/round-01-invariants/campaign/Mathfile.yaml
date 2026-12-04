@@ -1,0 +1,52 @@
+schema: snakemath/campaign-v2
+campaign: erdos398-structural-invariants-r1
+claims:
+- lane: main
+  claim: integration/erdos398_r1
+  revision: 6abec1275f43c07d1fc31e23d5f9743a8a899c30394eca271c062aae8f8b0a9e
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 1200
+  total_seconds: 1200
+members:
+  statement.md:
+    bytes: 831
+    sha256: 6abec1275f43c07d1fc31e23d5f9743a8a899c30394eca271c062aae8f8b0a9e
+research:
+  source:
+    owner: erdos398 structural baseline
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: FormalConjectures/ErdosProblems/398.lean
+    member: statement.md
+    sha256: 6abec1275f43c07d1fc31e23d5f9743a8a899c30394eca271c062aae8f8b0a9e
+  allocation:
+    id: v2-stress-control
+    authority_sha256: 9d6a1004415eed1c7fe2efcaceba388f564aa9e599d9a4a64e818bfbd29feb2a
+  cards:
+  - id: erdos398-r1-invariants
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: factorization_invariants
+    representation: Lean 4 source and bounded exact computation
+    preservation: exact statement revisions and no reinterpretation of full conjecture
+    method: Find and validate elementary factorization invariants of n!=(m-1)(m+1),
+      then perform exact small-domain and boundary checks.
+    inputs:
+    - 6abec1275f43c07d1fc31e23d5f9743a8a899c30394eca271c062aae8f8b0a9e
+    conclusions:
+    - main
+    adverse: Do not infer full set equality from finite checking or elementary identities.
+      Reject invalid stronger claims or altered n,m scopes.
+    stop: Stop after an independently reviewed bounded structural result or when no
+      defensible new inference remains within 1200 seconds.
+    reentry: Resume the same first unresolved factorization obligation, not a new
+      unrelated attack.
+    return_contract: A compiling Lean lemma or rigorous UTF-8 argument with exact
+      code/hash/checks and enumerated boundary coverage. No proof of full Brocard
+      without independent completeness.
+    seconds: 1200
+    parent: null

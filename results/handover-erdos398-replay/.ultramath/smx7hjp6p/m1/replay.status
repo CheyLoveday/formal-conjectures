@@ -1,0 +1,5 @@
+algebraic_control_exit=0
+m2_replay_exit=0
+m2_stdout_byte_compare=0
+m1_replay_exit=0
+m1_stdout_byte_compare=0

@@ -1,0 +1,21 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Nine harness controls and 38 adapter tests passed. The initial monitored live control ended OPERATIONAL_FAILED_WALL_BUDGET and supplied no final monitor report, so fresh-agent observational assurance is still unproven.
+  evidence: ../../results/snakemath-ultramath/stress-v2-01/OPERATIONS-REPORT.md
+tags:
+  - ultramath
+  - snakemath
+  - coordination
+  - evidence
+examples:
+  - Run a bounded known-answer Lean control with one primary, independent shadow checks and a read-only monitor.
+  - Reconcile requested and actual launch limits before normalizing a proof candidate and its independent review.
+related:
+  - run-bounded-math-round
+  - audit-lean-correspondence
+  - audit-computational-evidence
+  - prepare-development-handover
+  - skill-tester
+requirements:
+  - Project-local results/snakemath-ultramath adapter_v2.py and harness_v2.py with SnakeMath's workflow extra under Python 3.12.

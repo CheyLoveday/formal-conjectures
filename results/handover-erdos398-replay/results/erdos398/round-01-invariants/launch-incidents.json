@@ -1,0 +1,95 @@
+{
+  "scope": "R1 primary launches",
+  "incidents": [
+    {
+      "swarm": "smx7dobbq",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dozqk",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dpc7e",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dq1le",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7drcf1",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dsb3q",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dsmul",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dtbf9",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dtvkf",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7dum4z",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    }
+  ]
+}

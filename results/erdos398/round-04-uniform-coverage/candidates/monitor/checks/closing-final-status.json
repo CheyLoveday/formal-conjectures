@@ -1,0 +1,187 @@
+{
+  "all_normalized_artifacts_match_original": true,
+  "all_six_raw_reports_exact_plus_lf": true,
+  "all_six_receipt_hashes_match": true,
+  "check_file_sha256": {
+    "checks/candidate-manifests-final.exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "checks/candidate-manifests-final.json": "4346b75de2583163c4179ef67b5afca43749879703bb9bc1b260a0d474b45f0d",
+    "checks/candidate-manifests-final.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checks/gate-log-final.exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "checks/gate-log-final.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checks/gate-log-final.stdout.json": "0925483a27f93d612af731d1a91972e1c2d296eeb69732f775d4feb1cd6b5d38",
+    "checks/report-custody-final.exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "checks/report-custody-final.json": "32d4ebcd89fc7414164a71008b856ee8d143d4968abb514188d1a5800dbc3785",
+    "checks/report-custody-final.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "closing_snapshot": {
+    "observation": "observations/scan-1796318641015-closing.json",
+    "observed_at_ms": 1796318641015,
+    "observed_at_utc": "2026-12-03T17:24:01.015Z",
+    "sha256": "bb745c145c8652090575fcfc168dfc4cf22f82fff52f9646978d7c257f5e598a"
+  },
+  "gate_log_exit_file": "0",
+  "gate_log_pass": true,
+  "gate_log_stderr_bytes": 0,
+  "lead_copy_manifests": {
+    "m1": {
+      "complete_match": false,
+      "entries": 10,
+      "missing": [
+        "source-inputs.sha256"
+      ],
+      "ok": 9
+    },
+    "m2": {
+      "complete_match": false,
+      "entries": 26,
+      "missing": [
+        "control-fail-01.exitcode",
+        "control-fail-01.stderr",
+        "control-fail-01.stdout",
+        "source-check.exitcode",
+        "source-check.stderr",
+        "source-check.stdout",
+        "source/brief.md",
+        "source/evertse-2011-linforms.pdf",
+        "source/evertse-2011-linforms.txt",
+        "source/evertse-page3.html",
+        "source/ledger-proof.md",
+        "source/matveev-2000-russian.pdf",
+        "source/matveev-2000-russian.txt",
+        "source/matveev-download.stderr",
+        "source/matveev-pdftotext.stderr",
+        "source/r3-rejected-m2-disposition.md",
+        "source/r3-synthesis.md",
+        "source/reframe-mathematical-bottleneck.md",
+        "source/reverse-engineer-theorem-budgets.md",
+        "source/run-bounded-math-round.md",
+        "source_check.sh"
+      ],
+      "ok": 5
+    },
+    "m3": {
+      "complete_match": true,
+      "entries": 5,
+      "missing": [],
+      "ok": 5
+    },
+    "m4": {
+      "complete_match": false,
+      "entries": 6,
+      "missing": [
+        "source-input-hashes.txt"
+      ],
+      "ok": 5
+    },
+    "m5": {
+      "complete_match": true,
+      "entries": 5,
+      "missing": [],
+      "ok": 5
+    },
+    "m6": {
+      "complete_match": false,
+      "entries": 8,
+      "missing": [
+        "exact-controls.failed-01.stdout",
+        "exact-controls.failed-01.stderr",
+        "exact-controls.failed-01.exitcode"
+      ],
+      "ok": 5
+    },
+    "shadow": {
+      "complete_match": false,
+      "entries": 58,
+      "missing": [
+        "audit_primary_m3.exitcode",
+        "audit_primary_m3.py",
+        "audit_primary_m3.stderr",
+        "audit_primary_m3.stdout",
+        "audit_primary_m4.exitcode",
+        "audit_primary_m4.py",
+        "audit_primary_m4.stderr",
+        "audit_primary_m4.stdout",
+        "audit_primary_m5.exitcode",
+        "audit_primary_m5.py",
+        "audit_primary_m5.stderr",
+        "audit_primary_m5.stdout",
+        "live_m5_route.diff",
+        "live_primary_drift.stderr",
+        "live_primary_drift.stdout",
+        "primary_m3_replay.diff",
+        "primary_m3_replay.exitcode",
+        "primary_m3_replay.stderr",
+        "primary_m3_replay.stdout",
+        "primary_m4_original.nontime",
+        "primary_m4_replay.diff",
+        "primary_m4_replay.exitcode",
+        "primary_m4_replay.nontime",
+        "primary_m4_replay.stderr",
+        "primary_m4_replay.stdout",
+        "primary_m5_replay.diff",
+        "primary_m5_replay.exitcode",
+        "primary_m5_replay.stderr",
+        "primary_m5_replay.stdout",
+        "primary_snapshot_m3/PRIMARY_ORIGINAL_SHA256.txt",
+        "primary_snapshot_m3/SNAPSHOT_SHA256.txt",
+        "primary_snapshot_m3/modular-controls.exitcode",
+        "primary_snapshot_m3/modular-controls.stderr",
+        "primary_snapshot_m3/modular-controls.stdout",
+        "primary_snapshot_m3/modular_controls.py",
+        "primary_snapshot_m4/PRIMARY_ORIGINAL_SHA256.txt",
+        "primary_snapshot_m4/SNAPSHOT_SHA256.txt",
+        "primary_snapshot_m4/mod_explore.exitcode",
+        "primary_snapshot_m4/mod_explore.py",
+        "primary_snapshot_m4/mod_explore.stderr",
+        "primary_snapshot_m4/mod_explore.stdout",
+        "primary_snapshot_m5/PRIMARY_ORIGINAL_SHA256.txt",
+        "primary_snapshot_m5/SNAPSHOT_SHA256.txt",
+        "primary_snapshot_m5/pell-control.exitcode",
+        "primary_snapshot_m5/pell-control.stderr",
+        "primary_snapshot_m5/pell-control.stdout",
+        "primary_snapshot_m5/pell_control.py",
+        "primary_snapshot_m5/route-e-pell.md"
+      ],
+      "ok": 10
+    }
+  },
+  "observed_at_utc": "2026-12-03T17:24:20.050Z",
+  "original_manifests": {
+    "m1": {
+      "complete_match": true,
+      "entries": 10,
+      "ok": 10
+    },
+    "m2": {
+      "complete_match": true,
+      "entries": 26,
+      "ok": 26
+    },
+    "m3": {
+      "complete_match": true,
+      "entries": 5,
+      "ok": 5
+    },
+    "m4": {
+      "complete_match": true,
+      "entries": 6,
+      "ok": 6
+    },
+    "m5": {
+      "complete_match": true,
+      "entries": 5,
+      "ok": 5
+    },
+    "m6": {
+      "complete_match": true,
+      "entries": 8,
+      "ok": 8
+    },
+    "shadow": {
+      "complete_match": true,
+      "entries": 58,
+      "ok": 58
+    }
+  },
+  "prior_wrapper_failure": "checks/closing-wrapper.failed-01.txt"
+}

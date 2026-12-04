@@ -1,0 +1,15 @@
+Wilson identities independently substituted: n=1..200,d=1..30; count 1233
+positive control (4, 5) prime gaps checked 94
+positive control (5, 11) prime gaps checked 93
+positive control (7, 71) prime gaps checked 92
+independent survivor 4 exact square root 5
+independent survivor 5 exact square root 11
+independent survivor 7 exact square root 71
+independent sieve domain: 1<=n<=10000, 1<=d<=200
+rejected 9997 survivors [4, 5, 7] kinds {'degenerate': 1230, 'nonresidue': 8767}
+maximum least-witness d 135 at n [7372]
+D=5 composite-gap control n=5039: all five integers composite; N nonsquare
+n=4,x=7: CRT divisibility control but x^2-1=48 !=24; exact V2 not claimed
+n=4,y=13: odd-block AND exact V2 local control, but product equality fails
+PASS: independent exact sieve and controls completed
+LIMIT: finite rejection certificates give no uniform d-budget or n>10000 claim

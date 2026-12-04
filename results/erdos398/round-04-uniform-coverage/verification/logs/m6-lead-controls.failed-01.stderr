@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos398/round-04-uniform-coverage/verification/m6_lead_controls.py", line 42, in <module>
+    assert max([exponents[2]] + [exponents[p] for p in J | {2} if p != 2]) == 32
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

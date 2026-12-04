@@ -1,0 +1,16 @@
+{
+  "schema": "snakemath-ultramath/monitor-observation-status-v2",
+  "swarm": "smx7cm1sj",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "members": 1,
+  "minutes": 12,
+  "member_steps": 30,
+  "budget": 60,
+  "state": "exhausted",
+  "reason_record": "Member ended without a solution; exact causal attribution unavailable.",
+  "accepted_solution": false,
+  "monitor_log_created": false,
+  "protocol_review_created": false,
+  "member_directory_observation": "No files present at post-run inspection.",
+  "interpretation": "The monitor was an incomplete gate, not an accepted source of observational assurance. This is separate from the independently accepted primary and shadow candidate reports."
+}

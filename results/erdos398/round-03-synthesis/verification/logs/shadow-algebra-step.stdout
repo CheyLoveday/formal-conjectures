@@ -1,0 +1,5 @@
+PASS: e < 11/4 by an exact Taylor/geometric-tail estimate
+PASS: (1000/e)^750 > (4000/11)^750 > 2*9^2000
+CONCLUSION: the displayed intermediate inequality is not valid general algebra
+SCOPE: n=1000 is not asserted to solve Brocard; this audits the inference, not (B)
+PASS: corrected rearrangement exponent identities

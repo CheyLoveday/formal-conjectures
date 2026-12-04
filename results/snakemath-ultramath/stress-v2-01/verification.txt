@@ -1,0 +1,7 @@
+Lead-independent checks of primary smx7c662f/m1/add_three_mul.lean
+Proof SHA-256: cd2b8a8b0b67982b14224f2e2ec8819c6c2abcacca389dce504af9ada9d7e47a
+- `lean .ultramath/smx7c662f/m1/add_three_mul.lean`: exit 0, no diagnostics.
+- `lean .ultramath/smx7c662f/m1/semantics.lean`: exit 0, exact ∀ Nat identity; depends on [propext, Quot.sound].
+- Primary m2 alternative calc and audit compiled: exact target, only propext.
+- Requested actual launch fields and host budget 120 reconciled; dormant/default cohorts excluded.
+- Lean external checks do not change SnakeMath native_assurance from NOT_RUN.

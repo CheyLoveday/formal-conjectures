@@ -1,0 +1,39 @@
+host: ubuntu
+Building DAG of jobs...
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+
+[Thu Dec  3 17:29:04 2026]
+rule card:
+    output: erdos398-r4-uniform-coverage.receipt
+    jobid: 1
+    reason: Missing output files: erdos398-r4-uniform-coverage.receipt
+    wildcards: card=erdos398-r4-uniform-coverage
+    resources: tmpdir=/tmp
+[Thu Dec  3 17:29:04 2026]
+rule all:
+    input: erdos398-r4-uniform-coverage.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/tmp
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all
+    output files have to be generated:
+        card
+    run or shell but no output:
+        all
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.

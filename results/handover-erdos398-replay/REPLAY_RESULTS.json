@@ -1,0 +1,229 @@
+{
+  "core_fresh_unpack": {
+    "bundle_index_itself": "excluded from its own hash manifest as usual, retained as an additional ZIP member",
+    "command": ".research-venv/bin/python [unpacked]/replay-evidence.py --root [unpacked]",
+    "controls": [
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-01-invariants/candidates/m2/m2-bounded-check.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R1 finite structural control",
+        "stderr_bytes": 0,
+        "stdout_matches": false
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-02-analytic/candidates/m2/verify.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R2 selected exact control",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/.ultramath/smx7gg08g/m2/boundary_checks.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R2 accepted shadow exact control",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-03-synthesis/candidates/m1/exact_control.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R3 corrected m1 exact control",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-03-synthesis/candidates/m2/control.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R3 rejected m2 finite examples only",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/.ultramath/smx7hjp6p/m1/independent_control.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R3 independent shadow exact control",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/.ultramath/smx7hjp6p/m1/algebraic_step_control.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R3 exact algebraic countercheck",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      },
+      {
+        "argv": [
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.research-venv/bin/python",
+          "verify.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/.scratch/handover-replay/tmpj97sm6cs/primary-r2-m1",
+        "exit": 0,
+        "label": "R2 primary m1 exact control",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      }
+    ],
+    "exact_control_count": 8,
+    "exit": 0,
+    "manifest_entries_checked": 619,
+    "notes": [
+      "R1 bounded control had no byte-for-byte stdout oracle specified in this driver; its own assertions passed. Every other mathematical control in this driver matched its stored stdout exactly.",
+      "The authority databases were opened read-only and validate_history checked the exact reserve/retained/qualified event triples. No idempotent application or new journal write was made in this relocated copy."
+    ],
+    "primitive_checks": [
+      "bundle_manifest: 619 files match",
+      "canonical, selected reports and Naciri source identities",
+      "round-02-analytic: strict review, exact artifacts, raw report, gate log and validated authority history (read-only)",
+      "round-03-synthesis: strict review, exact artifacts, raw report, gate log and validated authority history (read-only)",
+      "R1 failed-wall-budget history and R3 rejected m2 preserved",
+      "Siege ledger remains NOT YET on full Brocard goal"
+    ]
+  },
+  "isolated_controller_checkout": {
+    "clean_parent_worktree_changed": false,
+    "command": "git clone --shared --no-hardlinks --no-checkout . [scratch checkout]; checkout --detach HEAD; unpack candidate; run replay-evidence.py --tests",
+    "head": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+    "scope": "38 adapter tests and 10 harness tests on this packaged checkpoint, including real fixture dry-run/application. Not production multi-swarm or independent code approval.",
+    "suites": [
+      {
+        "exit": 0,
+        "label": "test_adapter_v2.py",
+        "stderr": "test_adapter_command_line_workflow (test_adapter.AdapterFixture.test_adapter_command_line_workflow) ... ok\ntest_late_report_cannot_exceed_reservation (test_adapter.AdapterFixture.test_late_report_cannot_exceed_reservation) ... ok\ntest_normalize_binds_artifacts_and_review (test_adapter.AdapterFixture.test_normalize_binds_artifacts_and_review) ... ok\ntest_real_snakemath_qualifies_packet_and_adaptive_followup (test_adapter.AdapterFixture.test_real_snakemath_qualifies_packet_and_adaptive_followup) ... ok\ntest_schedule_is_deterministic_and_brief_is_self_contained (test_adapter.AdapterFixture.test_schedule_is_deterministic_and_brief_is_self_contained) ... ok\ntest_scheduler_accounts_for_external_ultramath_members (test_adapter.AdapterFixture.test_scheduler_accounts_for_external_ultramath_members) ... ok\ntest_scheduler_accounts_for_parallel_wall_reservations (test_adapter.AdapterFixture.test_scheduler_accounts_for_parallel_wall_reservations) ... ok\ntest_scheduler_defers_sub_five_minute_cards (test_adapter.AdapterFixture.test_scheduler_defers_sub_five_minute_cards) ... ok\ntest_schema_rejects_unknown_fields (test_adapter.AdapterFixture.test_schema_rejects_unknown_fields) ... ok\ntest_self_review_cannot_qualify (test_adapter.AdapterFixture.test_self_review_cannot_qualify) ... ok\ntest_tampering_and_stale_bindings_fail_closed (test_adapter.AdapterFixture.test_tampering_and_stale_bindings_fail_closed) ... ok\ntest_artifact_size_limit_preserves_legitimate_neighbor (__main__.ArtifactAndBriefTests.test_artifact_size_limit_preserves_legitimate_neighbor) ... ok\ntest_brief_boundary_aggregate_and_utf8_limits (__main__.ArtifactAndBriefTests.test_brief_boundary_aggregate_and_utf8_limits) ... ok\ntest_identical_bytes_in_wrong_member_root_fail (__main__.ArtifactAndBriefTests.test_identical_bytes_in_wrong_member_root_fail) ... ok\ntest_lead_artifact_and_final_provenance_limits (__main__.ArtifactAndBriefTests.test_lead_artifact_and_final_provenance_limits) ... ok\ntest_legacy_brief_has_no_default_count_limit_but_v2_does (__main__.ArtifactAndBriefTests.test_legacy_brief_has_no_default_count_limit_but_v2_does) ... ok\ntest_model_raw_snapshot_and_tampered_artifact_fail (__main__.ArtifactAndBriefTests.test_model_raw_snapshot_and_tampered_artifact_fail) ... ok\ntest_normalization_binds_root_raw_report_and_observed_wall (__main__.ArtifactAndBriefTests.test_normalization_binds_root_raw_report_and_observed_wall) ... ok\ntest_safe_brief_encodes_instructions_as_data (__main__.ArtifactAndBriefTests.test_safe_brief_encodes_instructions_as_data) ... ok\ntest_symlinked_member_root_and_raw_report_are_rejected (__main__.ArtifactAndBriefTests.test_symlinked_member_root_and_raw_report_are_rejected) ... ok\ntest_cli_launch_brief_normalize_review_preflight_and_log (__main__.EndToEndTests.test_cli_launch_brief_normalize_review_preflight_and_log) ... ok\ntest_real_snakemath_dry_run_apply_and_idempotent_recheck (__main__.EndToEndTests.test_real_snakemath_dry_run_apply_and_idempotent_recheck) ... ok\ntest_alteration_truncate_and_rewrite_detected_by_old_head (__main__.GateLogTests.test_alteration_truncate_and_rewrite_detected_by_old_head) ... ok\ntest_command_output_payloads_are_retained_and_hash_checked (__main__.GateLogTests.test_command_output_payloads_are_retained_and_hash_checked) ... ok\ntest_denied_event_details_are_bounded (__main__.GateLogTests.test_denied_event_details_are_bounded) ... ok\ntest_gate_order_denial_and_external_head (__main__.GateLogTests.test_gate_order_denial_and_external_head) ... ok\ntest_authority_recomputation_detects_stale_supplied_plan (__main__.PreflightTests.test_authority_recomputation_detects_stale_supplied_plan) ... ok\ntest_default_limit_incident_is_denied_and_logged (__main__.PreflightTests.test_default_limit_incident_is_denied_and_logged) ... ok\ntest_duplicate_launch_and_unknown_member_status_fail_closed (__main__.PreflightTests.test_duplicate_launch_and_unknown_member_status_fail_closed) ... ok\ntest_idempotent_recorded_delivery_only (__main__.PreflightTests.test_idempotent_recorded_delivery_only) ... ok\ntest_launch_reconciles_actual_limits_and_plan (__main__.PreflightTests.test_launch_reconciles_actual_limits_and_plan) ... ok\ntest_requested_only_stage_rejects_missing_limits_before_launch (__main__.PreflightTests.test_requested_only_stage_rejects_missing_limits_before_launch) ... ok\ntest_schedule_and_roster_cap_must_align (__main__.PreflightTests.test_schedule_and_roster_cap_must_align) ... ok\ntest_stale_current_plan_is_rejected_at_launch_and_ingestion (__main__.PreflightTests.test_stale_current_plan_is_rejected_at_launch_and_ingestion) ... ok\ntest_author_stale_check_and_nonzero_check_fail (__main__.VerificationManifestTests.test_author_stale_check_and_nonzero_check_fail) ... ok\ntest_complete_non_author_manifest_produces_review (__main__.VerificationManifestTests.test_complete_non_author_manifest_produces_review) ... ok\ntest_manifest_must_be_lead_owned_and_logs_exact (__main__.VerificationManifestTests.test_manifest_must_be_lead_owned_and_logs_exact) ... ok\ntest_partial_derivation_coverage_is_rejected (__main__.VerificationManifestTests.test_partial_derivation_coverage_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 38 tests in 27.102s\n\nOK\n"
+      },
+      {
+        "exit": 0,
+        "label": "test_harness_v2.py",
+        "stderr": "test_complete_harness_control_compiles_and_applies (__main__.HarnessCase.test_complete_harness_control_compiles_and_applies) ... ok\ntest_complete_harness_rejects_wrong_root_before_review (__main__.HarnessCase.test_complete_harness_rejects_wrong_root_before_review) ... ok\ntest_custom_card_revision_and_role_policy (__main__.HarnessCase.test_custom_card_revision_and_role_policy) ... ok\ntest_frozen_request_cannot_be_rewritten_by_new_campaign_state (__main__.HarnessCase.test_frozen_request_cannot_be_rewritten_by_new_campaign_state) ... ok\ntest_injected_source_is_only_encoded_data (__main__.HarnessCase.test_injected_source_is_only_encoded_data) ... ok\ntest_pending_directions_are_denied_before_normalization (__main__.HarnessCase.test_pending_directions_are_denied_before_normalization) ... ok\ntest_requested_validation_produces_launch_package_and_brief (__main__.HarnessCase.test_requested_validation_produces_launch_package_and_brief) ... ok\ntest_roster_advance_supersedes_preapplication_receipt_then_applies (__main__.HarnessCase.test_roster_advance_supersedes_preapplication_receipt_then_applies) ... ok\ntest_tampered_head_is_not_accepted_as_complete_logging (__main__.HarnessCase.test_tampered_head_is_not_accepted_as_complete_logging) ... ok\ntest_wrong_actual_and_duplicate_capture_fail_before_use (__main__.HarnessCase.test_wrong_actual_and_duplicate_capture_fail_before_use) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 40.900s\n\nOK\n"
+      }
+    ]
+  },
+  "lean_fresh_unpack": {
+    "command": ".research-venv/bin/python [unpacked]/replay-evidence.py --root [unpacked] --lean",
+    "exit": 0,
+    "not_checked": "The R2/R3 prose proofs remain uncompiled/NOT_RUN. These are only the R1 normalization lemmas and no Brocard equivalence was proved or axiom-audited here.",
+    "result": [
+      {
+        "argv": [
+          "/opt/lean/bin/lean",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-01-invariants/candidates/m2/m2-normalized-invariants.lean"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "R1 normalization lemmas only",
+        "stderr_bytes": 0,
+        "stdout_matches": false
+      }
+    ],
+    "toolchain": "Lean 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc"
+  },
+  "mathematical_status": {
+    "goal": "OPEN; fixed-cofactor classifications only",
+    "r1": "NOT_INGESTED",
+    "r2_and_r3_selected": "bounded cards qualified/applied in their own journals",
+    "r3_m2": "known algebraic erratum, rejected for proof qualification and archived",
+    "siege": "NOT YET: the goal #1 is open"
+  },
+  "navigation": {
+    "adverse_link_control": {
+      "actual_result": {
+        "documents": 1,
+        "external_links_skipped": 0,
+        "issues": [
+          {
+            "file": "broken.md",
+            "line": 1,
+            "reason": "missing-target",
+            "target": "not-provided-in-this-test-root.md"
+          }
+        ],
+        "local_links": 1,
+        "ok": false
+      },
+      "documents": 1,
+      "expected_result": "missing-target",
+      "history": ".scratch/handover-negative-control-attempt-1-scope-errors.json preserves the initial incorrectly scoped control, not a valid controlled pass",
+      "root": ".scratch/link-negative-root"
+    },
+    "checked_scope": [
+      "START_HERE.md",
+      "HANDOVER.md",
+      "REPLAY.md",
+      "results/erdos398/research-ledger/proof.md"
+    ],
+    "checker": "python3 .skill/link-management/scripts/check_links.py --root results/handover-erdos398-replay --json START_HERE.md results/erdos398/research-ledger/proof.md HANDOVER.md REPLAY.md",
+    "checker_markdown_it_py_observed_version": "4.2.0",
+    "entry_point": "START_HERE.md (project root and archive root, identical bytes)",
+    "issues": [],
+    "last_updated": "2026-12-03",
+    "local_links_checked": 20,
+    "newly_included": [
+      "R1 observer protocol-review.md and monitor-log.md",
+      "project-root reading aliases and full root guidance/licenses"
+    ],
+    "pin_status": "The bundled link skill requests markdown-it-py==3.0.0, which was not installed in either interpreter; that exact pinned checker replay was NOT_RUN. The source/path/link semantic audit used the available 4.2.0 parser and does not rewrite any artifact.",
+    "public_root_files": [
+      "START_HERE.md",
+      "HANDOVER.md",
+      "REPLAY.md"
+    ],
+    "repository_wide_bundle": {
+      "command": "python3 .skill/link-management/scripts/check_links.py --root results/handover-erdos398-replay --json .",
+      "dependency_resolution": "added root guidance/license files and complete 18-file FormalConjecturesUtil tree referenced by root README",
+      "documents": 163,
+      "issues": [],
+      "local_links_checked": 134,
+      "parser_version": "4.2.0",
+      "pinned_parser_3_0_0": "NOT_RUN (unavailable; no installation performed)"
+    }
+  },
+  "schema": "erdos398-handover-replay-results-v1",
+  "scope": "Local replay only; no new cohort, research journal, admission, owner acceptance, release or canonical theorem edit was performed.",
+  "sympy_fresh_unpack": {
+    "command": "PYTHONPATH=[existing SnakeMath site-packages] /opt/math/bin/python3 [unpacked]/replay-evidence.py --root [unpacked] --sympy",
+    "exit": 0,
+    "note": "This optional lane uses the actual existing core dependency directory plus system SymPy; it does not imply the bundled .research-venv lacks that explicit optional dependency.",
+    "result": [
+      {
+        "argv": [
+          "/opt/math/bin/python3",
+          "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked/results/erdos398/round-02-analytic/verification/lead_controls.py"
+        ],
+        "cwd": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/handover-verify/unpacked",
+        "exit": 0,
+        "label": "SymPy 1.14 independent controls",
+        "stderr_bytes": 0,
+        "stdout_matches": true
+      }
+    ],
+    "sympy": "1.14.0"
+  }
+}

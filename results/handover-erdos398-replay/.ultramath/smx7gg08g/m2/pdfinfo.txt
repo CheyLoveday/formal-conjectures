@@ -1,0 +1,18 @@
+Creator:         TeX
+Producer:        pdfTeX-1.40.26
+CreationDate:    Fri Aug 15 11:57:21 2025 UTC
+ModDate:         Fri Aug 15 11:57:21 2025 UTC
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           8
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       294154 bytes
+Optimized:       no
+PDF version:     1.5

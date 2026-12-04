@@ -1,0 +1,53 @@
+schema: snakemath/campaign-v2
+campaign: erdos398-analytic-valuation-r2
+claims:
+- lane: main
+  claim: integration/erdos398_r2
+  revision: 48347b577e1f2f2b56a16806aca407441c1a0ae00419079c7c29f9ac71f57d8c
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 2400
+  total_seconds: 2400
+members:
+  statement.md:
+    bytes: 815
+    sha256: 48347b577e1f2f2b56a16806aca407441c1a0ae00419079c7c29f9ac71f57d8c
+research:
+  source:
+    owner: Naciri 2025 and Erdos398 valuation control
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: results/erdos398/sources/naciri-2025-brocard-ramanujan.pdf
+    member: statement.md
+    sha256: 48347b577e1f2f2b56a16806aca407441c1a0ae00419079c7c29f9ac71f57d8c
+  allocation:
+    id: v2-stress-control
+    authority_sha256: 90e8aded343f4cd6ba8506aa2a33c2a80e81545847ae4eda28428a184c9d3627
+  cards:
+  - id: erdos398-r2-analytic-bound
+    round: r2
+    obligation: main
+    gap: uniform_bound
+    route: analytic_factorization
+    representation: rigorous UTF-8 analytic argument plus optional exact computation
+    preservation: source-linked finite bound only, no arbitrary extrapolation
+    method: "Reconstruct an analytic finite bound from Naciri\u2019s exact lemmas\
+      \ and independently evaluate whether useful related inferences are justified."
+    inputs:
+    - 48347b577e1f2f2b56a16806aca407441c1a0ae00419079c7c29f9ac71f57d8c
+    conclusions:
+    - main
+    adverse: Reject unexamined citation shortcuts, wrong logarithmic/non-unit bounds,
+      omitted hypotheses, treating k-free or prime power as the only remaining branch,
+      and presenting old exhaustive coverage as novel.
+    stop: Finish one inspectable finite bound with an adversarially checked control,
+      or stop with the exact missing inference after 2400 seconds.
+    reentry: Re-enter only the specific unproved valuation or divisor bound that proves
+      useful, never reset the entire problem to a broad claim without new evidence.
+    return_contract: An auditable UTF-8 proof of a finiteness/bounded statement with
+      actual lemmas and hypotheses preserved, plus optional exact scripts and full
+      provenance. Do not equate with the whole Brocard conjecture.
+    seconds: 2400
+    parent: null

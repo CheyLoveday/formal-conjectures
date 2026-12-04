@@ -1,0 +1,1 @@
+{"monitor": {"member_steps": 30, "members": 1, "minutes": 16}, "primary": {"member_steps": 35, "members": 2}, "shadow": {"member_steps": 30, "members": 1, "minutes": 16}}

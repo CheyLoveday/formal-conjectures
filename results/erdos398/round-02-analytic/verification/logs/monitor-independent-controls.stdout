@@ -1,0 +1,5 @@
+Lemma B exact divisor checks: 3822
+Lemma A exact divisor checks: 637
+Cofactor comparisons: 1994
+Primary m1 rational upper bound: 195786801/100000 = 1957.86801
+Complement-subset counterexample: S=3 gives (6,4); S=1 gives (2,12)

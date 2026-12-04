@@ -1,0 +1,21 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: Pinned tactic probes passed. Fresh-agent routing and paired reuse trials remain pending.
+  evidence: TESTING.md
+tags:
+  - lean
+  - mathlib
+  - theorem-discovery
+  - formalization
+  - proof-reuse
+examples:
+  - Find existing Mathlib quaternion norm and basis infrastructure before implementing integral rotations.
+  - Determine whether a pinned Lean project can use a theorem or needs an exact adapter.
+related:
+  - write-lean-proofs
+  - audit-lean-correspondence
+  - lamport-plus
+  - derive-structural-invariants
+  - profile-lean-kernel
+requirements: []

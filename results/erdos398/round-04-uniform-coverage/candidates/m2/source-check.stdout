@@ -1,0 +1,57 @@
+SOURCE_HASH_CHECKS
+source/evertse-2011-linforms.pdf: OK
+source/matveev-2000-russian.pdf: OK
+source/r3-synthesis.md: OK
+
+EVERTSE_THEOREM_1_7_EXTRACT
+Theorem 1.7. (Matveev, 2000) Let a1 , . . . , am be non-zero rational numbers
+and let b1 , . . . , bm be integers such that
+                                    ab11 · · · abmm 6= 1.
+                                    0
+Then |ab11 · · · abmm − 1| ⩾ (eB)−C , where
+                     B = max(|b1 |, . . . , |bm |),
+                                              Ym
+                     C 0 = 21 e · m4.5 30m+3
+                                                                   
+                                                  max 1, log H(aj ) .
+                                               j=1
+
+
+  To illustrate the power of this result we give a quick application.
+
+EVERTSE_RAW_CONSTANT_EXTRACT (numerator 1, denominator 2, factor e)
+Theorem 1.7. (Matveev, 2000) Let a1,...,am be non-zero rational numbers
+and let b1,...,bm be integers such that
+ab1
+1 ···abm
+m 6= 1.
+Then |ab1
+1 ···abm
+m − 1| ⩾ (eB)−C0
+, where
+B = max(|b1|,...,|bm|),
+C0
+= 1
+2
+e · m4.5
+30m+3
+m Y
+j=1
+max 1,logH(aj)
+
+.
+To illustrate the power of this result we give a quick application.
+MATVEEV_PRIMARY_COROLLARY_2_3_EXTRACT (OCR text of retained original)
+   С Л Е Д С Т В И Е 2.3. Если   А ф 0, Aj г/з (2.4), Б г/з (1.3), то
+
+                              ln|A| > - C i ( n ) D 2 n i n ( e D ) l n ( e 5 ) ,
+                                                                                                   (2.6)
+              Ci(n) = C i ( n , x ) = т т | - ^ е г Л               30n+3n3'5, 2 6 n + 2 0 | ,
+
+
+при этом В может быть заменено на В* из (1.4).
+
+   ЗАМЕЧАНИЕ 2.1. Мы включили множитель 1} в определение Aj. Обычно его
+выносят за скобки, придавая выражению сходство с абсолютной высотой, а мно­
+житель D появляется в оценке линейной формы Л. Но поскольку при вынесении D
+за скобки зависимость в A j от D появляется в виде -^ | In a j |, то не видно большого

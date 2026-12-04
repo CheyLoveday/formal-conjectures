@@ -1,0 +1,160 @@
+{
+  "canonical_status": "OPEN",
+  "conditional_backlog_not_ranked": [
+    "Pell lower-index bound with A>1/log2",
+    "Bespoke all-allocation logarithmic approximation with D_n<=L_n",
+    "Additive complete-block separation retaining low primes",
+    "Global nonresidue-prime control linked to n!+1",
+    "New global Archimedean representation for the original consecutive coprimes"
+  ],
+  "decision": "NO_GO_NEW_SOLVE_ROUND",
+  "evidence": {
+    "margin-controls.exitcode": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "margin-controls.failed-01.exitcode": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "margin-controls.failed-01.stderr": {
+      "bytes": 270,
+      "sha256": "33a0096884bf7cff67cd0fb683758ce6801307c696a5635e8985dfecc419a84d"
+    },
+    "margin-controls.failed-01.stdout": {
+      "bytes": 2386,
+      "sha256": "696288442728b650da76c6a4699ccc529850339b091051d9eeb6ad76db587537"
+    },
+    "margin-controls.failed-02.exitcode": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "margin-controls.failed-02.stderr": {
+      "bytes": 246,
+      "sha256": "494f595c11ac4a5a6ea2e757385d38c39374375b6b42eb8a568f2d795c4f52c1"
+    },
+    "margin-controls.failed-02.stdout": {
+      "bytes": 3334,
+      "sha256": "47cc0d9fe23d26a880f022aa33fbae09f3d9054669ed6ad60515b8e8953e256e"
+    },
+    "margin-controls.py": {
+      "bytes": 3850,
+      "sha256": "67912ffde65b3f37e1dec2f644995ac477c5ea8f15cdec4a55e33bcd696c01a5"
+    },
+    "margin-controls.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "margin-controls.stdout": {
+      "bytes": 4032,
+      "sha256": "59e9ec6dc3122118057adcb18f8f98c2c79d9f0be157c6c657a6ec30975158d2"
+    },
+    "source-hashes.txt": {
+      "bytes": 1339,
+      "sha256": "d6663686f7ff1c6f4a9a345120e8fb201877feb4c5afbded5ebc7b469dd59336"
+    }
+  },
+  "generated_at_utc": "2026-12-04T18:57:07Z",
+  "incidents": [
+    {
+      "artifact_prefix": "margin-controls.failed-01",
+      "cause": "Incorrect blanket assumption about relative ordering of m1 and m4 bounds",
+      "resolution": "Recomputed signed comparison for r=1..5; m4 leads at r=1,2 and m1 leads at r=3,4,5. Not counted as pass."
+    },
+    {
+      "artifact_prefix": "margin-controls.failed-02",
+      "cause": "Compared log M_n with L_n rather than log L_n",
+      "resolution": "Corrected log definitions and matched the reviewed m2 sign comparison. Not counted as pass."
+    }
+  ],
+  "m1_m4_margin_comparison": [
+    {
+      "m1_N_r": 11,
+      "m4_integer_bound": 10,
+      "m4_minus_m1": -1,
+      "r": 1
+    },
+    {
+      "m1_N_r": 33,
+      "m4_integer_bound": 32,
+      "m4_minus_m1": -1,
+      "r": 2
+    },
+    {
+      "m1_N_r": 73,
+      "m4_integer_bound": 98,
+      "m4_minus_m1": 25,
+      "r": 3
+    },
+    {
+      "m1_N_r": 140,
+      "m4_integer_bound": 296,
+      "m4_minus_m1": 156,
+      "r": 4
+    },
+    {
+      "m1_N_r": 226,
+      "m4_integer_bound": 890,
+      "m4_minus_m1": 664,
+      "r": 5
+    }
+  ],
+  "not_performed": [
+    "new Ultramath cohort",
+    "new SnakeMath campaign or journal application",
+    "new broad finite search",
+    "new Lean proof",
+    "independent admission or release",
+    "canonical theorem edit"
+  ],
+  "numerical_control": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -u margin-controls.py",
+    "coverage": "Named Pell anchors, adjacent fixed-r thresholds, m1/m4 comparison, Matveev sign controls at n=4 and 100, local 2-adic/Wilson/odd-height/shadow controls. Finite diagnostics only; no global proof delegated to code.",
+    "exit_code": 0,
+    "stderr_bytes": 0
+  },
+  "qualification_rule": "A canonical object, a proved solution-uniform first bound, an independent second bound, an explicit signed closure margin, and transport back to the original equation are all required.",
+  "qualified_mechanisms": [],
+  "qualifying_count": 0,
+  "reentry_trigger": "Supply at least one independently justified second inequality with a signed closure margin; then consider one targeted solve round.",
+  "route_diagnostics": {
+    "finite_computation": {
+      "missing": "Universal bound beyond each printed finite domain.",
+      "qualified": false
+    },
+    "fixed_K_fixed_r_support": {
+      "missing": "Uniform upper coverage or global size bound. Current bounds use unknown support and eventual coverage is equivalent to finiteness.",
+      "qualified": false
+    },
+    "generic_smooth_s_unit": {
+      "missing": "Estimate uniform in growing support/heights; fixed-S imports are inadmissible.",
+      "qualified": false
+    },
+    "local_odd_height": {
+      "missing": "Independent exclusion of odd h>=3; actual h=1 restates the equation.",
+      "qualified": false
+    },
+    "matveev_prime_logs": {
+      "missing": "Different all-allocation approximation with D_n<=L_n; current M_n/L_n tends to infinity and the two-base form is tautological.",
+      "qualified": false
+    },
+    "pell_indices": {
+      "missing": "Independent lower index j>=A log n with A>1/log2. Current bounds are upper only.",
+      "qualified": false
+    },
+    "structural_unitary_divisors": {
+      "missing": "Independent additive/Archimedean separation bound; near-balance witnesses invalidate balance-only closure.",
+      "qualified": false
+    },
+    "two_adic_dissociation": {
+      "missing": "Independent integer-size bound controlling congruence collisions and targets.",
+      "qualified": false
+    },
+    "wilson_gap_sieve": {
+      "missing": "Global nonresidue-prime location law; fixed-window no-go survives.",
+      "qualified": false
+    }
+  },
+  "schema": "erdos398/closure-audit-v1",
+  "scope": "review-only bounded closure audit of existing artifacts"
+}

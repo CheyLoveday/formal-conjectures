@@ -1,0 +1,31 @@
+{
+  "schema": "snakemath-ultramath/operational-incidents-v2",
+  "scope": "operational stress test and its immediately preceding controller planning",
+  "observed_defaults": {"members": 8, "minutes": 360, "member_steps": 100},
+  "evidence_used_for_mathematical_or_operational_qualification": false,
+  "incident_count": 16,
+  "incidents": [
+    {"swarm": "smx7bhoq1", "scope": "controller-review planning", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7bih46", "scope": "controller-review planning", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7c4ovc", "scope": "primary launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7c5lgl", "scope": "primary launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7c83v2", "scope": "shadow launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7c8wpm", "scope": "shadow launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cd27p", "scope": "shadow launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cdba9", "scope": "launch-envelope debug", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cech6", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7ceyg9", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cfcl0", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7ch0vs", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7chhpl", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cjeb2", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7cl21m", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false},
+    {"swarm": "smx7clkkw", "scope": "monitor launch", "action": "ALL_STOPPED_IMMEDIATELY", "accepted_reports": 0, "used_as_evidence": false}
+  ],
+  "interpretation": "Operational mistakes, not intentional stress controls. Related launch, directory and plan state required reconciliation; no report from these cohorts was selected or relied upon.",
+  "accepted_cohorts": {
+    "smx7c662f": {"role": "primary", "members": 2, "minutes": 15, "member_steps": 30, "budget": 120},
+    "smx7cdq3z": {"role": "shadow", "members": 2, "minutes": 12, "member_steps": 30, "budget": 120},
+    "smx7cm1sj": {"role": "monitor", "members": 1, "minutes": 12, "member_steps": 30, "budget": 60, "state": "exhausted without a solution or final artifacts"}
+  }
+}

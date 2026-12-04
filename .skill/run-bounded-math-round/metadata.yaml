@@ -1,0 +1,20 @@
+status: experimental
+evaluation:
+  status: more-tests-needed
+  note: A staged counting trial and a standalone brief were exercised. Broader transfer and incremental value remain open.
+  evidence: TESTING.md
+tags:
+  - mathematics
+  - proof-strategy
+  - research-round
+  - bounded-attack
+examples:
+  - Prepare a bounded attack on the first open step in this counting proof using the project's brief.
+  - Resume the round after the certificate lost a boundary case and select a method for the remaining obligation.
+related:
+  - lamport-plus
+  - reframe-mathematical-bottleneck
+  - derive-structural-invariants
+  - attack-mathematical-claim
+  - audit-computational-evidence
+requirements: []

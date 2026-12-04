@@ -1,0 +1,7 @@
+synthesis.md: OK
+exact_control.py: OK
+exact-control.stdout: OK
+exact-control.stderr: OK
+exact-control.exitcode: OK
+run-record.txt: OK
+source-input-hashes.txt: OK

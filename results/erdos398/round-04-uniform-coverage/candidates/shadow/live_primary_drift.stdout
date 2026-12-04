@@ -1,0 +1,31 @@
+LIVE PRIMARY STATUS AFTER SNAPSHOT REVIEW
+[m3]
+../../../.ultramath/smx7qu942/m3/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m3/manifest-check.exitcode
+../../../.ultramath/smx7qu942/m3/manifest-check.stderr
+../../../.ultramath/smx7qu942/m3/manifest-check.stdout
+../../../.ultramath/smx7qu942/m3/modular-controls.exitcode
+../../../.ultramath/smx7qu942/m3/modular-controls.stderr
+../../../.ultramath/smx7qu942/m3/modular-controls.stdout
+../../../.ultramath/smx7qu942/m3/modular_controls.py
+../../../.ultramath/smx7qu942/m3/proof.md
+[m4]
+../../../.ultramath/smx7qu942/m4/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m4/route-d.md
+../../../.ultramath/smx7qu942/m4/route_d_controls.exitcode
+../../../.ultramath/smx7qu942/m4/route_d_controls.py
+../../../.ultramath/smx7qu942/m4/route_d_controls.stderr
+../../../.ultramath/smx7qu942/m4/route_d_controls.stdout
+../../../.ultramath/smx7qu942/m4/source-input-hashes.txt
+[m5]
+../../../.ultramath/smx7qu942/m5/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m5/pell-control.exitcode
+../../../.ultramath/smx7qu942/m5/pell-control.stderr
+../../../.ultramath/smx7qu942/m5/pell-control.stdout
+../../../.ultramath/smx7qu942/m5/pell_control.py
+../../../.ultramath/smx7qu942/m5/route-e-pell.md
+[available live hashes related to selected artifacts]
+616181e3d9185eab6c723f4bd2b2acee33e748085a2ec4299c8aafdea862ea6f  ../../../.ultramath/smx7qu942/m3/modular_controls.py
+305db522c679edb095bc827abdb1edb1712a5bc6c1f71510da79c1ed9109c291  ../../../.ultramath/smx7qu942/m3/modular-controls.stdout
+57d0801eaf450b3729195a31cd7884b89c54cc927367abe86feda04388be5008  ../../../.ultramath/smx7qu942/m5/route-e-pell.md
+6dc3e790d14e5bb5a5645036c6629a89901b52eeb8b8e5c3fe2008bd4c2f0ae7  ../../../.ultramath/smx7qu942/m5/pell_control.py

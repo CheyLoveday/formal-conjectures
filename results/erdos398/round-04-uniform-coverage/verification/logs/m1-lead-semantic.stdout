@@ -1,0 +1,6 @@
+SEMANTIC_COMPARISON PASS selected primary smx7qu942/m1
+proof_sha256=5318c7ed7290a5c50d9f8efceac6d266059ce98ae06f6c596725498a54186693
+Checked: decreasing-weight support bound; exact size guard; same-witness both-sign transport; fixed-r monotonic cutoff; Mertens/Chebyshev only in asymptotic corollary; fixed-k/fixed-r coverage iff finiteness including vacuity.
+Scope: factorial-divisor lower envelopes and exact coverage/finiteness quantifier result only.
+Residual: Brocard finiteness and separate global Archimedean bound remain OPEN. No Lean, uniform cover, admission or release.
+Detailed non-author review: verification/lead-review.md

@@ -1,0 +1,11 @@
+{
+  "schema": "snakemath-ultramath/lead-dry-run-record-v1",
+  "record_created": "After monitor review identified that the standalone dry-run was absent from commands.log; this preserves the earlier actual tool outcome without editing commands.log.",
+  "executed_command": ".research-venv/bin/snakemath --mathfile .scratch/ensemble-test-01/campaign/Mathfile.yaml --authority .scratch/ensemble-test-01/authority run --round r1 --submissions .scratch/ensemble-test-01/submissions --reviews .scratch/ensemble-test-01/reviews --directory .scratch/ensemble-test-01/work --dry-run",
+  "exit_code": 0,
+  "state": "DRY_RUN",
+  "directory": ".scratch/ensemble-test-01/work/8656df4d8e2f1b838caadb74b18b27e3ab36fea124f9235bcaf8c4c4bc5ca340",
+  "outputs": {},
+  "journal_assertion": "Before the subsequent apply, authority contained no SQLite journal.",
+  "evidence_scope": "Lead tool execution record; not an independent monitor replay."
+}

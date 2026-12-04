@@ -1,0 +1,24 @@
+{
+  "schema": "snakemath-ultramath/v2-tested-snapshot-v1",
+  "test_command": "TMPDIR=\"$PWD/.scratch\" .research-venv/bin/python results/snakemath-ultramath/test_adapter_v2.py",
+  "result": {
+    "status": "PASS",
+    "tests": 38,
+    "new_v2_tests": 27,
+    "legacy_compatibility_tests": 11,
+    "elapsed_seconds": 26.97
+  },
+  "source_hashes": {
+    "adapter.py": "8687e9b150b463b0abc7a5996d186559a8c00757bc1c0837c908bbe8b776cb98",
+    "adapter_v2.py": "bc58c3812c44a53edb156fcb0ecd66b75d76a1670e1c641acf86e83c462a876b",
+    "test_adapter.py": "638793d051b1aae5370024dd1c796737197a9a3fe9920e3ad0d8f039416bc6c6",
+    "test_adapter_v2.py": "cc9676574b1e17bd156a227e147f415212e198399f1dc0cf74aed27e399ca169",
+    "gate-event-v2.schema.json": "a34ad6e5e3a001155abb45b187ecb30fb31926b931d2bda6545d3dfaf0b3ba90",
+    "launch-v2.schema.json": "40e82a0577b2669ecc09ea4cb643e092fcdb446c9dc3ae27ac66016e7642193e",
+    "normalization-receipt-v2.schema.json": "b864a699edaddfc6db61a7784064b9f86bf4ede94e9c6a2703506de8e959825f",
+    "verification-manifest-v2.schema.json": "c54d7986d4984933f47e041d2aa6457e6a381492178154ec5538d8aecc9c074c"
+  },
+  "test_output": "V2_TEST_RESULTS.txt",
+  "scope": "Controlled proof and counterexample fixtures; no production campaign, new provider budget, release or owner acceptance. Finite-result/composite-derivation and production multi-swarm qualification remain out of scope.",
+  "independent_current_code_review": "PARTIAL_FINDINGS_ADDRESSED; both current-code directions ended without final reports, so no completed independent code approval. Planning reviews smx799cig accepted."
+}

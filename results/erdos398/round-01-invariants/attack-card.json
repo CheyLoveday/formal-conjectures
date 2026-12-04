@@ -1,0 +1,48 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 1200,
+    "total_attempts": 1,
+    "total_seconds": 1200
+  },
+  "campaign": "erdos398-structural-invariants-r1",
+  "card": {
+    "adverse": "Do not infer full set equality from finite checking or elementary identities. Reject invalid stronger claims or altered n,m scopes.",
+    "conclusions": [
+      "main"
+    ],
+    "gap": "open_premise",
+    "id": "erdos398-r1-invariants",
+    "method": "Find and validate elementary factorization invariants of n!=(m-1)(m+1), then perform exact small-domain and boundary checks.",
+    "obligation": "main",
+    "parent": null,
+    "preservation": "exact statement revisions and no reinterpretation of full conjecture",
+    "reentry": "Resume the same first unresolved factorization obligation, not a new unrelated attack.",
+    "representation": "Lean 4 source and bounded exact computation",
+    "return_contract": "A compiling Lean lemma or rigorous UTF-8 argument with exact code/hash/checks and enumerated boundary coverage. No proof of full Brocard without independent completeness.",
+    "round": "r1",
+    "route": "factorization_invariants",
+    "seconds": 1200,
+    "stop": "Stop after an independently reviewed bounded structural result or when no defensible new inference remains within 1200 seconds."
+  },
+  "claim": {
+    "claim": "integration/erdos398_r1",
+    "lane": "main",
+    "scope": "universal"
+  },
+  "roles": {
+    "monitor": {
+      "member_steps": 35,
+      "minutes": 18
+    },
+    "shadow": {
+      "member_steps": 35,
+      "minutes": 18
+    }
+  },
+  "source": {
+    "owner": "erdos398 structural baseline",
+    "path": "FormalConjectures/ErdosProblems/398.lean"
+  },
+  "statement": "# Erd\u0151s 398: structural baseline (Round 1)\n\nThe full conjecture asks whether n! + 1 = m^2 has precisely n = 4, 5, 7 as solutions.\nThis round does NOT assume the full conjecture. Scope: derive rigorous elementary invariants and validate finite boundary cases. In particular, formalize useful coprime/factorization facts or a sharper rigorously scoped restriction if found; also give exact computation against the known known answer for small bounded n, including invalid-control checks. Do not overclaim a new solution to Brocard.\n\nRequired: faithful Lean 4 source for rigorously selected general lemmas, exact commands/exits, and/or a human-auditable argument plus bounded exhaustive computation. If a stronger proposed inference has no proof, leave it as a bounded residual with hypotheses and counterexamples to that inference.\n"
+}

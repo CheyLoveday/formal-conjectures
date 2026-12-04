@@ -1,0 +1,59 @@
+schema: snakemath/campaign-v2
+campaign: erdos398-uniform-coverage-r4
+claims:
+- lane: main
+  claim: integration/erdos398_r4_uniform_coverage
+  revision: 18182f37e0265ccc6b2b6e3fd327986830f955c06d6a9bb1c4b9b07ff0d4cf39
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 5400
+  total_seconds: 5400
+members:
+  statement.md:
+    bytes: 5955
+    sha256: 18182f37e0265ccc6b2b6e3fd327986830f955c06d6a9bb1c4b9b07ff0d4cf39
+research:
+  source:
+    owner: Erdos 398 corrected R3 synthesis and research-ledger OPEN entry 8
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: results/erdos398/round-03-synthesis/candidates/m1/synthesis.md
+    member: statement.md
+    sha256: 18182f37e0265ccc6b2b6e3fd327986830f955c06d6a9bb1c4b9b07ff0d4cf39
+  allocation:
+    id: v2-stress-control
+    authority_sha256: f635c8357a69c807123b1ede83592ccd3d2995aaa48c68d488ae828d1b141175
+  cards:
+  - id: erdos398-r4-uniform-coverage
+    round: r4
+    obligation: main
+    gap: uniform_bound
+    route: global_cover_or_archimedean_bound
+    representation: UTF-8 self-contained mathematical derivation with exact executable
+      controls and retained outputs
+    preservation: Preserve the original solution population, existential signs, common
+      witnesses and corrected R3 algebra; keep Brocard OPEN unless an actual complete
+      proof survives non-author review.
+    method: Attack uniform cofactor coverage or a new global Archimedean bound through
+      six distinct global mechanisms, with independent adversarial and operational
+      observation.
+    inputs:
+    - 18182f37e0265ccc6b2b6e3fd327986830f955c06d6a9bb1c4b9b07ff0d4cf39
+    conclusions:
+    - main
+    adverse: Reject solution-dependent parameters, fixed-branch repetition presented
+      as coverage, both-sign or composite-modulus sign upgrades, unguarded fixed-S/Baker
+      imports, heuristic probability as proof, relaxed countermodels that miss a hypothesis,
+      and finite searches promoted to asymptotic claims.
+    stop: Stop at 5400 seconds, after a complete checked result, or at a rigorously
+      localized first missing global statement with retained evidence.
+    reentry: Re-enter only at a named failed lemma with a materially new mechanism;
+      do not automatically repeat R1-R3 fixed cutoffs or launch another attempt.
+    return_contract: A source-linked UTF-8 proof, countermodel, or scoped obstruction
+      establishing an exact new claim; quantifier-complete derivation, independent
+      controls, actual check logs, final hashes and first residual obligation. No
+      admission or release claim.
+    seconds: 5400
+    parent: null

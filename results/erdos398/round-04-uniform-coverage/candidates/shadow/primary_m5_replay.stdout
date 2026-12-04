@@ -1,0 +1,40 @@
+python 3.12.14 sympy 1.14.0
+CONTROL A: exact Brocard search, 1 <= n <= 6531
+hits [(4, 5), (5, 11), (7, 71)]
+CONTROL B: known-solution kernels, fundamental units, and power indices
+{'n': 4, 'x': 5, 'D': 6, 'y': 2, 'u': 5, 'v': 2, 'j': 1, 'D*y^2=n!': True, 'u^2-D*v^2': 1, 'x-1': {2: 2}, '(K,omega)-': (2, 1), 'x+1': {2: 1, 3: 1}, '(K,omega)+': (1, 2)}
+{'n': 5, 'x': 11, 'D': 30, 'y': 2, 'u': 11, 'v': 2, 'j': 1, 'D*y^2=n!': True, 'u^2-D*v^2': 1, 'x-1': {2: 1, 5: 1}, '(K,omega)-': (1, 2), 'x+1': {2: 2, 3: 1}, '(K,omega)+': (2, 2)}
+{'n': 7, 'x': 71, 'D': 35, 'y': 12, 'u': 6, 'v': 1, 'j': 2, 'D*y^2=n!': True, 'u^2-D*v^2': 1, 'x-1': {2: 1, 5: 1, 7: 1}, '(K,omega)-': (1, 3), 'x+1': {2: 3, 3: 2}, '(K,omega)+': (3, 2)}
+sign controls: x=11 has squarefree x-1 but not x+1; x=5 has omega(4)=1, omega(6)=2
+composite-sign control: 71 mod 15 = 11 (neither +1 nor -1)
+product adverse control: n=6,x=5 has gcd(4,6)=2 but 4*6= 24 != 6!= 720
+CONTROL C: good-reduction primitive divisors at j=13,14
+{'D': 2, 'j': 13, 'U_j': 1583407981, 'factorization': {79: 1, 599: 1, 33461: 1}, 'good_primitive': [79, 599, 33461], 'all_p_pm_1_mod_j': True}
+{'D': 2, 'j': 14, 'U_j': 9228778026, 'factorization': {2: 1, 3: 1, 13: 2, 113: 1, 239: 1, 337: 1}, 'good_primitive': [113, 337], 'all_p_pm_1_mod_j': True}
+{'D': 3, 'j': 13, 'U_j': 7865521, 'factorization': {2131: 1, 3691: 1}, 'good_primitive': [2131, 3691], 'all_p_pm_1_mod_j': True}
+{'D': 3, 'j': 14, 'U_j': 29354524, 'factorization': {2: 2, 41: 1, 71: 1, 2521: 1}, 'good_primitive': [2521], 'all_p_pm_1_mod_j': True}
+{'D': 5, 'j': 13, 'U_j': 1118049290473933, 'factorization': {79: 1, 233: 1, 521: 1, 859: 1, 135721: 1}, 'good_primitive': [79, 233, 521, 859, 135721], 'all_p_pm_1_mod_j': True}
+{'D': 5, 'j': 14, 'U_j': 20062580477045886, 'factorization': {2: 1, 3: 2, 13: 1, 29: 1, 83: 1, 211: 1, 281: 1, 421: 1, 1427: 1}, 'good_primitive': [83, 281, 1427], 'all_p_pm_1_mod_j': True}
+{'D': 6, 'j': 13, 'U_j': 894416697901, 'factorization': {937: 1, 1117: 1, 854569: 1}, 'good_primitive': [937, 1117, 854569], 'all_p_pm_1_mod_j': True}
+{'D': 6, 'j': 14, 'U_j': 8853812544070, 'factorization': {2: 1, 5: 1, 13: 1, 29: 1, 83: 1, 881: 1, 32117: 1}, 'good_primitive': [29, 32117], 'all_p_pm_1_mod_j': True}
+{'D': 30, 'j': 13, 'U_j': 12565303387128493, 'factorization': {117322633: 1, 107100421: 1}, 'good_primitive': [117322633, 107100421], 'all_p_pm_1_mod_j': True}
+{'D': 30, 'j': 14, 'U_j': 275864339398940314, 'factorization': {2: 1, 11: 1, 29: 1, 167: 1, 349: 1, 419: 1, 1597: 1, 11087: 1}, 'good_primitive': [167, 419, 1597], 'all_p_pm_1_mod_j': True}
+{'D': 35, 'j': 13, 'U_j': 8254109243953, 'factorization': {103: 1, 157: 1, 16823: 1, 30341: 1}, 'good_primitive': [103, 157, 16823, 30341], 'all_p_pm_1_mod_j': True}
+{'D': 35, 'j': 14, 'U_j': 98356624289364, 'factorization': {2: 2, 3: 1, 7: 1, 29: 1, 167: 1, 223: 1, 587: 1, 1847: 1}, 'good_primitive': [29, 167, 587], 'all_p_pm_1_mod_j': True}
+CONTROL D: bad-reduction adverse model; this is NOT a Brocard counterexample
+{'D': 5, '(u,v)': (9, 4), 'Delta': 320, 'U_1,...,U_5': [1, 18, 323, 5796, 104005], 'U_5_factorization': {5: 1, 11: 1, 31: 1, 61: 1}, 'p divides D and Delta': True, 'no earlier U_i divisible by p': True, '5 divides U_5 but rank congruence fails': True, 'D*y_5^2': 865363202000, 'v_5(D*y_5^2)': 3}
+CONTROL E: exact factorial-kernel identities for every 4 <= n <= 50
+verified D*y^2=n! for all 47 values; D contains precisely the odd-valuation primes
+DIAGNOSTIC F (floating logs only; no asymptotic claim): log(D_n)/n
+10 0.194591014906 log2= 0.693147180560
+100 0.610030981362 log2= 0.693147180560
+1000 0.674642940898 log2= 0.693147180560
+10000 0.688488542330 log2= 0.693147180560
+100000 0.690703325972 log2= 0.693147180560
+exact rational alternating sums entering the kernel asymptotic
+K= 1 S_K= 1/2 decimal= 0.500000000000
+K= 3 S_K= 7/12 decimal= 0.583333333333
+K= 5 S_K= 37/60 decimal= 0.616666666667
+K= 9 S_K= 1627/2520 decimal= 0.645634920635
+K= 19 S_K= 155685007/232792560 decimal= 0.668771403175
+ALL CONTROLS PASSED

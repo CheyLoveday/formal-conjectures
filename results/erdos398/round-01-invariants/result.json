@@ -1,0 +1,17 @@
+{
+  "schema": "snakemath-ultramath/round-result-v2",
+  "round": "r1",
+  "state": "OPERATIONAL_FAILED_WALL_BUDGET",
+  "accepted_partial_candidate": "smx7druae/m2 nested structural proof",
+  "accepted_observer": "smx7dvbkr/m1",
+  "accepted_shadow": false,
+  "workflow_state": "NOT_INGESTED",
+  "observed_wall_ms": 2631412,
+  "reservation_ms": 1200000,
+  "overrun_ms": 1431412,
+  "last_gate_error": "elapsed wall time exceeds the scheduled card reservation",
+  "journal_events": 0,
+  "source_problem_status": "OPEN with sorry unchanged",
+  "release": "NOT_REQUESTED",
+  "owner_acceptance": "NOT_REQUESTED"
+}

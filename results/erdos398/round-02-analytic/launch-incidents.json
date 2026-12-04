@@ -1,0 +1,88 @@
+{
+  "scope": "R2 analytic primary launches",
+  "incidents": [
+    {
+      "swarm": "smx7fcx0e",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    },
+    {
+      "swarm": "smx7feobe",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      },
+      "status": "stopped immediately and excluded from evidence"
+    }
+  ],
+  "shadow_incidents": [
+    {
+      "swarm": "smx7fgzyj",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7fhdit",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7g851d",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7gajbp",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7gcl7x",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7gcw9i",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    },
+    {
+      "swarm": "smx7gfage",
+      "status": "stopped immediately and excluded from evidence",
+      "returned_limits": {
+        "members": 8,
+        "minutes": 360,
+        "member_steps": 100
+      }
+    }
+  ]
+}

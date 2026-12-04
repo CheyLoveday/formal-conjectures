@@ -1,0 +1,32 @@
+{
+  "schema": "snakemath-ultramath/stress-test-snapshot-v2",
+  "status": {
+    "workflow": "OPERATIONAL_FAILED_WALL_BUDGET",
+    "journal_events": 0,
+    "independent_monitor_review": "NOT_AVAILABLE"
+  },
+  "tests": [
+    {
+      "path": "CORE_TEST_RESULTS.txt",
+      "status": "PASS",
+      "tests": 38,
+      "elapsed_seconds": 26.947
+    },
+    {
+      "path": "HARNESS_TEST_RESULTS.txt",
+      "status": "PASS",
+      "tests": 9,
+      "elapsed_seconds": 28.058
+    }
+  ],
+  "result": "result.json",
+  "operations_report": "OPERATIONS-REPORT.md",
+  "source_hashes": {
+    "results/snakemath-ultramath/harness_v2.py": "2db5edcf2c2bdbc31742df740980d5539fd4b8c2e73f138c531b60753d3ca869",
+    "results/snakemath-ultramath/test_harness_v2.py": "8efd43829dc236338e6f9efedd1a8d57af37e70a835187d7513a585e1becde13",
+    ".skill/coordinate-snakemath-ultramath/SKILL.md": "3ae838583ccc3fc2990a7d2d30e48aa08d8147f34bd715430ac18caa1f977f23"
+  },
+  "superseded_manifest_sha256": "5c7ff260bbd5ae639b97ef82b79bb5294d913c38914b2681814c96acf78ffd9c",
+  "selected_primary_proof_sha256": "cd2b8a8b0b67982b14224f2e2ec8819c6c2abcacca389dce504af9ada9d7e47a",
+  "scope": "Known-answer live controller stress plus synthetic positive and adverse controls. No production claim or owner acceptance."
+}

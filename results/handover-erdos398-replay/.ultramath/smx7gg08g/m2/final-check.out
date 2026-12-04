@@ -1,0 +1,9 @@
+boundary_analysis.md: OK
+boundary_checks.py: OK
+boundary_checks.out: OK
+commands.txt: OK
+environment.txt: OK
+naciri-2025-brocard-ramanujan.pdf: OK
+naciri-2025-brocard-ramanujan.txt: OK
+pdfinfo.txt: OK
+primary_inspection.md: OK

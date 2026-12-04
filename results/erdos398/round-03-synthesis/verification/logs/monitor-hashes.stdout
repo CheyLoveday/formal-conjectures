@@ -1,0 +1,5 @@
+closing-report.md: OK
+observed-state.json: OK
+replay-status.txt: OK
+replay-shadow-algebra.stdout: OK
+monitor-adverse.stdout: OK

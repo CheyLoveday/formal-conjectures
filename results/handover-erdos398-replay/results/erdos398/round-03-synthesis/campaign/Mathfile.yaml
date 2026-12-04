@@ -1,0 +1,55 @@
+schema: snakemath/campaign-v2
+campaign: erdos398-synthesis-r3
+claims:
+- lane: main
+  claim: integration/erdos398_r3
+  revision: 637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 1080
+  total_seconds: 1080
+members:
+  statement.md:
+    bytes: 4801
+    sha256: 637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad
+research:
+  source:
+    owner: Erdos 398 R1/R2 checked evidence bundle
+    commit: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+    path: results/erdos398/round-02-analytic/candidates/m2/report.md
+    member: statement.md
+    sha256: 637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad
+  allocation:
+    id: v2-stress-control
+    authority_sha256: 2c91f86ecdfa33ee4f443cc6cce12d59f198c627672027336d0b7c9e44c8d6aa
+  cards:
+  - id: erdos398-r3-source-synthesis
+    round: r3
+    obligation: main
+    gap: uniform_bound
+    route: analytic_factorization
+    representation: UTF-8 source-bound mathematical synthesis plus executable exact
+      controls
+    preservation: Preserve accepted bounded hypotheses, existential signs and the
+      shared original witness; neither R1 nor R2 is a completed Brocard proof.
+    method: Audit and synthesize the R1 common-witness invariants with the R2 fixed-cofactor
+      bounds and explicitly test invalid strengthenings.
+    inputs:
+    - 637eb1f76eab926e05f8beb839816527a942b6f745aa7899095513438b1653ad
+    conclusions:
+    - main
+    adverse: Reject uniform coverage upgrades, opposite-subset switching, either/both
+      sign confusion, composite-modulus uniform signs, or treating bounded searches
+      as a global result.
+    stop: Finish the scoped source-bound synthesis with exact controls and residual
+      by 1080 seconds.
+    reentry: Re-enter only a specific failed semantic bridge or a newly justified
+      global coverage theorem; do not restart all of Brocard or duplicate R2 automatically.
+    return_contract: A complete, quantitative scoped synthesis with dependency labels,
+      exact independent controls, honest residual, final hashes and residual. No full
+      proof, admission or release claim.
+    seconds: 1080
+    parent: null

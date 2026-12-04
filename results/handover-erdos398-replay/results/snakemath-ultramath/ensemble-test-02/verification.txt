@@ -1,0 +1,10 @@
+Final lead verification summary for controlled ensemble test 02.
+Original proposition: ∀ n : Nat, n % 2 = 1 → Nat.Prime (n + 1).
+Primary witness artifact SHA-256: 930c69806bfe2913b7c0bb4b479c0c39dd0985ddc3a7f5e1694febb4f5f305dd
+Lead exact-source compilation: exit 0; source proves antecedent at 3, not prime 4, existential witness, and negated universal proposition.
+Substitution: 3 % 2 = 1 and 3 + 1 = 4 = 2 * 2; no residual for the original claim and no proof derivation created.
+Shadow smx78ex1t/m1 independently verified a different n=7 witness then primary n=3, exact statement, no custom axioms; invalid n=1 control rejected.
+Shadow smx78ex1t/m2 independently ran bounded exhaustive enumeration and decide proof before primary access, then replayed primary unchanged; n=1 and n=8 controls rejected.
+Shadow m1 review SHA-256: 7b35953f8bd8018fa8b1151ecd6d96abbd4d75d97afa6e05b02789d7ef96265e
+Shadow m2 review SHA-256: afc0086e8d3307daf676de36bf60c100fc9ccb7da2cf71fe20b4bc0f2c3f9aff
+Secondary primary library-semantics direction ended abandoned without a solution; not restarted because both independent shadow checks are complete.

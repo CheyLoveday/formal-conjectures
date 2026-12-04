@@ -1,0 +1,105 @@
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job      count
+-----  -------
+card         1
+all          1
+total        2
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:36 2026]
+localrule card:
+    output: erdos398-r3-source-synthesis.receipt
+    jobid: 1
+    reason: Missing output files: erdos398-r3-source-synthesis.receipt
+    wildcards: card=erdos398-r3-source-synthesis
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:37 2026]
+Finished jobid: 1 (Rule: card)
+1 of 2 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:37 2026]
+localrule all:
+    input: erdos398-r3-source-synthesis.receipt
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:39 2026]
+Finished jobid: 0 (Rule: all)
+2 of 2 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos398/round-03-synthesis/work/20955da33ad5150a4a929d625b8118ced88336f7f7e1bc07abd3bc539b4602f9/.snakemake/log/2026-12-03T131236.390446.snakemake.log
+Assuming unrestricted shared filesystem usage.
+host: ubuntu
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job       count
+------  -------
+plan          1
+assess        1
+packet        1
+all           1
+total         4
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:39 2026]
+localrule plan:
+    output: plan.json
+    jobid: 1
+    reason: Missing output files: plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:40 2026]
+Finished jobid: 1 (Rule: plan)
+1 of 4 steps (25%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:40 2026]
+localrule assess:
+    input: plan.json
+    output: assessment.json
+    jobid: 2
+    reason: Missing output files: assessment.json; Input files updated by another job: plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:42 2026]
+Finished jobid: 2 (Rule: assess)
+2 of 4 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:42 2026]
+localrule packet:
+    input: plan.json, assessment.json
+    output: research.zip
+    jobid: 3
+    reason: Missing output files: research.zip; Input files updated by another job: assessment.json, plan.json
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:43 2026]
+Finished jobid: 3 (Rule: packet)
+3 of 4 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Thu Dec  3 13:12:43 2026]
+localrule all:
+    input: plan.json, assessment.json, research.zip
+    jobid: 0
+    reason: Rules with a run or shell declaration but no output are always executed.
+    resources: tmpdir=/tmp
+[Thu Dec  3 13:12:45 2026]
+Finished jobid: 0 (Rule: all)
+4 of 4 steps (100%) done
+Complete log(s): /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos398/round-03-synthesis/work/0d191552670f5818bf855f80861fac6229b66be97b3db66e721c95e36c57654b/.snakemake/log/2026-12-03T131239.572750.snakemake.log

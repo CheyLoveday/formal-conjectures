@@ -1,0 +1,21 @@
+direct Wilson identities checked: 1232
+nondegenerate character comparisons checked: 1171
+degenerate residue comparisons checked: 61
+positive control (n,x)=(4,5): 94 prime gaps pass
+positive control (n,x)=(5,11): 93 prime gaps pass
+positive control (n,x)=(7,71): 92 prime gaps pass
+d=2,3 nonresidue exclusions verified for p=3,5,11,13,19,29,37
+Wilson control p=5, n=4: p^2 divides n!+1; square=True
+Wilson control p=13, n=12: p^2 divides n!+1; square=False
+Wilson control p=563, n=562: p^2 divides n!+1; square=False
+n=12 adverse detail: N=479001601, isqrt(N)=21886, N-isqrt(N)^2=4605
+adverse CRT control: n=4,x=7 has 24 | x^2-1, but x^2=49 != 25
+D=5 countermodel: n=5039; n+1,...,n+5 composite; n!+1 nonsquare (54713 bits)
+sieve survivor: n=4, exact x=5
+sieve survivor: n=5, exact x=11
+sieve survivor: n=7, exact x=71
+sieve domain: 1<=n<=10000, 1<=d<=200
+rejected: 9997; survivors: [4, 5, 7]
+witness kinds: {'degenerate': 1230, 'nonresidue': 8767}
+maximum least-witness d: 135; attained at n=[7372]
+ALL EXACT CONTROLS PASSED

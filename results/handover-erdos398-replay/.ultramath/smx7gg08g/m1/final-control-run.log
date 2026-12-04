@@ -1,0 +1,19 @@
+$ python3 --version
+Python 3.12.14
+$ python3 -m py_compile audit_bounds.py
+exit=0
+$ python3 audit_bounds.py
+source (3), l=2: n <= 4e^2*9^8
+4*(5/2)^2*9^8 = 1076168025 > 10^9
+4*3^2*9^8 = 1549681956
+Taylor/geometric upper for e: 2232105163/821145600
+sqrt(2)*e^2*5^4 < 163574/25 = 6542.96
+proved prime-power integer range: 1 <= n <= 6542
+positive control PASS: (4,5), X=2^2 divides 4!, Lemma-2 RHS = 2500
+all exact square hits for 1<=n<=6542: [(4, 5), (5, 11), (7, 71)]
+prime-power-cofactor hits: [(4, 5)]
+invalid unrestricted strengthening REJECTED by exact solutions (5,11),(7,71)
+RESULT PASS: scoped prime-power classification only; unrestricted Brocard remains open
+exit=0
+$ sha256sum audit_bounds.py
+60f33ca19734bf1590308de60caad2abd3e171571b4e63ae2d0ef3fe4dd239e0  audit_bounds.py

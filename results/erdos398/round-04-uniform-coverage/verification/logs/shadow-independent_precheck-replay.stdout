@@ -1,0 +1,27 @@
+[A] General explicit local family y=N/2+1, checked for 4<=n<=30
+PASS: 27/27 local candidates; 0/27 exact solutions
+n=4 witness: (4, 13) cofactors= (12, 14) quotient(y^2-1)/24= 7
+n=6,x=5: exact= False local= False (this weaker control even fails V2)
+known exact/local positive controls (4,5),(5,11),(7,71): PASS
+
+[B] Exact CRT complexity control at n=12
+N= 479001600 s= 10 y0= 460712449 y=y0+N= 939714049
+cofactor 939714048 factorization {2: 9, 3: 5, 7: 1, 13: 1, 83: 1} K 9 omega 5
+cofactor 939714050 factorization {2: 1, 5: 2, 11: 1, 1708571: 1} K 2 omega 4
+(y^2-1)/N= 1843548109 exact_product= False
+PASS: local hypotheses hold, exact product fails, both K,omega >=2
+
+[C] Exact closest all-subsets presentation at n=50
+odd block count= 14 subset products= 16384 unordered pairs checked= 16384
+N= 30414093201713378043612608166064768844377641568960512000000000000 s= 47
+lo= 174326396188163495479457232191488 
+hi= 174466368070187009338050292968750
+lo factorization= {2: 46, 11: 4, 17: 2, 19: 2, 23: 2, 37: 1, 41: 1, 43: 1, 47: 1} K,omega= (46, 9)
+hi factorization= {2: 1, 3: 22, 5: 12, 7: 8, 13: 3, 29: 1, 31: 1} K,omega= (22, 7)
+hi-lo= 139971882023513858593060777262 floor(1e9*(hi-lo)/lo)= 802929
+lo<=sqrt(N)<=hi and hi/lo<1001/1000: exact PASS
+ratio comparison uses hi/lo minimized by exact cross multiplication
+PASS: exact complementary all-subsets cofactors near sqrt(N), not consecutive
+SCOPE: one n=50 relaxed allocation, not a Brocard solution or asymptotic claim
+
+All asserted exact controls passed. No floating point used.

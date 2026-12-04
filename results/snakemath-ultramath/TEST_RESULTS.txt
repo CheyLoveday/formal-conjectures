@@ -1,0 +1,16 @@
+test_adapter_command_line_workflow (__main__.AdapterFixture.test_adapter_command_line_workflow) ... ok
+test_late_report_cannot_exceed_reservation (__main__.AdapterFixture.test_late_report_cannot_exceed_reservation) ... ok
+test_normalize_binds_artifacts_and_review (__main__.AdapterFixture.test_normalize_binds_artifacts_and_review) ... ok
+test_real_snakemath_qualifies_packet_and_adaptive_followup (__main__.AdapterFixture.test_real_snakemath_qualifies_packet_and_adaptive_followup) ... ok
+test_schedule_is_deterministic_and_brief_is_self_contained (__main__.AdapterFixture.test_schedule_is_deterministic_and_brief_is_self_contained) ... ok
+test_scheduler_accounts_for_external_ultramath_members (__main__.AdapterFixture.test_scheduler_accounts_for_external_ultramath_members) ... ok
+test_scheduler_accounts_for_parallel_wall_reservations (__main__.AdapterFixture.test_scheduler_accounts_for_parallel_wall_reservations) ... ok
+test_scheduler_defers_sub_five_minute_cards (__main__.AdapterFixture.test_scheduler_defers_sub_five_minute_cards) ... ok
+test_schema_rejects_unknown_fields (__main__.AdapterFixture.test_schema_rejects_unknown_fields) ... ok
+test_self_review_cannot_qualify (__main__.AdapterFixture.test_self_review_cannot_qualify) ... ok
+test_tampering_and_stale_bindings_fail_closed (__main__.AdapterFixture.test_tampering_and_stale_bindings_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 15.040s
+
+OK

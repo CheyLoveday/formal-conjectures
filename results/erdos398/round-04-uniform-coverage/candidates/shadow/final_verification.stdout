@@ -1,0 +1,67 @@
+PRECHECK MANIFEST VERIFY
+independent_precheck.md: OK
+independent_precheck.py: OK
+independent_precheck.stdout: OK
+independent_precheck.stderr: OK
+independent_precheck.exitcode: OK
+RETAINED PRIMARY SNAPSHOT VERIFY
+m3 snapshot
+primary_snapshot_m3/modular_controls.py: OK
+primary_snapshot_m3/modular-controls.stdout: OK
+primary_snapshot_m3/modular-controls.stderr: OK
+primary_snapshot_m3/modular-controls.exitcode: OK
+m4 snapshot
+primary_snapshot_m4/mod_explore.py: OK
+primary_snapshot_m4/mod_explore.stdout: OK
+primary_snapshot_m4/mod_explore.stderr: OK
+primary_snapshot_m4/mod_explore.exitcode: OK
+m5 snapshot
+primary_snapshot_m5/route-e-pell.md: OK
+primary_snapshot_m5/pell_control.py: OK
+primary_snapshot_m5/pell-control.stdout: OK
+primary_snapshot_m5/pell-control.stderr: OK
+primary_snapshot_m5/pell-control.exitcode: OK
+REPLAY STATUS (all selected snapshots)
+primary_m3_replay.exitcode=0
+primary_m4_replay.exitcode=0
+primary_m5_replay.exitcode=0
+audit_primary_m3.exitcode=0
+audit_primary_m4.exitcode=0
+audit_primary_m5.exitcode=0
+REPLAY DIFF BYTE COUNTS
+0 primary_m3_replay.diff
+0 primary_m4_replay.diff
+0 primary_m5_replay.diff
+0 total
+LIVE DRIFT IS RECORDED SEPARATELY, NOT AN EXPECTED-UNCHANGED CHECK
+LIVE PRIMARY STATUS AFTER SNAPSHOT REVIEW
+[m3]
+../../../.ultramath/smx7qu942/m3/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m3/manifest-check.exitcode
+../../../.ultramath/smx7qu942/m3/manifest-check.stderr
+../../../.ultramath/smx7qu942/m3/manifest-check.stdout
+../../../.ultramath/smx7qu942/m3/modular-controls.exitcode
+../../../.ultramath/smx7qu942/m3/modular-controls.stderr
+../../../.ultramath/smx7qu942/m3/modular-controls.stdout
+../../../.ultramath/smx7qu942/m3/modular_controls.py
+../../../.ultramath/smx7qu942/m3/proof.md
+[m4]
+../../../.ultramath/smx7qu942/m4/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m4/route-d.md
+../../../.ultramath/smx7qu942/m4/route_d_controls.exitcode
+../../../.ultramath/smx7qu942/m4/route_d_controls.py
+../../../.ultramath/smx7qu942/m4/route_d_controls.stderr
+../../../.ultramath/smx7qu942/m4/route_d_controls.stdout
+../../../.ultramath/smx7qu942/m4/source-input-hashes.txt
+[m5]
+../../../.ultramath/smx7qu942/m5/SHA256SUMS.txt
+../../../.ultramath/smx7qu942/m5/pell-control.exitcode
+../../../.ultramath/smx7qu942/m5/pell-control.stderr
+../../../.ultramath/smx7qu942/m5/pell-control.stdout
+../../../.ultramath/smx7qu942/m5/pell_control.py
+../../../.ultramath/smx7qu942/m5/route-e-pell.md
+[available live hashes related to selected artifacts]
+616181e3d9185eab6c723f4bd2b2acee33e748085a2ec4299c8aafdea862ea6f  ../../../.ultramath/smx7qu942/m3/modular_controls.py
+305db522c679edb095bc827abdb1edb1712a5bc6c1f71510da79c1ed9109c291  ../../../.ultramath/smx7qu942/m3/modular-controls.stdout
+57d0801eaf450b3729195a31cd7884b89c54cc927367abe86feda04388be5008  ../../../.ultramath/smx7qu942/m5/route-e-pell.md
+6dc3e790d14e5bb5a5645036c6629a89901b52eeb8b8e5c3fe2008bd4c2f0ae7  ../../../.ultramath/smx7qu942/m5/pell_control.py
