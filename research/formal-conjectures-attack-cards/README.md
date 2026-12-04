@@ -2,6 +2,8 @@
 
 **4 December selection.** The closest ready theorem connects #367(i) and #935(i). The #137 centre lemma also opens an even-exponent case of #936, and a bound on new A399995 records would exclude both forbidden values. The new review ranks these against #398, the mod-four prime race and the other matches. [Which problems can use our existing mathematics?](reuse-review-2026-12-04.md) · [Two solution sketches](solution-sketches-a399995-erdos936.md) · [Executed ODskills round](round-2026-12-04/README.md)
 
+**Erdős #393.** The width-one $O(X^{4/5})$ transfer extends to every fixed width. Counting witnesses with the same number of factors also gives a logarithmic deficit from $n$ on a set of natural density one. [Proof and exact controls](erdos-393.md)
+
 The sixteen cards below were reviewed on 2 December 2026. Each of the sixteen cards opens with a **Run directive** that identifies the input domain, witness, owner of each step and stopping point. The card then states the full conjecture, checks the intermediate implications, and gives positive and adverse controls with expected outcomes. It includes its own ODskills and SnakeMath instructions.
 [Original tackle list](../formal-conjectures-tackle-list-2026-12-02.md) ·
 [Upstream catalogue snapshot](https://github.com/google-deepmind/formal-conjectures/tree/339eb89fa3ccad70e71e864ec31b33ec5810345e)
