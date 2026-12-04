@@ -4,6 +4,8 @@
 
 **Erdős #393.** The width-one $O(X^{4/5})$ transfer extends to every fixed width. Counting witnesses with the same number of factors also gives a logarithmic deficit from $n$ on a set of natural density one. [Proof and exact controls](erdos-393.md)
 
+**Grimm’s conjecture.** Iterated private-prime deletion reduces the pinned ASA panel to two small matching checks. The three-site analysis reduces large obstructions to scaled square triples. [Proof, Lean draft and replay](grimm-round/README.md)
+
 The sixteen cards below were reviewed on 2 December 2026. Each of the sixteen cards opens with a **Run directive** that identifies the input domain, witness, owner of each step and stopping point. The card then states the full conjecture, checks the intermediate implications, and gives positive and adverse controls with expected outcomes. It includes its own ODskills and SnakeMath instructions.
 [Original tackle list](../formal-conjectures-tackle-list-2026-12-02.md) ·
 [Upstream catalogue snapshot](https://github.com/google-deepmind/formal-conjectures/tree/339eb89fa3ccad70e71e864ec31b33ec5810345e)
