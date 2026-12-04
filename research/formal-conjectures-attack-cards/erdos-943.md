@@ -1,5 +1,7 @@
 # Erdős #943 · Sums of two powerful numbers
 
+**Executed follow-up.** The full summand gcd now has a reversible tag adapter, a fixed-multiplier counting proof and two agreeing exact square-lift tests. [Proof, Lean draft and controls](erdos-943-round/README.md)
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos943.erdos_943` at `339eb89`.

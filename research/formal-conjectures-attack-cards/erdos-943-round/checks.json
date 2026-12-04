@@ -1,0 +1,38 @@
+{
+  "lane_counts": {
+    "multiple_tag_primes/modulus_one": {
+      "admissible_before_square": 501,
+      "coefficient_branches": 429,
+      "cube_congruent_integers": 1091,
+      "exact_square_lifts": 66,
+      "unit_roots_mod_h": 502
+    },
+    "multiple_tag_primes/nontrivial_cube_modulus": {
+      "admissible_before_square": 9,
+      "coefficient_branches": 111,
+      "cube_congruent_integers": 14,
+      "exact_square_lifts": 7,
+      "unit_roots_mod_h": 128
+    },
+    "prime_tag/modulus_one": {
+      "admissible_before_square": 48276,
+      "coefficient_branches": 14543,
+      "cube_congruent_integers": 99395,
+      "exact_square_lifts": 1997,
+      "unit_roots_mod_h": 14586
+    },
+    "prime_tag/nontrivial_cube_modulus": {
+      "admissible_before_square": 2428,
+      "coefficient_branches": 22045,
+      "cube_congruent_integers": 4336,
+      "exact_square_lifts": 595,
+      "unit_roots_mod_h": 22982
+    }
+  },
+  "max_sum_inclusive": 12000,
+  "one_tag_side_both_orientations": 5330,
+  "one_tag_side_left_rows": 2665,
+  "positive_ordered_rows_reconstructed": 31685,
+  "single_prime_tag_both_orientations": 5184,
+  "single_prime_tag_left_rows": 2592
+}
