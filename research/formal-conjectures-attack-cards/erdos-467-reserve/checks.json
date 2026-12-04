@@ -1,0 +1,175 @@
+{
+  "wheel": {
+    "through_x": 20000,
+    "short_interval": "1 <= n < x",
+    "blocks": 12,
+    "seed_splits": 32,
+    "verified_block_duals": 384,
+    "small_endpoint_min_slack": 1,
+    "minimum_integer_dual_slack": 1,
+    "at_7013": {
+      "A_modulus": 210,
+      "B_modulus": 143,
+      "holes_A_at_least": 1601,
+      "holes_B_at_least": 5883,
+      "capacity_at_most": 7471,
+      "deficit_at_least": 13
+    },
+    "old_7013_control": {
+      "budget_A": 2634,
+      "demand_B": 5883,
+      "fractional_max_B": 5884
+    }
+  },
+  "strategies": [
+    {
+      "x": 7013,
+      "strategy": "zero",
+      "holes": [
+        883,
+        3121
+      ],
+      "reserve": 413,
+      "usable_distances": 412,
+      "maximum_distinct_pairs": 412,
+      "minimum_uncovered": 3179,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7013,
+      "strategy": "greedy-A",
+      "holes": [
+        512,
+        3121
+      ],
+      "reserve": 413,
+      "usable_distances": 412,
+      "maximum_distinct_pairs": 412,
+      "minimum_uncovered": 2808,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7013,
+      "strategy": "greedy-both",
+      "holes": [
+        512,
+        2933
+      ],
+      "reserve": 413,
+      "usable_distances": 373,
+      "maximum_distinct_pairs": 372,
+      "minimum_uncovered": 2660,
+      "incompatible_distances": [
+        6661,
+        6673,
+        6679,
+        6691
+      ]
+    },
+    {
+      "x": 7013,
+      "strategy": "quota-A",
+      "holes": [
+        411,
+        4156
+      ],
+      "reserve": 413,
+      "usable_distances": 366,
+      "maximum_distinct_pairs": 366,
+      "minimum_uncovered": 3788,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7561,
+      "strategy": "zero",
+      "holes": [
+        945,
+        3338
+      ],
+      "reserve": 434,
+      "usable_distances": 433,
+      "maximum_distinct_pairs": 433,
+      "minimum_uncovered": 3416,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7561,
+      "strategy": "greedy-A",
+      "holes": [
+        553,
+        3338
+      ],
+      "reserve": 434,
+      "usable_distances": 433,
+      "maximum_distinct_pairs": 433,
+      "minimum_uncovered": 3024,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7561,
+      "strategy": "greedy-both",
+      "holes": [
+        553,
+        3140
+      ],
+      "reserve": 434,
+      "usable_distances": 394,
+      "maximum_distinct_pairs": 394,
+      "minimum_uncovered": 2865,
+      "incompatible_distances": []
+    },
+    {
+      "x": 7561,
+      "strategy": "quota-A",
+      "holes": [
+        432,
+        4475
+      ],
+      "reserve": 434,
+      "usable_distances": 388,
+      "maximum_distinct_pairs": 388,
+      "minimum_uncovered": 4085,
+      "incompatible_distances": []
+    }
+  ],
+  "tiny": {
+    "all_tagged_subsets_x_1_to_7": 21844,
+    "reserve_11_13": {
+      "synthetic_two_team_shared_11": [
+        1,
+        1
+      ],
+      "genuine_B_subset_shared_11": [
+        1,
+        1
+      ],
+      "genuine_B_subset_positive": [
+        2,
+        0
+      ]
+    },
+    "witness_pair_format": [
+      "matching_size",
+      "minimum_uncovered"
+    ]
+  },
+  "separate_phases": {
+    "range": [
+      4,
+      12
+    ],
+    "small_splits": 22,
+    "phase_pairs": 412,
+    "minimum_uncovered_over_all_strategies": {
+      "4": 4,
+      "5": 4,
+      "6": 5,
+      "7": 5,
+      "8": 6,
+      "9": 6,
+      "10": 7,
+      "11": 7,
+      "12": 8
+    }
+  }
+}

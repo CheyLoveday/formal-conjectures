@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**Erdős #467.** The reserve-completion theorem is Lean-checked. Only the team without 2 can use a reserve prime for two holes. The wheel certificates exclude every $x\le20{,}000$. [Matching proof, eight strategies and checked certificates](erdos-467-reserve/README.md)
+
 **A399995 repeat-count attack.** A new record criterion isolates repeat–repeat pairs on the jumps that the 64-term seed cannot protect. The million-term prefix also proves exclusion of 5 and 9 through index 1,002,336. [Proof, controls and SnakeMath packet](a399995-repeat-records/README.md)
 
 **Full-closure pick.** Start with A399995. One bound on new records would exclude both 5 and 9 at every index. All 315 length-three candidates from the retained #137 pair roster have since been rejected. [Full-closure review and evidence](full-closure-review/README.md)

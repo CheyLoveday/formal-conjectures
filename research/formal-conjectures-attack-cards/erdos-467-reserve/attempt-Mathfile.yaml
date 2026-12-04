@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 480,
+    "total_attempts": 1,
+    "total_seconds": 480
+  },
+  "campaign": "erdos467-reserve-research",
+  "claims": [
+    {
+      "claim": "Erdos467.erdos_467",
+      "lane": "reserve",
+      "revision": "4459085e4456715e35a5dad9efba25ae79edbf0ffd0821434f26854da6084c03",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "scope.json": {
+      "bytes": 900,
+      "sha256": "1c95624a1e7db42c3265c27d42b49386a8baeca596e7d34673cfd560b97b93cd"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

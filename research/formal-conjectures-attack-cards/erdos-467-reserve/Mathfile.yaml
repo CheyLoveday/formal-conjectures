@@ -1,0 +1,86 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 60,
+    "total_attempts": 1,
+    "total_seconds": 60
+  },
+  "campaign": "erdos467-reserve-evidence",
+  "claims": [
+    {
+      "claim": "Erdos467/finite-wheel-exclusion-and-reserve-controls",
+      "lane": "wheel-and-matching",
+      "revision": "233f4a5218c034281b17b6558a384a243e05363faadd6756dc7bc5c502b7c9a0",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "Erdos467/finite-wheel-exclusion-and-reserve-controls",
+        "revision": "233f4a5218c034281b17b6558a384a243e05363faadd6756dc7bc5c502b7c9a0",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "1e36b77e35db7d4b83104f61e585bd65dd0921bd18d83ec60e30b4a6b7384214",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    }
+  ],
+  "members": {
+    "Audit.lean": {
+      "bytes": 305,
+      "sha256": "4136e7db21040dd29a7e5870e569b3cf656d228e3fcb3b2bd74c6f9a4c1fe430"
+    },
+    "README.md": {
+      "bytes": 15099,
+      "sha256": "48240be56fce579ec79e987a059bae33d359977550ece2ed3284776f18172159"
+    },
+    "ReserveMatching.lean": {
+      "bytes": 14573,
+      "sha256": "459e5d0698a158ffdfc3b4a801fd68b19888e53b677e5dde4c9197a5ae2c0348"
+    },
+    "attempt-Mathfile.yaml": {
+      "bytes": 579,
+      "sha256": "d6908d4cb80c5762d94cb6c0c6fdf6ab62f86e306efd5dbe2b4879be73e9287f"
+    },
+    "checks.json": {
+      "bytes": 3449,
+      "sha256": "1e36b77e35db7d4b83104f61e585bd65dd0921bd18d83ec60e30b4a6b7384214"
+    },
+    "lean-verification.json": {
+      "bytes": 2195,
+      "sha256": "aca6c59c03015d657d29ae43fbbe13103dae876591589b2bb2aa4b4e2e3faa3c"
+    },
+    "scope.json": {
+      "bytes": 900,
+      "sha256": "1c95624a1e7db42c3265c27d42b49386a8baeca596e7d34673cfd560b97b93cd"
+    },
+    "strategies.py": {
+      "bytes": 3868,
+      "sha256": "8cf2869da0421046ff74ef58dbc1b7257d2b17616bd3655c8026df6878d51a07"
+    },
+    "strategy-witnesses.json.gz": {
+      "bytes": 40069,
+      "sha256": "26ce34f8bca162023c3ae3620b0f5bd037a49cd42f2dee4a5d190cb71e4f2318"
+    },
+    "theorem.ndjson.gz": {
+      "bytes": 1104835,
+      "sha256": "be0fa30d863fb167ff18ea5f1a7ea251a9a88bab8c05072dd2a98595b9d6cf0d"
+    },
+    "verify.py": {
+      "bytes": 14947,
+      "sha256": "e9eed746864c91d412ce2de3f971dedea196d1d39ce022e907ac2e49693eb141"
+    },
+    "wheel-certificates.json": {
+      "bytes": 4153,
+      "sha256": "d86662f93bafab14c9a2dbe75a45da21840ae003462855f772f853107cd40d7e"
+    },
+    "wheel_scan.py": {
+      "bytes": 3286,
+      "sha256": "91bde4fcb236795765f364e90ef582d522f1feb985b0c4b8eb325e4bfd978bd3"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

@@ -1,0 +1,38 @@
+{
+  "module": "Erdos467.Reserve",
+  "source_sha256": "459e5d0698a158ffdfc3b4a801fd68b19888e53b677e5dde4c9197a5ae2c0348",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "upstream_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_build": "NOT_RUN",
+  "mathlib_import": false,
+  "export_root": "Erdos467.Reserve.extension_iff_other_team_matching",
+  "export_sha256": "a5cf67b8261d60caebac8f1df3e1ba8ba6b320e1de789db59e3fe2bbf5a8a3d5",
+  "compressed_export_sha256": "be0fa30d863fb167ff18ea5f1a7ea251a9a88bab8c05072dd2a98595b9d6cf0d",
+  "lean_compile": {
+    "exit": 0,
+    "warnings_as_errors": true
+  },
+  "leanchecker": {
+    "exit": 0,
+    "replayed": "ReserveMatching"
+  },
+  "lean4lean": {
+    "mode": "--import theorem.ndjson",
+    "exit": 0,
+    "checked_declarations": 1755,
+    "direct_olean_attempt": "Installed alternate checker rejected the binary olean header. Replayed the theorem and dependencies via the checked source toolchain export."
+  },
+  "axiom_and_statement_readback": [
+    "'Erdos467.Reserve.cover_iff_matching' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos467.Reserve.extension_iff_matching' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos467.Reserve.edge_avoids_team_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos467.Reserve.extension_iff_other_team_matching' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Erdos467.Reserve.extension_iff_other_team_matching {x : Nat} {small ps : List Nat} {fixed : Nat \u2192 Erdos467.Reserve.Hole}",
+    "  (nd : ps.Nodup) (disjoint : \u2200 (p : Nat), p \u2208 ps \u2192 \u00acp \u2208 small) (large : \u2200 (p : Nat), p \u2208 ps \u2192 x \u2264 p + p)",
+    "  (two : 2 \u2208 small) (odd : \u2200 (p : Nat), p \u2208 ps \u2192 p % 2 = 1) :",
+    "  have hs := Erdos467.Reserve.holes x small fixed;",
+    "  have other := fun h => h.team != (fixed 2).team;",
+    "  Erdos467.Reserve.HasExtension x small ps fixed \u2194",
+    "    \u2203 k, Erdos467.Reserve.HasMatching ps (List.filter other hs) k \u2227 hs.length \u2264 ps.length + k"
+  ]
+}
