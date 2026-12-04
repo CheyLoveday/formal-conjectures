@@ -1,0 +1,58 @@
+{
+  "genuine": {
+    "final_debts": {},
+    "first_error": null,
+    "total_final_debt": 0
+  },
+  "matched_hazard": {
+    "final_debts": {
+      "37": {
+        "last_departure": 99,
+        "missing": 2
+      },
+      "38": {
+        "last_departure": 80,
+        "missing": 1
+      },
+      "40": {
+        "last_departure": 84,
+        "missing": 5
+      },
+      "43": {
+        "last_departure": 102,
+        "missing": 12
+      },
+      "45": {
+        "last_departure": 85,
+        "missing": 6
+      },
+      "46": {
+        "last_departure": 75,
+        "missing": 5
+      },
+      "47": {
+        "last_departure": 103,
+        "missing": 12
+      },
+      "50": {
+        "last_departure": 76,
+        "missing": 6
+      },
+      "51": {
+        "last_departure": 104,
+        "missing": 37
+      },
+      "55": {
+        "last_departure": 92,
+        "missing": 26
+      }
+    },
+    "first_error": {
+      "actual": 55,
+      "parent": 46,
+      "position": 75,
+      "proposed": 50
+    },
+    "total_final_debt": 112
+  }
+}

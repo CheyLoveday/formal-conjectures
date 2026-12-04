@@ -1,0 +1,121 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "A399995-cross-parent-915cb22",
+  "claims": [
+    {
+      "lane": "five",
+      "claim": "FormalConjectures/A399995/five",
+      "revision": "9b947257cad6c780a7239aa22d30dbe37d396c7cb284dc78d5f4c21d425aff94",
+      "scope": "universal"
+    },
+    {
+      "lane": "nine",
+      "claim": "FormalConjectures/A399995/nine",
+      "revision": "67f5259a95f6bd3753541f96cbff3947fcc71cbc1b3bc8d3ccb08041ff2283ae",
+      "scope": "universal"
+    },
+    {
+      "lane": "official",
+      "claim": "FormalConjectures/A399995/official",
+      "revision": "906863ca7c4d55acf6f0ad17a97bf433a0b02c38848c31189ba370999da3d77a",
+      "scope": "universal"
+    },
+    {
+      "lane": "cross",
+      "claim": "FormalConjectures/A399995/cross",
+      "revision": "3a9d9e38570297506e21939254dd74628688e2735f7cd54493afdbc45d80d86f",
+      "scope": "universal"
+    },
+    {
+      "lane": "excursion",
+      "claim": "FormalConjectures/A399995/excursion",
+      "revision": "aa2393988e30ca7647f14a61880f4c7adebf14ea1f936e91c098556a78ede637",
+      "scope": "universal"
+    },
+    {
+      "lane": "survivors",
+      "claim": "FormalConjectures/A399995/survivors",
+      "revision": "b533c5e228b52d8e534d67a00396eaa77b316fc0190c846ffc15928ded0a7176",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 1977,
+      "sha256": "edb20c0c76bdbc390bc5c497c4e0042a439146fff5c838a1b016a1c03ab0838a"
+    },
+    "inputs/399995.lean": {
+      "bytes": 3929,
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "inputs/seed-16384.json.gz": {
+      "bytes": 289517,
+      "sha256": "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2"
+    },
+    "inputs/previous-receipt.json": {
+      "bytes": 3795,
+      "sha256": "109d94d4cd7b7ec0072c83dc56d8143887d31edb8c33b2f4e7153eddb60149f7"
+    },
+    "inputs/statements.json": {
+      "bytes": 784,
+      "sha256": "4c8220f0167afd855213eb8b144f2059f7ab4466faa4dd4161cd0c33d63dcd80"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "9eff2f0c9a99a20a3509096edee655025c1c44f1",
+      "path": "FormalConjectures/OEIS/399995.lean",
+      "member": "inputs/399995.lean",
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "allocation": {
+      "id": "a399995-cross-parent-915cb22",
+      "authority_sha256": "9d89c4d0afc8c8344172f5250d4ee10b2cf653eb56d64d644204aa4a71e81e8f"
+    },
+    "cards": [
+      {
+        "id": "cross-parent",
+        "round": "first-visits",
+        "obligation": "cross",
+        "gap": "open_premise",
+        "route": "cross-parent witnesses",
+        "representation": "Earlier child positions labeled by their immediate predecessor.",
+        "preservation": "Only strictly available positions, distinct endpoints and canonical unordered pairs.",
+        "method": "Build disjoint witnesses from distinct earlier parents at one source prefix.",
+        "inputs": [
+          "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+          "109d94d4cd7b7ec0072c83dc56d8143887d31edb8c33b2f4e7153eddb60149f7",
+          "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+          "4c8220f0167afd855213eb8b144f2059f7ab4466faa4dd4161cd0c33d63dcd80",
+          "edb20c0c76bdbc390bc5c497c4e0042a439146fff5c838a1b016a1c03ab0838a"
+        ],
+        "conclusions": [
+          "cross"
+        ],
+        "adverse": "Check reverse order, overlap, midpoint, time of birth, and the actual first arrival at 85.",
+        "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+        "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+        "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "representation_collision",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}

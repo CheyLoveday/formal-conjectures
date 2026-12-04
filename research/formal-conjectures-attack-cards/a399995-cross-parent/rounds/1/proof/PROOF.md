@@ -1,0 +1,15 @@
+# Round 1 · multiple earlier suppliers of the same parent
+
+Suppose a genuine term $p=a_t$ emits a first visit $s=a_{t+1}>47$, after position 64. Write $c(v)$ for multiplicities through $t$. Fix a set of predecessor labels $P$ and select exactly the child positions $C=\{i:2\le i\le t,\ a_{i-1}\in P\}$. Let $b(v)$ be the multiplicity at $v$ in $C$. For a finite nonnegative count vector $h$ write $R(h,s)$ for the number of positive unordered position pairs, with two distinct positions required. The selected witnesses, requiring at least one endpoint in $C$, number exactly
+$$
+T(P,s)=\sum_{0<v<s} b(v)(c(s-v)-[2v=s])-R(b,s).
+$$
+The sum counts both orientations exactly when both endpoints are selected. Subtract their unordered count once. The diagonal correction removes a position paired with itself. Thus $0\le T(P,s)\le R(c,s)$ and enlarging $P$ cannot decrease $T$. A second valid convention takes all position pairs in the unequal or midpoint *value slots* touched by selected children. It can recruit equal-valued positions outside $C$. Count each numerical slot only once in this convention as well.
+
+Three nested choices depend on chronology alone: the incoming row $\{p\}$, that row together with $a_{t-1}$, and that row together with every label which has previously emitted $p$, including the supplier of $a_t$. Different visits to $p$ have different positive suppliers whenever they are supplied by positive parents, because children of a fixed positive parent increase by at least two. All earlier positions with value $p$ are therefore available in the third selection (here $p>0$ and $p$ is not the first term). In particular if $s>p$ and $s\ne 2p$, this selection contains $c(p)c(s-p)$ pairs just from that slot. At $s=2p$ the contribution is $\binom{c(p)}2$. A fourth earlier pair remains present at the endangered arrival, excluding a first-visit 5. No actual occurrence of an anchor beyond $t$ is used.
+
+At position 108, the three witnesses for the incoming row 67 are $(4,106),(5,106),(31,97)$, of values $(2,83),(2,83),(17,68)$. The supplier at position 106 was 83 and emitted 67 at 107. Hence $(23,107)$ is a fourth pair, with values $(18,67)$; $(34,107)$ is a fifth. Choosing all suppliers of the parent gives 16 direct witnesses. The actual prefix has 64 in all.
+
+Among 8,700 first arrivals above 47 with $t\ge64$ through position 16,384, the three choices certify four direct pairs on 799, 3,087 and 3,986 arrivals respectively. With whole value slots they certify 1,958, 4,489 and 4,774. The third rule still yields zero direct witnesses at the genuine first arrival at 52, position 83, despite 54 actual positive pairs. The rules alone do not close 5. An all-index argument must also force a suitable donor outside those local rows, or rule out the hazardous visits independently.
+
+The standard-library checker reads the seed pinned in the campaign, tests all three choices against literal pairs on the early panel and checks 1,920 artificial subset/target combinations for reverse ordering, overlap, zero exclusions and same-value positions. Run `python3 -B rounds/1/proof/parents.py` from the campaign.

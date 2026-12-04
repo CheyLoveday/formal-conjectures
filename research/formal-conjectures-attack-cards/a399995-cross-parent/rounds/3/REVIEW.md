@@ -1,0 +1,9 @@
+# Third-round review
+
+The new slot constraint has genuine examples at both budgets. Before the first 55 the two duties have a common free capacity of one. Its two possible uses correspond to the same new position. Before the second 48 the same obstruction holds with one pair already frozen. A separate calculation at 3,514 places the second witness strictly between the two arrivals. The [cost argument](proof/PROOF.md) handles both shared endpoints and equal-valued children at different positions. The changed histories at 181 fail even without a cost calculation because 8 has an unavoidable missing child.
+
+The [standalone Lean file](CrossParent.lean) proves the old/new pair identity, the lower bound from two selected positions in arbitrary order-preserving blocks and the one-shared-free-slot implication. The three recurrence definitions in its FirstVisits dependency match the pinned upstream definitions. Lean 4.35.0 accepted it with warnings as errors. The axiom checks for the three results reported only `propext` and `Quot.sound`. The general matching bound and its application to the numerical menus are human proofs with independent computation.
+
+A first-visit 5 can pass even much stronger one-sided assignments in a relaxed history after the genuine 64-term seed. The sixteenth-thousand-term panel uses genuine histories; the 109 example uses an altered continuation. Checking all earlier departures for 109 pinpoints the missing pair growth at parent 46. [Last-departure reduction](LAST-DEPARTURES.md) · [Adverse certificate](adverse/hall-controls.json)
+
+Remaining obligation: at an arbitrary hypothetical first source of 5, derive a capacity or pair-birth contradiction that applies regardless of the parent labels or number of intermediate visits. Neither panel proportions nor the two large supplier costs imply this. The third SnakeMath return is a residual; the universal claims for 5 and 9 receive no admitted derivation.

@@ -1,0 +1,31 @@
+{
+  "adverse": "Can mandatory children of off-excursion parents be assigned to actual distinct positions without exhausting the remaining pair budget? Derive a matching obstruction, check it on the exact excursion families and genuine histories, and try to exclude every surviving first or second visit to 5.",
+  "card_sha256": "a0d79e37d465ea45c7902979450ece8096df59d3a56d000960ceb308f378a0d4",
+  "claim_revision": "b533c5e228b52d8e534d67a00396eaa77b316fc0190c846ffc15928ded0a7176",
+  "conclusions": [
+    "survivors"
+  ],
+  "gap": "open_premise",
+  "id": "child-ce3ac43f861aafea82979c03df66b41c1806e0ededd286a1311ffd66ffaf14da",
+  "inputs": [
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "109d94d4cd7b7ec0072c83dc56d8143887d31edb8c33b2f4e7153eddb60149f7",
+    "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+    "4c8220f0167afd855213eb8b144f2059f7ab4466faa4dd4161cd0c33d63dcd80",
+    "edb20c0c76bdbc390bc5c497c4e0042a439146fff5c838a1b016a1c03ab0838a",
+    "7415f5e7f6997d06ff410ae41ec2dccf93eafa74e789ec5bc65d441472aff4e7",
+    "d05ee0a2fb3fa76fa5bc0435e235e71e3add2a46bad22da214c554cfdfef5756"
+  ],
+  "method": "Prove or refute the exact missing lemma.",
+  "obligation": "survivors",
+  "parent": "child-63252cf85c9336665fafe90c89019d87e6f6e7f51f7ed36d7d072a0a4e11f62d",
+  "preservation": "Only strictly available positions, distinct endpoints and canonical unordered pairs.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "Earlier child positions labeled by their immediate predecessor.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "followup-c408186e1ff98b07a5ee2793",
+  "route": "missing_lemma",
+  "seconds": 3600,
+  "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+  "stop_reason": null
+}

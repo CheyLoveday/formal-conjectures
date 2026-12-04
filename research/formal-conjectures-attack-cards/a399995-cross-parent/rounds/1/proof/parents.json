@@ -1,0 +1,64 @@
+{
+  "overlap_checks": 1920,
+  "panel": {
+    "first_visits": 8700,
+    "incoming_four": 799,
+    "incoming_plus_all_suppliers_four": 3986,
+    "incoming_plus_all_suppliers_whole_value_slots_four": 4774,
+    "incoming_plus_last_supplier_four": 3087,
+    "incoming_plus_last_supplier_whole_value_slots_four": 4489,
+    "incoming_whole_value_slots_four": 1958
+  },
+  "source_examples": {
+    "85": {
+      "extra_from_last_supplier": [
+        [
+          23,
+          107
+        ],
+        [
+          34,
+          107
+        ]
+      ],
+      "one_row_witnesses": [
+        [
+          4,
+          106
+        ],
+        [
+          5,
+          106
+        ],
+        [
+          31,
+          97
+        ]
+      ],
+      "parent": 67,
+      "position": 108,
+      "previous": 83,
+      "scores": [
+        3,
+        5,
+        16
+      ],
+      "target": 85,
+      "total_pairs": 64
+    },
+    "zero": {
+      "extra_from_last_supplier": [],
+      "one_row_witnesses": [],
+      "parent": 63,
+      "position": 83,
+      "previous": 49,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "target": 52,
+      "total_pairs": 54
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "adverse": "At a second visit combine the rows of the two distinct incoming parents across the excursion. Can its second witness be forced while retaining actual birth deadlines, or do exact earlier rows leave a survivor?",
+  "card_sha256": "2256d01c200ef52e8c152b88b9e94c148794409df6a211fd6753fd38168db13e",
+  "claim_revision": "aa2393988e30ca7647f14a61880f4c7adebf14ea1f936e91c098556a78ede637",
+  "conclusions": [
+    "excursion"
+  ],
+  "gap": "open_premise",
+  "id": "child-63252cf85c9336665fafe90c89019d87e6f6e7f51f7ed36d7d072a0a4e11f62d",
+  "inputs": [
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "109d94d4cd7b7ec0072c83dc56d8143887d31edb8c33b2f4e7153eddb60149f7",
+    "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+    "4c8220f0167afd855213eb8b144f2059f7ab4466faa4dd4161cd0c33d63dcd80",
+    "edb20c0c76bdbc390bc5c497c4e0042a439146fff5c838a1b016a1c03ab0838a",
+    "7415f5e7f6997d06ff410ae41ec2dccf93eafa74e789ec5bc65d441472aff4e7"
+  ],
+  "method": "Prove or refute the exact missing lemma.",
+  "obligation": "excursion",
+  "parent": "cross-parent",
+  "preservation": "Only strictly available positions, distinct endpoints and canonical unordered pairs.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "Earlier child positions labeled by their immediate predecessor.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "followup-7d40e9067d74162a8bdcc113",
+  "route": "missing_lemma",
+  "seconds": 3600,
+  "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+  "stop_reason": null
+}

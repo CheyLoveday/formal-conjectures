@@ -1,0 +1,347 @@
+{
+  "relaxed_181": [
+    {
+      "branch": 2,
+      "capacity": 0,
+      "interval": [
+        16,
+        16
+      ],
+      "needed": 1,
+      "parent": 8,
+      "rank": 3,
+      "s": 181
+    },
+    {
+      "branch": 3,
+      "capacity": 0,
+      "interval": [
+        16,
+        16
+      ],
+      "needed": 1,
+      "parent": 8,
+      "rank": 3,
+      "s": 181
+    }
+  ],
+  "search_ceiling": 512,
+  "source_cuts": {
+    "1-block_only": {
+      "allowed_new_pairs": 3,
+      "arrival": 69,
+      "cheap_capacity": 1,
+      "cheap_value": 43,
+      "checkpoint": 56,
+      "events": [
+        {
+          "lower": 42,
+          "menu": {
+            "43": [
+              1,
+              1
+            ],
+            "44": [
+              4,
+              2
+            ]
+          },
+          "observed_child": 44,
+          "observed_parent_position": 58,
+          "parent": 33,
+          "rank": 1,
+          "upper": 44
+        },
+        {
+          "lower": 34,
+          "menu": {
+            "37": [
+              3,
+              1
+            ],
+            "43": [
+              1,
+              1
+            ]
+          },
+          "observed_child": 37,
+          "observed_parent_position": 60,
+          "parent": 43,
+          "rank": 1,
+          "upper": 43
+        }
+      ],
+      "explicit_selected_new_pairs": [
+        [
+          9,
+          59
+        ],
+        [
+          10,
+          59
+        ],
+        [
+          13,
+          59
+        ],
+        [
+          16,
+          59
+        ],
+        [
+          18,
+          61
+        ],
+        [
+          28,
+          61
+        ],
+        [
+          29,
+          61
+        ]
+      ],
+      "independent_sum": 2,
+      "minimum_assignment": [
+        4,
+        43,
+        37
+      ],
+      "old_positive_pairs": 25,
+      "rank": 1,
+      "target": 50,
+      "terminal": 68
+    },
+    "1-with_frozen": {
+      "allowed_new_pairs": 0,
+      "arrival": 76,
+      "cheap_capacity": 1,
+      "cheap_value": 26,
+      "checkpoint": 43,
+      "events": [
+        {
+          "lower": 26,
+          "menu": {
+            "26": [
+              0,
+              1
+            ]
+          },
+          "observed_child": 26,
+          "observed_parent_position": 44,
+          "parent": 20,
+          "rank": 2,
+          "upper": 26
+        },
+        {
+          "lower": 25,
+          "menu": {
+            "26": [
+              0,
+              1
+            ],
+            "27": [
+              1,
+              2
+            ]
+          },
+          "observed_child": 27,
+          "observed_parent_position": 47,
+          "parent": 27,
+          "rank": 2,
+          "upper": 27
+        }
+      ],
+      "explicit_frozen_pairs": [
+        [
+          23,
+          43
+        ],
+        [
+          34,
+          43
+        ],
+        [
+          38,
+          42
+        ]
+      ],
+      "explicit_selected_new_pairs": [
+        [
+          42,
+          48
+        ]
+      ],
+      "independent_sum": 0,
+      "minimum_assignment": [
+        1,
+        26,
+        27
+      ],
+      "old_positive_pairs": 3,
+      "rank": 1,
+      "target": 55,
+      "terminal": 75
+    },
+    "2-block_only": {
+      "allowed_new_pairs": 1,
+      "arrival": 68,
+      "cheap_capacity": 1,
+      "cheap_value": 48,
+      "checkpoint": 63,
+      "events": [
+        {
+          "lower": 48,
+          "menu": {
+            "48": [
+              0,
+              1
+            ]
+          },
+          "observed_child": 48,
+          "observed_parent_position": 65,
+          "parent": 44,
+          "rank": 2,
+          "upper": 48
+        },
+        {
+          "lower": 42,
+          "menu": {
+            "44": [
+              2,
+              1
+            ],
+            "46": [
+              2,
+              2
+            ],
+            "48": [
+              0,
+              1
+            ]
+          },
+          "observed_child": 46,
+          "observed_parent_position": 66,
+          "parent": 48,
+          "rank": 1,
+          "upper": 48
+        }
+      ],
+      "explicit_selected_new_pairs": [
+        [
+          4,
+          67
+        ],
+        [
+          5,
+          67
+        ]
+      ],
+      "independent_sum": 0,
+      "minimum_assignment": [
+        2,
+        48,
+        44
+      ],
+      "old_positive_pairs": 40,
+      "rank": 2,
+      "target": 48,
+      "terminal": 67
+    },
+    "2-with_frozen": {
+      "allowed_new_pairs": 0,
+      "arrival": 68,
+      "cheap_capacity": 1,
+      "cheap_value": 24,
+      "checkpoint": 35,
+      "events": [
+        {
+          "lower": 24,
+          "menu": {
+            "24": [
+              0,
+              1
+            ],
+            "26": [
+              1,
+              2
+            ]
+          },
+          "observed_child": 24,
+          "observed_parent_position": 36,
+          "parent": 22,
+          "rank": 2,
+          "upper": 26
+        },
+        {
+          "lower": 24,
+          "menu": {
+            "24": [
+              0,
+              1
+            ],
+            "26": [
+              1,
+              2
+            ],
+            "27": [
+              1,
+              3
+            ],
+            "28": [
+              1,
+              1
+            ],
+            "29": [
+              1,
+              2
+            ],
+            "30": [
+              2,
+              2
+            ],
+            "31": [
+              1,
+              2
+            ],
+            "33": [
+              2,
+              2
+            ]
+          },
+          "observed_child": 30,
+          "observed_parent_position": 40,
+          "parent": 26,
+          "rank": 2,
+          "upper": 34
+        }
+      ],
+      "explicit_frozen_pairs": [
+        [
+          33,
+          35
+        ]
+      ],
+      "explicit_selected_new_pairs": [
+        [
+          23,
+          41
+        ],
+        [
+          34,
+          41
+        ]
+      ],
+      "independent_sum": 0,
+      "minimum_assignment": [
+        1,
+        24,
+        26
+      ],
+      "old_positive_pairs": 1,
+      "rank": 2,
+      "target": 48,
+      "terminal": 67
+    }
+  }
+}

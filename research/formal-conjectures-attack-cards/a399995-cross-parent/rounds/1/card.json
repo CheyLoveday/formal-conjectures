@@ -1,0 +1,29 @@
+{
+  "adverse": "Check reverse order, overlap, midpoint, time of birth, and the actual first arrival at 85.",
+  "card_sha256": "a374ac6b7558c9b3ee62fd7c3fc235afe12cd25dcd7cfad112ab2ead48b3a445",
+  "claim_revision": "3a9d9e38570297506e21939254dd74628688e2735f7cd54493afdbc45d80d86f",
+  "conclusions": [
+    "cross"
+  ],
+  "gap": "open_premise",
+  "id": "cross-parent",
+  "inputs": [
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "109d94d4cd7b7ec0072c83dc56d8143887d31edb8c33b2f4e7153eddb60149f7",
+    "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+    "4c8220f0167afd855213eb8b144f2059f7ab4466faa4dd4161cd0c33d63dcd80",
+    "edb20c0c76bdbc390bc5c497c4e0042a439146fff5c838a1b016a1c03ab0838a"
+  ],
+  "method": "Build disjoint witnesses from distinct earlier parents at one source prefix.",
+  "obligation": "cross",
+  "parent": null,
+  "preservation": "Only strictly available positions, distinct endpoints and canonical unordered pairs.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "Earlier child positions labeled by their immediate predecessor.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "first-visits",
+  "route": "cross-parent witnesses",
+  "seconds": 3600,
+  "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+  "stop_reason": null
+}
