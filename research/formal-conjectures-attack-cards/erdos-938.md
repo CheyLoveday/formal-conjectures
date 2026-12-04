@@ -1,5 +1,7 @@
 # Erdős #938 · Consecutive powerful terms on a Pell orbit
 
+**Separate $23^3$ follow-up.** The two-coordinate coefficient classification excludes all fixed polynomial interlopers with an effective quadratic kernel in the $23^3$ family. [Proof and exact checks](erdos-938-pell23/README.md)
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos938.erdos_938` at `339eb89`.
