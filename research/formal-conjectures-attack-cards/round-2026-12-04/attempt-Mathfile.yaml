@@ -1,0 +1,55 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 360,
+    "total_attempts": 2,
+    "total_seconds": 480
+  },
+  "campaign": "formal-conjectures-dec04-research",
+  "claims": [
+    {
+      "claim": "OeisA399995.five_and_nine_never_occur",
+      "lane": "a399995",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    },
+    {
+      "claim": "Erdos936.erdos_936.variants.two_pow_sub_one",
+      "lane": "erdos936",
+      "revision": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "a399995-source.lean": {
+      "bytes": 3929,
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "a399995_1.txt.gz": {
+      "bytes": 4450273,
+      "sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b"
+    },
+    "check_a399995_recurrence.cpp": {
+      "bytes": 2261,
+      "sha256": "364f62ac947e71a4016ce16b662bf6dfcca95e565868bb7acf74bb9567a4643a"
+    },
+    "erdos936-source.lean": {
+      "bytes": 1747,
+      "sha256": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0"
+    },
+    "explore_936.py": {
+      "bytes": 1018,
+      "sha256": "e17e73ccb69bd9eb44d40a10eac912a3b137ebe92d269e11bdf6bf2d7018a1a1"
+    },
+    "explore_windows.py": {
+      "bytes": 1758,
+      "sha256": "5b460eea5741152725e3afa79598ae776f4069cdcfb3f29fe8217fa4a60def59"
+    },
+    "round-scope.json": {
+      "bytes": 903,
+      "sha256": "847379924662f58190291c6f4202c72467a65e6961c2fbc53846815478addb1d"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}
