@@ -18,11 +18,27 @@ exceptions in the registration. Its unconditional Lean theorem is
 
 ## Status
 
-The prime-mass proof uses the native quaternion transport and finite coverage
-with explicitly attributed determinant and prime-mass lemmas. The full
-Modal replay passed six checkers, complete export coverage, independent
-statement comparison, and strict all-exported axiom auditing on Lean 4.35.0.
+The prime-mass proof combines native quaternion transport, single-circle
+packing, density, odd-multiplier lifting, and kernel-checked finite coverage
+with explicitly attributed determinant/prime-mass slices from Open Math Agents
+and ELEM and Michael Siebert's Apache-2.0 Legendre three-square proof. The full
+Modal replay (`1d349ad6bc204d10af2f657054f0400c`) passed six checkers, complete
+export coverage, independent protected statement comparison against the pinned
+registration, and strict all-exported axiom auditing across 78,901 units on
+Lean 4.35.0 (`propext`, `Classical.choice`, and `Quot.sound` only).
 [Verification record](verification/prime-mass/README.md#full-verification)
+
+## Reproduce
+
+- **Offline prime-mass and full-receipt audit (no Lean or Modal required):**
+  `python3 verification/prime-mass/audit_local.py` and
+  `python3 paper/assurance/check-leaves.py`.
+- **Fresh qualification packet from pinned upstream blobs:**
+  `python3 verification/prime-mass/prepare.py <oeis-a004432.lean> <oeis-a343099.lean> <out_dir>`.
+- **Article PDF and standalone reading package:** see [paper/README.md](paper/README.md)
+  and `python3 paper/build_reading_zip.py`.
+- **Earlier conditional `A343099/` development (with Lean 4.35.0 and `LEAN_PATH`):**
+  `make check`.
 
 ## Earlier MathCode reduction
 
@@ -101,46 +117,34 @@ remaining zero-free/class-number input.
 See `AUDIT.md` for the exact source correspondence, open proof obligations,
 external dependency checks, and the unsuccessful monolithic kernel replay.
 
-## Reproduce
+## Earlier conditional reproduce and finite oracle
 
-The environment supplies Lean 4.35.0 and a prebuilt Mathlib. From the project
-root:
+With Lean 4.35.0 and the prebuilt `LEAN_PATH`, `make check` builds the earlier
+conditional MathCode `A343099/` tree directly without downloading dependencies.
 
-```sh
-make check
-```
-
-The build uses direct `lean` invocations and the existing `LEAN_PATH`; it does
-not download or modify dependencies.
-
-## Reproduced finite oracle
-
-Run `python3 verification/verify_sieve.py > results/sieve-verification.json`.
-Two complete algorithms returned the same 39 survivors and every direct stage
-count matched the handover. This is reproducible arithmetic evidence, not a
-replacement for the outstanding Lean kernel certificate.
+For the earlier `< 10^8` finite check, `python3 verification/verify_sieve.py > results/sieve-verification.json`
+reproduces the 39-survivor arithmetic oracle. Both `< 10^8` (`A343099/ChunkAll.lean`
+and `Coverage.lean`) and `[10^8, 2^34)` (`verification/prime-mass/PrimeMassFinite.lean`)
+now also have Lean kernel certificates.
 
 ## Source and dependency audit
 
 [OEIS A343099](https://oeis.org/A343099) defines the sequence as sums of three
-distinct odd squares and currently labels the 13-exception characterization a
-conjecture. The exact quantifier shape here follows the supplied handover; the
-original upstream Lean source file itself was not supplied, so correspondence
-to that file beyond the reported statement is unverified.
+distinct odd squares and records the 13-exception characterization. While the
+earlier MathCode handover worked from a reported statement copy, the prime-mass
+qualification retrieved and hash-verified `statements/oeis-a343099.lean` at Git
+blob `6dfed3675af86c6d6841a2676fbc66831d2e4665` and proved
+`A343099PrimeMassRegistration.matches`, independently verified in the six-checker
+protected comparison.
 
-The external declaration
-`OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re` does exist in
-[OpenAI's source](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean).
-It has not been imported or rebuilt in this project. The installed Mathlib
-snapshot only exposes the corresponding nonvanishing result for `Re(s) ≥ 1`.
-More importantly, the cited zero-free theorem alone does not discharge the
-Gauss primitive-representation formula or the effective Tatuzawa class-number
-bound. Those bridges remain the substantive blockers to an unconditional Lean
-proof.
+For the earlier conditional Gauss/Tatuzawa route in `A343099/`, the external
+declaration `OAI.DirichletCharacter.LFunction_ne_zero_of_seven_eighths_lt_re` in
+[OpenAI's source](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean)
+was not imported into this repository, and the Gauss primitive-representation
+formula and effective Tatuzawa class-number bound remain open premises of that
+separate conditional route. The unconditional theorem `A343099.solution` instead
+closes the cutoff through the prime-mass route documented above.
 
-The direct interior route is now assembled in `A343099/InteriorReduction.lean`:
-`BadUpper.target_of_interior_witness` derives the universal bad upper bound
-from an explicitly stated construction of three distinct positive odd squares
-for every strictly interior reduced form. The counting theorem and final
-assembly are proved; that constructive witness remains open. The final integrated
-check passed in 4.29 s.
+The direct interior research route in `A343099/InteriorReduction.lean`
+(`BadUpper.target_of_interior_witness`) likewise remains a separate conditional
+reduction whose constructive interior witness is open.

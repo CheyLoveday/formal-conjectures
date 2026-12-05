@@ -2,6 +2,8 @@
 
 1 December 2026. **The native norm equation gives a paper derivation of the prime-mass cutoff at $2^{34}=17{,}179{,}869{,}184$.** On the complementary interval $10^8\le d<2^{34}$, two exact computations agree that the necessary-condition sieve is empty at prime 131. This gives a route to the target with a smaller finite certificate. The new packing and density lemmas, the finite coverage theorem, and the qualification of the determinant argument are open in the native Lean development.
 
+*Note (later completion): For the completed Lean formalization, six-checker Modal replay, and publication manuscript following this plan, see [verification/prime-mass/README.md](../../verification/prime-mass/README.md) and [paper/A343099.md](../../paper/A343099.md).*
+
 ## The exact target and the point of entry
 
 For every natural $n\equiv3\pmod8$, the target asserts that $n$ is the sum of three distinct positive odd squares exactly when it lies outside

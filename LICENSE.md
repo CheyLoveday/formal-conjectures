@@ -22,7 +22,10 @@ their upstream records. The A004432 determinant block retains its Apache-2.0
 notice and acknowledges the ELEM contributors. The A343099 port changes the
 ordered real-product lemma to match the receiving Mathlib revision, as
 recorded in the [source preparation script](https://github.com/CheyLoveday/formal-conjectures/blob/e63e8dacfef0f8174da1fd636287931c26634dcb/verification/prime-mass/prepare.py).
-The archived Legendre port retains its [original notice][legendre].
+The archived Legendre three-square port, adapted from Michael Siebert's
+Apache-2.0 proof in Open Math Agents (`ccba1781ee74fa51208fa0d3e0b99e8f82dffd6f`,
+blob `3b95b082cbac580906725254b5d6bb800a6d1109`), retains its
+[original notice][legendre].
 Lean, Mathlib and dependencies retain their respective licences.
 
 The branch contains source-qualified donor excerpts, an imported handoff,

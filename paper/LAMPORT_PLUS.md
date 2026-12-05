@@ -3,7 +3,7 @@
 [Theorem 1](A343099.md#theorem-1) fixes the target. For every natural
 $n\equiv3\pmod{8}$, a representation by distinct positive odd squares
 exists exactly when $n\notin E$, for the thirteen exceptions listed there.
-The representation uses increasing natural indices $a<b<c$ and odd roots
+The representation uses increasing natural indices $a < b < c$ and odd roots
 $2a+1,2b+1,2c+1$. Both directions are part of the claim.
 
 ## Governing idea
@@ -34,22 +34,37 @@ cores and finishes both directions.
 
 ## L2. Obtain the obstructions and transport witnesses
 
-- **Assume** that $d$ is squarefree and bad. The native quaternion lemmas
-  give prime support $p\equiv1,3\pmod{8}$ for all primes dividing $d$.
-- **Take** an odd prime $p$ and a nonzero root of $r^2+d$ modulo $p$.
-  The primitive repeated-square seed of $d$ and a norm-$p$ quaternion
-  adapted to that root give integers $t,k$ with $k\ne0$ and
-  $t^2+dk^2=4p^2$.
-- **Infer** that $d\le4p^2$. Thus a split prime, meaning a prime with the
-  stated nonzero root, cannot satisfy the strict small-prime inequality
-  $4p^2<d$. Keep the norm witness available for L3.
+- **Assume** that $d$ is squarefree and bad. Since $d\equiv 3\pmod{8}$ is not
+  of the form $4^u(8v+7)$, Legendre's three-square theorem writes $d$ as a sum
+  of three odd squares, two of which must coincide because $d$ is bad;
+  squarefreeness yields $d=2a^2+b^2$ with $\gcd(a,b)=1$. Any prime $q\mid d$
+  is odd with $q\nmid a$, so $(b/a)^2\equiv -2\pmod{q}$ and hence
+  $q\equiv 1$ or $3\pmod{8}$.
+- **Take** an odd prime $p$ and a nonzero root $r$ of $r^2+d\equiv 0\pmod{p}$.
+  In the Lipschitz quaternions $\mathbb{H}(\mathbb{Z})$, the pure seed
+  $\alpha=a\mathbf{i}+a\mathbf{j}+b\mathbf{k}$ has norm $d$ and anticommutes
+  with $u=\mathbf{i}-\mathbf{j}$ of norm $2$. Lifting a mod-$p$ eigenvector
+  $\alpha\beta\equiv r\beta\pmod{p}$ to an integral quaternion $\beta$ of
+  norm $p$ makes $\alpha'=\bar{\beta}\alpha\beta/p$ pure and integral of
+  norm $d$; badness of $d$ again forces two equal-square coordinates in
+  $\alpha'$, supplying a pure norm-$2$ quaternion $v$ anticommuting with
+  $\alpha'$. Then $G=\bar{u}\beta v\bar{\beta}$ has norm $4p^2$ and commutes
+  with $\alpha$; coprimality $\gcd(a,b)=1$ forces $G=t+k\alpha$, giving
+  $t^2+dk^2=4p^2$. Here $k\ne 0$, since $k=0$ would give $G=t=\pm 2p$ and
+  hence $\beta v=\pm u\beta$, contradicting $\alpha\beta\equiv r\beta\pmod{p}$
+  with $r\not\equiv 0\pmod{p}$.
+- **Infer** that $d\le4p^2$. Thus a split prime cannot satisfy $4p^2 < d$.
+  Unlike the A004432 classification—where split primes fall into the
+  three-equation disjunction $k^2d+b^2\in\lbrace p^2,2p^2,4p^2\rbrace$—this
+  single norm equation puts every split prime on the radius-two circle
+  $c=4$, halving the circle count used in L3. Keep the norm witness available.
 
 [Quaternion proof source](../verification/transport/PT5QuaternionTarget.lean)
 
 ## L3. Turn transport into a split-prime weight bound
 
 - **Assume** $d>4$ and fix $X\ge1$. For each split prime $p\le X$ take
-  the absolute values $b_p,k_p$ of its witness. Then $0<k_p<p$. A nonzero
+  the absolute values $b_p,k_p$ of its witness. Then $0 < k_p < p$. A nonzero
   root makes $p$ invertible modulo $d$.
 - **Label** the point $(b_p/p,\sqrt{d}k_p/p)$ by $b_p/p$ modulo $d$.
   The label squares to $4$. The odd squarefree modulus has exactly
@@ -75,10 +90,16 @@ cores and finishes both directions.
   latter comparison to all larger prime counts. This proves
   $64m\log(4d)\le\sqrt d$ for $d\ge2^{34}$.
 - **Find an inert prime.** In $((4d)^4,(4d)^5]$, the total prime weight
-  exceeds the split weight from L3. Every prime there is coprime to $2d$,
+  exceeds the split weight from L3: with $t=\log(4d)\ge 22$ and
+  $64mt\le\sqrt{d}$, the split weight is at most $7/16+45t/128$ (since
+  $8mt/(4d)^4\le\sqrt{d}/(8(4d)^4) < 1/8$; the formal comparison helper
+  `split_weight_four_five` uses the looser $8mt/(4d)^4\le 1$, giving
+  $21/16+45t/128 < t-23/6$). Every prime there is coprime to $2d$,
   so at least one prime $R$ has no root.
 - **Close by contradiction.** Apply the attributed determinant estimate at
-  $R$ and add the split weight and the weight of the remaining primes.
+  $R$ and add the split weight and the weight of the remaining primes
+  dividing $2d$ (using $(\log 2)/2+(\log 3)/3 < 3/4 < 1$ from
+  $\log 2 < 7/10$ and $\log 3=\log 2+\log(3/2) < 6/5$).
   The total lower bound then contradicts the upper bound by at least
   $647/1152$ in the scalar comparison. This uses the same-minor
   determinant estimate at the stated natural-number width.
@@ -90,7 +111,7 @@ cores and finishes both directions.
 
 - **Assume** a core in $10^8\le d<2^{34}$ satisfies L2. Divide by the
   19-wheel modulus $W=38{,}798{,}760$ to get unique quotient $j<443$ and
-  remainder $a<W$. The wheel contains $a$ by the congruence and support
+  remainder $a < W$. The wheel contains $a$ by the congruence and support
   restrictions.
 - **Preserve** the corresponding bit. Interval clipping keeps it, and
   each test through 131 also keeps it because $4p^2<10^8$ for each
@@ -104,12 +125,19 @@ cores and finishes both directions.
 
 ## L6. Close the equivalence
 
-- **Positive direction.** L4 and L5 give $d<10^8$. The earlier kernel
-  certificate puts $d$ in the eleven-member core list $K$. For every
-  odd prime $p$ dividing $f$, the native lift represents $dp^2$ except
-  at $(d,p)=(3,3),(11,3)$. The two explicit representations at
-  $3\cdot9^2$ and $11\cdot9^2$ rule out $9\mid f$. Thus the only bad
-  values are the eleven cores and $27,99$. For $n\notin E$, the
+- **Positive direction.** L4 and L5 give $d < 10^8$. The earlier kernel
+  certificate puts $d$ in the eleven-member core list $K$. Writing
+  $d=2a^2+b^2$ for each $d\in K$, native prime lifting represents $dp^2$ for
+  every odd prime $p$ except $(d,p)=(3,3),(11,3)$: when $-2$ is a square
+  modulo $p$, write $p=x^2+2y^2$ ($x,y > 0$) and
+  $dp^2=((x^2+2y^2)a+2xyb)^2+((x^2+2y^2)a-2xyb)^2+((x^2-2y^2)b)^2$, ruling
+  out collisions with the third square modulo $q\in\lbrace 5,7,11\rbrace$
+  for $d\ge 19$ and forcing $3\mid p$ for $d\in\lbrace 3,11\rbrace$; when
+  $-2$ is a nonsquare modulo $p$, applying Euler's four-square rotation for
+  $p=w^2+x^2+y^2+z^2$ to sign/coordinate variants of $(a,a,b)$ cannot
+  always collide modulo $p$ without forcing $w=x=y=z=0$. The two explicit
+  representations at $3\cdot9^2$ and $11\cdot9^2$ rule out $9\mid f$. Thus
+  the only bad values are the eleven cores and $27,99$. For $n\notin E$, the
   assumption of badness is contradictory.
 - **Negative direction.** If $n\in E$, the largest root of any
   representation would be at most 25. The finite negative check covers
@@ -122,7 +150,7 @@ cores and finishes both directions.
 ## How to check or reconstruct the proof
 
 1. In L3, recover the $d\mid D$ calculation from the equality of labels.
-   Where is $k_p<p$ used to make the chord positive?
+   Where is $k_p < p$ used to make the chord positive?
 2. In L5, trace a hypothetical integer from its remainder and quotient to
    the same bit at every filter. Which step would fail if a bitset
    calculation were supplied without its preservation proof?
@@ -134,7 +162,7 @@ cores and finishes both directions.
 The source review checks the endpoint at $2^{34}$, the transition from
 seven to eight prime divisors, and both exception-multiplier paths.
 The earlier proof notes give a concrete $d=3,p=7$ witness showing why the
-$k_p<p$ argument needs its size guard, and the finite proof records
+$k_p < p$ argument needs its size guard, and the finite proof records
 the two controls at 127 and 131. [Arithmetic controls](../research/a343099/PRIME_MASS_SECOND_PASS_2026-12-01.md)
 
 ## odProof evidence for the steps

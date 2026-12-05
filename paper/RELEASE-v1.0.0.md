@@ -26,13 +26,14 @@ The research checkout retains the full receipt and evidence history.
 Original sources and dependencies are identified in the verification record.
 
 The prepared asset is `a343099-v1.0.0-reading.zip`. Its SHA-256 is
-`a12a8e1aa8324257f685e4b87c121e52a9c7c715f935e653dd1e141137bc71bc`. The package uses six explicit files and a
+`9821a10e82b32db5dc6885f75046a55ad3f0bb8ff86dabe09d2e5547dc642e6f`. The package uses six explicit files and a
 `SHA256SUMS` member, with members stored in name order and timestamps fixed
-to 1 December 2026. Rebuilding the package produced identical bytes.
+to 1 December 2026. Rebuilding the package with
+[`build_reading_zip.py`](build_reading_zip.py) produced identical bytes.
 
 ## Scale
 
-The reading article is three pages and states one main theorem. The
+The reading article is four pages and states one main theorem. The
 frozen formal project has 59 Lean library modules and one auxiliary Lean
 reporter, with about 0.61 MB of source and metadata. Coverage identified
 1,864 project-owned declarations. The strict audit covered 78,901 exported
