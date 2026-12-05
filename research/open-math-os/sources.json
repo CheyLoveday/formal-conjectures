@@ -8,6 +8,7 @@
   "a223732_a223734": {
     "packet_commit": "6cb0ef25d644a481544add1f2b115109bdeab01a",
     "lean_repair_commit": "b76a7bbd9068a0fa82a7c59e74417ff4afd8ac68",
+    "latest_lean_proof_commit": "a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57",
     "path": "../a223732-a223734"
   },
   "idoneal": {

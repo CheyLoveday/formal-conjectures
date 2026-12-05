@@ -1,6 +1,6 @@
 # Lean and odProof handoff
 
-**Status on 5 December 2026.** The repaired candidate and literal statement reference compiled on Modal. Four checkers, export coverage and the strict all-exported audit passed. The two remaining checkers exhausted memory at 36 GiB. A larger full run is active. [Verification attempts](../evidence/odproof-modal/README.md)
+**Status on 5 December 2026.** The candidate and literal reference compiled on Modal. Five checkers, export coverage and the strict all-exported audit passed in the larger run. `con-ron` hit an internal expression-arena limit in the field-list distinctness proof. The new candidate proves distinctness from adjacent strict inequalities. A full run of those exact bytes is active. [Verification attempts](../evidence/odproof-modal/README.md)
 
 ## Selected claims
 
@@ -32,7 +32,7 @@ The finite data come from the source-bound archive. `generate_lean_data.py --che
 
 - Lean `4.35.0` and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. The [candidate Lake manifest](candidate/lake-manifest.json) pins the rest of the dependency graph.
 - Installed odProof `0.1.0.dev0`, Python `3.12.16`, Modal SDK `1.6.4`. The installed package matched the retained canonical source tree used by the earlier A343099 controller. [Controller identity](../evidence/odproof-preview-01/controller.json)
-- The frozen environment uses image `im-1eZV5Fu5n17PhqLiUHmIwH`, dependency archive digest `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`, and retained Nanoda binary `c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d`. The original four-hour profile reserved eight physical CPU cores and 49,152 MiB on Modal. The larger replay's separate reviewed profile preserves the environment and proof bytes. [Original offline arguments](../evidence/odproof-preview-01/preview.argv.json) · [Latest preview](../evidence/odproof-modal/03-larger/reviewed-preview.json) · [Modal resource documentation](https://modal.com/docs/guide/resources)
+- The frozen environment uses image `im-1eZV5Fu5n17PhqLiUHmIwH`, dependency archive digest `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`, and retained Nanoda binary `c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d`. The original four-hour profile reserved eight physical CPU cores and 49,152 MiB on Modal. The latest full run uses the same environment and the six-hour, 128 GiB VM profile. [Original offline arguments](../evidence/odproof-preview-01/preview.argv.json) · [Latest preview](../evidence/odproof-modal/04-linear/reviewed-preview.json) · [Modal resource documentation](https://modal.com/docs/guide/resources)
 - Content-bound source inventories identify the candidate and reference without a Git commit. The `--protected-definition` choices in the recorded argument vector pin the literal predicate, count, class-number and conductor functions, and all three lists. [Source inventories](../evidence/odproof-preview-01/source-inputs.json)
 
 ## Original offline preview

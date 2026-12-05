@@ -793,8 +793,12 @@ def fieldDiscriminants : List ℕ := fieldRows.map Prod.fst
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-private theorem fields_nodup : fieldDiscriminants.Nodup := by
+private theorem fields_increasing :
+    fieldDiscriminants.IsChain (· < ·) := by
   decide +kernel
+
+private theorem fields_nodup : fieldDiscriminants.Nodup :=
+  fields_increasing.pairwise.imp (fun h => Nat.ne_of_lt h)
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
