@@ -1,0 +1,60 @@
+⚠ [839/1046] Built A22373x.Representations (2.1s)
+warning: A22373x/Representations.lean: imports `Mathlib.Data.Nat.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Representations.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Representations.lean: imports `Mathlib.Data.List.Nodup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Representations.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Representations.lean: imports `Mathlib.Order.Interval.Finset.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Representations.lean:83:2: Unused tactic linter: `change t ∈ _ ↔ _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A22373x/Representations.lean:97:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A22373x/Representations.lean:97:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: A22373x/Representations.lean:146:38: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1354/1362] Built A22373x.ClassicalInputs (901ms)
+warning: A22373x/ClassicalInputs.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/ClassicalInputs.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [1355/1362] Building A22373x.Reduction (1.0s)
+warning: A22373x/Reduction.lean: imports `Mathlib.Data.Nat.Factorization.Induction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Reduction.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Reduction.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Reduction.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A22373x/Reduction.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/packages/Cli/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/batteries/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/Qq/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/aesop/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/proofwidgets/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/importGraph/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/plausible/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/mathlib/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/A22373x/Reduction.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/A22373x/Reduction.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/A22373x/Reduction.ilean -c /inputs/proofs/candidate/.lake/build/ir/A22373x/Reduction.c --setup /inputs/proofs/candidate/.lake/build/ir/A22373x/Reduction.setup.json --json
+warning: A22373x/Reduction.lean:87:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: A22373x/Reduction.lean:87:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A22373x/Reduction.lean:87:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+error: A22373x/Reduction.lean:127:2: unsolved goals
+case isTrue.isTrue
+d f : ℕ
+h✝¹ : f = 1
+h✝ : d = 3
+⊢ 1 ≤ 3
+error: A22373x/Reduction.lean:131:64: unsolved goals
+case isTrue
+d : ℕ
+h✝ : d = 3
+⊢ 3 ≤ 3
+error: A22373x/Reduction.lean:135:70: unsolved goals
+case isTrue
+d p : ℕ
+h✝ : d % p = 0
+⊢ p - 1 ≤ p
+Some required targets logged failures:
+- A22373x.Reduction

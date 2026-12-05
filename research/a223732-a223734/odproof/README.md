@@ -1,6 +1,6 @@
 # Lean and odProof handoff
 
-**Status on 4 December 2026.** The Lean source and a separate literal statement reference are written. The installed `formal-code verify --check-only` accepted their source and environment selection. Elaboration, protected comparison and individual checker results are pending. [Preview receipt](../evidence/odproof-preview-01/reviewed-preview.json)
+**Status on 5 December 2026.** The repaired candidate and literal statement reference compiled on Modal. Four checkers, export coverage and the strict all-exported audit passed. The two remaining checkers exhausted memory at 36 GiB. A larger full run is active. [Verification attempts](../evidence/odproof-modal/README.md)
 
 ## Selected claims
 
@@ -32,23 +32,14 @@ The finite data come from the source-bound archive. `generate_lean_data.py --che
 
 - Lean `4.35.0` and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679`. The [candidate Lake manifest](candidate/lake-manifest.json) pins the rest of the dependency graph.
 - Installed odProof `0.1.0.dev0`, Python `3.12.16`, Modal SDK `1.6.4`. The installed package matched the retained canonical source tree used by the earlier A343099 controller. [Controller identity](../evidence/odproof-preview-01/controller.json)
-- The preview uses the previously qualified image `im-1eZV5Fu5n17PhqLiUHmIwH`, dependency archive digest `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`, and retained Nanoda binary `c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d`. The existing profile supplies 8 vCPU, 49,152 MiB and a four-hour lease for the offline preview. Performance for this candidate is unmeasured. A campaign budget and live execution authority are pending for this packet. [Exact command](../evidence/odproof-preview-01/preview.sh) · [Argument vector](../evidence/odproof-preview-01/preview.argv.json) · [Modal resource documentation](https://modal.com/docs/guide/resources)
+- The frozen environment uses image `im-1eZV5Fu5n17PhqLiUHmIwH`, dependency archive digest `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`, and retained Nanoda binary `c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d`. The original four-hour profile reserved eight physical CPU cores and 49,152 MiB on Modal. The larger replay's separate reviewed profile preserves the environment and proof bytes. [Original offline arguments](../evidence/odproof-preview-01/preview.argv.json) · [Latest preview](../evidence/odproof-modal/03-larger/reviewed-preview.json) · [Modal resource documentation](https://modal.com/docs/guide/resources)
 - Content-bound source inventories identify the candidate and reference without a Git commit. The `--protected-definition` choices in the recorded argument vector pin the literal predicate, count, class-number and conductor functions, and all three lists. [Source inventories](../evidence/odproof-preview-01/source-inputs.json)
 
-## Observed outcomes
+## Original offline preview
 
 The preview exited zero and repeated byte-for-byte. The selection SHA-256 is `bd44b7b67f257405c8d51da30541b18af230b6265598ad36b324dfae8656e965`. The bundle SHA-256 is `58841fca3121d6e74d70f787ec1c735fa599758637d5bb392453820947adb23f`. Each role selected 10 Lean modules and three Lake input files. The preview contacted no Modal worker and incurred zero Modal spend. [Repeated preview](../evidence/odproof-preview-01/preview-repeat.json) · [Static source checks](../evidence/static-check.json)
 
-| Required evidence | Outcome |
-| --- | --- |
-| `leanchecker` | Pending execution |
-| `leanchecker-paranoid` | Pending execution |
-| `lean4lean` | Pending execution |
-| `nanoda` | Pending execution |
-| `con-leche` | Pending execution |
-| `con-ron` | Pending execution |
-| Protected comparison and strict all-exported axiom audit | Pending execution |
-| Authenticated receipt and worker cleanup | No live run to inspect |
+The [verification attempts](../evidence/odproof-modal/README.md) record the live submissions, each individual outcome and the authenticated evidence.
 
 ## Repeating the preview and inspecting a run
 
@@ -67,4 +58,4 @@ Set `A22373X_FORMAL_CODE` to the installed executable path if it is outside `PAT
 
 Once a campaign is approved, retain the updated preview with `--campaign-budget`. Submit the matching selected command with `--reviewed-preview` and `--progress-json` in place of `--check-only`. The selection is full verification with protected comparison. Require `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche` and `con-ron`, together with strict all-exported auditing against `propext`, `Classical.choice` and `Quot.sound`. Claim Closure is outside this selection. [odProof](https://github.com/CheyLoveday/odproof)
 
-Use `formal-code recover RESULT` on an interrupted submission. Run `formal-code inspect RESULT --request EXPECTED_REQUEST` against the separately retained request after completion. The readback must establish exact source and environment binding, complete coverage, six individual successes, protected comparison PASS, receipt authentication and cleanup. The installed tool has only performed offline source preparation for this packet.
+Use `formal-code recover RESULT` on an interrupted submission. Run `formal-code inspect RESULT --request EXPECTED_REQUEST` against the separately retained request after completion. The readback must establish exact source and environment binding, complete coverage, six individual successes, protected comparison PASS, receipt authentication and cleanup.

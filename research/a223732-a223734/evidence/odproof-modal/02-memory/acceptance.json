@@ -1,0 +1,212 @@
+{
+  "acceptance": "INCOMPLETE",
+  "issues": [
+    "Full verification",
+    "Protected comparison",
+    "comparison",
+    "checker-con-leche",
+    "checker-con-ron",
+    "con-leche",
+    "con-ron",
+    "Exact protected comparison evidence"
+  ],
+  "run_id": "b07ecc5b03ff46d1b219ce0996975cc5",
+  "sandbox_id": "sb-01M91V0YD7X6BV6573B98Q3W8J",
+  "volume_id": "vo-4T4UAac89bUTqqQSnEb1L2",
+  "git_commit": "b76a7bbd9068a0fa82a7c59e74417ff4afd8ac68",
+  "selection_sha256": "6fd8d70738bba67fa4dd55120d09200dc7e36940cdb5083db8bd4ce992f61aae",
+  "candidate_sha256": "c0190fe3ade420667173724200221b61fff44b9aad3b68c8ff4ab39e142b5e97",
+  "reference_sha256": "8e67ae87ffee11163af58bd3127f5406c5e025fe1c54316b88cf44451d30144f",
+  "candidate_modules": [
+    "A22373x",
+    "A22373x.CertificateChecks",
+    "A22373x.ClassicalInputs",
+    "A22373x.Classification",
+    "A22373x.ConductorData",
+    "A22373x.FieldData",
+    "A22373x.FiniteCounts",
+    "A22373x.Reduction",
+    "A22373x.Representations",
+    "A22373x.Theorems"
+  ],
+  "reference_modules": [
+    "A22373x",
+    "A22373x.CertificateChecks",
+    "A22373x.ClassicalInputs",
+    "A22373x.Classification",
+    "A22373x.ConductorData",
+    "A22373x.FieldData",
+    "A22373x.FiniteCounts",
+    "A22373x.Reduction",
+    "A22373x.Reference",
+    "A22373x.Representations"
+  ],
+  "lean": "4.35.0",
+  "dependency_pins": {
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "image": "im-1eZV5Fu5n17PhqLiUHmIwH",
+  "environment_digest": "3cd594fb399a49728757505c0ad8616b56e6e86b4bcbe375d0eeb51fc2e2e620",
+  "tool_identities_digest": "bc71b888449ae1966279a7b0e7bd1fdafc91d16cf7ccdd41585d30b7926f79ff",
+  "nanoda_binary_sha256": "c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d",
+  "targets": [
+    "A22373x.a223732",
+    "A22373x.a223733",
+    "A22373x.a223734",
+    "A22373x.complete",
+    "A22373x.finiteMatches",
+    "A22373x.count_eq_literal_card"
+  ],
+  "protected_definitions": [
+    "A22373x.IsRepresentation",
+    "A22373x.literalRepresentations",
+    "A22373x.count",
+    "A22373x.representations",
+    "A22373x.ExactlyTwoEqual",
+    "A22373x.repeatedCount",
+    "A22373x.IsZeroPair",
+    "A22373x.zeroCount",
+    "A22373x.OtherResidue",
+    "A22373x.DiscriminantAbs",
+    "A22373x.IsOrderDiscriminantAbs",
+    "A22373x.IsFundamentalAbs",
+    "A22373x.reducedFormWeight",
+    "A22373x.classNumber",
+    "A22373x.eulerFactor",
+    "A22373x.maxUnitIndex",
+    "A22373x.unitIndex",
+    "A22373x.primeProduct",
+    "A22373x.orderNumerator",
+    "A22373x.orderDenominator",
+    "A22373x.smallFundamentalFields",
+    "A22373x.values1",
+    "A22373x.values2",
+    "A22373x.values3"
+  ],
+  "claim_closure_selected": false,
+  "checkers": {
+    "leanchecker": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "leanchecker-paranoid": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker-paranoid",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "lean4lean": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "lean4lean",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "nanoda": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "nanoda",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "con-leche": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-leche",
+      "returncode": -9,
+      "stage": "OUT_OF_MEMORY"
+    },
+    "con-ron": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-ron",
+      "returncode": -9,
+      "stage": "OUT_OF_MEMORY"
+    }
+  },
+  "checker_commands": {
+    "con-leche": [
+      "/opt/lean/bin/con-leche",
+      "/inputs/export.ndjson"
+    ],
+    "con-ron": [
+      "/opt/lean/bin/con-ron",
+      "/inputs/export.ndjson"
+    ],
+    "lean4lean": [
+      "/opt/lean/bin/lean4lean",
+      "--import",
+      "/inputs/export.ndjson"
+    ],
+    "leanchecker": [
+      "/opt/lean/bin/leanchecker",
+      "--silent",
+      "--from-export",
+      "/inputs/export.ndjson"
+    ],
+    "leanchecker-paranoid": [
+      "/opt/lean/bin/leanchecker-paranoid",
+      "--silent",
+      "--from-export",
+      "/inputs/export.ndjson"
+    ],
+    "nanoda": [
+      "/inputs/selected-nanoda",
+      "/inputs/nanoda.json"
+    ]
+  },
+  "coverage": {
+    "candidate_export_sha256": "73ab46f12e216045877e0eeb041c7bdbf3775c04361793f5106f2fcbc7df0e15",
+    "conflicting": [],
+    "extra": [],
+    "kind": "NATIVE_COVERAGE_V2",
+    "matches": true,
+    "missing": [],
+    "project_declarations": 562,
+    "reference": {
+      "conflicting": [],
+      "extra": [],
+      "matches": true,
+      "missing": []
+    },
+    "reference_export_sha256": "7365ca35e65e41f1be6f3c20c1049228c94713735515d762dd8dc12b5ddc8b92"
+  },
+  "comparison": "INCOMPLETE",
+  "strict_all_exported_axioms_checked": true,
+  "used_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "exported_units": 9520,
+  "modal_cleanup": "CONFIRMED",
+  "native_cleanup": "CONFIRMED",
+  "durations_ms": {
+    "candidate-build": null,
+    "candidate-export": null,
+    "reference-build": null,
+    "reference-export": null,
+    "export-inventory": null,
+    "reference-export-inventory": null,
+    "coverage": null,
+    "checker-leanchecker": null,
+    "checker-leanchecker-paranoid": null,
+    "checker-lean4lean": null,
+    "checker-nanoda": null,
+    "checker-con-leche": null,
+    "checker-con-ron": null,
+    "strict-axiom-audit": null
+  }
+}

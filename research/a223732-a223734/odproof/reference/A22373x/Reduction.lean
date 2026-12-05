@@ -125,16 +125,22 @@ private theorem unitIndex_le (d f : ℕ) : unitIndex d f ≤ maxUnitIndex d := b
   unfold unitIndex
   split
   · unfold maxUnitIndex
-    split <;> try split <;> decide
+    split
+    · decide
+    · split <;> decide
   · exact le_rfl
 
 private theorem maxUnitIndex_le (d : ℕ) : maxUnitIndex d ≤ 3 := by
   unfold maxUnitIndex
-  split <;> try split <;> decide
+  split
+  · decide
+  · split <;> decide
 
 private theorem eulerFactor_ge (d p : ℕ) : p - 1 ≤ eulerFactor d p := by
   unfold eulerFactor
-  split <;> try split <;> try split <;> omega
+  split
+  · omega
+  · split <;> split <;> omega
 
 theorem conductor_data (ringClass : RingClassIdentities) {d f : ℕ}
     (hd : IsFundamentalAbs d) (hf : 0 < f) (hpos : 0 < classNumber d)

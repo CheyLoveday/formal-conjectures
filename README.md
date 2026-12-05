@@ -13,7 +13,7 @@ Explore the docs: [Formal Conjectures Documentation](https://google-deepmind.git
 
 Join our [channel on the leanprover Zulip](https://leanprover.zulipchat.com/#narrow/channel/524981-Formal-conjectures)
 
-This fork also hosts a separate [research companion and proof packet for A223732–A223734](research/a223732-a223734/README.md).
+This fork also hosts [research results and replay packets](research/open-math-os/README.md), including the [A223732–A223734 proof packet](research/a223732-a223734/README.md).
 
 ## Goals
 

@@ -27,4 +27,4 @@ The replay verifies the archive before extracting a work copy and records the co
 
 The clean-checkout replay on 5 December matched 16 retained outputs and all 392 complete witness sets. The portable preview also reproduced the original preview bytes. [Clean-checkout checks](evidence/checkout-check.json)
 
-The Lean source passed the installed odProof offline packaging preview. Kernel verification is pending. [Reviewed preview](evidence/odproof-preview-01/reviewed-preview.json)
+The repaired Lean candidate and reference compiled on Modal. The strict axiom audit and four of six checkers passed. Full assurance and protected comparison are still in progress. [Modal verification record](evidence/odproof-modal/README.md)

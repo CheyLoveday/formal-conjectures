@@ -1,0 +1,31 @@
+{
+  "a343099": {
+    "commit": "b217ab076f865fe8c0b58b0a9b2c306d27aff671",
+    "repository": "https://github.com/CheyLoveday/a343099",
+    "archive": "a343099-b217ab0.zip",
+    "sha256": "93e9b3c463aa51db511842b83223890ad85a971393851767a15027c0edc62b17"
+  },
+  "a223732_a223734": {
+    "packet_commit": "6cb0ef25d644a481544add1f2b115109bdeab01a",
+    "lean_repair_commit": "b76a7bbd9068a0fa82a7c59e74417ff4afd8ac68",
+    "path": "../a223732-a223734"
+  },
+  "idoneal": {
+    "packet_commit": "9789d32126c91b2290517ae3e77d56915ac9f999",
+    "path": "../idoneal",
+    "external_proof_commit": "1d34517dcd0bf8c63b3def11d71023dd7de84953"
+  },
+  "erdos939": {
+    "packet_commit": "c6fb122bf5e210c8d9243c8c40d6237a469b43cc",
+    "path": "../../results/erdos939"
+  },
+  "attack_cards": {
+    "packet_commit": "3aa68f0b9f640768126f2c9a954b2e477d5b3e62",
+    "path": "../formal-conjectures-attack-cards",
+    "archives": {
+      "../../A399995_RESEARCH_PACKET.zip": "67c96ea7d93db52664ceac0266c6e315888ac97761d0a71db0979ec93d5b27a8",
+      "../../A399995_CONTROLLER_BUNDLE.zip": "718ff1ec275e6da60e8dc4e215f868e70307d5ddf7d124f04eac24d9795c57b6",
+      "../../A399995_FULL_CLOSURE_BUNDLE.zip": "238205bce26e17660fb23d2f1727c65fa1d79b13a8e61d095e5a25aacc05648d"
+    }
+  }
+}
