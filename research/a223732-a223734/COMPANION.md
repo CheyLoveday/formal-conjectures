@@ -10,7 +10,7 @@ For each positive integer $n$, let $P(n)$ count triples $0<a\le b\le c$ with $a^
 | A223733 | 2 | 147 | 1885 |
 | A223734 | 3 | 185 | 4075 |
 
-[Full proof and endpoint witnesses](../../A223732_A223733_A223734_first_attack_2026-12-04.md) · [Exact replay](README.md#intake-and-replay) · [Lean and odProof handoff](odproof/README.md)
+[Proof review and endpoint witnesses](REVIEW.md) · [Exact replay](README.md#intake-and-replay) · [Lean and odProof handoff](odproof/README.md)
 
 ## What SPRoUT made visible
 
@@ -26,7 +26,7 @@ The counts have to preserve the symmetry of the representations. Write $Q(n)$ fo
 | Exactly two equal positive coordinates | 3 | 8 | 24 |
 | One zero and two distinct positive coordinates | 6 | 4 | 24 |
 
-Thus $r_3^{\mathrm{prim}}(n)=48Q(n)+24B(n)+24Z(n)$ for $n>3$. Primitivity puts the all-equal positive triple at $n=3$, the one-zero repeated triple at $n=2$, and the two-zero triple at $n=1$. The positive counts at those three inputs are $P(1)=P(2)=0$ and $P(3)=1$. [Gauss's formula and its exceptional cases](https://link.springer.com/chapter/10.1007/978-3-030-56694-4_30) · [Proof, §1](../../A223732_A223733_A223734_first_attack_2026-12-04.md#1-primitive-orbits-and-gausss-formula)
+Thus $r_3^{\mathrm{prim}}(n)=48Q(n)+24B(n)+24Z(n)$ for $n>3$. Primitivity puts the all-equal positive triple at $n=3$, the one-zero repeated triple at $n=2$, and the two-zero triple at $n=1$. The positive counts at those three inputs are $P(1)=P(2)=0$ and $P(3)=1$. [Gauss's formula and its exceptional cases](https://link.springer.com/chapter/10.1007/978-3-030-56694-4_30) · [Orbit calculation](REVIEW.md#global-bound)
 
 Gauss identifies the signed count with an order class number. The class number $h(D)$ counts proper ideal classes of the imaginary quadratic order of discriminant $D$. Reduced primitive positive-definite binary quadratic forms give representatives for those classes. For $n>3$ in the class $3\bmod8$, all three coordinates are odd and $Z=0$. The signed count is $24h(-n)$, hence $h(-n)=2Q+B$. The genus number $g$ is the index of the subgroup of squares in the class group. It also counts the self-inverse classes, by applying the kernel and image formula to the squaring map. The other classes form $I=(h-g)/2$ inverse pairs, giving
 
@@ -47,13 +47,13 @@ The starting order at $n=163$ has discriminant $-163$ and class number one. The 
 | 163 | $-163$ | 1 | 1 | 1 | 0 | 1 |
 | 4075 | $-4075$ | 5 | 6 | 0 | 3 | 3 |
 
-The three sorted triples at $4075$ are $(5,9,63)$, $(23,39,45)$ and $(31,33,45)$. Scaling the old triple gives $(5,45,45)$, whose common gcd is five. In SPRoUT's square–cube form $n=s\,a^2b^3$, $s$ collects the primes of exponent one and $b$ the primes of odd exponent at least three. The two integers have coordinates $(s,a,b)=(163,1,1)$ and $(163,5,1)$. The squarefree core $d=sb$ stays at $163$, the square-root factor $f=ab$ grows from one to five, and $163$ remains a prime of exponent one. The pair illustrates why the classifier must include nonmaximal orders. [Endpoint certificates](../../A223732_A223733_A223734_first_attack_2026-12-04.md#7-endpoint-certificates)
+The three sorted triples at $4075$ are $(5,9,63)$, $(23,39,45)$ and $(31,33,45)$. Scaling the old triple gives $(5,45,45)$, whose common gcd is five. In SPRoUT's square–cube form $n=s\,a^2b^3$, $s$ collects the primes of exponent one and $b$ the primes of odd exponent at least three. The two integers have coordinates $(s,a,b)=(163,1,1)$ and $(163,5,1)$. The squarefree core $d=sb$ stays at $163$, the square-root factor $f=ab$ grows from one to five, and $163$ remains a prime of exponent one. The pair illustrates why the classifier must include nonmaximal orders. [Endpoint certificates](REVIEW.md#endpoint-certificates)
 
 ## Why the lists are complete
 
-To prove a maximum, we needed a bound that applies to every $n$ with $1\le P(n)\le3$. The A343099 criterion on squarefree $n>3$ in residue class $3\bmod8$ allows $h(-n)=g(n)=2^{\omega(n)-1}$ on compatible prime support. That genus number grows with the number of prime divisors. A fixed **positive** multiplicity gives a different bound, which makes a complete class-number catalogue applicable.
+To prove a maximum, we needed a bound that applies to every $n$ with $1\le P(n)\le3$. A squarefree A343099 exception $n>3$ in residue class $3\bmod8$ must satisfy compatible prime support and genus saturation, $h(-n)=g(n)=2^{\omega(n)-1}$. That genus number grows with the number of prime divisors. A fixed **positive** multiplicity gives a different bound, which makes a complete class-number catalogue applicable.
 
-**1. Account for the zero coordinates.** For $n\equiv3\pmod8$, $h(-n)=2P-B\le2P$. For $n\equiv1,2,5,6\pmod8$, Gauss gives $12h(-4n)$ for the signed primitive count. Dividing the orbit identity by $12$ gives
+**1. Account for the zero coordinates.** Take $n>3$. For $n\equiv3\pmod8$, $h(-n)=2P-B\le2P$. For $n\equiv1,2,5,6\pmod8$, Gauss gives $12h(-4n)$ for the signed primitive count. Dividing the orbit identity by $12$ gives
 
 $$
 h(-4n)=4P-2B+2Z.
@@ -69,7 +69,7 @@ $$
 
 If $Z=0$, the orbit identity gives $h(-4n)\le4P$. For $P\le3$ the only possible positive values of $Z$ are $1,2,4$. The first two give $h\le14,16$. For $Z=4$, the identity gives $h\le20$ and the genus condition imposes $8\mid h$, hence $h\le16$. The bound is attained at $1885=5\cdot13\cdot29$, where $P=2$, $B=0$, $Z=4$ and $h(-7540)=16$. [Schinzel, Theorem 1](https://sandbox.dodona.be/en/activities/585694064/description/HGt6GNjS6Q-AFzve/media/Schinzel1958.pdf#page=33) · [Voight, Corollary 2.10](https://jvoight.github.io/articles/quadforms-mcom-fixed-errata-071918.pdf#page=4) · [Derivation and boundary checks](REVIEW.md#global-bound)
 
-**3. Enumerate the fields and all possible conductors.** Write the order discriminant as $D=\Delta f^2$, with $\Delta$ the fundamental discriminant. The ring class exact sequence gives $h(\Delta)\mid h(D)$, so $h(D)\le16$ implies $h(\Delta)\le16$. Watkins's complete classification supplies 1,225 fields of this size and the bound $|\Delta|\le34483$. In the ring class formula, each Euler factor is at least the corresponding totient factor, giving $h(\Delta)\varphi(f)\le16u$, where $u\le3$ is the unit index. In $\varphi(f)^2/f$ the only prime-power factor below one is $1/2$ for $2^1$. Thus $f\le2\varphi(f)^2\le4608$. These bounds set the search domain. The earlier idoneal census used the same field-and-conductor approach for $n=ab+ac+bc$. The three-square classifier regenerated its order data from Watkins's field bound and the ring formula. [Watkins, table on p. 23](https://magma.maths.usyd.edu.au/~watkins/papers/smallcn.pdf#page=23) · [Voight, Lemma 2.13](https://jvoight.github.io/articles/quadforms-mcom-fixed-errata-071918.pdf#page=5) · [Related idoneal census](../idoneal/follow-ons/multiplicity/README.md#2-enumerate-every-admissible-conductor)
+**3. Enumerate the fields and all possible conductors.** Write the order discriminant as $D=\Delta f^2$, with $\Delta$ the fundamental discriminant. The ring class exact sequence gives $h(\Delta)\mid h(D)$, so $h(D)\le16$ implies $h(\Delta)\le16$. Watkins's complete classification supplies 1,225 fields of this size and the bound $|\Delta|\le34483$. In the ring class formula, each Euler factor is at least the corresponding totient factor, giving $h(\Delta)\varphi(f)\le16u$, where $u\le3$ is the unit index. In $\varphi(f)^2/f$ the only prime-power factor below one is $1/2$ for $2^1$. Thus $f\le2\varphi(f)^2\le4608$. These bounds set the search domain. The earlier idoneal census used the same field-and-conductor approach for $n=ab+ac+bc$. The three-square classifier regenerated its order data from Watkins's field bound and the ring formula. [Watkins, table on p. 23](https://magma.maths.usyd.edu.au/~watkins/papers/smallcn.pdf#page=23) · [Voight, Lemma 2.13](https://jvoight.github.io/articles/quadforms-mcom-fixed-errata-071918.pdf#page=5) · [Related idoneal census](https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/follow-ons/multiplicity/README.md#2-enumerate-every-admissible-conductor)
 
 | Stage | Count | What determines coverage |
 | --- | ---: | --- |
@@ -78,7 +78,7 @@ If $Z=0$, the orbit identity gives $h(-4n)\le4P$. For $P\le3$ the only possible 
 | Candidate integers | 598 | Discriminant and residue filters, including $h\le6$ in residue $3$ |
 | Qualifying inputs | 392 | Exact counts of sorted positive primitive triples |
 
-Every input with one, two or three representations occurs among the 598 candidates. The largest candidate is $4075$. Checking the counts on that set yields the complete lists and the three maxima. The global cutoff uses the bound on $B$ supplied by $B\le P$. Exact repeated-root counts are used in the finite classifier and in the worked square lift. [Proof and candidate reconstruction](../../A223732_A223733_A223734_first_attack_2026-12-04.md#6-recovering-all-possible-n)
+Every input with one, two or three representations occurs among the 598 candidates. The largest candidate is $4075$. Checking the counts on that set yields the complete lists and the three maxima. The global cutoff uses the bound on $B$ supplied by $B\le P$. Exact repeated-root counts are used in the finite classifier and in the worked square lift. [Finite coverage and checks](REVIEW.md#finite-coverage-and-checks)
 
 ## What the checks establish
 

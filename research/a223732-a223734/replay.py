@@ -50,6 +50,11 @@ def read_packet(archive, manuscript):
     return payload
 
 
+def read_received_packet():
+    intake = Path(__file__).resolve().with_name("intake")
+    return read_packet(intake / (PACKET + ".zip"), intake / (PACKET + ".md"))
+
+
 def run(label, command, directory, evidence, input_text=None):
     completed = subprocess.run(command, cwd=directory, input=input_text,
                                stdin=subprocess.DEVNULL if input_text is None else None,
@@ -108,8 +113,7 @@ def main():
     args = parser.parse_args()
     evidence = args.out.resolve()
     evidence.mkdir(parents=True, exist_ok=False)
-    repository = Path(__file__).resolve().parents[2]
-    payload = read_packet(repository / (PACKET + ".zip"), repository / (PACKET + ".md"))
+    payload = read_received_packet()
     (evidence / "intake.json").write_text(json.dumps({
         "archive": PACKET + ".zip", "sha256": ARCHIVE_SHA256,
         "verified_manifest_members": len(payload) - 1,
