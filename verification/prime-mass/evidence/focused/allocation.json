@@ -1,0 +1,22 @@
+{
+  "kind": "ODPROOF_ALLOCATION_V1",
+  "allocation": {
+    "memory-bytes": 19327352832,
+    "supervisor-reserve-bytes": 2147483648,
+    "processes": 256,
+    "cpu-quota-us": 400000,
+    "cpu-period-us": 100000,
+    "wall-seconds": 5400,
+    "log-bytes": 100663296,
+    "storage-bytes": 10737418240,
+    "inspector-bytes": 134217728,
+    "modal-timeout": 5400,
+    "modal-cpu-request": 4,
+    "modal-cpu-limit": 4,
+    "modal-memory-request-mib": 28672,
+    "modal-memory-limit-mib": 28672,
+    "modal-domain-memory-bytes": 23622320128,
+    "modal-domain-processes": 512,
+    "modal-supervisor-processes": 128
+  }
+}

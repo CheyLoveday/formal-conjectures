@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "id": "density",
+      "module": "PrimeMassDensity",
+      "requires": []
+    },
+    {
+      "id": "finite",
+      "module": "PrimeMassFinite",
+      "requires": []
+    },
+    {
+      "id": "determinant",
+      "module": "PrimeMassInputs",
+      "requires": []
+    },
+    {
+      "id": "packing",
+      "module": "PrimeMassPacking",
+      "requires": [
+        "density"
+      ]
+    },
+    {
+      "id": "classification",
+      "module": "PrimeMassRegistered",
+      "requires": [
+        "finite",
+        "determinant",
+        "packing"
+      ]
+    },
+    {
+      "id": "registered-type-and-axioms",
+      "requires": [
+        "classification"
+      ],
+      "scratch": "scratch/RegisteredAudit.lean",
+      "sha256": "171c2e2f8c8957772ff6eff6e8e34cea78bf769ea1849a4a80e8c478982d17ae",
+      "axioms": {
+        "A343099.solution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "type_witnesses": {
+        "A343099.solution": "A343099PrimeMassRegistration.matches"
+      }
+    }
+  ]
+}

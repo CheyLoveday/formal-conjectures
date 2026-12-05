@@ -1,0 +1,52 @@
+✖ [9047/9049] Building PrimeMassDeterminant (20s)
+warning: PrimeMassDeterminant.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/packages/Cli/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/batteries/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/Qq/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/aesop/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/proofwidgets/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/importGraph/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/plausible/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/mathlib/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/PrimeMassDeterminant.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassDeterminant.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassDeterminant.ilean -c /inputs/proofs/candidate/.lake/build/ir/PrimeMassDeterminant.c --setup /inputs/proofs/candidate/.lake/build/ir/PrimeMassDeterminant.setup.json --json
+warning: PrimeMassDeterminant.lean:442:39: `Matrix.linearIndependent_cols_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_col_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  linearIndependent_cols̵_iff_isUnit
+error: PrimeMassDeterminant.lean:1004:10: failed to synthesize instance of type class
+  MulLeftMono ℝ
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+warning: PrimeMassDeterminant.lean:1245:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PrimeMassDeterminant.lean:1278:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: PrimeMassDeterminant.lean:1281:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PrimeMassDeterminant.lean:1289:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: PrimeMassDeterminant.lean:1320:89: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: PrimeMassDeterminant.lean:1325:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9048/9049] Built PrimeMassComparison (6.0s)
+warning: PrimeMassComparison.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeMassComparison.lean:54:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassComparison.lean:54:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassComparison.lean:207:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassComparison.lean:207:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⊘ [9049/9049] Canceled PrimeMassInputs
+Some required targets logged failures:
+- PrimeMassDeterminant

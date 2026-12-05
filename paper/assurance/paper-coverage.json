@@ -1,0 +1,9 @@
+{
+  "paper": "Three distinct odd squares through a single-circle prime bound",
+  "source_archive_sha256": "224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705",
+  "gaps": [
+    "The article and Lamport-Plus companion explain the proof. odProof checks the frozen Lean development and directly compares the two selected theorem types and six protected definitions.",
+    "The separate C++ sieve through 10^12 is computational corroboration. The main proof uses the kernel-certified complement ending at 2^34.",
+    "Claim Closure and independent human mathematical review are outside the recorded run."
+  ]
+}

@@ -133,3 +133,16 @@ All five modules are registered after `Card5Seed` and before `DiagCount` in
 the main lane. No OMA registered namespace, foreign .olean, or updated proof
 solution dependency is pulled into them. No large-field class group
 automorphism or genus-principal-genus construction is smuggled in as a premise.
+
+## Integrated replay after merging the later public proof work
+
+The present combined branch preserves both the earlier prime-mass/publication
+work and the five primitive/root modules. Index regeneration gives **358 files
+and 3,118 declaration sites**, 1,460 of them in `verification`, still with zero
+axiom declaration sites.
+
+At that integration point, the registered replay again exited 0: **11:36.44
+seconds**, maximum RSS **8,581,124 KiB**, **836 axiom reports, zero nonstandard
+reports**, and no `sorryAx`, `ofReduceBool`, `native_decide`, Lean errors or
+failed modules. The merged-tree log is `checks/integrated-replay.log`, with
+`checks/integrated-replay.time`. The original 8c09ec66 receipt was not edited.

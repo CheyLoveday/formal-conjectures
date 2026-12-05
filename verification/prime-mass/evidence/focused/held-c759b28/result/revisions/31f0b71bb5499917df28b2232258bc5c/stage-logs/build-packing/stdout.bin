@@ -1,0 +1,1133 @@
+⚠ [9046/9050] Built PT2Support (2.2s)
+warning: PT2Support.lean: imports `Mathlib.Algebra.Quaternion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT2Support.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT2Support.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT2Support.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT2Support.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT2Support.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PT2Support.lean:88:0: 'A343099.PT2Support.exists_box_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Support.lean:89:0: 'A343099.PT2Support.boxDiff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Support.lean:90:0: 'A343099.PT2Support.normSq_boxDiff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Support.lean:91:0: 'A343099.PT2Support.exists_nonzero_normSq_le_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: PT2Support.lean:103:15: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [red, Quaternion.imI_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:103:34: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [red, Quaternion.re_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:103:54: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [red, Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:103:74: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [red, Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imJ_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:104:4: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT2Support.lean:104:18: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT2Support.lean:103:94: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT2Support.lean:104:4: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT2Support.lean:104:14: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT2Support.lean:104:18: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT2Support.lean:135:32: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, hc, hd, Quaternion.imI_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:135:51: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, hc, hd, Quaternion.re_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:135:71: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, hc, hd, Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:136:4: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb, hc, hd, Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imJ_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT2Support.lean:136:28: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT2Support.lean:136:24: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT2Support.lean:136:28: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: PT2Support.lean:147:0: 'A343099.PT2Support.red_mul' depends on axioms: [propext, Quot.sound]
+info: PT2Support.lean:148:0: 'A343099.PT2Support.exists_int_of_red_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Support.lean:149:0: 'A343099.PT2Support.exists_eigen_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9047/9052] Built PT21 (5.7s)
+warning: PT21.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT21.lean:51:10: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.imI_mul, Quaternion.imJ_mul, Quaternion.imK_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:51:29: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imJ_mul, Quaternion.imK_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:51:49: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imK_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:51:69: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imJ_mul, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:225:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: PT21.lean:234:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: PT21.lean:298:12: This simp argument is unused:
+  Quaternion.re_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.imI_star, Quaternion.imJ_star, Quaternion.imK_star, hpure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:298:32: This simp argument is unused:
+  Quaternion.imI_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_star, Quaternion.imJ_star, Quaternion.imK_star, hpure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:298:53: This simp argument is unused:
+  Quaternion.imJ_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_star, Quaternion.imI_star, Quaternion.imK_star, hpure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:298:74: This simp argument is unused:
+  Quaternion.imK_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_star, Quaternion.imI_star, Quaternion.imJ_star, hpure]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT21.lean:378:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+info: PT21.lean:392:0: 'A343099.PT21.card_quaternion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:393:0: 'A343099.PT21.fac_zero' depends on axioms: [propext, Quot.sound]
+info: PT21.lean:394:0: 'A343099.PT21.fac_zero'' depends on axioms: [propext, Quot.sound]
+info: PT21.lean:395:0: 'A343099.PT21.T_plus' depends on axioms: [propext, Quot.sound]
+info: PT21.lean:396:0: 'A343099.PT21.T_minus' depends on axioms: [propext, Quot.sound]
+info: PT21.lean:397:0: 'A343099.PT21.splitEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:398:0: 'A343099.PT21.card_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:399:0: 'A343099.PT21.exists_anticomm_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:400:0: 'A343099.PT21.card_eq_anticomm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:401:0: 'A343099.PT21.normSq_of_pure' depends on axioms: [propext, Quot.sound]
+info: PT21.lean:402:0: 'A343099.PT21.card_eigen_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:403:0: 'A343099.PT21.range_T_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:404:0: 'A343099.PT21.card_neg_eigen_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT21.lean:405:0: 'A343099.PT21.card_range_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9048/9052] Built QuatAPI (3.1s)
+warning: QuatAPI.lean: imports `Mathlib.Algebra.Quaternion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuatAPI.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuatAPI.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuatAPI.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuatAPI.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuatAPI.lean: imports `Mathlib.Tactic.NoncommRing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: QuatAPI.lean:648:0: 'M6.mod3_zero_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:649:0: 'M6.mod3_zero_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:650:0: 'M6.not_forall_normSq_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:651:0: 'M6.star_eq_neg_iff_re_eq_zero' depends on axioms: [propext]
+info: QuatAPI.lean:652:0: 'M6.sAlpha_mul_self' depends on axioms: [propext, Quot.sound]
+info: QuatAPI.lean:653:0: 'M6.sAlpha_normSq' depends on axioms: [propext, Quot.sound]
+info: QuatAPI.lean:654:0: 'M6.sAlpha_anticomm' depends on axioms: [propext, Quot.sound]
+info: QuatAPI.lean:655:0: 'M6.sAlpha_mul_star_sU' depends on axioms: [propext, Quot.sound]
+info: QuatAPI.lean:656:0: 'M6.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:657:0: 'M6.transport_isDiv' depends on axioms: [propext, Quot.sound]
+info: QuatAPI.lean:658:0: 'M6.transport_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:659:0: 'M6.transport_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:660:0: 'M6.transport_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:661:0: 'M6.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:662:0: 'M6.two_odd_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:663:0: 'M6.normalize_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:664:0: 'M6.three_nonzero_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:665:0: 'M6.normalize_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuatAPI.lean:666:0: 'M6.transport_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9049/9053] Built PT22 (5.4s)
+warning: PT22.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT22.lean:47:2: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:134:62: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT22.lean:134:76: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT22.lean:134:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:134:62: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:134:72: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:134:76: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:173:73: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PT2Support.red, PT2Support.boxDiff, qbox, seedZ, seed, Quaternion.imI_mul, Quaternion.imJ_mul,
+    Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT22.lean:174:6: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PT2Support.red, PT2Support.boxDiff, qbox, seedZ, seed, Quaternion.re_mul, Quaternion.imJ_mul,
+    Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT22.lean:174:26: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PT2Support.red, PT2Support.boxDiff, qbox, seedZ, seed, Quaternion.re_mul, Quaternion.imI_mul,
+    Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT22.lean:174:46: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PT2Support.red, PT2Support.boxDiff, qbox, seedZ, seed, Quaternion.re_mul, Quaternion.imI_mul,
+    Quaternion.imJ_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT22.lean:174:70: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT22.lean:174:84: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT22.lean:174:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:174:70: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:174:80: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT22.lean:174:84: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: PT22.lean:208:0: 'A343099.PT22.seed_sq' depends on axioms: [propext, Quot.sound]
+info: PT22.lean:209:0: 'A343099.PT22.card_eigen_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT22.lean:210:0: 'A343099.PT22.card_neg_eigen_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT22.lean:211:0: 'A343099.PT22.exists_box_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT22.lean:212:0: 'A343099.PT22.exists_eigen_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9050/9054] Built PureNormForm (1.8s)
+warning: PureNormForm.lean: imports `Mathlib.Algebra.Quaternion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PureNormForm.lean:197:8: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PureNormForm.lean:197:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PureNormForm.lean:197:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PureNormForm.lean:203:10: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PureNormForm.lean:204:10: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PureNormForm.lean:205:10: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PureNormForm.lean:203:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PureNormForm.lean:204:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PureNormForm.lean:205:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PureNormForm.lean:203:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PureNormForm.lean:204:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PureNormForm.lean:205:38: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PureNormForm.lean:299:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: PureNormForm.lean:317:8: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hα] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: PureNormForm.lean:382:0: 'A343099.PureNormForm.noSmallSplit_needs_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PureNormForm.lean:383:0: 'A343099.PureNormForm.ij_anticommutes' depends on axioms: [propext, Quot.sound]
+info: PureNormForm.lean:384:0: 'A343099.PureNormForm.eigen_norm_eq_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PureNormForm.lean:385:0: 'A343099.PureNormForm.not_three_squares_four_mul_of_mod_eight_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PureNormForm.lean:386:0: 'A343099.PureNormForm.no_pure_norm_of_mod_eight_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PureNormForm.lean:387:0: 'A343099.PureNormForm.counterexample_187_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PureNormForm.lean:388:0: 'A343099.PureNormForm.pure_coords_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PureNormForm.lean:389:0: 'A343099.PureNormForm.pure_anticomm_iff' depends on axioms: [propext, Quot.sound]
+info: PureNormForm.lean:390:0: 'A343099.PureNormForm.exists_pure_norm_two_anticommuting_of_repeated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PureNormForm.lean:391:0: 'A343099.PureNormForm.dvd_normSq_of_eigen' depends on axioms: [propext, Quot.sound]
+⚠ [9051/9054] Built PT4NonzeroCentralizer (6.9s)
+warning: PT4NonzeroCentralizer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PT4NonzeroCentralizer.lean:51:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PT4NonzeroCentralizer.lean:51:19: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:54:30: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT4NonzeroCentralizer.lean:54:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:54:30: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:193:12: This simp argument is unused:
+  Quaternion.re_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.imI_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT4NonzeroCentralizer.lean:193:31: This simp argument is unused:
+  Quaternion.imI_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imJ_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT4NonzeroCentralizer.lean:193:51: This simp argument is unused:
+  Quaternion.imJ_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imK_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT4NonzeroCentralizer.lean:193:71: This simp argument is unused:
+  Quaternion.imK_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Quaternion.re_mul, Quaternion.imI_mul, Quaternion.imJ_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PT4NonzeroCentralizer.lean:194:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT4NonzeroCentralizer.lean:194:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PT4NonzeroCentralizer.lean:193:91: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:194:6: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:194:16: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:194:20: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:372:35: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PT4NonzeroCentralizer.lean:579:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PT4NonzeroCentralizer.lean:587:0: 'A343099.pt4_beta_mul_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:588:0: 'A343099.qmap_alpha' depends on axioms: [propext, Quot.sound]
+info: PT4NonzeroCentralizer.lean:589:0: 'A343099.qmap_u' depends on axioms: [propext, Quot.sound]
+info: PT4NonzeroCentralizer.lean:590:0: 'A343099.two_ne_zero_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:591:0: 'A343099.zmod_smul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:592:0: 'A343099.no_eigenvector_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:593:0: 'A343099.qmap_ne_zero_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:594:0: 'A343099.centralizer_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:595:0: 'A343099.pt4_k_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:596:0: 'A343099.pt4_relation_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:597:0: 'A343099.pt4_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:598:0: 'A343099.pt4_bound_of_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT4NonzeroCentralizer.lean:599:0: 'A343099.pt4_hypotheses_187_7' depends on axioms: [propext, Quot.sound]
+info: PT4NonzeroCentralizer.lean:600:0: 'A343099.pt4_instance_187_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9052/9055] Built PT2Normalize (5.0s)
+info: PT2Normalize.lean:252:0: 'A343099.PT2Lift.coe_eq_intCast' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:253:0: 'A343099.PT2Lift.coe_eq_natCast' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:254:0: 'A343099.PT2Lift.coe_mul_eq_zsmul' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:255:0: 'A343099.PT2Lift.natCast_mul_eq_zsmul' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:256:0: 'A343099.PT2Lift.isDiv_of_coe_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:257:0: 'A343099.PT2Lift.isDiv_eigen_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:258:0: 'A343099.PT2Lift.eigen_shape' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:259:0: 'A343099.PT2Lift.not_dvd_of_zmod_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:260:0: 'A343099.PT2Lift.prime_coprime_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:261:0: 'A343099.PT2Lift.odd_of_ne_two' depends on axioms: [propext, Quot.sound]
+info: PT2Normalize.lean:262:0: 'A343099.PT2Lift.not_dvd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:263:0: 'A343099.PT2Lift.not_three_mod_of_norm_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:264:0: 'A343099.PT2Lift.exists_strong_box_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:301:0: 'A343099.PT2Lift.transport_seed_of_pt22' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:302:0: 'A343099.PT2Lift.exists_norm_p_eigen_isDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT2Normalize.lean:303:0: 'A343099.PT2Lift.exists_norm_p_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9053/9055] Built Transport (5.7s)
+warning: Transport.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Transport.lean:344:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Transport.lean:535:0: 'A343099.Transport.transport_capstone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:536:0: 'A343099.Transport.transport_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:537:0: 'A343099.Transport.star_mul_mul_eq' depends on axioms: [propext, Quot.sound]
+info: Transport.lean:538:0: 'A343099.Transport.lift_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:539:0: 'A343099.Transport.transport_not_integral_without_congruence' depends on axioms: [propext, Quot.sound]
+info: Transport.lean:540:0: 'A343099.Transport.odd_of_sum_sq_eq_eight_mul_add_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:541:0: 'A343099.Transport.transport_bad'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:542:0: 'A343099.Transport.repeated_square_of_not_three_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:543:0: 'A343099.Transport.d11_transport' depends on axioms: [propext, Quot.sound]
+info: Transport.lean:544:0: 'A343099.Transport.d11_v' depends on axioms: [propext, Quot.sound]
+info: Transport.lean:545:0: 'A343099.Transport.pt4_element_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Transport.lean:546:0: 'A343099.Transport.pt4_element_normSq' depends on axioms: [propext, Quot.sound]
+info: Transport.lean:547:0: 'A343099.Transport.d11_pt4_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9054/9056] Built PT5Arith (15s)
+warning: PT5Arith.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PT5Arith.lean:575:0: 'A343099.PT5.le_four_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:576:0: 'A343099.PT5.k_sq_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:577:0: 'A343099.PT5.t_sq_eq' depends on axioms: [propext]
+info: PT5Arith.lean:578:0: 'A343099.PT5.t_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:579:0: 'A343099.PT5.noSmallSplit_of_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:580:0: 'A343099.PT5.noSmallSplit_of_transportInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:581:0: 'A343099.PT5.odd_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:582:0: 'A343099.PT5.odd_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:583:0: 'A343099.PT5.sq_eq_of_prime_dvd_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:584:0: 'A343099.PT5.boundary_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:585:0: 'A343099.PT5.boundary_of_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:586:0: 'A343099.PT5.boundary_of_transport_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:587:0: 'A343099.PT5.no_strict_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:588:0: 'A343099.PT5.canonical_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:589:0: 'A343099.PT5.reducedForms_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:590:0: 'A343099.PT5.no_interior_reducedForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:591:0: 'A343099.PT5.transportSharp_iff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5Arith.lean:592:0: 'A343099.PT5.transportInt_false_fiftynine' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9055/9058] Built SplitForm (1.2s)
+warning: SplitForm.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitForm.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitForm.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitForm.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitForm.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SplitForm.lean:52:0: 'A343099.H1SplitForm.strict_form_of_split_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9056/9058] Built FormReduction (5.4s)
+warning: FormReduction.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FormReduction.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9057/9061] Built FiniteDensity (5.3s)
+warning: FiniteDensity.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteDensity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9058/9066] Built A343099.Target (1000ms)
+warning: A343099/Target.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/Target.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9059/9066] Built Coverage (42s)
+warning: Coverage.lean: imports `Mathlib.Algebra.Squarefree.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Coverage.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Coverage.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Coverage.lean: imports `Mathlib.Data.Nat.Prime.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Coverage.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Coverage.lean:194:0: 'A343099.H3Coverage.h3_of_nine_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Coverage.lean:195:0: 'A343099.H3Coverage.h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9060/9068] Built A343099.IssueReduction (1.9s)
+warning: A343099/IssueReduction.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/IssueReduction.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9061/9070] Built A343099.Arithmetic (1.3s)
+warning: A343099/Arithmetic.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/Arithmetic.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: A343099/Arithmetic.lean:43:46: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A343099/Arithmetic.lean:43:50: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A343099/Arithmetic.lean:43:50: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: A343099/Arithmetic.lean:180:54: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A343099/Arithmetic.lean:180:58: Unused tactic linter: `decide` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: A343099/Arithmetic.lean:180:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [9062/9070] Built PrimeNormTwo (1.7s)
+warning: PrimeNormTwo.lean: imports `Mathlib.Data.Fintype.Pigeonhole` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Data.Nat.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeNormTwo.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PrimeNormTwo.lean:128:0: 'A343099.Consolidated.PrimeNormTwo.prime_eq_sq_add_two_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9063/9071] Built Assembly (1.0s)
+info: Assembly.lean:17:0: 'A343099.exact_h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Assembly.lean:18:0: 'A343099.main_after_h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9064/9076] Built StatementAudit (1.5s)
+warning: StatementAudit.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: StatementAudit.lean:77:0: 'A343099.StatementAudit.target_matches_registration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StatementAudit.lean:78:0: 'A343099.StatementAudit.h3_matches_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StatementAudit.lean:79:0: 'A343099.StatementAudit.h4_matches_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StatementAudit.lean:80:0: 'A343099.StatementAudit.representation_implies_domain' depends on axioms: [propext, Quot.sound]
+info: StatementAudit.lean:81:0: 'A343099.StatementAudit.listed_exception_has_no_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: StatementAudit.lean:82:0: 'A343099.StatementAudit.registered_equivalence_from_remaining_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: StatementAudit.lean:83:0: 'A343099.StatementAudit.first_nonexception_witness' depends on axioms: [propext]
+⚠ [9065/9076] Built Constants (2.0s)
+warning: Constants.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Constants.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Constants.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Constants.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Constants.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Constants.lean:108:0: 'A343099.H2Constants.finite_density_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Constants.lean:109:0: 'A343099.H2Constants.power_bound_of_finite_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Constants.lean:110:0: 'A343099.H2Constants.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9066/9076] Built SquarefreeAssembly (1.2s)
+warning: SquarefreeAssembly.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SquarefreeAssembly.lean:84:0: 'A343099.Consolidated.bad_odd_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquarefreeAssembly.lean:85:0: 'A343099.Consolidated.target_from_squarefree_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9067/9076] Built SignedRepresentation (1.3s)
+warning: SignedRepresentation.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SignedRepresentation.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SignedRepresentation.lean:64:0: 'A343099.Consolidated.representation_of_signed_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9068/9078] Built OrderedEta (1.4s)
+warning: OrderedEta.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrderedEta.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrderedEta.lean: imports `Mathlib.Order.Filter.AtTopBot.Archimedean` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrderedEta.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrderedEta.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: OrderedEta.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: OrderedEta.lean:45:0: 'A343099.Consolidated.Eta.ordered_eta_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedEta.lean:46:0: 'A343099.Consolidated.Eta.exists_ordered_eta_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9069/9078] Built SplitLift (1.8s)
+warning: SplitLift.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitLift.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitLift.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitLift.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitLift.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SplitLift.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SplitLift.lean:199:0: 'A343099.Consolidated.SplitLift.prime_lift_when_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9070/9078] Built NonsplitLift (2.9s)
+warning: NonsplitLift.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.NumberTheory.SumFourSquares` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NonsplitLift.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: NonsplitLift.lean:210:0: 'A343099.Consolidated.NonsplitLift.prime_lift_when_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9071/9079] Built LegendreThreeSquares (6.0s)
+warning: LegendreThreeSquares.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9072/9079] Built Closure (1.3s)
+info: Closure.lean:33:0: 'A343099.Consolidated.direct_prime_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Closure.lean:34:0: 'A343099.Consolidated.registered_after_direct_lifting' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9073/9079] Built PrimeTransportSeed (3.3s)
+warning: PrimeTransportSeed.lean: imports `Mathlib.NumberTheory.LegendreSymbol.QuadraticReciprocity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeTransportSeed.lean:62:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9074/9079] Built PintzCutoff (3.9s)
+warning: PintzCutoff.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9075/9079] Built CutoffJoin (1.7s)
+warning: CutoffJoin.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Data.Int.Interval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Data.Nat.Squarefree` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: CutoffJoin.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: CutoffJoin.lean:179:0: 'A343099.Consolidated.Cutoff.support_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CutoffJoin.lean:180:0: 'A343099.Consolidated.Cutoff.h2_from_revised_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CutoffJoin.lean:181:0: 'A343099.Consolidated.Cutoff.registered_from_revised_suppliers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9076/9082] Built RootDensity (2.7s)
+warning: RootDensity.lean: imports `Mathlib.Data.Int.GCD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RootDensity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: RootDensity.lean:333:0: 'A343099.RootDensity.roots_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:334:0: 'A343099.RootDensity.ramified_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:378:0: 'A343099.RootDensity.no_root_at_two' depends on axioms: [propext, Quot.sound]
+info: RootDensity.lean:379:0: 'A343099.RootDensity.no_root_at_ramified_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:380:0: 'A343099.RootDensity.cutoff_density_from_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:381:0: 'A343099.RootDensity.principal_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:382:0: 'A343099.RootDensity.reducedForms_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootDensity.lean:383:0: 'A343099.RootDensity.roster_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9077/9082] Built SquarefreeBoundary (1.8s)
+warning: SquarefreeBoundary.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SquarefreeBoundary.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SquarefreeBoundary.lean:179:0: 'A343099.SquarefreeBoundary.noSmallSplit_from_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquarefreeBoundary.lean:180:0: '_private.SquarefreeBoundary.0.A343099.SquarefreeBoundary.all_factorizations_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: SquarefreeBoundary.lean:181:0: 'A343099.SquarefreeBoundary.factorPairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquarefreeBoundary.lean:182:0: 'A343099.SquarefreeBoundary.upper_count_forces_no_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquarefreeBoundary.lean:183:0: 'A343099.SquarefreeBoundary.factorPairs_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SquarefreeBoundary.lean:184:0: 'A343099.SquarefreeBoundary.factorPairs_card_lt_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9078/9082] Built PeriodicSum (982ms)
+warning: PeriodicSum.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PeriodicSum.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PeriodicSum.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: PeriodicSum.lean:55:0: 'A343099.Consolidated.Character.half_period_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9079/9082] Built TransportBoundaryCount (1.8s)
+warning: TransportBoundaryCount.lean:41:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: TransportBoundaryCount.lean:54:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [9080/9087] Built JacobiCharacter (2.1s)
+warning: JacobiCharacter.lean: imports `Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JacobiCharacter.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JacobiCharacter.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: JacobiCharacter.lean:136:0: 'A343099.JacobiCharacter.nonzero_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiCharacter.lean:137:0: 'A343099.JacobiCharacter.integerCharacter_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiCharacter.lean:138:0: 'A343099.JacobiCharacter.period_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiCharacter.lean:139:0: 'A343099.JacobiCharacter.partialChi_real_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiCharacter.lean:140:0: 'A343099.JacobiCharacter.complexCharacter_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiCharacter.lean:141:0: 'A343099.JacobiCharacter.continuous_real_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9081/9087] Built JacobiAbel (2.2s)
+warning: JacobiAbel.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JacobiAbel.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: JacobiAbel.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: JacobiAbel.lean:140:0: 'A343099.JacobiAbel.ordered_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiAbel.lean:141:0: 'A343099.JacobiAbel.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiAbel.lean:142:0: 'A343099.JacobiAbel.abel_at_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9082/9087] Built FiniteConvolution (1.4s)
+warning: FiniteConvolution.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteConvolution.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteConvolution.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteConvolution.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteConvolution.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteConvolution.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FiniteConvolution.lean:131:0: 'A343099.FiniteConvolution.partialAlt_real_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteConvolution.lean:132:0: 'A343099.FiniteConvolution.altCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteConvolution.lean:133:0: 'A343099.FiniteConvolution.partialAlt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9083/9087] Built FiniteHyperbola (1.4s)
+warning: FiniteHyperbola.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiniteHyperbola.lean: imports `Mathlib.Data.Nat.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: FiniteHyperbola.lean:122:0: 'A343099.FiniteHyperbola.partialCoeff_sub_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHyperbola.lean:123:0: 'A343099.FiniteHyperbola.sum_divisor_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHyperbola.lean:124:0: 'A343099.FiniteHyperbola.partialCoeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteHyperbola.lean:125:0: 'A343099.FiniteHyperbola.sum_divisor_weights_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9084/9087] Built HyperbolaError (1.8s)
+warning: HyperbolaError.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: HyperbolaError.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: HyperbolaError.lean:115:0: 'A343099.HyperbolaError.bound_from_abel_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9085/9087] Built JacobiHyperbola (2.1s)
+info: JacobiHyperbola.lean:48:0: 'A343099.JacobiAbel.cutoff_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JacobiHyperbola.lean:49:0: 'A343099.JacobiAbel.hyperbola_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9086/9097] Built PintzJoin (3.5s)
+⚠ [9087/9098] Built QuadraticRootLift (3.3s)
+warning: QuadraticRootLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: QuadraticRootLift.lean:14:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: QuadraticRootLift.lean:15:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: QuadraticRootLift.lean:23:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: QuadraticRootLift.lean:23:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9088/9098] Built PrimeMassDensity (3.8s)
+warning: PrimeMassDensity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeMassDensity.lean:108:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:114:4: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:114:14: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassDensity.lean:108:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassDensity.lean:114:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: PrimeMassDensity.lean:206:0: 'A343099.PrimeMass.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9090/9100] Built PrimePowerRoots (3.2s)
+⚠ [9091/9100] Built PrimeMassGeometry (5.7s)
+warning: PrimeMassGeometry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeMassGeometry.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeMassGeometry.lean:157:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PrimeMassGeometry.lean:157:2: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:157:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:169:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PrimeMassGeometry.lean:169:43: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:169:47: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:224:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeMassGeometry.lean:359:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: PrimeMassGeometry.lean:371:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassGeometry.lean:359:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:359:39: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassGeometry.lean:371:33: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9092/9100] Built RhoBasic (3.5s)
+warning: RhoBasic.lean: imports `Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RhoBasic.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RhoBasic.lean: imports `Mathlib.Data.Nat.Factorization.Induction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RhoBasic.lean: imports `Mathlib.Data.Finset.NatDivisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RhoBasic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RhoBasic.lean:76:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RhoBasic.lean:106:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RhoBasic.lean:107:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RhoBasic.lean:108:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9093/9100] Built PrimeMassComparison (6.2s)
+warning: PrimeMassComparison.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: PrimeMassComparison.lean:54:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassComparison.lean:54:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PrimeMassComparison.lean:207:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PrimeMassComparison.lean:207:22: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9094/9100] Built RhoPrime (3.5s)
+info: RhoPrime.lean:6:0: legendreSym : (p : ℕ) → [Fact (Nat.Prime p)] → ℤ → ℤ
+info: RhoPrime.lean:7:0: legendreSym.eq_one_iff : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {a : ℤ}, ↑a ≠ 0 → (legendreSym p a = 1 ↔ IsSquare ↑a)
+info: RhoPrime.lean:8:0: legendreSym.eq_neg_one_iff : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {a : ℤ}, legendreSym p a = -1 ↔ ¬IsSquare ↑a
+info: RhoPrime.lean:9:0: @ZMod.χ₄_eq_neg_one_pow : ∀ {n : ℕ}, n % 2 = 1 → ZMod.χ₄ ↑n = (-1) ^ (n / 2)
+info: RhoPrime.lean:10:0: @Even.neg_one_pow : ∀ {α : Type u_1} [inst : Monoid α] [inst_1 : HasDistribNeg α] {n : ℕ}, Even n → (-1) ^ n = 1
+info: RhoPrime.lean:11:0: @Nat.Prime.dvd_of_dvd_pow : ∀ {p m n : ℕ}, Nat.Prime p → p ∣ m ^ n → p ∣ m
+info: RhoPrime.lean:12:0: @Nat.dvd_prime : ∀ {p m : ℕ}, Nat.Prime p → (m ∣ p ↔ m = 1 ∨ m = p)
+info: RhoPrime.lean:13:0: @mul_left_cancel₀ : ∀ {M₀ : Type u_1} [inst : Mul M₀] [inst_1 : Zero M₀] [IsLeftCancelMulZero M₀] {a b c : M₀},
+  a ≠ 0 → a * b = a * c → b = c
+⚠ [9095/9100] Built RhoPow (3.9s)
+warning: RhoPow.lean:10:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RhoPow.lean:11:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: RhoPow.lean:46:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: RhoPow.lean:66:60: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RhoPow.lean:113:69: Variable name `hp2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9096/9100] Built Count (3.0s)
+warning: Count.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Count.lean:16:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Count.lean:25:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Count.lean:25:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Count.lean:29:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Count.lean:48:30: Variable name `hsf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9097/9100] Built Main (3.9s)
+warning: Main.lean:104:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Main.lean:130:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Main.lean:134:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Main.lean:121:37: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Main.lean:122:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Main.lean:138:19: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Main.lean:180:40: Variable name `hgX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [9098/9100] Built RootLowerBridge (3.2s)
+info: RootLowerBridge.lean:3:0: theorem A343099.Recover.roots_card_eq_partialCoeff : ∀ (d X : ℕ),
+  Squarefree d →
+    d % 8 = 3 →
+      ↑(A343099.RootDensity.roots d X).card =
+        A343099.FiniteConvolution.partialCoeff (A343099.JacobiCharacter.chi d) X :=
+fun d X hsf hd =>
+  Eq.mpr
+    (id
+      (congrArg (fun _a => ↑_a = A343099.FiniteConvolution.partialCoeff (A343099.JacobiCharacter.chi d) X)
+        (A343099.RootDensity.roots_card_eq d X)))
+    (Eq.mpr
+      (id
+        (congrFun'
+          (congrArg Eq
+            (Eq.trans
+              (Nat.cast_sum (Finset.Icc 1 X) fun x =>
+                ∑ m ∈ Finset.Icc 1 (X / x ^ 2), (A343099.RootDensity.residues d m).card)
+              (Finset.sum_congr (Eq.refl (Finset.Icc 1 X)) fun x a =>
+                Nat.cast_sum (Finset.Icc 1 (X / x ^ 2)) fun x => (A343099.RootDensity.residues d x).card)))
+          (A343099.FiniteConvolution.partialCoeff (A343099.JacobiCharacter.chi d) X)))
+      (id
+        (id
+          (id
+            (Eq.mpr
+              (id
+                (congrArg (fun _a => _a = ∑ N ∈ Finset.Icc 1 X, ∑ m ∈ N.divisors, A343099.JacobiCharacter.chi d m)
+                  (A343099.Recover.roots_sum_eq d X)))
+              (Finset.sum_congr rfl fun N x => A343099.Recover.phi_eq_psi hsf hd N))))))
+info: RootLowerBridge.lean:4:0: 'A343099.Recover.roots_card_eq_partialCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RootLowerBridge.lean:16:0: 'A343099.RootConsumerCheck.rootLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9099/9100] Built PT5QuaternionTarget (7.1s)
+warning: PT5QuaternionTarget.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: PT5QuaternionTarget.lean:146:0: 'A343099.QuaternionTarget.transport_at_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5QuaternionTarget.lean:147:0: 'A343099.QuaternionTarget.transportInt_of_squarefree_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5QuaternionTarget.lean:148:0: 'A343099.QuaternionTarget.upperCount_of_squarefree_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PT5QuaternionTarget.lean:149:0: 'A343099.QuaternionTarget.squarefreeObstructions_of_squarefree_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PT5QuaternionTarget.lean:150:0: 'A343099.QuaternionTarget.target_of_pintz_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [9100/9100] Building PrimeMassPacking (3.7s)
+trace: .> LEAN_PATH=/inputs/proofs/candidate/.lake/packages/Cli/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/batteries/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/Qq/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/aesop/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/proofwidgets/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/importGraph/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/plausible/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/packages/mathlib/.lake/build/lib/lean:/inputs/proofs/candidate/.lake/build/lib/lean /opt/lean/bin/lean /inputs/proofs/candidate/PrimeMassPacking.lean -o /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassPacking.olean -i /inputs/proofs/candidate/.lake/build/lib/lean/PrimeMassPacking.ilean -c /inputs/proofs/candidate/.lake/build/ir/PrimeMassPacking.c --setup /inputs/proofs/candidate/.lake/build/ir/PrimeMassPacking.setup.json --json
+warning: PrimeMassPacking.lean:17:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: PrimeMassPacking.lean:115:4: Type mismatch: After simplification, term
+  hcard
+ has type
+  @LE.le ℕ instLENat (#T) (⌊2 * √↑4 / (√(2 * ↑d) / ↑X)⌋₊ + 1)
+but is expected to have type
+  @LE.le ℕ instLENat (#T) (⌊2 * √4 / (√(2 * ↑d) / ↑X)⌋₊ + 1)
+error: PrimeMassPacking.lean:125:4: Type mismatch
+  add_le_add_right
+    (Nat.floor_le
+      (have this :=
+        le_of_lt
+          (div_pos
+            (mul_pos
+              (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                (Eq.refl (Nat.ble 1 2)))
+              (sqrt_pos_of_pos
+                (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))
+                  (Eq.refl (Nat.ble 1 4)))))
+            (div_pos
+              (sqrt_pos_of_pos
+                (mul_pos
+                  (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                    (Eq.refl (Nat.ble 1 2)))
+                  (Nat.cast_pos'.mpr
+                    (lt_trans
+                      (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℕ (Eq.refl 4))
+                        (Eq.refl (Nat.ble 1 4)))
+                      hlarge))))
+              (Nat.cast_pos'.mpr hX)));
+      this))
+    1
+has type
+  1 + ↑⌊2 * √4 / δ⌋₊ ≤ 1 + 2 * √4 / δ
+but is expected to have type
+  ↑⌊2 * √4 / δ⌋₊ + 1 ≤ 2 * √4 / δ + 1
+error: PrimeMassPacking.lean:174:17: Application type mismatch: The argument
+  add_le_add_left (mul_le_mul_of_nonneg_left hfloor hcoef) ?m.260
+has type
+  5 * scaledMultiplicity d / √↑d * ↑⌊t⌋₊ + ?m.260 ≤ 5 * scaledMultiplicity d / √↑d * t + ?m.260
+but is expected to have type
+  2 * scaledMultiplicity d + 5 * scaledMultiplicity d / √↑d * ↑⌊t⌋₊ ≤
+    2 * scaledMultiplicity d + 5 * scaledMultiplicity d / √↑d * t
+in the application
+  LE.le.trans hc (add_le_add_left (mul_le_mul_of_nonneg_left hfloor hcoef) ?m.260)
+info: PrimeMassPacking.lean:176:0: 'A343099.PrimeMass.sourceSplit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PrimeMassPacking.lean:177:0: 'A343099.PrimeMass.split_count' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: PrimeMassPacking.lean:178:0: 'A343099.PrimeMass.split_weight' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Some required targets logged failures:
+- PrimeMassPacking

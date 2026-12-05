@@ -1,0 +1,71 @@
+{
+  "binary_bytes": 1463784,
+  "binary_file_type": "ELF 64-bit LSB PIE, x86-64, static-pie linked",
+  "binary_sha256": "c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d",
+  "cargo": "1.95.0 (f2d3ce0bd 2026-03-21)",
+  "cargo_build": [
+    "cargo",
+    "build",
+    "--frozen",
+    "--release",
+    "--bin",
+    "nanoda_bin",
+    "--target",
+    "x86_64-unknown-linux-musl",
+    "-j",
+    "2"
+  ],
+  "cargo_fetch": [
+    "cargo",
+    "fetch",
+    "--locked",
+    "--target",
+    "x86_64-unknown-linux-musl"
+  ],
+  "cargo_lock_sha256": "9b921e794ce5ed515eb31db9ada0c2f34df999b6c9b5135ad308a412872e42be",
+  "distribution_components": [
+    {
+      "component": "rustc",
+      "download": "https://static.rust-lang.org/dist/2026-04-16/rustc-1.95.0-aarch64-apple-darwin.tar.xz",
+      "sha256": "149e85a285b6eba58eb6c8bdf7deb1b93763890598e62cb635a712e3a8454f04",
+      "target": "aarch64-apple-darwin"
+    },
+    {
+      "component": "cargo",
+      "download": "https://static.rust-lang.org/dist/2026-04-16/cargo-1.95.0-aarch64-apple-darwin.tar.xz",
+      "sha256": "6c2ffed8e1ac9cf4dc9e80f282a869a6b237a153e7c55cca039d33de29d80aaf",
+      "target": "aarch64-apple-darwin"
+    },
+    {
+      "component": "rust-std",
+      "download": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-aarch64-apple-darwin.tar.xz",
+      "sha256": "9b30089b0f767cb91b2190ffec55a9beeb2a21a1405d8da0f664d7e09d08e6d8",
+      "target": "aarch64-apple-darwin"
+    },
+    {
+      "component": "rust-std",
+      "download": "https://static.rust-lang.org/dist/2026-04-16/rust-std-1.95.0-x86_64-unknown-linux-musl.tar.xz",
+      "sha256": "aee540abf132920f791ef781489851a078d69dff493fb628d49c1d573f92bb3a",
+      "target": "x86_64-unknown-linux-musl"
+    }
+  ],
+  "distribution_manifest": "https://static.rust-lang.org/dist/channel-rust-1.95.0.toml",
+  "distribution_manifest_sha256": "821ff14e4c4a1cbe1e8915f35aff0a3fbbdf8d293ad48ab8f31e3b0440c581f9",
+  "host": "aarch64-apple-darwin",
+  "linker_arguments": [
+    "-C",
+    "linker-flavor=ld.lld",
+    "-C",
+    "link-self-contained=yes",
+    "--remap-path-prefix=<source>=/nanoda",
+    "--remap-path-prefix=<cache>=/cargo"
+  ],
+  "llvm": "22.1.2",
+  "nanoda_upstream_suite_exit": 0,
+  "patch_sha256": "c6d48c96cd7098bbbf3305b053778978d863fb4f66172ae36caa7ba9fe7502be",
+  "rust": "1.95.0",
+  "rustc_commit": "59807616e1fa2540724bfbac14d7976d7e4a3860",
+  "source_archive_sha256": "2fcf51c0fb97b909dd2b232e1a6d4c39fe0e8c9b4cb8a01c66a00e2e4b3c45c8",
+  "target": "x86_64-unknown-linux-musl",
+  "upstream_commit": "3a2407216ee84a75f9e1aead6803d0578be06ae7"
+}

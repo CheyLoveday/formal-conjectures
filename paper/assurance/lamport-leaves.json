@@ -1,0 +1,64 @@
+{
+  "run_id": "1d349ad6bc204d10af2f657054f0400c",
+  "source_archive_sha256": "224d095a97166c05d26968d7839bcfa516c9f91b8ff417a26337c48ad53d4705",
+  "strict_audit_sha256": "a80105a8c9d9beb4a4510d368bf95e7013a0f5f37a4d8091b1361053d03d39f4",
+  "leaf_root": "A343099.solution",
+  "roots": {
+    "A343099.solution": {
+      "reachable_units": 76575,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "A343099PrimeMassRegistration.matches": {
+      "reachable_units": 76579,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "steps": {
+    "L1": [
+      "A343099.bad_squarefree_core",
+      "A343099.bad_intermediate"
+    ],
+    "L2": [
+      "A343099.QuaternionTarget.transport_at_root",
+      "A343099.QuaternionTarget.squarefreeObstructions_of_squarefree_bad"
+    ],
+    "L3": [
+      "A343099.PrimeMass.sourceSplit_iff",
+      "A343099.PrimeMass.split_count",
+      "A343099.PrimeMass.split_weight"
+    ],
+    "L4": [
+      "A343099.PrimeMass.density_bound",
+      "A004432Det.Primes.lemmaTwoA",
+      "A004432Det.inert_weight_bound",
+      "A343099.PrimeMass.total_weight",
+      "A343099.PrimeMass.inert_weight",
+      "A004432PrimeMass.exclude_of_multiplicity",
+      "A343099.PrimeMass.large_no_bad"
+    ],
+    "L5": [
+      "_private.PrimeMassFinite.0.A343099.PrimeMass.Finite.wheel_covers",
+      "_private.PrimeMassFinite.0.A343099.PrimeMass.Finite.filterQuotients_keeps",
+      "_private.PrimeMassFinite.0.A343099.PrimeMass.Finite.allBranchesCleared",
+      "A343099.PrimeMass.Finite.no_core",
+      "A343099.PrimeMass.finite_no_bad"
+    ],
+    "L6": [
+      "A343099.PrimeMass.native_cutoff",
+      "A343099.H3Coverage.h3",
+      "A343099.Consolidated.direct_prime_lift",
+      "A343099.Consolidated.bad_odd_multipliers",
+      "A343099.StatementAudit.listed_exception_has_no_representation",
+      "A343099.Consolidated.target_from_squarefree_inputs",
+      "A343099.Consolidated.registered_after_direct_lifting"
+    ]
+  }
+}

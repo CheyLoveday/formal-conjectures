@@ -1,5 +1,5 @@
 {
-  "baseline": "177f0f9b26554526ea2d5ddfee21f6393fcf6cef",
+  "baseline": "8c09ec662e66be1ae4d016fa2cef49ad751e2440",
   "scope": [
     "native candidate (excluding scratch)",
     "A343099 main",
@@ -12,8 +12,8 @@
     "downloaded upstream"
   ],
   "peer_distinguishing_warning": "Do not equate declarations by matching names. Inspect the module and type. See PROOF_MAP.md.",
-  "declaration_sites": 3057,
-  "files": 353,
+  "declaration_sites": 3118,
+  "files": 358,
   "declarations": [
     {
       "lane": "native",
@@ -20054,6 +20054,494 @@
       "kind": "theorem",
       "declaration": "candidateSign_of_noZeroAbove",
       "qualified_name": "ZeroFreeAudit.candidateSign_of_noZeroAbove"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 20,
+      "kind": "def",
+      "declaration": "scaledMultiplicity",
+      "qualified_name": "A343099.PrimeMass.scaledMultiplicity"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 22,
+      "kind": "def",
+      "declaration": "smallEligiblePrimes",
+      "qualified_name": "A343099.PrimeMass.smallEligiblePrimes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 24,
+      "kind": "theorem",
+      "declaration": "small_eligible_complete",
+      "qualified_name": "A343099.PrimeMass.small_eligible_complete"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 29,
+      "kind": "theorem",
+      "declaration": "small_eligible_upper",
+      "qualified_name": "A343099.PrimeMass.small_eligible_upper"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 35,
+      "kind": "theorem",
+      "declaration": "small_eligible_product",
+      "qualified_name": "A343099.PrimeMass.small_eligible_product"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 41,
+      "kind": "theorem",
+      "declaration": "prime_support_product",
+      "qualified_name": "A343099.PrimeMass.prime_support_product"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 84,
+      "kind": "theorem",
+      "declaration": "density_from_power",
+      "qualified_name": "A343099.PrimeMass.density_from_power"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 149,
+      "kind": "theorem",
+      "declaration": "exponent_linear_le_geometric",
+      "qualified_name": "A343099.PrimeMass.exponent_linear_le_geometric"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassDensity.lean",
+      "line": 159,
+      "kind": "theorem",
+      "declaration": "density_bound",
+      "qualified_name": "A343099.PrimeMass.density_bound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 20,
+      "kind": "abbrev",
+      "declaration": "lowerBound",
+      "qualified_name": "A343099.PrimeMass.Finite.lowerBound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 21,
+      "kind": "abbrev",
+      "declaration": "upperBound",
+      "qualified_name": "A343099.PrimeMass.Finite.upperBound"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 22,
+      "kind": "abbrev",
+      "declaration": "wheelModulus",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelModulus"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 23,
+      "kind": "abbrev",
+      "declaration": "quotientWidth",
+      "qualified_name": "A343099.PrimeMass.Finite.quotientWidth"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 25,
+      "kind": "def",
+      "declaration": "GoodResidue",
+      "qualified_name": "A343099.PrimeMass.Finite.GoodResidue"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 33,
+      "kind": "def",
+      "declaration": "CheckedPrime",
+      "qualified_name": "A343099.PrimeMass.Finite.CheckedPrime"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 40,
+      "kind": "theorem",
+      "declaration": "goodResidue_of_obstructions",
+      "qualified_name": "A343099.PrimeMass.Finite.goodResidue_of_obstructions"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 52,
+      "kind": "structure",
+      "declaration": "WheelRow",
+      "qualified_name": "A343099.PrimeMass.Finite.WheelRow"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 56,
+      "kind": "def",
+      "declaration": "wheelPrefix",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelPrefix"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 58,
+      "kind": "def",
+      "declaration": "wheelSuffix",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelSuffix"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 61,
+      "kind": "def",
+      "declaration": "WheelValid",
+      "qualified_name": "A343099.PrimeMass.Finite.WheelValid"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 70,
+      "kind": "theorem",
+      "declaration": "wheelPrefix_valid",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelPrefix_valid"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 74,
+      "kind": "theorem",
+      "declaration": "wheelSuffix_valid",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelSuffix_valid"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 77,
+      "kind": "def",
+      "declaration": "wheelStep",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelStep"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 82,
+      "kind": "theorem",
+      "declaration": "wheelStep_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelStep_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 107,
+      "kind": "def",
+      "declaration": "wheelRun",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelRun"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 112,
+      "kind": "theorem",
+      "declaration": "wheelRun_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.wheelRun_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 126,
+      "kind": "def",
+      "declaration": "prefixResidues",
+      "qualified_name": "A343099.PrimeMass.Finite.prefixResidues"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 128,
+      "kind": "theorem",
+      "declaration": "prefix_length",
+      "qualified_name": "A343099.PrimeMass.Finite.prefix_length"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 130,
+      "kind": "def",
+      "declaration": "prefixResidue",
+      "qualified_name": "A343099.PrimeMass.Finite.prefixResidue"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 133,
+      "kind": "def",
+      "declaration": "residuesInBranch",
+      "qualified_name": "A343099.PrimeMass.Finite.residuesInBranch"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 136,
+      "kind": "theorem",
+      "declaration": "wheel_covers",
+      "qualified_name": "A343099.PrimeMass.Finite.wheel_covers"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 151,
+      "kind": "structure",
+      "declaration": "TailRow",
+      "qualified_name": "A343099.PrimeMass.Finite.TailRow"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 158,
+      "kind": "def",
+      "declaration": "tailRows",
+      "qualified_name": "A343099.PrimeMass.Finite.tailRows"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 184,
+      "kind": "def",
+      "declaration": "TailValid",
+      "qualified_name": "A343099.PrimeMass.Finite.TailValid"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 197,
+      "kind": "theorem",
+      "declaration": "tailRows_valid",
+      "qualified_name": "A343099.PrimeMass.Finite.tailRows_valid"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 200,
+      "kind": "def",
+      "declaration": "repeatMask",
+      "qualified_name": "A343099.PrimeMass.Finite.repeatMask"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 206,
+      "kind": "theorem",
+      "declaration": "repeatMask_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.repeatMask_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 231,
+      "kind": "def",
+      "declaration": "phase",
+      "qualified_name": "A343099.PrimeMass.Finite.phase"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 234,
+      "kind": "def",
+      "declaration": "quotientMask",
+      "qualified_name": "A343099.PrimeMass.Finite.quotientMask"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 237,
+      "kind": "theorem",
+      "declaration": "quotientMask_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.quotientMask_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 273,
+      "kind": "def",
+      "declaration": "lowerIndex",
+      "qualified_name": "A343099.PrimeMass.Finite.lowerIndex"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 276,
+      "kind": "def",
+      "declaration": "upperIndex",
+      "qualified_name": "A343099.PrimeMass.Finite.upperIndex"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 279,
+      "kind": "def",
+      "declaration": "intervalMask",
+      "qualified_name": "A343099.PrimeMass.Finite.intervalMask"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 282,
+      "kind": "theorem",
+      "declaration": "intervalMask_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.intervalMask_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 299,
+      "kind": "def",
+      "declaration": "filterQuotients",
+      "qualified_name": "A343099.PrimeMass.Finite.filterQuotients"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 304,
+      "kind": "theorem",
+      "declaration": "filterQuotients_keeps",
+      "qualified_name": "A343099.PrimeMass.Finite.filterQuotients_keeps"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 321,
+      "kind": "def",
+      "declaration": "clearsRow",
+      "qualified_name": "A343099.PrimeMass.Finite.clearsRow"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 326,
+      "kind": "theorem",
+      "declaration": "allBranchesCleared",
+      "qualified_name": "A343099.PrimeMass.Finite.allBranchesCleared"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 332,
+      "kind": "theorem",
+      "declaration": "last_round_controls",
+      "qualified_name": "A343099.PrimeMass.Finite.last_round_controls"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 339,
+      "kind": "theorem",
+      "declaration": "no_core",
+      "qualified_name": "A343099.PrimeMass.Finite.no_core"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassFinite.lean",
+      "line": 363,
+      "kind": "theorem",
+      "declaration": "finite_no_bad",
+      "qualified_name": "A343099.PrimeMass.finite_no_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassInputs.lean",
+      "line": 9,
+      "kind": "theorem",
+      "declaration": "total_weight",
+      "qualified_name": "A343099.PrimeMass.total_weight"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassInputs.lean",
+      "line": 15,
+      "kind": "theorem",
+      "declaration": "inert_weight",
+      "qualified_name": "A343099.PrimeMass.inert_weight"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassPacking.lean",
+      "line": 13,
+      "kind": "theorem",
+      "declaration": "sourceSplit_iff",
+      "qualified_name": "A343099.PrimeMass.sourceSplit_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassPacking.lean",
+      "line": 33,
+      "kind": "theorem",
+      "declaration": "source_small_split",
+      "qualified_name": "A343099.PrimeMass.source_small_split"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassPacking.lean",
+      "line": 39,
+      "kind": "theorem",
+      "declaration": "witness_on_circle",
+      "qualified_name": "A343099.PrimeMass.witness_on_circle"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassPacking.lean",
+      "line": 83,
+      "kind": "theorem",
+      "declaration": "split_count",
+      "qualified_name": "A343099.PrimeMass.split_count"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassPacking.lean",
+      "line": 151,
+      "kind": "theorem",
+      "declaration": "split_weight",
+      "qualified_name": "A343099.PrimeMass.split_weight"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassTarget.lean",
+      "line": 8,
+      "kind": "theorem",
+      "declaration": "large_no_bad",
+      "qualified_name": "A343099.PrimeMass.large_no_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassTarget.lean",
+      "line": 29,
+      "kind": "theorem",
+      "declaration": "native_cutoff",
+      "qualified_name": "A343099.PrimeMass.native_cutoff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/prime-mass/PrimeMassTarget.lean",
+      "line": 41,
+      "kind": "theorem",
+      "declaration": "A343099.solution",
+      "qualified_name": "A343099.solution"
     },
     {
       "lane": "verification",

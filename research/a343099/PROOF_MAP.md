@@ -1,5 +1,11 @@
 # A343099 — Lamport-Plus proof map after the Open Math scope correction
 
+The later [prime-mass proof](../../verification/prime-mass/README.md) establishes
+the unconditional registered target using the native transport and a different
+cutoff argument. This map records the earlier reduction and its scoped open
+obligations. The [prime-mass derivation](PRIME_MASS_SECOND_PASS_2026-12-01.md)
+records the new route and its external proof suppliers.
+
 ## 0. Scope, status words, and revisions
 
 This is the current dependency map, superseding the target and route summaries in
@@ -65,9 +71,10 @@ no `sorry`, custom axiom or `native_decide` as proof of an obligation.
 
 ### Declaration-inventory coverage
 
-`DECLARATIONS.json` indexes **353 files and 3,057 declaration sites**: 390 in
-the native candidate, 1,268 in the main `A343099` tree, and 1,399 in
-`verification`. `MODULES.tsv` records each file's SHA-256. `inventory.py`
+`DECLARATIONS.json` indexes **358 files and 3,118 declaration sites**: 390 in
+the native candidate, 1,268 in the main `A343099` tree, and 1,460 in
+`verification` (including `verification/prime-mass/`). `MODULES.tsv` records
+each file's SHA-256. `inventory.py`
 regenerates this index. The lanes are deliberately separate; source names are
 not merged when their text coincides. This is a declaration index, not an
 elaboration certificate. The target-facing exports and obligations are read
@@ -456,3 +463,12 @@ conditional swarm packages as closure.
 
 The old reports remain for provenance and technique; their stale source pins,
 open lists and naming collisions must be read through this map.
+
+## 10. Subsequent finite primitive/root-type arithmetic
+
+The [exception-arithmetic package](../a343099-arithmetic-structure/README.md)
+adds finite positive root-type enumerations and a primitive binary-norm/Rset
+bridge for the thirteen exceptions and the nontrivial controls at 35 and 59.
+It does not assume a general Gauss/genus or order-class-field theorem. The
+form/group interpretation is classical commentary awaiting any desired separate
+formal correspondence; no such supplier is invented by finite enumeration.

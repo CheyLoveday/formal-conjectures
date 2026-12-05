@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Cite the article for the mathematical exposition and the archived odProof run for the machine-checked result."
+type: software
+title: "A343099 prime-mass proof and verification evidence"
+authors:
+  - family-names: Loveday
+    given-names: Chey G. A.
+    affiliation: "Overdog.ai Ltd, Colchester, England"
+version: "1.0.0"
+repository-code: "https://github.com/CheyLoveday/formal-conjectures/tree/codex/a343099-completion"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+abstract: >-
+  Release candidate containing the article, structured proof guide and
+  verification evidence for the classification of sums of three distinct
+  positive odd squares in OEIS A343099. The licences identify the terms
+  intended for the corresponding original contributions on publication.
+  Third-party materials retain the terms in their notices.
+preferred-citation:
+  type: generic
+  title: "Three distinct odd squares through a single-circle prime bound"
+  authors:
+    - family-names: Loveday
+      given-names: Chey G. A.
+      affiliation: "Overdog.ai Ltd, Colchester, England"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/CheyLoveday/formal-conjectures/blob/codex/a343099-completion/paper/A343099.md"
+  notes: "Publication draft. The DOI and release date are unassigned."
