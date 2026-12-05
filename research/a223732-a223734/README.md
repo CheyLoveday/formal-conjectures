@@ -27,4 +27,4 @@ The replay verifies the archive before extracting a work copy and records the co
 
 The clean-checkout replay on 5 December matched 16 retained outputs and all 392 complete witness sets. The portable preview also reproduced the original preview bytes. [Clean-checkout checks](evidence/checkout-check.json)
 
-The repaired Lean candidate and reference compiled on Modal. The strict axiom audit and five of six checkers passed. The sixth checker reached an internal limit in the field-list distinctness proof. A full run of the revised proof is in progress. [Modal verification record](evidence/odproof-modal/README.md)
+The repaired Lean candidate and reference compiled on Modal, and all six checkers accepted the latest export in the live progress stream. The upstream replay is still active, with the protected comparison, strict axiom audit and final receipt pending for these exact bytes. [Modal verification record](evidence/odproof-modal/README.md)

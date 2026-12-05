@@ -1,6 +1,6 @@
 # Lean and odProof handoff
 
-**Status on 5 December 2026.** The candidate and literal reference compiled on Modal. Five checkers, export coverage and the strict all-exported audit passed in the larger run. `con-ron` hit an internal expression-arena limit in the field-list distinctness proof. The new candidate proves distinctness from adjacent strict inequalities. A full run of those exact bytes is active. [Verification attempts](../evidence/odproof-modal/README.md)
+**Status on 5 December 2026.** The latest candidate and literal reference compiled on Modal and passed all six checker stages in the live progress stream. The upstream replay is active. Protected comparison, the strict audit for these exact bytes and the final authenticated receipt remain pending. [Verification attempts](../evidence/odproof-modal/README.md)
 
 ## Selected claims
 

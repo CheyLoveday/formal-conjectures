@@ -1,10 +1,12 @@
 # A223732–A223734 Modal verification attempts
 
-**Full assurance remains INCOMPLETE at this snapshot.** The repaired candidate
-and independent reference compiled under Lean 4.35.0. Export coverage and
-the strict all-exported axiom audit passed. Five checkers accepted the export in the larger run. The final checker hit
-an internal arena limit before protected comparison ran. An updated proof
-of distinctness is under full verification.
+**All six checker stages have passed on the latest source in the live
+odProof progress stream. Full assurance remains INCOMPLETE at this
+snapshot.** The candidate and independent reference compiled under Lean
+4.35.0, and export coverage passed. odProof is running its separate
+upstream `lake check` replay before the strict audit and protected
+comparison. The latest run's final receipt and cleanup are pending.
+[Live progress snapshot](04-linear/progress-snapshot.json)
 
 | Attempt | Verified outcome |
 | --- | --- |
