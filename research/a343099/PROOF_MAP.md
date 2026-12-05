@@ -65,8 +65,8 @@ no `sorry`, custom axiom or `native_decide` as proof of an obligation.
 
 ### Declaration-inventory coverage
 
-`DECLARATIONS.json` indexes **348 files and 3,017 declaration sites**: 390 in
-the native candidate, 1,268 in the main `A343099` tree, and 1,359 in
+`DECLARATIONS.json` indexes **353 files and 3,057 declaration sites**: 390 in
+the native candidate, 1,268 in the main `A343099` tree, and 1,399 in
 `verification`. `MODULES.tsv` records each file's SHA-256. `inventory.py`
 regenerates this index. The lanes are deliberately separate; source names are
 not merged when their text coincides. This is a declaration index, not an

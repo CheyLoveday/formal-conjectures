@@ -1,0 +1,11 @@
+{
+  "toolchain": "Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "driver_hash": "45896d43ea71aa57b62cbadc32540d4aaa8c0ce538b60d19f1f0b57ee4a0cca6",
+  "modules": {
+    "verification/gauss/CoprimeDistinct.lean": "3cd1bedb19bd1c76e7d8d81014e7202b6be564dea9b2121619c11ae894d9a173",
+    "verification/gauss/ExceptionBTypes.lean": "efe5d696dc149d606119519b6016fd340d4ef147ff5788a9b1e7ef4da14ed054",
+    "verification/gauss/ExceptionalArithmetic.lean": "3c55335a863491defff3c17ee0e615194f746413184274c2aaa1e5ad078af38d",
+    "verification/gauss/PrimitiveRight.lean": "c275c49e1da3b1b4aa2a54155e6d9575d42ac93a7a6028b2d2fc2072fb3f85af",
+    "verification/gauss/RepeatedTypeBridge.lean": "9b413fe5ecfa37380d909bd2d7a171d7a71558325bf5dfa453376a7ac4c73924"
+  }
+}

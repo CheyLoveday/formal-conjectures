@@ -1,0 +1,8 @@
+'A343099.ExceptionalArithmetic.repeated_left_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.repeated_right_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.primitive_left_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.primitive_right_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.rset_mem_primitive_repeated_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed=0:03.17 maxrss=6918556KiB

@@ -1,0 +1,10 @@
+command=python3 verification/build_native_additions.py
+exit_status=0
+axiom_reports=836
+nonstandard_reports=0
+sorryAx: 0
+ofReduceBool: 0
+native_decide: 0
+Lean errors: 0
+failed modules: 0
+complete=True

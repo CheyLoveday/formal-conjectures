@@ -1,0 +1,15 @@
+'A343099.ExceptionalArithmetic.exceptions_have_no_distinct_types' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.ExceptionalArithmetic.roots_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.roots_twentyseven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.roots_ninetynine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.roots_sixtwentyseven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.primitive_repeated_at_twentyseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.ExceptionalArithmetic.primitive_repeated_at_ninetynine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.ExceptionalArithmetic.thirtyfive_countercontrol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionalArithmetic.fiftynine_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

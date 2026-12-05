@@ -1,5 +1,5 @@
 {
-  "baseline": "b3726e7de6594ac11662a3d9eea1d0ae673d80c1",
+  "baseline": "177f0f9b26554526ea2d5ddfee21f6393fcf6cef",
   "scope": [
     "native candidate (excluding scratch)",
     "A343099 main",
@@ -12,8 +12,8 @@
     "downloaded upstream"
   ],
   "peer_distinguishing_warning": "Do not equate declarations by matching names. Inspect the module and type. See PROOF_MAP.md.",
-  "declaration_sites": 3017,
-  "files": 348,
+  "declaration_sites": 3057,
+  "files": 353,
   "declarations": [
     {
       "lane": "native",
@@ -16897,6 +16897,14 @@
     },
     {
       "lane": "verification",
+      "module": "verification/gauss/CoprimeDistinct.lean",
+      "line": 8,
+      "kind": "lemma",
+      "declaration": "coprime_ne_of_three_lt",
+      "qualified_name": "A343099.ExceptionalArithmetic.coprime_ne_of_three_lt"
+    },
+    {
+      "lane": "verification",
       "module": "verification/gauss/DiagCount.lean",
       "line": 27,
       "kind": "lemma",
@@ -17014,6 +17022,270 @@
       "kind": "lemma",
       "declaration": "pos_card_eq",
       "qualified_name": "DiagCount.pos_card_eq"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 25,
+      "kind": "lemma",
+      "declaration": "Rset_eq_repeatedCoordSolutions",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_eq_repeatedCoordSolutions"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 28,
+      "kind": "lemma",
+      "declaration": "Rset_card_eq_nCount",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_card_eq_nCount"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 31,
+      "kind": "theorem",
+      "declaration": "Dset_card_eq_zero_of_bad",
+      "qualified_name": "A343099.ExceptionBTypes.Dset_card_eq_zero_of_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 45,
+      "kind": "theorem",
+      "declaration": "Dset_card_eq_zero_of_mem_exceptions",
+      "qualified_name": "A343099.ExceptionBTypes.Dset_card_eq_zero_of_mem_exceptions"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 51,
+      "kind": "theorem",
+      "declaration": "hPrim_eq_Rset_card_of_mem_exceptions",
+      "qualified_name": "A343099.ExceptionBTypes.hPrim_eq_Rset_card_of_mem_exceptions"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 58,
+      "kind": "theorem",
+      "declaration": "hPrim_eq_two_mul_Dset_add_Rset_of_mem_exceptions",
+      "qualified_name": "A343099.ExceptionBTypes.hPrim_eq_two_mul_Dset_add_Rset_of_mem_exceptions"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 66,
+      "kind": "theorem",
+      "declaration": "r3prim_eq_24_mul_Rset_card_of_bad",
+      "qualified_name": "A343099.ExceptionBTypes.r3prim_eq_24_mul_Rset_card_of_bad"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 72,
+      "kind": "theorem",
+      "declaration": "Rset_card_values",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_card_values"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 81,
+      "kind": "theorem",
+      "declaration": "Rset_27",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_27"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 85,
+      "kind": "theorem",
+      "declaration": "Rset_99",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_99"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 94,
+      "kind": "theorem",
+      "declaration": "hPrim_35",
+      "qualified_name": "A343099.ExceptionBTypes.hPrim_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 98,
+      "kind": "theorem",
+      "declaration": "Dset_35",
+      "qualified_name": "A343099.ExceptionBTypes.Dset_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 100,
+      "kind": "theorem",
+      "declaration": "Rset_35",
+      "qualified_name": "A343099.ExceptionBTypes.Rset_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionBTypes.lean",
+      "line": 105,
+      "kind": "theorem",
+      "declaration": "control_35",
+      "qualified_name": "A343099.ExceptionBTypes.control_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 23,
+      "kind": "def",
+      "declaration": "boundedPositiveTriples",
+      "qualified_name": "A343099.ExceptionalArithmetic.boundedPositiveTriples"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 27,
+      "kind": "def",
+      "declaration": "SumsTo",
+      "qualified_name": "A343099.ExceptionalArithmetic.SumsTo"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 30,
+      "kind": "def",
+      "declaration": "AllDistinct",
+      "qualified_name": "A343099.ExceptionalArithmetic.AllDistinct"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 33,
+      "kind": "def",
+      "declaration": "ExactlyTwoEqual",
+      "qualified_name": "A343099.ExceptionalArithmetic.ExactlyTwoEqual"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 37,
+      "kind": "def",
+      "declaration": "AllEqual",
+      "qualified_name": "A343099.ExceptionalArithmetic.AllEqual"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 56,
+      "kind": "def",
+      "declaration": "rootTypes",
+      "qualified_name": "A343099.ExceptionalArithmetic.rootTypes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 59,
+      "kind": "def",
+      "declaration": "primitiveRootTypes",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitiveRootTypes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 62,
+      "kind": "def",
+      "declaration": "distinctRootTypes",
+      "qualified_name": "A343099.ExceptionalArithmetic.distinctRootTypes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 65,
+      "kind": "def",
+      "declaration": "repeatedTypes",
+      "qualified_name": "A343099.ExceptionalArithmetic.repeatedTypes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 68,
+      "kind": "def",
+      "declaration": "primitiveRepeatedTypes",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitiveRepeatedTypes"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 74,
+      "kind": "theorem",
+      "declaration": "exceptions_have_no_distinct_types",
+      "qualified_name": "A343099.ExceptionalArithmetic.exceptions_have_no_distinct_types"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 79,
+      "kind": "theorem",
+      "declaration": "roots_three",
+      "qualified_name": "A343099.ExceptionalArithmetic.roots_three"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 80,
+      "kind": "theorem",
+      "declaration": "roots_twentyseven",
+      "qualified_name": "A343099.ExceptionalArithmetic.roots_twentyseven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 85,
+      "kind": "theorem",
+      "declaration": "roots_ninetynine",
+      "qualified_name": "A343099.ExceptionalArithmetic.roots_ninetynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 86,
+      "kind": "theorem",
+      "declaration": "roots_sixtwentyseven",
+      "qualified_name": "A343099.ExceptionalArithmetic.roots_sixtwentyseven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 94,
+      "kind": "theorem",
+      "declaration": "primitive_repeated_at_twentyseven",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitive_repeated_at_twentyseven"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 99,
+      "kind": "theorem",
+      "declaration": "primitive_repeated_at_ninetynine",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitive_repeated_at_ninetynine"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 105,
+      "kind": "theorem",
+      "declaration": "thirtyfive_countercontrol",
+      "qualified_name": "A343099.ExceptionalArithmetic.thirtyfive_countercontrol"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/ExceptionalArithmetic.lean",
+      "line": 115,
+      "kind": "theorem",
+      "declaration": "fiftynine_comparison",
+      "qualified_name": "A343099.ExceptionalArithmetic.fiftynine_comparison"
     },
     {
       "lane": "verification",
@@ -17214,6 +17486,54 @@
       "kind": "theorem",
       "declaration": "halved_class_collision_at_35",
       "qualified_name": "M2.halved_class_collision_at_35"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/PrimitiveRight.lean",
+      "line": 10,
+      "kind": "theorem",
+      "declaration": "primitive_right_iff",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitive_right_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/RepeatedTypeBridge.lean",
+      "line": 15,
+      "kind": "theorem",
+      "declaration": "on",
+      "qualified_name": "A343099.ExceptionalArithmetic.on"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/RepeatedTypeBridge.lean",
+      "line": 16,
+      "kind": "theorem",
+      "declaration": "repeated_left_mem_iff",
+      "qualified_name": "A343099.ExceptionalArithmetic.repeated_left_mem_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/RepeatedTypeBridge.lean",
+      "line": 25,
+      "kind": "theorem",
+      "declaration": "repeated_right_mem_iff",
+      "qualified_name": "A343099.ExceptionalArithmetic.repeated_right_mem_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/RepeatedTypeBridge.lean",
+      "line": 34,
+      "kind": "theorem",
+      "declaration": "primitive_left_iff",
+      "qualified_name": "A343099.ExceptionalArithmetic.primitive_left_iff"
+    },
+    {
+      "lane": "verification",
+      "module": "verification/gauss/RepeatedTypeBridge.lean",
+      "line": 52,
+      "kind": "theorem",
+      "declaration": "rset_mem_primitive_repeated_iff",
+      "qualified_name": "A343099.ExceptionalArithmetic.rset_mem_primitive_repeated_iff"
     },
     {
       "lane": "verification",

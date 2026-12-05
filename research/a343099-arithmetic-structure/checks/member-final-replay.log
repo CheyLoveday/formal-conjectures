@@ -1,0 +1,16 @@
+verification/gauss/ExceptionBTypes.lean:59:27: warning: Variable name `hn3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A343099.ExceptionBTypes.Rset_card_eq_nCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionBTypes.hPrim_eq_two_mul_Dset_add_Rset_of_mem_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'A343099.ExceptionBTypes.r3prim_eq_24_mul_Rset_card_of_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionBTypes.Rset_card_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionBTypes.Rset_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionBTypes.Rset_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A343099.ExceptionBTypes.control_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=0:15.18 maxrss=8560112KiB
