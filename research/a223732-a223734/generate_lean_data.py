@@ -98,8 +98,14 @@ theorem fieldOrder_checked {r c : ℕ × ℕ} (hr : r ∈ fieldRows) (hc : c ∈
 def fieldDiscriminants : List ℕ := fieldRows.map Prod.fst
 
 """)
-    parts.append(KERNEL + """private theorem fields_nodup : fieldDiscriminants.Nodup := by
+    # Adjacent strict inequalities suffice for distinctness. Checking Nodup
+    # directly compares every pair and exhausts con-ron's expression arena.
+    parts.append(KERNEL + """private theorem fields_increasing :
+    fieldDiscriminants.IsChain (· < ·) := by
   decide +kernel
+
+private theorem fields_nodup : fieldDiscriminants.Nodup :=
+  fields_increasing.pairwise.imp (fun h => Nat.ne_of_lt h)
 
 """ + KERNEL + """theorem fieldDiscriminants_card : fieldDiscriminants.toFinset.card = 1225 := by
   rw [← List.toFinset_eq fields_nodup] <;> decide +kernel
