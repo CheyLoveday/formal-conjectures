@@ -1,19 +1,20 @@
 # A223732–A223734 Modal verification attempts
 
-**All six checker stages have passed on the latest source in the live
-odProof progress stream. Full assurance remains INCOMPLETE at this
-snapshot.** The candidate and independent reference compiled under Lean
-4.35.0, and export coverage passed. odProof is running its separate
-upstream `lake check` replay before the strict audit and protected
-comparison. The latest run's final receipt and cleanup are pending.
-[Live progress snapshot](04-linear/progress-snapshot.json)
+**All six checker stages passed in the live odProof progress stream.
+Full assurance remained incomplete at the December 5 intake readback.**
+The candidate and independent reference compiled under Lean 4.35.0,
+and export coverage passed. The controller still reported the upstream
+`lake check` stage. The strict audit, protected comparison and
+authenticated terminal receipt were pending. Cleanup was unconfirmed.
+[Six-checker progress snapshot](04-linear/progress-snapshot.json) ·
+[Dated intake observation](04-linear/intake-observation.json)
 
 | Attempt | Verified outcome |
 | --- | --- |
 | [01, original source](01-elaboration/inspection.json) | Candidate elaboration stopped on three arithmetic branches. The [authenticated build output](01-elaboration/result/stage-logs/candidate-build/stdout.bin) identifies every failed goal. Cleanup confirmed. |
 | [02, repaired source](02-memory/inspection.json) | Candidate and reference built and exported. Coverage was complete. The four checker successes and two resource failures are recorded below. odProof recovered the committed receipt after controller stream loss and confirmed cleanup. |
 | [03, larger memory](03-larger/inspection.json) | Five checkers passed. `con-ron` exited 2 when its expression arena reached capacity in the field-list distinctness theorem. The audit passed and cleanup was confirmed. |
-| [04, linear distinctness proof](04-linear/reviewed-preview.json) | The same 1,225 sorted field rows, exact theorem targets, protected definitions and verification environment. Active at this snapshot. |
+| [04, linear distinctness proof](04-linear/reviewed-preview.json) | The same 1,225 sorted field rows, exact theorem targets, protected definitions and verification environment. The upstream replay was active at the [latest retained observation](04-linear/intake-observation.json). |
 
 ## Attempt 02 results
 

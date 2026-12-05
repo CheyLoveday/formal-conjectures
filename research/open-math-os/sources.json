@@ -28,5 +28,124 @@
       "../../A399995_CONTROLLER_BUNDLE.zip": "718ff1ec275e6da60e8dc4e215f868e70307d5ddf7d124f04eac24d9795c57b6",
       "../../A399995_FULL_CLOSURE_BUNDLE.zip": "238205bce26e17660fb23d2f1727c65fa1d79b13a8e61d095e5a25aacc05648d"
     }
+  },
+  "handoff_base": "34d9e91d29fc68f0e6ac4b782b27b48ed936e4c1",
+  "december_5_review": {
+    "archive": "intake/formal-conjectures-pro-review-2026-12-05.zip",
+    "sha256": "c0ac85731b5d336bd5da0911161158bc1afb267f71424f79efdb62cf770209d8",
+    "bytes": 10142172,
+    "files": 241,
+    "manifest_payload_files": 239,
+    "claims": 35,
+    "review": "review/REVIEW.md",
+    "claim_ledger": "CLAIM_LEDGER.csv",
+    "snapshot_transformation": "Each archived snapshot adds one trailing LF to the exact GitHub blob.",
+    "snapshots": [
+      {
+        "archive_member": "review/sources/ClassicalInputs.lean",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/6cb0ef25d644a481544add1f2b115109bdeab01a/research/a223732-a223734/odproof/candidate/A22373x/ClassicalInputs.lean",
+        "git_blob_sha1": "9394ad1b2ca7c04227cc1b544acc0a56100839b4",
+        "git_payload_sha256": "a38e49520db47ae550b6e8dc1db19d9e8aa71d69aaa437e049d6ae662be4226d",
+        "archive_payload_sha256": "fa64f09c543bb6b940f21f779003b8fd8d39a32b19f1bdd51f3bc50dc7281de3"
+      },
+      {
+        "archive_member": "review/sources/CompulsoryBirth.lean",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-compulsory-births/rounds/3/CompulsoryBirth.lean",
+        "git_blob_sha1": "63874364beedabefe039405a368bc5fdbe7c6ded",
+        "git_payload_sha256": "438fab07fe0223c9d574250e7e1810510f569642f8c2522f72210ddc4d2d62c6",
+        "archive_payload_sha256": "c00f8e1062154b76bc6dfd716add5d6ef939f108f9b706c09f53417b117c6ddd"
+      },
+      {
+        "archive_member": "review/sources/FirstVisits.lean",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-first-visits/FirstVisits.lean",
+        "git_blob_sha1": "a9ce2b96e4955e1c3933add84d9bcf3ce9b34ca0",
+        "git_payload_sha256": "2ba38217de4e2751dfad06c9ff2300cb536ec29bd627a86ee687a2303e5b79b4",
+        "archive_payload_sha256": "adb09eaea83313eae8f6a83f3e4193ac11a02eafacbd079a4f533db62b4a6653"
+      },
+      {
+        "archive_member": "review/sources/OEIS399995.lean",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-governed-rounds/inputs/399995.lean",
+        "git_blob_sha1": "a45568b5506ee92809588a95925b37c53457836d",
+        "git_payload_sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "archive_payload_sha256": "37fa268a3c0d9d6dbff0f683cbe19cbc2b49be4a67b20349fe29be7c1d624075"
+      },
+      {
+        "archive_member": "review/sources/a343099-assurance.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/d334ab84a57308803757354ee19c56f10e786685/paper/ASSURANCE.md",
+        "git_blob_sha1": "3f732b7fe85ef058db9cf4ba238bb72b5be9c906",
+        "git_payload_sha256": "c5be961dfe6b21227e478a4885c61e7818ad24a131ffd3fe2da767ecb275f838",
+        "archive_payload_sha256": "07d446a74c3634ee837d06381954f28d55f8088b3ccb6ba563601651c39775cb"
+      },
+      {
+        "archive_member": "review/sources/a343099-paper-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/d334ab84a57308803757354ee19c56f10e786685/paper/README.md",
+        "git_blob_sha1": "5134c8cc6773ab9ef8587bcce39f57198dcc904e",
+        "git_payload_sha256": "3629ac3ba6c0d62056cce942931e865f5afcd35b1bffacc5acd6aa977ca2d914",
+        "archive_payload_sha256": "790b8ffe339534db6422adbc818a01b66b58b7d1ddf9d5e1db52846ffa16f295"
+      },
+      {
+        "archive_member": "review/sources/births-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-compulsory-births/README.md",
+        "git_blob_sha1": "a15f039b5c75cb3beebf19d44f8ea4be1ce9e8e5",
+        "git_payload_sha256": "d524e04e6656975661c9aa0b64d4257298d8047f66d5d22f0d2a2a8dc614b2ba",
+        "archive_payload_sha256": "013a9a57e8d7b9d16f7a5a4ab82c8b9ef39f48a702060230c9c15ffc82b48feb"
+      },
+      {
+        "archive_member": "review/sources/exponent67-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/follow-ons/snakemath/README.md",
+        "git_blob_sha1": "fa065d46100c100b8c3ced11e9cd3fc8bd6e7c59",
+        "git_payload_sha256": "f10034598fb9731a143d70f463ce96ddfa93f75361499a8b2fb3e3e3a480bfaf",
+        "archive_payload_sha256": "df4a6c3fd2058c961199388884fa497ca93e7af0a8a81e4438190ee6c16073ac"
+      },
+      {
+        "archive_member": "review/sources/follow-ons-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/follow-ons/README.md",
+        "git_blob_sha1": "2f5bc0075fb56bdace0e23add09379452b0c5a6e",
+        "git_payload_sha256": "3de382bdc2ebdb3e6b66333761e8b41cfdc6b8ccb974392cf86386908de5d676",
+        "archive_payload_sha256": "4bd8f1d2617b984419230506f0de005faf7f73cb91a7e299024c180e105a975f"
+      },
+      {
+        "archive_member": "review/sources/governed-readout.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-governed-rounds/rounds/3/controller/READOUT.md",
+        "git_blob_sha1": "63a8bd60650735e0f31685cfa6cbe631e93700f7",
+        "git_payload_sha256": "64471e1d0d9df0f70c75150dcfe1d628232770ac99b07b249248745830e7ed65",
+        "archive_payload_sha256": "f803430726d83a7243cb7a622948caf97e892de71b345cc29641762d4224c4ef"
+      },
+      {
+        "archive_member": "review/sources/idoneal-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/README.md",
+        "git_blob_sha1": "96d200329a70765deb84404b2b25b80e5de6b1dd",
+        "git_payload_sha256": "80383b3aed825343f0b17d24dcce45205273e72f144968d6c6e5e64a2827624d",
+        "archive_payload_sha256": "cf87abf6d0b62d5b3ec18ea0ce11361b0e241ab14166bcf55f08a00b996ca493"
+      },
+      {
+        "archive_member": "review/sources/last-departures.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-cross-parent/rounds/3/LAST-DEPARTURES.md",
+        "git_blob_sha1": "674cd4f0df49d05c8994788cb7fa19aeb49031c4",
+        "git_payload_sha256": "561b8fde3bee0dcac2a8c1b8986c9d0f3ef87f057c80b8e47f69a4b9ed9cd255",
+        "archive_payload_sha256": "f34fee7a31f5cbd3b669287c26c0002bfd41877be888db96802fe6a37f670113"
+      },
+      {
+        "archive_member": "review/sources/prime-race-atom.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/follow-ons/race-ordinate/concentration/ATOM.md",
+        "git_blob_sha1": "a5eb2a2e6e3d8611e5f726ad16c9b8005474adb0",
+        "git_payload_sha256": "58807cce7f845674e223255d9384fb5a9889bddef156bd1d487d081b708c1914",
+        "archive_payload_sha256": "30341dbd8f911e868a75bff587c09aabb19d765a452ad403540f6ed92437fd2d"
+      },
+      {
+        "archive_member": "review/sources/prime-race-readme.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/9789d32126c91b2290517ae3e77d56915ac9f999/research/idoneal/follow-ons/race-ordinate/README.md",
+        "git_blob_sha1": "428ea2bce5c3f436d4171edb211ebfffa71fe507",
+        "git_payload_sha256": "034f4a39fa9ad0a3af936aff187746cb6a5ca7bcd4d620d8875b092c63cf14f0",
+        "archive_payload_sha256": "c8ec042bd5c654372c22dbb090e514324432948be9add661b305ba4284b0da8d"
+      },
+      {
+        "archive_member": "review/sources/record-guard.md",
+        "pinned_source": "https://github.com/CheyLoveday/formal-conjectures/blob/3aa68f0b9f640768126f2c9a954b2e477d5b3e62/research/formal-conjectures-attack-cards/a399995-compulsory-births/rounds/3/RECORD-GUARD.md",
+        "git_blob_sha1": "925ddb43e4f26f95f6cd177616d0dd48307631d4",
+        "git_payload_sha256": "98f8eb0eef390bde3d22e2c23266d0a7abb980c3e3fbb7fdab5dd431ac0336dc",
+        "archive_payload_sha256": "03bc037797b62ee6c0bcc277d2df8a417f63623be82c638a234741d58537454f"
+      }
+    ]
   }
 }

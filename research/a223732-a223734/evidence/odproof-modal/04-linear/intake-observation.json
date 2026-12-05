@@ -1,0 +1,18 @@
+{
+  "scope": "Latest progress in the controller stream and local result directory. Terminal assurance requires authenticated readback.",
+  "observed_utc": "2026-12-05T12:25:18+00:00",
+  "controller_log_mtime_utc": "2026-12-05T12:25:11+00:00",
+  "controller_progress_event_sha256": "31e8bc9be7e84cce97556bfbc28aa3c2be315e8784c70ca382484459b8c1e283",
+  "run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "source_commit": "a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57",
+  "selection_sha256": "dadb5f1855a0cd8e7fe95cfdffb19e8aa5e7061faa829737186a2df29b663b17",
+  "six_checker_passes": "Reported in the retained live progress snapshot",
+  "active_stage": "upstream-check",
+  "active_stage_elapsed_ms": 4386594,
+  "upstream_lake_check": "IN_PROGRESS_AT_OBSERVATION",
+  "strict_axiom_audit": "PENDING",
+  "protected_comparison": "PENDING",
+  "terminal_receipt": "PENDING",
+  "cleanup": "UNCONFIRMED",
+  "full_assurance": "INCOMPLETE"
+}

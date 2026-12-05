@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-05",
+  "review_zip": {
+    "integrity": "PASS",
+    "crc": "PASS",
+    "source_snapshots_reconciled": 15,
+    "quick_checks": [
+      "kani",
+      "squares",
+      "context"
+    ],
+    "report_modification_control": "Rejection with exit 1 and a report hash mismatch",
+    "lean_declarations_in_retained_receipts": 43,
+    "scope": "Archive verification, consistency of retained receipts and selected mathematical checks."
+  },
+  "snakemath_packets": {
+    "exponent_6_and_7": {
+      "revision": "ebd4ca7a74b3e6739f82da404ded960a776e873d",
+      "status": "VERIFIED",
+      "sha256": "c452d2827d33f1676c0964fca8f6fa661dea6798ec036eb6ffbf0bcdbe1ef297",
+      "independent_exports": 2,
+      "mutation": "rejected"
+    },
+    "race_round_2": {
+      "revision": "f1832f804b45d42a4f50690e340315c1ddb1e485",
+      "status": "VERIFIED",
+      "sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d"
+    },
+    "race_ordinate": {
+      "revision": "f1832f804b45d42a4f50690e340315c1ddb1e485",
+      "status": "VERIFIED",
+      "sha256": "605992ec38625c834f58d00689eb39007161d107dac39e0ac091ff5a56fed6f1",
+      "earlier_science_replay_outputs": 10,
+      "earlier_replay_receipt": "../../idoneal/follow-ons/race-ordinate/standalone-replay.json"
+    },
+    "compatibility": "The installed 0.1.0a3 CLI rejected the older race packet bytes. Verification used the pinned engine."
+  },
+  "a223732_through_a223734": {
+    "exact_replay": {
+      "outputs_matched": 16,
+      "pari": "matched",
+      "maxima": {
+        "1": 793,
+        "2": 1885,
+        "3": 4075
+      }
+    },
+    "complete_witness_sets": 392
+  },
+  "a343099_height_four": {
+    "status": "PASS",
+    "core_residual_count": 13,
+    "complete_witness_count": 61,
+    "minimum_menus": 8,
+    "artefact_sha256": {
+      "comparison.json": "ae1b9a67897fe051134aacf2129ca21bd13754eaa7c8055a5ee5cd96820e9734",
+      "incidence.tsv": "9655f2d7cdab7ca557f80a364df2ddfb70fa5130cbe19688355fcbd9df77beda",
+      "menus.json": "e504b5b695740880d862c484cfca242f43a5d79554590db129ae7e7f1013fa68",
+      "residual.tsv": "2f38c5f67be818d0268bfa0c6d9352c6e45ac913c006242ee4a4ddaa80a729cb",
+      "witnesses.tsv": "b88da3a3e73e24db23bab9d4620ddea384ac6cd0a30280478209ab72ee1b2e26"
+    },
+    "scope": "Pinned height-four census, complete witness sets and menu replay. S8 remains open."
+  },
+  "odproof_latest_snapshot": "../../a223732-a223734/evidence/odproof-modal/04-linear/intake-observation.json"
+}
