@@ -1,0 +1,81 @@
+{
+  "genuine_loss": {
+    "first_gap": 255437,
+    "incoming_departures": [
+      [
+        706261,
+        500182,
+        499987
+      ],
+      [
+        706262,
+        499987,
+        499106
+      ]
+    ],
+    "loss": 854,
+    "other_new_labels": 1928,
+    "parent": 499106,
+    "positive_births": 4708,
+    "previously_seen_children": 1,
+    "record_gap": 254583,
+    "record_position": 706264,
+    "row": [
+      {
+        "child": 496409,
+        "position": 702638
+      },
+      {
+        "child": 501119,
+        "interval_births": 4708,
+        "position": 706263
+      }
+    ],
+    "table_sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b"
+  },
+  "middle_child": {
+    "altered": {
+      "actual_interval_births": [
+        0,
+        8
+      ],
+      "children": [
+        80,
+        83,
+        92
+      ],
+      "interval_demands": [
+        1,
+        7
+      ]
+    },
+    "parent": 80,
+    "positions": [
+      116,
+      117,
+      134
+    ],
+    "source": {
+      "actual_interval_births": [
+        0,
+        8
+      ],
+      "children": [
+        80,
+        82,
+        92
+      ],
+      "interval_demands": [
+        0,
+        8
+      ]
+    }
+  },
+  "row_partition": {
+    "checkpoint": 64,
+    "departures": 71,
+    "distinct_charged_pairs": 1767,
+    "last_parent": 135,
+    "parent_rows": 40
+  }
+}

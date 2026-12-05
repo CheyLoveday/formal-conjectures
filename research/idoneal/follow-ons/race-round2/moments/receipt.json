@@ -1,0 +1,69 @@
+{
+  "bounds": [
+    {
+      "nonpositive_upper": "1805351/50000000",
+      "parameters_times_10000": [
+        23471,
+        [
+          11442,
+          10165,
+          10178,
+          10098,
+          -5714,
+          -8779,
+          -3350
+        ],
+        [
+          -548,
+          -6236,
+          -2751,
+          6510,
+          -4148,
+          -9373,
+          -1854
+        ]
+      ],
+      "strict_lead_lower": "48194649/50000000",
+      "variance_source": "first-round",
+      "variance_upper": "62349/400000"
+    },
+    {
+      "nonpositive_upper": "3438499/100000000",
+      "parameters_times_10000": [
+        24283,
+        [
+          11793,
+          10235,
+          10259,
+          10248,
+          -5772,
+          -9151,
+          -3565
+        ],
+        [
+          -554,
+          -6325,
+          -3088,
+          6867,
+          -4188,
+          -9614,
+          -2215
+        ]
+      ],
+      "strict_lead_lower": "96561501/100000000",
+      "variance_source": "sharpened",
+      "variance_upper": "77785103/500000000"
+    }
+  ],
+  "census_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+  "exact_resonance_control": "rejected",
+  "scale": 4398046511104,
+  "support": {
+    "initial_block": 100,
+    "linear_block": 1299,
+    "matched_singletons": 1399,
+    "minimum_mode_margin": 27,
+    "minimum_zero_margin": 16506,
+    "positive_modes": 61945300
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "actual_record": {
+    "absent_midpoint": 0,
+    "empty": 2,
+    "excess": 32,
+    "midpoint_pairs": 0,
+    "pairs": 47,
+    "position": 80,
+    "support": 13,
+    "value": 61
+  },
+  "boundary_cases": {
+    "absent_even_midpoint": {
+      "absent_midpoint": 1,
+      "empty": 0,
+      "excess": 0,
+      "midpoint_pairs": 0,
+      "pairs": 0,
+      "support": -1
+    },
+    "empty_domain": {
+      "absent_midpoint": 0,
+      "empty": 0,
+      "excess": 0,
+      "midpoint_pairs": 0,
+      "pairs": 0,
+      "support": 0
+    },
+    "odd_excess": {
+      "absent_midpoint": 0,
+      "empty": 1,
+      "excess": 3,
+      "midpoint_pairs": 0,
+      "pairs": 4,
+      "support": 0
+    },
+    "present_even_midpoint": {
+      "absent_midpoint": 0,
+      "empty": 0,
+      "excess": 0,
+      "midpoint_pairs": 3,
+      "pairs": 3,
+      "support": 0
+    }
+  },
+  "exhaustive_histogram_target_checks": 7509,
+  "max_frequency": 3,
+  "positive_alphabet": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": {
+    "length": 64,
+    "maximum": 47,
+    "min_total_pairs_at_sums_2_to_47": 4
+  }
+}

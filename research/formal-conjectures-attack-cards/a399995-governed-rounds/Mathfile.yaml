@@ -1,0 +1,146 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "A399995-record-closure-three-rounds",
+  "claims": [
+    {
+      "lane": "official",
+      "claim": "FormalConjectures/A399995/official",
+      "revision": "906863ca7c4d55acf6f0ad17a97bf433a0b02c38848c31189ba370999da3d77a",
+      "scope": "universal"
+    },
+    {
+      "lane": "five",
+      "claim": "FormalConjectures/A399995/five",
+      "revision": "9b947257cad6c780a7239aa22d30dbe37d396c7cb284dc78d5f4c21d425aff94",
+      "scope": "universal"
+    },
+    {
+      "lane": "nine",
+      "claim": "FormalConjectures/A399995/nine",
+      "revision": "67f5259a95f6bd3753541f96cbff3947fcc71cbc1b3bc8d3ccb08041ff2283ae",
+      "scope": "universal"
+    },
+    {
+      "lane": "slots",
+      "claim": "FormalConjectures/A399995/slots",
+      "revision": "22a08960e81064321e8181abe0bc9c8f4244a7f5736f585ebff52ddf3f6d26c5",
+      "scope": "universal"
+    },
+    {
+      "lane": "history",
+      "claim": "FormalConjectures/A399995/history",
+      "revision": "fea4ebabfe43112a5d6392e21460e3659836dbd5d6f4e11353b0654554802dc4",
+      "scope": "universal"
+    },
+    {
+      "lane": "five-history",
+      "claim": "FormalConjectures/A399995/five-history",
+      "revision": "f1d3a5e152a03ea18a17a7821a5f1ac69076dc2764c5a2183ab32ff5d7186e08",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/seed-64.json.gz": {
+      "bytes": 1206,
+      "sha256": "623ce5ac38817f03d6e5b6e6379055e9fa8dfb8f517a49e157b4093195a8c600"
+    },
+    "inputs/399995.lean": {
+      "bytes": 3929,
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "inputs/seed-16384.json.gz": {
+      "bytes": 289517,
+      "sha256": "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2"
+    },
+    "inputs/board.json": {
+      "bytes": 6966,
+      "sha256": "f8ae6de43614c410343e92d8897da234c5474738f0b27a7f7e15e87f844c07f4"
+    },
+    "inputs/seed-512.json.gz": {
+      "bytes": 12242,
+      "sha256": "42c0d92a97d7cd4fa280d70332acfb37ae6a27d5cdb513fc22317db4d79d3821"
+    },
+    "inputs/import.json": {
+      "bytes": 1551,
+      "sha256": "9aa9d1fdcae5880cc966ee8ffdcbdca1456fe4ea5ddcbcc1019241f3afa10f82"
+    },
+    "inputs/deferred-history.json": {
+      "bytes": 1928,
+      "sha256": "bf81ff0f9f61163d77f5d2658df04bc400c9ec1a16609fbb3538ec6a175f513a"
+    },
+    "inputs/check_seed_certificates.py": {
+      "bytes": 5041,
+      "sha256": "1e8ebdcc8c7547b73b9cc5d5b8ba6701f9ee5e3e3e558bb8af2921d1f8b619b8"
+    },
+    "inputs/statements.json": {
+      "bytes": 897,
+      "sha256": "bc036cbb0a6b072b4d2c57f3fefadbc9ef45235943d8c3eb545ea8423b5a5f61"
+    },
+    "PLAN.md": {
+      "bytes": 3054,
+      "sha256": "a420adc8f15c03da1d8fce9f41c8f6be25a921d15454c23df5e8cea7482bca13"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "9eff2f0c9a99a20a3509096edee655025c1c44f1",
+      "path": "FormalConjectures/OEIS/399995.lean",
+      "member": "inputs/399995.lean",
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "allocation": {
+      "id": "A399995-record-closure-plan-6f6f051",
+      "authority_sha256": "ddf6cdb9950c62e97f9bf3b3164b9af5954142930483d06d7003fc8f9fe1417c"
+    },
+    "cards": [
+      {
+        "id": "record-slots",
+        "round": "record-coverage",
+        "obligation": "slots",
+        "gap": "open_premise",
+        "route": "complementary positive pairs",
+        "representation": "Exact ordered recurrence and complement slots for each newly exposed target.",
+        "preservation": "Keep parent times, distinct positions, positive sums and actual versus relaxed source membership.",
+        "method": "Reconstruct the exact slot balance and the necessary first uncovered crossing; independently replay seed witnesses and challenge the two relaxed families.",
+        "inputs": [
+          "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+          "1e8ebdcc8c7547b73b9cc5d5b8ba6701f9ee5e3e3e558bb8af2921d1f8b619b8",
+          "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+          "42c0d92a97d7cd4fa280d70332acfb37ae6a27d5cdb513fc22317db4d79d3821",
+          "623ce5ac38817f03d6e5b6e6379055e9fa8dfb8f517a49e157b4093195a8c600",
+          "9aa9d1fdcae5880cc966ee8ffdcbdca1456fe4ea5ddcbcc1019241f3afa10f82",
+          "a420adc8f15c03da1d8fce9f41c8f6be25a921d15454c23df5e8cea7482bca13",
+          "bc036cbb0a6b072b4d2c57f3fefadbc9ef45235943d8c3eb545ea8423b5a5f61",
+          "bf81ff0f9f61163d77f5d2658df04bc400c9ec1a16609fbb3538ec6a175f513a",
+          "f8ae6de43614c410343e92d8897da234c5474738f0b27a7f7e15e87f844c07f4"
+        ],
+        "conclusions": [
+          "slots"
+        ],
+        "adverse": "Check parity, the empty midpoint, sums above the maximum, actual 64-term seed, two relaxed outputs and target 183.",
+        "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+        "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+        "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "representation_collision",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}

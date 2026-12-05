@@ -1,0 +1,12 @@
+{
+  "centers_sha256": "8fe0a6005d42db3728b818e3df7d55aa7fe7b6a0c711916128cf25ae5f9368b8",
+  "coefficient_heights": {
+    "16": 300364446556142048787,
+    "24": 9696068458189,
+    "32": 1453561151,
+    "8": 3849755628678243394708632431902040419474382
+  },
+  "controls": "dependent spectrum and proper sublattice rejected",
+  "dyadic_bits": 1152,
+  "low_sum_W1_upper_trillionths": 14274
+}

@@ -1,0 +1,34 @@
+{
+  "card": {
+    "id": "child-6f7886bb8a69a397dbdbcd87b974162205f6c3f880ddcffd2e9138c2012c5b66",
+    "round": "followup-fa3eb1e512c6566464127fa4",
+    "obligation": "history",
+    "gap": "open_premise",
+    "route": "blocked_route",
+    "representation": "Exact A399995 multiplicity and chronology coordinates",
+    "preservation": "Actual source retained; relaxed models separately labelled; positional pairs counted exactly",
+    "method": "Develop an alternative mathematical argument.",
+    "inputs": [
+      "85027c68264e8a462e30ee799dea156d03715a9ae004a8a83ef939a17b27bf44",
+      "dfa0eb0130a9d194799604a7fe28361c787c1162a993fb7cfd6f0f7524a26ab5"
+    ],
+    "conclusions": [
+      "history"
+    ],
+    "adverse": "The specified family defeats current halfguard plus one incoming legal edge; two incoming halfguarded edges exclude this family, but selected filler ordering fails row monotonicity. A bounded source-realisation or refined-state search remains unperformed.",
+    "stop": "One decisive reduction or witness within the declared finite domain",
+    "reentry": "Propagate reviewed finding and its exact evidence digest",
+    "return_contract": "Ordinary proof or exact witness with scopes; universal target stays open",
+    "seconds": 1800,
+    "parent": "CTRL-C1-ADVERSE-v1"
+  },
+  "finding": {
+    "kind": "blocked_route",
+    "claim": "history",
+    "detail": "The specified family defeats current halfguard plus one incoming legal edge; two incoming halfguarded edges exclude this family, but selected filler ordering fails row monotonicity. A bounded source-realisation or refined-state search remains unperformed."
+  },
+  "return_sha256": "dfa0eb0130a9d194799604a7fe28361c787c1162a993fb7cfd6f0f7524a26ab5",
+  "depth": 1,
+  "execution_status": "DEFERRED",
+  "controller_reason": "Deferred after a decisive obstruction; no evidence yet that deeper guard search pays more than the two composition checks."
+}

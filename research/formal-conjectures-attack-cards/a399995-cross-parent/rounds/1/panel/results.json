@@ -1,0 +1,299 @@
+{
+  "controls": [
+    "reversed overlap",
+    "equal-label midpoint",
+    "tag versus slot",
+    "late endpoint"
+  ],
+  "counts": {
+    "slots-rank1": {
+      "arrivals": 8700,
+      "both_alone_fail_but_union_passes": 254,
+      "incoming_pass": 1958,
+      "overlap_nonempty": 65,
+      "predecessor_pass": 3407,
+      "same_parent": 39,
+      "union_fails": 4211,
+      "union_pass": 4489
+    },
+    "slots-rank2": {
+      "arrivals": 4772,
+      "both_alone_fail_but_union_passes": 3,
+      "incoming_pass": 1750,
+      "overlap_nonempty": 35,
+      "predecessor_pass": 2307,
+      "same_parent": 23,
+      "union_fails": 1837,
+      "union_pass": 2935
+    },
+    "tagged-rank1": {
+      "arrivals": 8700,
+      "both_alone_fail_but_union_passes": 880,
+      "incoming_pass": 799,
+      "overlap_nonempty": 39,
+      "predecessor_pass": 1568,
+      "same_parent": 39,
+      "union_fails": 5613,
+      "union_pass": 3087
+    },
+    "tagged-rank2": {
+      "arrivals": 4772,
+      "both_alone_fail_but_union_passes": 85,
+      "incoming_pass": 1421,
+      "overlap_nonempty": 23,
+      "predecessor_pass": 1845,
+      "same_parent": 23,
+      "union_fails": 2138,
+      "union_pass": 2634
+    }
+  },
+  "examples": {
+    "slots-rank1/at108": {
+      "all_positive_pair_count": 64,
+      "incoming_pairs": [
+        [
+          4,
+          106
+        ],
+        [
+          5,
+          106
+        ],
+        [
+          31,
+          97
+        ]
+      ],
+      "incoming_parent": 67,
+      "index": 108,
+      "rank": 1,
+      "second_pairs": [
+        [
+          23,
+          96
+        ],
+        [
+          23,
+          105
+        ],
+        [
+          23,
+          107
+        ],
+        [
+          34,
+          96
+        ],
+        [
+          34,
+          105
+        ],
+        [
+          34,
+          107
+        ]
+      ],
+      "second_parent": 83,
+      "threshold": 4,
+      "value": 85
+    },
+    "slots-rank1/failure": {
+      "all_positive_pair_count": 41,
+      "incoming_pairs": [],
+      "incoming_parent": 50,
+      "index": 70,
+      "rank": 1,
+      "second_pairs": [
+        [
+          3,
+          69
+        ]
+      ],
+      "second_parent": 48,
+      "threshold": 4,
+      "value": 51
+    },
+    "slots-rank1/strict_gain": {
+      "all_positive_pair_count": 55,
+      "incoming_pairs": [
+        [
+          22,
+          83
+        ],
+        [
+          24,
+          83
+        ]
+      ],
+      "incoming_parent": 63,
+      "index": 92,
+      "rank": 1,
+      "second_pairs": [
+        [
+          7,
+          82
+        ],
+        [
+          7,
+          91
+        ]
+      ],
+      "second_parent": 64,
+      "threshold": 4,
+      "value": 66
+    },
+    "slots-rank2/failure": {
+      "all_positive_pair_count": 59,
+      "incoming_pairs": [],
+      "incoming_parent": 61,
+      "index": 81,
+      "rank": 2,
+      "second_pairs": [],
+      "second_parent": 49,
+      "threshold": 2,
+      "value": 49
+    },
+    "slots-rank2/strict_gain": {
+      "all_positive_pair_count": 3333,
+      "incoming_pairs": [
+        [
+          143,
+          4648
+        ]
+      ],
+      "incoming_parent": 3287,
+      "index": 4860,
+      "rank": 2,
+      "second_pairs": [
+        [
+          15,
+          4718
+        ]
+      ],
+      "second_parent": 3252,
+      "threshold": 2,
+      "value": 3274
+    },
+    "tagged-rank1/at108": {
+      "all_positive_pair_count": 64,
+      "incoming_pairs": [
+        [
+          4,
+          106
+        ],
+        [
+          5,
+          106
+        ],
+        [
+          31,
+          97
+        ]
+      ],
+      "incoming_parent": 67,
+      "index": 108,
+      "rank": 1,
+      "second_pairs": [
+        [
+          23,
+          107
+        ],
+        [
+          34,
+          107
+        ]
+      ],
+      "second_parent": 83,
+      "threshold": 4,
+      "value": 85
+    },
+    "tagged-rank1/failure": {
+      "all_positive_pair_count": 44,
+      "incoming_pairs": [],
+      "incoming_parent": 44,
+      "index": 66,
+      "rank": 1,
+      "second_pairs": [
+        [
+          6,
+          65
+        ],
+        [
+          8,
+          65
+        ]
+      ],
+      "second_parent": 46,
+      "threshold": 4,
+      "value": 48
+    },
+    "tagged-rank1/strict_gain": {
+      "all_positive_pair_count": 50,
+      "incoming_pairs": [
+        [
+          4,
+          80
+        ],
+        [
+          5,
+          80
+        ]
+      ],
+      "incoming_parent": 49,
+      "index": 82,
+      "rank": 1,
+      "second_pairs": [
+        [
+          22,
+          81
+        ],
+        [
+          24,
+          81
+        ]
+      ],
+      "second_parent": 61,
+      "threshold": 4,
+      "value": 63
+    },
+    "tagged-rank2/failure": {
+      "all_positive_pair_count": 59,
+      "incoming_pairs": [],
+      "incoming_parent": 61,
+      "index": 81,
+      "rank": 2,
+      "second_pairs": [],
+      "second_parent": 49,
+      "threshold": 2,
+      "value": 49
+    },
+    "tagged-rank2/strict_gain": {
+      "all_positive_pair_count": 349,
+      "incoming_pairs": [
+        [
+          62,
+          440
+        ]
+      ],
+      "incoming_parent": 313,
+      "index": 509,
+      "rank": 2,
+      "second_pairs": [
+        [
+          37,
+          508
+        ]
+      ],
+      "second_parent": 383,
+      "threshold": 2,
+      "value": 337
+    }
+  },
+  "first_arrival_position": 65,
+  "last_arrival_position": 16384,
+  "lower_threshold_by_rank": [
+    4,
+    2
+  ],
+  "source_sha256": "9c186d1900fcd737401daba281ec741ea371defde181f1bb164b68cbb8f87d3f"
+}

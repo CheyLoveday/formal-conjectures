@@ -1,0 +1,4 @@
+Erdos137.erdos_137, four factors, upstream 9eff2f0c9a99a20a3509096edee655025c1c44f1.
+Upstream declaration file SHA-256 aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c.
+For the fixed D=6 curve y^2=x(x-6)(x-54), reconcile the signed affine integral-point roster with the pinned Cremona catalogue and test every point for a positive start satisfying P(n)=6v^2 and 6|v.
+Catalogue commit 25cec5ecfec8b9f016eb1631ac633194c2bed39f, integral-point and all-curves rows at line 2653.

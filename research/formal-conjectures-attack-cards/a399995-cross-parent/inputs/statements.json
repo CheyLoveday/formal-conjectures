@@ -1,0 +1,8 @@
+{
+  "five": "For every positive index of A399995, the term differs from 5.",
+  "nine": "For every positive index of A399995, the term differs from 9.",
+  "official": "For every positive index of A399995, the term differs from 5 and 9.",
+  "cross": "For any finite prefix and positive target the union of earlier positive positional witnesses from selected predecessor rows is a lower bound for the full positive pair count, with repeated references to a single position pair counted once.",
+  "excursion": "Between two visits the positive pair count is the disjoint sum of frozen pairs, old-new pairs and new-new pairs. Distinct earlier parents may contribute witnesses to any of these sets.",
+  "survivors": "Exclude both remaining ways a genuine future departure can equal five."
+}

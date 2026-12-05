@@ -1,0 +1,114 @@
+{
+  "relaxed": [
+    {
+      "first_child": 2,
+      "supplier": 180,
+      "target": 181,
+      "free_label_for_exact_supplier": [
+        174
+      ],
+      "cost_at_that_label": 1,
+      "frozen_pair_count_at_supplier": 160,
+      "required_increment": 21,
+      "largest_safe_increment": 79,
+      "nonnegative_supplier_deficit_and_sparse_return": [
+        [
+          4,
+          58
+        ]
+      ],
+      "filler_copies_of_six": 16,
+      "filler_high_label": 176,
+      "filler_high_copies": 79,
+      "genuine_seed": 64
+    },
+    {
+      "first_child": 2,
+      "supplier": 180,
+      "target": 181,
+      "free_label_for_exact_supplier": [
+        174
+      ],
+      "cost_at_that_label": 1,
+      "frozen_pair_count_at_supplier": 80,
+      "required_increment": 101,
+      "largest_safe_increment": 39,
+      "nonnegative_supplier_deficit_and_sparse_return": [],
+      "filler_copies_of_six": 96,
+      "filler_high_label": 176,
+      "filler_high_copies": 39,
+      "genuine_seed": 64
+    },
+    {
+      "first_child": 3,
+      "supplier": 176,
+      "target": 181,
+      "free_label_for_exact_supplier": [
+        170
+      ],
+      "cost_at_that_label": 1,
+      "frozen_pair_count_at_supplier": 160,
+      "required_increment": 21,
+      "largest_safe_increment": 79,
+      "nonnegative_supplier_deficit_and_sparse_return": [
+        [
+          4,
+          58
+        ]
+      ],
+      "filler_copies_of_six": 16,
+      "filler_high_label": 172,
+      "filler_high_copies": 79,
+      "genuine_seed": 64
+    },
+    {
+      "first_child": 3,
+      "supplier": 176,
+      "target": 181,
+      "free_label_for_exact_supplier": [
+        170
+      ],
+      "cost_at_that_label": 1,
+      "frozen_pair_count_at_supplier": 80,
+      "required_increment": 101,
+      "largest_safe_increment": 39,
+      "nonnegative_supplier_deficit_and_sparse_return": [],
+      "filler_copies_of_six": 96,
+      "filler_high_label": 172,
+      "filler_high_copies": 39,
+      "genuine_seed": 64
+    }
+  ],
+  "genuine": {
+    "first": 183,
+    "second": 215,
+    "s": 126,
+    "p": 119,
+    "free_position": 208,
+    "observed": 113,
+    "baseline_supplier": 122,
+    "baseline_return": 120,
+    "eligible_labels_and_costs": [
+      [
+        14,
+        1
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        39,
+        3
+      ],
+      [
+        52,
+        1
+      ],
+      [
+        113,
+        3
+      ]
+    ]
+  }
+}

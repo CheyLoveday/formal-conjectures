@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 480,
+    "total_attempts": 3,
+    "total_seconds": 1440
+  },
+  "campaign": "a399995-first-visits",
+  "claims": [
+    {
+      "claim": "A399995/record-gap-seven",
+      "lane": "first-visits",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    },
+    {
+      "claim": "A399995/record-gap-fifteen",
+      "lane": "repeat-counts",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    },
+    {
+      "claim": "OeisA399995.five_and_nine_never_occur",
+      "lane": "first-failure",
+      "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "scope.json": {
+      "bytes": 941,
+      "sha256": "5420e1f3fe2ed8dc1bb5ecaf325d3849b619ce55baddb6bc754f260b0ca1629d"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

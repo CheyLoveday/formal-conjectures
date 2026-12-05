@@ -1,0 +1,7 @@
+{
+  "admitted": [
+    "c582e7037f65fefc784758bb4f2e3e784adbf0e2d80d20ea874436d4986c99dd"
+  ],
+  "campaign_sha256": "6efba43412d8df7863944c337f5fa99af9c7e228af2ec63a68283b3b259247ac",
+  "schema": "snakemath/admissions-v1"
+}

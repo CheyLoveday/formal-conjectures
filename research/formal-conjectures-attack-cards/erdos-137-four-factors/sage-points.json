@@ -1,0 +1,60 @@
+{
+  "sage_version": "10.9",
+  "elliptic_curve_proof": true,
+  "label": "576i3",
+  "model": [
+    0,
+    -60,
+    0,
+    324,
+    0
+  ],
+  "rank": 1,
+  "basis": [
+    [
+      4,
+      20
+    ]
+  ],
+  "basis_certified": true,
+  "rank_and_basis_use_database": false,
+  "torsion_order": 4,
+  "affine_integral_points": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      -20
+    ],
+    [
+      4,
+      20
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      54,
+      0
+    ],
+    [
+      81,
+      -405
+    ],
+    [
+      81,
+      405
+    ],
+    [
+      150,
+      -1440
+    ],
+    [
+      150,
+      1440
+    ]
+  ]
+}

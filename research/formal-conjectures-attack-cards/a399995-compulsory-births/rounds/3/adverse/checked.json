@@ -1,0 +1,402 @@
+{
+  "census": [
+    {
+      "horizon": 256,
+      "omission_budget": 2,
+      "inspected_prefixes": 292194,
+      "minimum_assigned_child": 2,
+      "exact_rank_one": 0,
+      "exact_rank_two": 0
+    },
+    {
+      "horizon": 256,
+      "omission_budget": 4,
+      "inspected_prefixes": 118288902,
+      "minimum_assigned_child": 2,
+      "exact_rank_one": 8,
+      "exact_rank_two": 0
+    },
+    {
+      "horizon": 80,
+      "omission_budget": 5,
+      "inspected_prefixes": 600553,
+      "minimum_assigned_child": 2,
+      "exact_rank_one": 18,
+      "exact_rank_two": 1
+    },
+    {
+      "horizon": 100,
+      "omission_budget": 3,
+      "inspected_prefixes": 85824,
+      "minimum_assigned_child": 2,
+      "exact_rank_one": 1,
+      "exact_rank_two": 0
+    }
+  ],
+  "witnesses": [
+    {
+      "rank": 1,
+      "length": 39,
+      "parent": 39,
+      "terminal_positions": [
+        [
+          22,
+          34
+        ],
+        [
+          22,
+          37
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "genuine_same_position": 22,
+      "first_different_term": 20,
+      "final_deficits": {
+        "10": 1,
+        "13": 1,
+        "23": 1
+      },
+      "jumps": [
+        {
+          "departure": 19,
+          "parent": 10,
+          "previous": 14,
+          "jump": 1,
+          "births": [
+            [
+              6,
+              16
+            ],
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "departure": 24,
+          "parent": 13,
+          "previous": 18,
+          "jump": 1,
+          "births": [
+            [
+              7,
+              19
+            ]
+          ]
+        },
+        {
+          "departure": 37,
+          "parent": 23,
+          "previous": 34,
+          "jump": 1,
+          "births": [
+            [
+              9,
+              36
+            ],
+            [
+              10,
+              36
+            ],
+            [
+              13,
+              36
+            ],
+            [
+              16,
+              36
+            ]
+          ]
+        }
+      ],
+      "number_of_positional_masks": 8,
+      "representative_masks": [
+        [
+          6,
+          16,
+          10
+        ],
+        [
+          7,
+          19,
+          13
+        ],
+        [
+          9,
+          36,
+          23
+        ]
+      ],
+      "deleting_one_mask": [
+        {
+          "deleted": [
+            6,
+            16,
+            10
+          ],
+          "first_different_term": 20,
+          "child_at_original_deadline": 27,
+          "remaining_deficits": {
+            "13": 1
+          }
+        },
+        {
+          "deleted": [
+            7,
+            19,
+            13
+          ],
+          "first_different_term": 25,
+          "child_at_original_deadline": 25,
+          "remaining_deficits": {
+            "10": 1
+          }
+        },
+        {
+          "deleted": [
+            9,
+            36,
+            23
+          ],
+          "first_different_term": 38,
+          "child_at_original_deadline": 19,
+          "remaining_deficits": {
+            "10": 1,
+            "13": 1
+          }
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "length": 65,
+      "parent": 70,
+      "terminal_positions": [
+        [
+          31,
+          51
+        ]
+      ],
+      "genuine_same_position": 44,
+      "first_different_term": 22,
+      "final_deficits": {
+        "8": 1,
+        "11": 1,
+        "15": 3
+      },
+      "jumps": [
+        {
+          "departure": 21,
+          "parent": 8,
+          "previous": 11,
+          "jump": 1,
+          "births": [
+            [
+              3,
+              12
+            ],
+            [
+              4,
+              13
+            ],
+            [
+              4,
+              16
+            ],
+            [
+              5,
+              13
+            ],
+            [
+              5,
+              16
+            ]
+          ]
+        },
+        {
+          "departure": 24,
+          "parent": 15,
+          "previous": 20,
+          "jump": 1,
+          "births": [
+            [
+              4,
+              22
+            ],
+            [
+              4,
+              23
+            ],
+            [
+              5,
+              22
+            ],
+            [
+              5,
+              23
+            ],
+            [
+              12,
+              21
+            ]
+          ]
+        },
+        {
+          "departure": 37,
+          "parent": 15,
+          "previous": 24,
+          "jump": 1,
+          "births": [
+            [
+              3,
+              25
+            ],
+            [
+              4,
+              30
+            ],
+            [
+              5,
+              30
+            ],
+            [
+              7,
+              27
+            ]
+          ]
+        },
+        {
+          "departure": 44,
+          "parent": 15,
+          "previous": 40,
+          "jump": 1,
+          "births": [
+            [
+              12,
+              43
+            ]
+          ]
+        },
+        {
+          "departure": 47,
+          "parent": 11,
+          "previous": 15,
+          "jump": 1,
+          "births": [
+            [
+              3,
+              19
+            ],
+            [
+              3,
+              34
+            ],
+            [
+              7,
+              21
+            ],
+            [
+              7,
+              43
+            ]
+          ]
+        }
+      ],
+      "number_of_positional_masks": 400,
+      "representative_masks": [
+        [
+          3,
+          12,
+          8
+        ],
+        [
+          4,
+          22,
+          15
+        ],
+        [
+          3,
+          25,
+          15
+        ],
+        [
+          12,
+          43,
+          15
+        ],
+        [
+          3,
+          19,
+          11
+        ]
+      ],
+      "deleting_one_mask": [
+        {
+          "deleted": [
+            3,
+            12,
+            8
+          ],
+          "first_different_term": 22,
+          "child_at_original_deadline": 44,
+          "remaining_deficits": {}
+        },
+        {
+          "deleted": [
+            4,
+            22,
+            15
+          ],
+          "first_different_term": 25,
+          "child_at_original_deadline": 46,
+          "remaining_deficits": {
+            "8": 1
+          }
+        },
+        {
+          "deleted": [
+            3,
+            25,
+            15
+          ],
+          "first_different_term": 38,
+          "child_at_original_deadline": 45,
+          "remaining_deficits": {
+            "8": 1,
+            "15": 1
+          }
+        },
+        {
+          "deleted": [
+            12,
+            43,
+            15
+          ],
+          "first_different_term": 45,
+          "child_at_original_deadline": 55,
+          "remaining_deficits": {
+            "8": 1,
+            "15": 2
+          }
+        },
+        {
+          "deleted": [
+            3,
+            19,
+            11
+          ],
+          "first_different_term": 48,
+          "child_at_original_deadline": 34,
+          "remaining_deficits": {
+            "8": 1,
+            "15": 3
+          }
+        }
+      ]
+    }
+  ]
+}

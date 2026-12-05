@@ -1,0 +1,11 @@
+{
+  "compute_budget_seconds": 480,
+  "oeis_gzip_sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b",
+  "panel": "official prefix positions 1 through 1000000, all post-seed records; finite computing only",
+  "parent_attack_card": "06c96055ebf81d13af6bc4c3e0ed32b6e5fa1d1f",
+  "source_revision": "4a79bdd806e91fa43e1c941ed45da245305c145e",
+  "source_sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+  "stop": "universal proof, genuine forbidden term, or bounded mathematical and computation report with the exact missing implication",
+  "target": "OeisA399995.five_and_nine_never_occur",
+  "work": "Analyze repeat counts and first-failure conditions on the actual orbit. Test chronological and multiplicity inequalities at the post-64 records. Recheck any proposed decisive arithmetic with an independent formula and adverse controls. Exploratory estimates may fail."
+}

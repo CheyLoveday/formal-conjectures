@@ -1,0 +1,86 @@
+{
+  "plan_commit": "3c28496c7c21e79578686d14dc9a17a0c2fa4494",
+  "snakemath_revision": "cea4f8351ea8feb9d4461f35c7393e1a712222ac",
+  "campaign_sha256": "b57bf26587dc42d7f83632aeaa06e09dce50e2dd3d9ceb72ad8e0cdc68b07c74",
+  "packet_sha256": "cac7598a62c7c22b5d2c9aded542474a2592c5c48bb8516141352feae7b84b15",
+  "runs": [
+    {
+      "round": 1,
+      "card": "compulsory-birth",
+      "flags": [
+        "--round",
+        "last-departures"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "10cf796536f61d588dfe2263412dc1722d37b13fa7b3ae2c6d310647c5f0acf8",
+      "children": [
+        "child-de0029b221b6198f1e5ee8ad79325da0bdd9b920cd1064c77d0116352c0fbf1b"
+      ],
+      "outputs": {
+        "assessment.json": "7a048ad82d45b1a5213d8f977a40f384b36bd8e2c1d7317c706b68153a24a8bd",
+        "plan.json": "f6a4da5aca6718882a57e9eec71b7a03032943767196f4d9d21ff3d99e662ea8",
+        "research.zip": "6018e9d3452793465b6f1bb5b8e964d4cf0b6e2f90407846a58d6f941fcd5078"
+      }
+    },
+    {
+      "round": 2,
+      "card": "child-de0029b221b6198f1e5ee8ad79325da0bdd9b920cd1064c77d0116352c0fbf1b",
+      "flags": [
+        "--advance"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "b1b52b9825d2230d4f212c1fd861ac55f2b99410aef6ea847bf161d42d08c332",
+      "children": [
+        "child-2aa3feef4354e2175e90d6896fc9c1781ce481d5ed8f66428bc22eaa8dbb38a3"
+      ],
+      "outputs": {
+        "assessment.json": "7a048ad82d45b1a5213d8f977a40f384b36bd8e2c1d7317c706b68153a24a8bd",
+        "plan.json": "e63336b2b475eb50d14027599eec07fc3cad74104deeb7a2c624d2f5f9049dbb",
+        "research.zip": "74d5816293ebdf9983dbbdc38765873c323c04cfeefde6b61eafedff9734a43f"
+      }
+    },
+    {
+      "round": 3,
+      "card": "child-2aa3feef4354e2175e90d6896fc9c1781ce481d5ed8f66428bc22eaa8dbb38a3",
+      "flags": [
+        "--advance"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "fa16f473364faa940e2b108a2f04a3844f5f8386973f7956ecf14a66b39a82ae",
+      "children": [],
+      "outputs": {
+        "assessment.json": "7a048ad82d45b1a5213d8f977a40f384b36bd8e2c1d7317c706b68153a24a8bd",
+        "plan.json": "681ebd23844e58823fc5357270f1e05cd7f21177e92c1c744c7be5b68264ee54",
+        "research.zip": "cac7598a62c7c22b5d2c9aded542474a2592c5c48bb8516141352feae7b84b15"
+      }
+    }
+  ],
+  "universal_five": "OPEN",
+  "universal_nine": "OPEN"
+}

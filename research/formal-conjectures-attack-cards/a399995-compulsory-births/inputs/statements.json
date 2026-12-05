@@ -1,0 +1,7 @@
+{
+  "five": "For every positive index of A399995, the term differs from 5.",
+  "nine": "For every positive index of A399995, the term differs from 9.",
+  "official": "For every positive index of A399995, the term differs from 5 and 9.",
+  "births": "At the last completed departure of each selected positive parent, old pairs and compulsory positive pairs born since a checkpoint give a lower bound for that parent's exact child, counting each position pair once and including the two zero partners per visit. A proposed child below this bound leaves a positive final deficit.",
+  "localization": "Every ordered candidate for a first 5 in the stated monotone deficit class has a compulsory positive deficit detected by a proper restriction of the last-departure tests."
+}

@@ -1,0 +1,102 @@
+{
+  "coarse_one": {
+    "attaining_indices": [
+      51
+    ],
+    "competitors": 3129,
+    "first_witness": {
+      "absolute_grid_residual": 277609,
+      "denominator": 548044,
+      "index": 51,
+      "left": [
+        3063,
+        50941
+      ],
+      "numerator": 32953,
+      "radius_units": 580997,
+      "right": [
+        29890,
+        497103
+      ]
+    },
+    "minimum_compatible_denominator": 548044,
+    "next_competitor_denominator": 1234645
+  },
+  "farey_table_sha256": "92ce5086d8dce53b455c5efa08af32b5cd5daa1a5b804c5648b60e5d9da19ce7",
+  "fine_bits": 256,
+  "fine_one": {
+    "attaining_indices": [
+      129
+    ],
+    "competitors": 3129,
+    "first_witness": {
+      "absolute_grid_residual": 10051035191287988767554689340694797970,
+      "denominator": 65922662871381649324737538388517234423,
+      "index": 129,
+      "left": [
+        1715307473138889427285618149100070479,
+        59062624934216925176826186179472659846
+      ],
+      "numerator": 1914537939999123546776056537843245983,
+      "radius_units": 67837200811380772871513594926360480406,
+      "right": [
+        199230466860234119490438388743175504,
+        6860037937164724147911352209044574577
+      ]
+    },
+    "minimum_compatible_denominator": 65922662871381649324737538388517234423,
+    "next_competitor_denominator": 130529712365180289187803007395413592378
+  },
+  "fine_sha256": "9b99791d70911f248691fd07b6a2697c92736f59552831783dba7b69398f6ba6",
+  "global": {
+    "census_alone_global_one": 498,
+    "census_alone_global_two_positive": 499,
+    "hardy_abs_lower": "2^-40",
+    "known_zero_control": "rejected",
+    "one_checks": {
+      "enclosures": 10163,
+      "negative": 5078,
+      "positive": 5085
+    },
+    "one_k_cap": 4096,
+    "two_positive_checks": {
+      "enclosures": 8402,
+      "negative": 4115,
+      "positive": 4287
+    },
+    "two_positive_k_cap": 544
+  },
+  "parent_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+  "positive_zero_count": 3130,
+  "seed_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+  "two": {
+    "cap": 640,
+    "discarded_margin_lower": 13240206660640,
+    "mixed": {
+      "candidate_pairs": 4608598991,
+      "hits": 0,
+      "margin_units": 1386,
+      "witness_k_i_j_a_b_distance": [
+        375,
+        2667,
+        686,
+        52,
+        -163,
+        1976
+      ]
+    },
+    "plus": {
+      "candidate_pairs": 46238964,
+      "hits": 0,
+      "margin_units": 172751,
+      "witness_k_i_j_a_b_distance": [
+        386,
+        14,
+        2153,
+        4,
+        1,
+        173142
+      ]
+    }
+  }
+}

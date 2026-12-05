@@ -1,0 +1,57 @@
+{
+  "budget": {
+    "per_lane": 4,
+    "seconds_per_attempt": 14400,
+    "total_attempts": 20,
+    "total_seconds": 288000
+  },
+  "campaign": "Ordinary-mod-four-single-ordinate-intake",
+  "claims": [
+    {
+      "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+      "lane": "existence",
+      "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/questions/integral",
+      "lane": "integral",
+      "revision": "0dd5a54365795de4bb889bfad64706d4073e8326a9c33b4ee416f92de8d01883",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/questions/arithmetic",
+      "lane": "arithmetic",
+      "revision": "32c8586555fb7613961b0f84976b6d0d8c62b99b18ec68ddfb0661fadaa4dd5b",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/questions/analytic",
+      "lane": "analytic",
+      "revision": "7abf39261b4c51c4ffc5bfa297f0bb44680a249f5fa78722c89b7c716e92ecdc",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/questions/concentration",
+      "lane": "concentration",
+      "revision": "ef7ce30c330878dd2210bc5c16d25028f764a9f16d5a034e1da59f2a0efb5fb4",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/modfour.json": {
+      "bytes": 733,
+      "sha256": "95303c79484e1e2b9ec1a6b8b14397152bbca0c16d656e11105da8f0539884fa"
+    },
+    "inputs/questions.json": {
+      "bytes": 562,
+      "sha256": "16c5903c5836164178132e42a1c1381db9fd432c4189d1de3b3fc1111991cbd4"
+    },
+    "inputs/round2.zip": {
+      "bytes": 670223,
+      "sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

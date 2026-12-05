@@ -1,0 +1,866 @@
+[
+  {
+    "actual_underpayment": [
+      [
+        16704,
+        16896,
+        16897
+      ]
+    ],
+    "checked_n_rosters_containing_p": 1,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 50317,
+    "hidden_donor": 16657,
+    "left_certificate": [
+      16128,
+      16704
+    ],
+    "mode": 1,
+    "n": 1,
+    "p": 16704,
+    "right_certificate": [
+      16657,
+      16704
+    ],
+    "rows": 4,
+    "s": 16896,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 2
+  },
+  {
+    "actual_underpayment": [
+      [
+        16742,
+        16934,
+        16935
+      ]
+    ],
+    "checked_n_rosters_containing_p": 1,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 82965,
+    "hidden_donor": 16695,
+    "left_certificate": [
+      16166,
+      16742
+    ],
+    "mode": 2,
+    "n": 1,
+    "p": 16742,
+    "right_certificate": [
+      16695,
+      16742
+    ],
+    "rows": 9,
+    "s": 21556,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 2
+  },
+  {
+    "actual_underpayment": [
+      [
+        16704,
+        16896,
+        16897
+      ]
+    ],
+    "checked_n_rosters_containing_p": 1,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 104062,
+    "hidden_donor": 16657,
+    "left_certificate": [
+      16128,
+      16704
+    ],
+    "mode": 3,
+    "n": 1,
+    "p": 16704,
+    "right_certificate": [
+      16657,
+      16704
+    ],
+    "rows": 9,
+    "s": 21510,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 2
+  },
+  {
+    "actual_underpayment": [
+      [
+        21696,
+        21888,
+        21889
+      ]
+    ],
+    "checked_n_rosters_containing_p": 5,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 107529,
+    "hidden_donor": 21649,
+    "left_certificate": [
+      20736,
+      20928,
+      21696
+    ],
+    "mode": 1,
+    "n": 2,
+    "p": 21696,
+    "right_certificate": [
+      21312,
+      21649,
+      21696
+    ],
+    "rows": 6,
+    "s": 21888,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 3
+  },
+  {
+    "actual_underpayment": [
+      [
+        21777,
+        21969,
+        21970
+      ]
+    ],
+    "checked_n_rosters_containing_p": 10,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 149799,
+    "hidden_donor": 21730,
+    "left_certificate": [
+      20817,
+      21009,
+      21777
+    ],
+    "mode": 2,
+    "n": 2,
+    "p": 21777,
+    "right_certificate": [
+      21393,
+      21730,
+      21777
+    ],
+    "rows": 11,
+    "s": 27758,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 3
+  },
+  {
+    "actual_underpayment": [
+      [
+        21696,
+        21888,
+        21889
+      ]
+    ],
+    "checked_n_rosters_containing_p": 10,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 176634,
+    "hidden_donor": 21649,
+    "left_certificate": [
+      20736,
+      20928,
+      21696
+    ],
+    "mode": 3,
+    "n": 2,
+    "p": 21696,
+    "right_certificate": [
+      21312,
+      21649,
+      21696
+    ],
+    "rows": 11,
+    "s": 27654,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 3
+  },
+  {
+    "actual_underpayment": [
+      [
+        26688,
+        26880,
+        26881
+      ]
+    ],
+    "checked_n_rosters_containing_p": 21,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 183941,
+    "hidden_donor": 26641,
+    "left_certificate": [
+      25344,
+      25536,
+      25728,
+      26688
+    ],
+    "mode": 1,
+    "n": 3,
+    "p": 26688,
+    "right_certificate": [
+      26112,
+      26304,
+      26641,
+      26688
+    ],
+    "rows": 8,
+    "s": 26880,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 4
+  },
+  {
+    "actual_underpayment": [
+      [
+        26811,
+        27003,
+        27004
+      ]
+    ],
+    "checked_n_rosters_containing_p": 66,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 235992,
+    "hidden_donor": 26764,
+    "left_certificate": [
+      25467,
+      25659,
+      25851,
+      26811
+    ],
+    "mode": 2,
+    "n": 3,
+    "p": 26811,
+    "right_certificate": [
+      26235,
+      26427,
+      26764,
+      26811
+    ],
+    "rows": 13,
+    "s": 33958,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 4
+  },
+  {
+    "actual_underpayment": [
+      [
+        26688,
+        26880,
+        26881
+      ]
+    ],
+    "checked_n_rosters_containing_p": 66,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 268406,
+    "hidden_donor": 26641,
+    "left_certificate": [
+      25344,
+      25536,
+      25728,
+      26688
+    ],
+    "mode": 3,
+    "n": 3,
+    "p": 26688,
+    "right_certificate": [
+      26112,
+      26304,
+      26641,
+      26688
+    ],
+    "rows": 13,
+    "s": 33798,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 4
+  },
+  {
+    "actual_underpayment": [
+      [
+        31680,
+        31872,
+        31873
+      ]
+    ],
+    "checked_n_rosters_containing_p": 84,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 279553,
+    "hidden_donor": 31633,
+    "left_certificate": [
+      29952,
+      30144,
+      30336,
+      30528,
+      31680
+    ],
+    "mode": 1,
+    "n": 4,
+    "p": 31680,
+    "right_certificate": [
+      30912,
+      31104,
+      31296,
+      31633,
+      31680
+    ],
+    "rows": 10,
+    "s": 31872,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 5
+  },
+  {
+    "actual_underpayment": [
+      [
+        31887,
+        32079,
+        32080
+      ]
+    ],
+    "checked_n_rosters_containing_p": 364,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 342013,
+    "hidden_donor": 31840,
+    "left_certificate": [
+      30159,
+      30351,
+      30543,
+      30735,
+      31887
+    ],
+    "mode": 2,
+    "n": 4,
+    "p": 31887,
+    "right_certificate": [
+      31119,
+      31311,
+      31503,
+      31840,
+      31887
+    ],
+    "rows": 15,
+    "s": 40214,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 5
+  },
+  {
+    "actual_underpayment": [
+      [
+        31680,
+        31872,
+        31873
+      ]
+    ],
+    "checked_n_rosters_containing_p": 364,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 379378,
+    "hidden_donor": 31633,
+    "left_certificate": [
+      29952,
+      30144,
+      30336,
+      30528,
+      31680
+    ],
+    "mode": 3,
+    "n": 4,
+    "p": 31680,
+    "right_certificate": [
+      30912,
+      31104,
+      31296,
+      31633,
+      31680
+    ],
+    "rows": 15,
+    "s": 39942,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 5
+  },
+  {
+    "actual_underpayment": [
+      [
+        51648,
+        51840,
+        51841
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 854001,
+    "hidden_donor": 51601,
+    "left_certificate": [
+      48384,
+      48576,
+      48768,
+      48960,
+      49152,
+      49344,
+      49536,
+      49728,
+      51648
+    ],
+    "mode": 1,
+    "n": 8,
+    "p": 51648,
+    "right_certificate": [
+      50112,
+      50304,
+      50496,
+      50688,
+      50880,
+      51072,
+      51264,
+      51601,
+      51648
+    ],
+    "rows": 18,
+    "s": 51840,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 9
+  },
+  {
+    "actual_underpayment": [
+      [
+        51749,
+        51941,
+        51942
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 953042,
+    "hidden_donor": 51702,
+    "left_certificate": [
+      48485,
+      48677,
+      48869,
+      49061,
+      49253,
+      49445,
+      49637,
+      49829,
+      51749
+    ],
+    "mode": 2,
+    "n": 8,
+    "p": 51749,
+    "right_certificate": [
+      50213,
+      50405,
+      50597,
+      50789,
+      50981,
+      51173,
+      51365,
+      51702,
+      51749
+    ],
+    "rows": 23,
+    "s": 64648,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 9
+  },
+  {
+    "actual_underpayment": [
+      [
+        51648,
+        51840,
+        51841
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 1015266,
+    "hidden_donor": 51601,
+    "left_certificate": [
+      48384,
+      48576,
+      48768,
+      48960,
+      49152,
+      49344,
+      49536,
+      49728,
+      51648
+    ],
+    "mode": 3,
+    "n": 8,
+    "p": 51648,
+    "right_certificate": [
+      50112,
+      50304,
+      50496,
+      50688,
+      50880,
+      51072,
+      51264,
+      51601,
+      51648
+    ],
+    "rows": 23,
+    "s": 64518,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 9
+  },
+  {
+    "actual_underpayment": [
+      [
+        111552,
+        111744,
+        111745
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 4420545,
+    "hidden_donor": 111505,
+    "left_certificate": [
+      103680,
+      103872,
+      104064,
+      104256,
+      104448,
+      104640,
+      104832,
+      105024,
+      105216,
+      105408,
+      105600,
+      105792,
+      105984,
+      106176,
+      106368,
+      106560,
+      106752,
+      106944,
+      107136,
+      107328,
+      111552
+    ],
+    "mode": 1,
+    "n": 20,
+    "p": 111552,
+    "right_certificate": [
+      107712,
+      107904,
+      108096,
+      108288,
+      108480,
+      108672,
+      108864,
+      109056,
+      109248,
+      109440,
+      109632,
+      109824,
+      110016,
+      110208,
+      110400,
+      110592,
+      110784,
+      110976,
+      111168,
+      111505,
+      111552
+    ],
+    "rows": 42,
+    "s": 111744,
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "threshold": 21
+  },
+  {
+    "actual_underpayment": [
+      [
+        112238,
+        112430,
+        112431
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 4657925,
+    "hidden_donor": 112191,
+    "left_certificate": [
+      104366,
+      104558,
+      104750,
+      104942,
+      105134,
+      105326,
+      105518,
+      105710,
+      105902,
+      106094,
+      106286,
+      106478,
+      106670,
+      106862,
+      107054,
+      107246,
+      107438,
+      107630,
+      107822,
+      108014,
+      112238
+    ],
+    "mode": 2,
+    "n": 20,
+    "p": 112238,
+    "right_certificate": [
+      108398,
+      108590,
+      108782,
+      108974,
+      109166,
+      109358,
+      109550,
+      109742,
+      109934,
+      110126,
+      110318,
+      110510,
+      110702,
+      110894,
+      111086,
+      111278,
+      111470,
+      111662,
+      111854,
+      112191,
+      112238
+    ],
+    "rows": 47,
+    "s": 139156,
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 21
+  },
+  {
+    "actual_underpayment": [
+      [
+        111552,
+        111744,
+        111745
+      ]
+    ],
+    "checked_n_rosters_containing_p": 0,
+    "frozen_anchor_multiplicity": 1,
+    "frozen_positions": 4766130,
+    "hidden_donor": 111505,
+    "left_certificate": [
+      103680,
+      103872,
+      104064,
+      104256,
+      104448,
+      104640,
+      104832,
+      105024,
+      105216,
+      105408,
+      105600,
+      105792,
+      105984,
+      106176,
+      106368,
+      106560,
+      106752,
+      106944,
+      107136,
+      107328,
+      111552
+    ],
+    "mode": 3,
+    "n": 20,
+    "p": 111552,
+    "right_certificate": [
+      107712,
+      107904,
+      108096,
+      108288,
+      108480,
+      108672,
+      108864,
+      109056,
+      109248,
+      109440,
+      109632,
+      109824,
+      110016,
+      110208,
+      110400,
+      110592,
+      110784,
+      110976,
+      111168,
+      111505,
+      111552
+    ],
+    "rows": 47,
+    "s": 138246,
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "threshold": 21
+  }
+]

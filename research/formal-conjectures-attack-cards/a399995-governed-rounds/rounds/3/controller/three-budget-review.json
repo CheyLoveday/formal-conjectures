@@ -1,0 +1,30 @@
+{
+  "first": [
+    {
+      "lower_twos_before": 2,
+      "weighted_capacity": 208406,
+      "forced_earlier_children": 208407,
+      "lower_twos_after": 644855
+    },
+    {
+      "lower_twos_before": 644855,
+      "weighted_capacity": 129526,
+      "forced_earlier_children": 129527,
+      "lower_twos_after": 802615
+    }
+  ],
+  "second": [
+    {
+      "lower_twos_before": 2,
+      "weighted_capacity": 208487,
+      "forced_earlier_children": 208488,
+      "lower_twos_after": 644863
+    },
+    {
+      "lower_twos_before": 644863,
+      "weighted_capacity": 129598,
+      "forced_earlier_children": 129599,
+      "lower_twos_after": 802641
+    }
+  ]
+}

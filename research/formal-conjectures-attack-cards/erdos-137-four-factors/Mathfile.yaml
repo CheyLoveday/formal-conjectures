@@ -1,0 +1,58 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 120,
+    "total_attempts": 1,
+    "total_seconds": 120
+  },
+  "campaign": "erdos137-four-factors-d6",
+  "claims": [
+    {
+      "claim": "FormalConjectures/Erdos137/four-factors/D6-integral-roster",
+      "lane": "D6",
+      "revision": "2cb1912e6e8b0a1ea673d456d6ee89284b8a84dea9c56e7e1f2289f67eae8367",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "FormalConjectures/Erdos137/four-factors/D6-integral-roster",
+        "revision": "2cb1912e6e8b0a1ea673d456d6ee89284b8a84dea9c56e7e1f2289f67eae8367",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "8fa8b335a77e824b8361bcb8bd6d57fdba7891770019a5ae3b8912b115c656b2",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    }
+  ],
+  "members": {
+    "catalog.txt": {
+      "bytes": 80,
+      "sha256": "83a54a07b9a0f43446be484ad822684f3aedf91b4f9824d3ff30756b5372fca8"
+    },
+    "check.py": {
+      "bytes": 4398,
+      "sha256": "f662f98a2b0393136a9d2ebb06b3259c5719555bd5411066dcb99ba11f274cde"
+    },
+    "checks.json": {
+      "bytes": 1528,
+      "sha256": "8fa8b335a77e824b8361bcb8bd6d57fdba7891770019a5ae3b8912b115c656b2"
+    },
+    "claim.txt": {
+      "bytes": 491,
+      "sha256": "2cb1912e6e8b0a1ea673d456d6ee89284b8a84dea9c56e7e1f2289f67eae8367"
+    },
+    "produce.py": {
+      "bytes": 1359,
+      "sha256": "e4db15bbaf11397770cb7c9392f78b8ee8f4eed1f9c5211b3f7303dbee6ac941"
+    },
+    "sage-points.json": {
+      "bytes": 613,
+      "sha256": "6ca2616870f518cad76e9b79dc25de765c0004693517ce7109cddfd907fd0690"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

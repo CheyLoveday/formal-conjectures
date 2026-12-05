@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "605992ec38625c834f58d00689eb39007161d107dac39e0ac091ff5a56fed6f1",
+  "command": "python3 -B campaign.py replay --work <empty-scratch> --formal-conjectures <pinned-source-checkout> --cores 3",
+  "extracted_members": 44,
+  "input": "research.zip",
+  "plan_assessment_archive_digests_matched": true,
+  "relative_reading_links_resolved_in_extraction": true,
+  "scientific_outputs_replayed": 10,
+  "state": "passed"
+}

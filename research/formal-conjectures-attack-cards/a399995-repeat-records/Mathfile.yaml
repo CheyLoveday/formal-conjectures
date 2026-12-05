@@ -1,0 +1,78 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 60,
+    "total_attempts": 1,
+    "total_seconds": 60
+  },
+  "campaign": "a399995-record-repeat-evidence",
+  "claims": [
+    {
+      "claim": "OeisA399995/records-and-forward-exclusion",
+      "lane": "records-and-forward-exclusion",
+      "revision": "a667633f68c39d8a36f9f9b7e869fbce69f4c0e98196a9ff0fcfa3afdcc50dd6",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "OeisA399995/records-and-forward-exclusion",
+        "revision": "a667633f68c39d8a36f9f9b7e869fbce69f4c0e98196a9ff0fcfa3afdcc50dd6",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "dfc4911670d33332fab838f123ce711df2d32d3974a47fc324ba94cebfe0ff04",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    }
+  ],
+  "members": {
+    "README.md": {
+      "bytes": 11306,
+      "sha256": "4cf682a14309dd2dd065b9524aa0fffb57c3dfede4d83c963be3091212290612"
+    },
+    "attempt-Mathfile.yaml": {
+      "bytes": 600,
+      "sha256": "7363b73d5d9f9e05599a1f0e0ea3d108095d2c4f66cd19e890d8d0d9a839ace6"
+    },
+    "check_panel.py": {
+      "bytes": 4157,
+      "sha256": "cc2971627c933cfcaa592f8d57d465e5c246527311a01aa35a94077515f56d0d"
+    },
+    "checks.json": {
+      "bytes": 4084,
+      "sha256": "dfc4911670d33332fab838f123ce711df2d32d3974a47fc324ba94cebfe0ff04"
+    },
+    "continuation.txt.gz": {
+      "bytes": 10967,
+      "sha256": "04b14ed54c0b5cef2f763e1f5177a8fd9f782600090353fb77968e8897421632"
+    },
+    "controls.py": {
+      "bytes": 4545,
+      "sha256": "e8886a95347f29136c2dee577a6ba22799f689a2a927417c432b0322990ac7b9"
+    },
+    "records.cpp": {
+      "bytes": 2256,
+      "sha256": "fbd09f6ca710fae4cd010f1399675931dae8fed69fe49bbe6d7066cf5e71d717"
+    },
+    "records.tsv.gz": {
+      "bytes": 135282,
+      "sha256": "88cd72834cce5367b10657acfb21124e7db3016ed6818d2ca8b1bf5e25d26b2c"
+    },
+    "replay_tail.py": {
+      "bytes": 3589,
+      "sha256": "029510949b69cda91822b158712f2ee55c84bc22f8920cac92ed4c7fcd40d9c0"
+    },
+    "scope.json": {
+      "bytes": 920,
+      "sha256": "3a0ec9c313182b46abdd5e3f2bde1a2f622a733523f18cbbd19f9e17bf70bc95"
+    },
+    "shield.py": {
+      "bytes": 3167,
+      "sha256": "11b36b68c8403a2668d4a8a49fe8e7fb6c37e0f4f70ec3bcc2aa1dd445a2fbad"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

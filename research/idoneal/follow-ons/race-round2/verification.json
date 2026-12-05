@@ -1,0 +1,86 @@
+{
+  "byte_identical_exports": true,
+  "mutation_rejected": true,
+  "native_state": "VERIFIED",
+  "output_digests": {
+    "assessment.json": "914d53d66cec8b1b5924964bda8780179199a3cf3be6124c07f9e33f4fa590d2",
+    "plan.json": "e9d5229c59dacab30fbc3b53b4b6d54f353025a9342976d51a78136f4643196a",
+    "research.zip": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d"
+  },
+  "owner_assessment": {
+    "admission_policy_sha256": "1345d54565c44e3344de36324c83b5da33b9c9404129907393cd5f8a954450c9",
+    "blocked": {
+      "27a008e4d1b4a4f7da82c321ef946b70688c97c859b596d7812c49f2f8ddcb06": "ADMISSION_MISSING",
+      "2dbfaccf37ff192526725cae0bb57d4ff1d401d6f0701a23c6b9ba752cfc60d6": "ADMISSION_MISSING",
+      "350bda7869915485048dd6521bb906895ca21ea1e048a52b9e554d2999799fbd": "ADMISSION_MISSING",
+      "367f945a26d81132bdd7b04c4da105a9ad08e58bb5c1dc2eeae011539eb2fb87": "ADMISSION_MISSING",
+      "7440de426536e78c573ff152f65950d5ced172fdd0d1bf58245586034534c09f": "ADMISSION_MISSING",
+      "75da75f5b58ff3381fc2a33db37d36e8ace128421e323eff2a8e2db62106cf6f": "ADMISSION_MISSING",
+      "a17220406915e1c478f74ae9acea4269dc5a186b28973473ea601d428ac61d07": "ADMISSION_MISSING",
+      "a2cf3dad342959083e15f853e6c91141822c672d34d41b439838999e2ebcc832": "ADMISSION_MISSING",
+      "b2b7a52406671ece9bcc44132b99fb1bfedaf30abe7d3767069b813d8608e4ff": "ADMISSION_MISSING",
+      "e9298198f5de3b6802649d3e6c846c324106f77cd436010e1a4d80d5f39d2864": "ADMISSION_MISSING",
+      "ef27487c4ab1bdb1d7057bb91c55a0e610f50ced8fa4a013c831b96142b9c8b2": "ADMISSION_MISSING",
+      "f18567e2a75d4c011167c347ef09ed21cd0c0891568e1fcee82ae3d8c4cd97b2": "ADMISSION_MISSING"
+    },
+    "campaign_sha256": "c5c2801b8320bf31f51ec4adfb8d72775c67dd44b0de07c3a664844aead8a13c",
+    "claims": [
+      {
+        "grounded": false,
+        "lane": "existence"
+      },
+      {
+        "grounded": false,
+        "lane": "analytic"
+      },
+      {
+        "grounded": false,
+        "lane": "previous"
+      },
+      {
+        "grounded": false,
+        "lane": "variance"
+      },
+      {
+        "grounded": false,
+        "lane": "spectral"
+      },
+      {
+        "grounded": false,
+        "lane": "lead"
+      },
+      {
+        "grounded": false,
+        "lane": "reverse"
+      },
+      {
+        "grounded": false,
+        "lane": "bridge"
+      },
+      {
+        "grounded": false,
+        "lane": "stepanov"
+      },
+      {
+        "grounded": false,
+        "lane": "window"
+      },
+      {
+        "grounded": false,
+        "lane": "critical-input"
+      },
+      {
+        "grounded": false,
+        "lane": "heat-natural"
+      },
+      {
+        "grounded": false,
+        "lane": "heat"
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v1",
+    "supported": []
+  },
+  "scientific_outputs": 8
+}

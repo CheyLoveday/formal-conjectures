@@ -1,0 +1,107 @@
+{
+  "control": "SnakeMath W2 standalone four-repository owner fixture",
+  "observed_on": "2026-12-02",
+  "scope": "INFRASTRUCTURE_ONLY",
+  "status": "PASS",
+  "runs": {
+    "fresh_disposable_namespaces": 3,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "byte_identical_adapter_stdout": true,
+    "adapter_stdout_sha256": "cf4a86fb22dc24abf483bf651bbe6badbc72231e04f90f6af55304e18f05f59f",
+    "stderr_bytes_each": 0
+  },
+  "reproduction": {
+    "source_checkout": "CheyLoveday/SnakeMath",
+    "source_worktree_head": "ebd4ca7a74b3e6739f82da404ded960a776e873d",
+    "source_state": "W2 adapter was untracked and its CLI was modified at replay. Exact worktree file digests follow.",
+    "source_sha256": {
+      "src/snakemath/adapters/mesh.py": "ed4bae114c3b160a2a43bfe4a463842dad1422e37d8d12b6f74f4ed245c23c1f",
+      "src/snakemath/cli.py": "de39e7afd323ba65f9cf3b6df14bacfd1ff824618cb9669823e12094eaf1e99b",
+      "bootstrap/mesh-replay.json": "c90dd492bb21a247a3c0518abcecbfae7046414ffee444726598b50888dc6f3f"
+    },
+    "owner_root_layout": "Local erdos-code checkout containing repos/erdos-basecamp, repos/erdos-runtime and repos/erdos-ledger, with the pinned commits already present.",
+    "environment": {
+      "python": "3.12.8",
+      "jsonschema": "4.25.1",
+      "PyYAML": "6.0.3"
+    },
+    "command": [
+      "python",
+      "-B",
+      "-s",
+      "-P",
+      "-m",
+      "snakemath.cli",
+      "mesh",
+      "fixture",
+      "--owners",
+      "<local-erdos-code-root>"
+    ],
+    "execution": "Use the verified W2 checkout with PYTHONPATH=<SnakeMath>/src. Run in a fresh temporary directory with TMPDIR and HOME set to that directory, PYTHONDONTWRITEBYTECODE=1 and GIT_ALLOW_PROTOCOL=file. The adapter checks out the four owner revisions into disposable local clones.",
+    "anchor": {
+      "repository": "CheyLoveday/erdos-code",
+      "commit": "4083a536af91aa9eda851e8e08f2729f4a18b012",
+      "path": "plans/completed/MESH.BOOTSTRAP.V0.json",
+      "sha256": "3966fbe44d5e93ab7a099b18ac93234136380aba8413c164e3da82509fdc4b0c"
+    },
+    "owner_mission_sha256": "439ae3c82ac5e99b6faeef73156bb7e239971d409e491d4683128dddfbc90ea1",
+    "owner_fixture_implementation_sha256": "927f2d017fd0c189e66535f0df756624e0fd717be3e7a656573633f06a5e7058"
+  },
+  "owner_observation": {
+    "completion": {
+      "bundle_sha256": "156e857ffccff3b28d2ee3bb6dbe270f69ffe9fd3185affc9c9ebad7d2f78d25",
+      "canonical_evidence_state": null,
+      "closure_authorized": false,
+      "completed_at": "2000-01-01T00:00:00Z",
+      "evidence_binding_digest": "fdb16d511066206b963e6a68189c60cd8f3e2d978f6bcb7e85a856fc508cd3e8",
+      "evidence_resolution_digest": "f0a92421d05375127560cd1216e418fcb5bcb059f5c2af3e786f151ac111a6e7",
+      "mission_id": "MESH.FIXTURE.END_TO_END.V1",
+      "problem_status_movement": false,
+      "run_identity": "85558614f90b5cafb02f8d6e1cafd1fc4c613bb4be8f983e03b09b38d6bb60ca",
+      "schema": "erdos.code/operational-completion-v1",
+      "workspace_lock_digest": "ae471c559c3dbe67af0082004d120323b4e39c9e27d6e3007a8cd40ca381557b"
+    },
+    "markers": [
+      "ERDOS_MESH_WORKSPACE_LOCK_OK",
+      "ERDOS_MESH_RUNTIME_FIXTURE_OK",
+      "ERDOS_MESH_LEDGER_ADMISSION_OK",
+      "ERDOS_MESH_BASECAMP_BINDING_PENDING",
+      "ERDOS_MESH_END_TO_END_FIXTURE_OK",
+      "PROBLEM_STATUS_MOVEMENT_NONE",
+      "CANONICAL_EVIDENCE_STATE_NULL",
+      "CLOSURE_AUTHORIZED_FALSE"
+    ],
+    "owner_pins": {
+      "erdos-basecamp": "4c23d20ddf5dd72463c05d3b2eb04f4176bfa91c",
+      "erdos-code": "de780e96b45bea5ff91871f1cb2af27422a8f4a5",
+      "erdos-ledger": "3c869345afbc001b3ee90c752a17dbdd111f0f4d",
+      "erdos-runtime": "0356c93d70bb16e7abd1f70a194c8c8cfd209939"
+    },
+    "result": {
+      "a": 20,
+      "b": 22,
+      "sum": 42
+    },
+    "schema": "snakemath/mesh-fixture-v1",
+    "scope": "INFRASTRUCTURE_ONLY",
+    "stdout_sha256": "4b8df4ae02f0c438f93ac9784459e047e848f5fa81ed45381700d450a916294c"
+  },
+  "controls": {
+    "positive": "The pinned mission recomputes 20 + 22 twice and verifies identical sealed results. Ledger scratch admission and replay preserve the receipt identity.",
+    "adverse": "The pinned fixture mutates the sealed sum to 43 and requires Ledger admission to return exit code 3 before printing the final markers."
+  },
+  "authority": {
+    "scientific_evidence": false,
+    "idoneal_campaign_evidence_submitted": false,
+    "live_owner_attempt": false,
+    "provider_execution": false,
+    "canonical_evidence_state": null,
+    "closure_authorized": false,
+    "problem_status_movement": false,
+    "basecamp_binding": "pending interpretation"
+  }
+}

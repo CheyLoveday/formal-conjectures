@@ -1,0 +1,13 @@
+{
+  "cantelli_strict_lead_lower_a_le_one": "3600000000/5855767987",
+  "derivative_parameter_interval": [
+    "1/4",
+    "1"
+  ],
+  "first_ordinate_lower": "413756458185/68719476736",
+  "negative_derivative_lower": "495676429/1442500000",
+  "parameter_averaged_small_ball_factor": 6,
+  "positive_certified_ordinates": 3130,
+  "round2_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+  "weighted_variance_upper_a_le_one": "2255767987/14400000000"
+}

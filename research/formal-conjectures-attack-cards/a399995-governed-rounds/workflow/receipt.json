@@ -1,0 +1,100 @@
+{
+  "campaign_sha256": "e694dd79abb2f12bbe90d3906a2706ca4097ebdc2243b232a3d42c0d917b6056",
+  "plan_commit": "6f6f0514b86f6ecc1b5643bb0837f715060d0223",
+  "snakemath_revision": "cea4f8351ea8feb9d4461f35c7393e1a712222ac",
+  "snakemake_version": "9.20.0",
+  "original_source_scope": "official indices >= 1",
+  "attempts": 3,
+  "recorded_events": 9,
+  "packet_sha256": "418964c3ab569636435975424cf566dd3d45b635660663ff25238033ea46c20b",
+  "journal_sha256": "0ce5aae62fde30bab4bda8d08494830734295436eaafcbd562acb48fcd78c5e8",
+  "checkpoint_sha256": "f5c42ed3cb5d96ad950ee9d0aa6776c4d5a3a0f93a2e9c976714cd2af1f2a2fa",
+  "runs": [
+    {
+      "round": 1,
+      "native_command": "run --round record-coverage",
+      "workflow_state": "VERIFIED",
+      "outputs": {
+        "assessment.json": "6546a5effc79b83162d5fde1ec91047fb318cbd6915286730c722d8719a6e27a",
+        "plan.json": "0b1a06e5369c53a188468a9c885bed5c7d17782fc24171e71400661c8ab7303a",
+        "research.zip": "481a9b6ac4f617637fd8cd01702b6d7663dceb6a821d745a297f5693ce5e610d"
+      },
+      "checkpoint_sha256": "b6efe9cf3c0ccf48208da7d6882b319379c0695823d88890a84fd92e865f24cd",
+      "retained_attempt": "round-1",
+      "snakemake_rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "proposed_children": [
+        "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32"
+      ],
+      "triage_sha256": {
+        "triage-child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32.json": "74da707fd39be2d416f51d0c84509efb465bd4765028fd5939b583f4e9a0abf4"
+      }
+    },
+    {
+      "round": 2,
+      "native_command": "run --advance",
+      "workflow_state": "VERIFIED",
+      "outputs": {
+        "assessment.json": "7628a3103876e77049f6431cc637b0d84272408cfe7927d4c873533a95262c0d",
+        "plan.json": "fed505ef8abfe09d32d5d881c54723ba57f1c70ac6e83c10fec268d5788f1acb",
+        "research.zip": "a6cbcf02ef4dbe64522e33d1fa383d4eb51e23a9ad0e1b4fdb935885be44b373"
+      },
+      "checkpoint_sha256": "b73cb357e73005f10c9757006774170960208a7ddb36d1919301d1b6bb5b6fe3",
+      "retained_attempt": "round-2",
+      "snakemake_rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "proposed_children": [
+        "child-53031dd146c183370f02aa1229710a43fee0159c91166fdef6184176641930d8"
+      ],
+      "triage_sha256": {
+        "triage-child-53031dd146c183370f02aa1229710a43fee0159c91166fdef6184176641930d8.json": "f429418e4ab4171f0c518649d67c09d3ff60e4d47b03724313b6ba598a1fc63a"
+      }
+    },
+    {
+      "round": 3,
+      "native_command": "run --advance",
+      "workflow_state": "VERIFIED",
+      "outputs": {
+        "assessment.json": "7628a3103876e77049f6431cc637b0d84272408cfe7927d4c873533a95262c0d",
+        "plan.json": "fe3150862e0ec36ae185ff4bc2d9504a143d5fca1cc850e4d07307bf8c932779",
+        "research.zip": "418964c3ab569636435975424cf566dd3d45b635660663ff25238033ea46c20b"
+      },
+      "checkpoint_sha256": "f5c42ed3cb5d96ad950ee9d0aa6776c4d5a3a0f93a2e9c976714cd2af1f2a2fa",
+      "retained_attempt": "round-3",
+      "snakemake_rules": [
+        "card",
+        "inspect_frontier",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "proposed_children": [],
+      "triage_sha256": {}
+    }
+  ],
+  "grounded_reviewed_argument_lanes": [
+    "slots",
+    "history"
+  ],
+  "all_index_five": "OPEN",
+  "all_index_nine": "OPEN",
+  "worker_dispatch": "Agent messages from the mathematical controller after native reservations. SnakeMath governed retention, review and adaptive triage through Snakemake."
+}

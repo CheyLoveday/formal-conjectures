@@ -1,0 +1,35 @@
+{
+  "odd_anchors": [
+    [
+      1063287,
+      1499127
+    ],
+    [
+      1062873,
+      1499870
+    ],
+    [
+      1062863,
+      1499479
+    ],
+    [
+      1062653,
+      1499738
+    ]
+  ],
+  "even_controls": 418,
+  "bounds": {
+    "first_visit": {
+      "odd_start": 2667885,
+      "even_start": 3210452,
+      "old_min_visits_to_two": 802615,
+      "positive_pair_budget": 3
+    },
+    "second_visit": {
+      "odd_start": 2668157,
+      "even_start": 3210564,
+      "old_min_visits_to_two": 802641,
+      "positive_pair_budget": 1
+    }
+  }
+}

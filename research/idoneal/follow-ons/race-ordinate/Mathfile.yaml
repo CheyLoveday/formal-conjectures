@@ -1,0 +1,588 @@
+{
+  "budget": {
+    "per_lane": 4,
+    "seconds_per_attempt": 14400,
+    "total_attempts": 20,
+    "total_seconds": 288000
+  },
+  "campaign": "Ordinary-mod-four-single-ordinate-return",
+  "claims": [
+    {
+      "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+      "lane": "existence",
+      "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/inputs",
+      "lane": "inputs",
+      "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/tail",
+      "lane": "tail",
+      "revision": "484286f81e08c608e7563e3d7a40b70661b112f16177c42e17d70e43fdeadb5c",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/masked",
+      "lane": "masked",
+      "revision": "153b955c3c3f88a1f83d48a115d311d9e88b12540afa2ca2f68b7677cd033a0f",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/annular",
+      "lane": "annular",
+      "revision": "8988e649a5bd4eb4a0b94a66900799871fd062d98fcb4576073289fd1747bb72",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/models",
+      "lane": "models",
+      "revision": "b8a012e9c9a1006d9490b4233df9cb252e92fe9218ab1d664a1a63d8f5102f86",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/one",
+      "lane": "one",
+      "revision": "2da237c0cc801a9a32cf0f327501314430962e0c3d1cc40034e2dbb7b4458a29",
+      "scope": "finite"
+    },
+    {
+      "claim": "modfour-ordinate/two",
+      "lane": "two",
+      "revision": "d3004c2d3f536658eff5e1b4bd176242a54ac496af3184390cd02dc30956238e",
+      "scope": "finite"
+    },
+    {
+      "claim": "modfour-ordinate/global-small",
+      "lane": "global-small",
+      "revision": "aa99a9950c55d722c8314024acdc5d0d54edcb2d15e9790f94c7453499e0c0b1",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/global-positive",
+      "lane": "global-positive",
+      "revision": "cd665abae475cea146abbc8d5e026b003b80da7bea1300a963cbd2a358cb847f",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/ordinary-lead",
+      "lane": "ordinary-lead",
+      "revision": "c5132741970a6ef1f2451f0e0f51d93e0c70ffe65bcb10d65b50f14bf3e7ce4a",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/atom-bound",
+      "lane": "atom-bound",
+      "revision": "d3f97c0478c5ce89616ff0405dba12505b63855bd03ba7278509449ef8881a96",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/weights",
+      "lane": "weights",
+      "revision": "f6b4f2cb4063a5a9340884c29411d2e52edf6c346141756c2f7e30b176d72baa",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/jump",
+      "lane": "jump",
+      "revision": "b3a14188adf916c30606311e663b8c5b8601d899c4cbe661650c2000849e516a",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/integral-order",
+      "lane": "integral-order",
+      "revision": "0c87f790dc315ef8254fb40fef2bad77b88d8f18722c8c5839e807c043df2671",
+      "scope": "universal"
+    },
+    {
+      "claim": "modfour-ordinate/signed-four",
+      "lane": "signed-four",
+      "revision": "3571f16b19502e4d4465c26f0d25bad401c03f6a06b2533c2869d5fb8ae3394a",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/inputs",
+        "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": []
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/tail",
+        "revision": "484286f81e08c608e7563e3d7a40b70661b112f16177c42e17d70e43fdeadb5c",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "e420d7271083a2e0a24ba959dfee7b9c3320a4715e74f9e8b0ca21a7e0133923",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/masked",
+        "revision": "153b955c3c3f88a1f83d48a115d311d9e88b12540afa2ca2f68b7677cd033a0f",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "e420d7271083a2e0a24ba959dfee7b9c3320a4715e74f9e8b0ca21a7e0133923",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/annular",
+        "revision": "8988e649a5bd4eb4a0b94a66900799871fd062d98fcb4576073289fd1747bb72",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "24441768a6a06c9023743df41b6d89162e4dee3040453626c8f771ca93691030",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/models",
+        "revision": "b8a012e9c9a1006d9490b4233df9cb252e92fe9218ab1d664a1a63d8f5102f86",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "24441768a6a06c9023743df41b6d89162e4dee3040453626c8f771ca93691030",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        },
+        {
+          "claim": "modfour-ordinate/tail",
+          "revision": "484286f81e08c608e7563e3d7a40b70661b112f16177c42e17d70e43fdeadb5c",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/one",
+        "revision": "2da237c0cc801a9a32cf0f327501314430962e0c3d1cc40034e2dbb7b4458a29",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "11bc920200b99c5441667bb2a6cdee04ea0b7f42548f9bb70efc742d4c4e3e41",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/two",
+        "revision": "d3004c2d3f536658eff5e1b4bd176242a54ac496af3184390cd02dc30956238e",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "11bc920200b99c5441667bb2a6cdee04ea0b7f42548f9bb70efc742d4c4e3e41",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/global-small",
+        "revision": "aa99a9950c55d722c8314024acdc5d0d54edcb2d15e9790f94c7453499e0c0b1",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "7db8e44d69cdf5ecc288e7d2d7e04d9629e2c965080bb06a3c1f8ed1616492e7",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/one",
+          "revision": "2da237c0cc801a9a32cf0f327501314430962e0c3d1cc40034e2dbb7b4458a29",
+          "scope": "finite",
+          "witness": null
+        },
+        {
+          "claim": "modfour-ordinate/two",
+          "revision": "d3004c2d3f536658eff5e1b4bd176242a54ac496af3184390cd02dc30956238e",
+          "scope": "finite",
+          "witness": null
+        },
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/global-positive",
+        "revision": "cd665abae475cea146abbc8d5e026b003b80da7bea1300a963cbd2a358cb847f",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "bc05f3ce50a59380b7ec625ed64578d4afa9d1dcfbe3b1f8e38da25c749b4c75",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/ordinary-lead",
+        "revision": "c5132741970a6ef1f2451f0e0f51d93e0c70ffe65bcb10d65b50f14bf3e7ce4a",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "07f4c2e5f7e452fc54399e26b78324a1701ca2710df4ade70e7d092ea5d58376",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/atom-bound",
+        "revision": "d3f97c0478c5ce89616ff0405dba12505b63855bd03ba7278509449ef8881a96",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "58807cce7f845674e223255d9384fb5a9889bddef156bd1d487d081b708c1914",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        },
+        {
+          "claim": "modfour-ordinate/ordinary-lead",
+          "revision": "c5132741970a6ef1f2451f0e0f51d93e0c70ffe65bcb10d65b50f14bf3e7ce4a",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/weights",
+        "revision": "f6b4f2cb4063a5a9340884c29411d2e52edf6c346141756c2f7e30b176d72baa",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "dd1d3ce74609a6ba109e91f89916c714d4364fb72ed8657b1c308958789b3c26",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/jump",
+        "revision": "b3a14188adf916c30606311e663b8c5b8601d899c4cbe661650c2000849e516a",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "dd1d3ce74609a6ba109e91f89916c714d4364fb72ed8657b1c308958789b3c26",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/weights",
+          "revision": "f6b4f2cb4063a5a9340884c29411d2e52edf6c346141756c2f7e30b176d72baa",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/integral-order",
+        "revision": "0c87f790dc315ef8254fb40fef2bad77b88d8f18722c8c5839e807c043df2671",
+        "scope": "universal",
+        "witness": null
+      },
+      "evidence": "43e588857d8cac730d1ee5bb25318cf93cfb21e18c5d02854970a90e21b4af90",
+      "joins": [],
+      "kind": "reviewed_argument",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/inputs",
+          "revision": "33402c87d11159879f1adde024bc8255d1fe87c82a408a65d6c0047694f04d11",
+          "scope": "universal",
+          "witness": null
+        },
+        {
+          "claim": "modfour-ordinate/weights",
+          "revision": "f6b4f2cb4063a5a9340884c29411d2e52edf6c346141756c2f7e30b176d72baa",
+          "scope": "universal",
+          "witness": null
+        }
+      ]
+    },
+    {
+      "conclusion": {
+        "claim": "modfour-ordinate/signed-four",
+        "revision": "3571f16b19502e4d4465c26f0d25bad401c03f6a06b2533c2869d5fb8ae3394a",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "e122c47a9fc29a304bb14e7f7deeb6dbc463a1401eb58c2cc253dc1a6f39ac86",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": [
+        {
+          "claim": "modfour-ordinate/one",
+          "revision": "2da237c0cc801a9a32cf0f327501314430962e0c3d1cc40034e2dbb7b4458a29",
+          "scope": "finite",
+          "witness": null
+        }
+      ]
+    }
+  ],
+  "members": {
+    "Intake.yaml": {
+      "bytes": 1772,
+      "sha256": "90d810a0ddd60193ee636e44e7a68fa0edb3fce2e65704b5f99c2c7730d62c2c"
+    },
+    "README.md": {
+      "bytes": 8364,
+      "sha256": "034f4a39fa9ad0a3af936aff187746cb6a5ca7bcd4d620d8875b092c63cf14f0"
+    },
+    "Science.smk": {
+      "bytes": 1349,
+      "sha256": "57c06857fa7f96dac11ef6620c7ffe2e568de7f0776e8e28e323913e1a8ec332"
+    },
+    "analytic/ORDINARY.md": {
+      "bytes": 4312,
+      "sha256": "43e588857d8cac730d1ee5bb25318cf93cfb21e18c5d02854970a90e21b4af90"
+    },
+    "analytic/README.md": {
+      "bytes": 13271,
+      "sha256": "dd1d3ce74609a6ba109e91f89916c714d4364fb72ed8657b1c308958789b3c26"
+    },
+    "analytic/at_ordinary.py": {
+      "bytes": 1760,
+      "sha256": "bf6033da6850e66dedd6fdf7b28345c5b60eb758b8d5a80154f56d08fc294990"
+    },
+    "analytic/check.py": {
+      "bytes": 2377,
+      "sha256": "c0c6411e6316949ef3fa580378367a3571296a6934dc1709b01a6a04379ee9d3"
+    },
+    "analytic/receipt.json": {
+      "bytes": 475,
+      "sha256": "273164c52e4d9d957af71c014c59c0b3f23584d401f899c29770027012143da1"
+    },
+    "arithmetic/README.md": {
+      "bytes": 18075,
+      "sha256": "24441768a6a06c9023743df41b6d89162e4dee3040453626c8f771ca93691030"
+    },
+    "arithmetic/check_forks.py": {
+      "bytes": 3255,
+      "sha256": "2dee661c74a3d2f0be2a18bbfc74913421608d77c2e570f8c8d6f9615a755907"
+    },
+    "campaign.py": {
+      "bytes": 7428,
+      "sha256": "2a863424250fa4583fe0fb7f7acfe64dca0ae00c755a490fef73f6aab9689601"
+    },
+    "concentration/ATOM.md": {
+      "bytes": 4097,
+      "sha256": "58807cce7f845674e223255d9384fb5a9889bddef156bd1d487d081b708c1914"
+    },
+    "concentration/README.md": {
+      "bytes": 6783,
+      "sha256": "07f4c2e5f7e452fc54399e26b78324a1701ca2710df4ade70e7d092ea5d58376"
+    },
+    "concentration/check.py": {
+      "bytes": 6433,
+      "sha256": "c0b7335ee7e07677a1aeee5188b5b3197f925af6d661739079fa450037d1616e"
+    },
+    "concentration/check_atom.py": {
+      "bytes": 3336,
+      "sha256": "dd80b130dffae4b27211f76171b77ce54d9a128606a7ddc3f244e96eb22d58e6"
+    },
+    "concentration/frequencies.cpp": {
+      "bytes": 5322,
+      "sha256": "ad0322784d2c70177dbb51ed4435aa17088d652c18ceca539a51743446362366"
+    },
+    "concentration/receipt.json": {
+      "bytes": 1476,
+      "sha256": "80bdc92253262170e7848fc7836ccfba9d3859b487a1442cc1db0f8b5214d065"
+    },
+    "evidence/attempts.json": {
+      "bytes": 2662,
+      "sha256": "7263a6401b812b4efba111c7af2b43b37bead9cbee58bef864bf24dab3afb70b"
+    },
+    "evidence/science.json": {
+      "bytes": 10767,
+      "sha256": "aea0eeace20daa6b28bbe40ce4c0a33fc6de33fc2a3c576b17c0f9fa2d8a873e"
+    },
+    "inputs/modfour.json": {
+      "bytes": 733,
+      "sha256": "95303c79484e1e2b9ec1a6b8b14397152bbca0c16d656e11105da8f0539884fa"
+    },
+    "inputs/questions.json": {
+      "bytes": 562,
+      "sha256": "16c5903c5836164178132e42a1c1381db9fd432c4189d1de3b3fc1111991cbd4"
+    },
+    "inputs/round2.zip": {
+      "bytes": 670223,
+      "sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d"
+    },
+    "ordinate/README.md": {
+      "bytes": 8604,
+      "sha256": "7db8e44d69cdf5ecc288e7d2d7e04d9629e2c965080bb06a3c1f8ed1616492e7"
+    },
+    "ordinate/centers256.txt": {
+      "bytes": 255888,
+      "sha256": "9b99791d70911f248691fd07b6a2697c92736f59552831783dba7b69398f6ba6"
+    },
+    "ordinate/check.py": {
+      "bytes": 11215,
+      "sha256": "6ce1e27bade0cbb073ee0dd5fda71abbb4677d2cb6250107dd0872e46ca28873"
+    },
+    "ordinate/farey256.txt": {
+      "bytes": 513749,
+      "sha256": "92ce5086d8dce53b455c5efa08af32b5cd5daa1a5b804c5648b60e5d9da19ce7"
+    },
+    "ordinate/probe.c": {
+      "bytes": 1542,
+      "sha256": "e8052021b665bc2900a16d0bfce7f17c6da619a61b64c23deb91726348d3ce11"
+    },
+    "ordinate/receipt.json": {
+      "bytes": 2611,
+      "sha256": "11bc920200b99c5441667bb2a6cdee04ea0b7f42548f9bb70efc742d4c4e3e41"
+    },
+    "ordinate/refine.py": {
+      "bytes": 2101,
+      "sha256": "a6eb2c8ed398de329e140613fbfe07bd7f7b852c3fb5fa92c93b843d51b23fc5"
+    },
+    "ordinate/two.cpp": {
+      "bytes": 3174,
+      "sha256": "773ea672cb80207cd44c7c1c934622a80908ec4f743bc268b1b690f383d552ec"
+    },
+    "positive/README.md": {
+      "bytes": 6381,
+      "sha256": "bc05f3ce50a59380b7ec625ed64578d4afa9d1dcfbe3b1f8e38da25c749b4c75"
+    },
+    "positive/check.py": {
+      "bytes": 6643,
+      "sha256": "e00044b63985c030d8fdc62396ba0bd69190fef31f6d942d9b772562637854fd"
+    },
+    "positive/receipt.json": {
+      "bytes": 1395,
+      "sha256": "2e22b08b4e08a6e31f64dfab8113d334bc251ed2c930f8507fff5ba792b53024"
+    },
+    "positive/sums.cpp": {
+      "bytes": 9402,
+      "sha256": "26f59b2f511c6770ecbed6c12b2250a658d87c48f119ce1bdefbba26e49903d9"
+    },
+    "routes.json": {
+      "bytes": 4983,
+      "sha256": "e09c692b89e4d642dfc4b9cedff6cf641bb1472dec9703d1c8a9cbf2b0e87efa"
+    },
+    "science.py": {
+      "bytes": 3098,
+      "sha256": "15aa090b4bd00513a6f41bc88fdf87249e3fb4851b25b42f9b350a5f552cd0dd"
+    },
+    "signed/README.md": {
+      "bytes": 2734,
+      "sha256": "e122c47a9fc29a304bb14e7f7deeb6dbc463a1401eb58c2cc253dc1a6f39ac86"
+    },
+    "signed/check.py": {
+      "bytes": 2505,
+      "sha256": "91d2175bad72625a02b50d9add2c026d3fb8b8348dd626fea3a1c1e20b261662"
+    },
+    "signed/four.cpp": {
+      "bytes": 2255,
+      "sha256": "29202afa2bc92c73d8eef31efea46460755b29c0df7d44d49a405f68f438bb53"
+    },
+    "signed/receipt.json": {
+      "bytes": 1851,
+      "sha256": "a2fd53ed2f08bcd1ead630c2cb6d877c2d87b1c5f1ddd6734858bcf10e0d635a"
+    },
+    "translations/README.md": {
+      "bytes": 8371,
+      "sha256": "e420d7271083a2e0a24ba959dfee7b9c3320a4715e74f9e8b0ca21a7e0133923"
+    },
+    "translations/check.py": {
+      "bytes": 2196,
+      "sha256": "bb1d2cc637a0afafc3e2bbe58dacb1f97d38d44ffe1433cf0468959573a6e0b1"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

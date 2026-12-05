@@ -1,0 +1,57 @@
+{
+  "adverse_controls": "three distinct, three repeated, and near-singletons on both sides detected",
+  "direct_control": {
+    "full_multisets_including_empty": 992596,
+    "gap_lower_units": "277241950862145561129957",
+    "gap_upper_units": "277241950862145561130025",
+    "guard_bits": 14,
+    "max_multiplier": 32
+  },
+  "dyadic_bits": 96,
+  "global_gap_lower": "228069072140315/39614081257132168796771975168",
+  "global_gap_upper": "114034536070225/19807040628566084398385987584",
+  "multiplier_interval": [
+    1,
+    112
+  ],
+  "positive_sum_guard": "1/4294967296",
+  "refined_centers_including_sentinel": 544,
+  "refined_centers_sha256": "e285e94af28c65ddaca2bd3d69be8b0c239c0900eb1eeae728984b0198d1d24f",
+  "round2_sha256": "29d264e85d4af3480fff2631466e1b3a4d80fc64bc7602592bd0daf6d6f14f3d",
+  "search": {
+    "eligible_other_ordinates": 542,
+    "gap_lower_units": "456138144280630",
+    "gap_upper_units": "456138144280900",
+    "indexed_probes_including_wrap": 17469302,
+    "maximum_terms_within_guard": 65,
+    "screen_hits_in_range": 841596,
+    "streamed_half_sums": 885580231,
+    "witness_multiplier": 111,
+    "witness_ordinate_indices": [
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      10,
+      10,
+      13,
+      13,
+      15,
+      17,
+      32,
+      36
+    ]
+  }
+}

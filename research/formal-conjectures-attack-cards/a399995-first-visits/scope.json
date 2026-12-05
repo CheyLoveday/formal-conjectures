@@ -1,0 +1,13 @@
+{
+  "oeis_gzip_sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b",
+  "resources": "Local only. Each lane reserves 480 seconds of computation.",
+  "rounds": {
+    "first-failure": "Use the first possible small successor and its positive pairs; test a forward interval bound using the pinned prefix.",
+    "first-visits": "Bound record height by chronological first arrivals and repeated outputs; check all record parents in the pinned million.",
+    "repeat-counts": "Attack the repeat contribution at fixed target, test an accounting bound for 7 then 15 and controls on the same prefix."
+  },
+  "source_revision": "4a79bdd806e91fa43e1c941ed45da245305c145e",
+  "source_sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+  "stop": "A proof for every index, a true counterexample, or a bounded return with the remaining gap for each leg",
+  "target": "OeisA399995.five_and_nine_never_occur"
+}

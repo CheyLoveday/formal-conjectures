@@ -1,0 +1,193 @@
+{
+  "controls": {
+    "one_unit_perturbation": {
+      "B": 77,
+      "D": 88,
+      "H": 40,
+      "M": 140,
+      "changed_index": 162,
+      "inserted": 140,
+      "maximum_multiplicity": 4,
+      "official": 139,
+      "t": 166,
+      "terms_161_through_167": [
+        113,
+        140,
+        73,
+        97,
+        118,
+        113,
+        143
+      ],
+      "w": 143,
+      "x": 113
+    },
+    "scope": "Synthetic controls; each stated alteration is outside the official orbit.",
+    "stars": [
+      {
+        "B": 93,
+        "D": 101,
+        "H": 122,
+        "M": 175,
+        "checked_repeated_parent_departures": 92,
+        "first_incorrect_departure": {
+          "index": 83,
+          "inserted": 49,
+          "official": 52,
+          "source": 63
+        },
+        "incorrect_first_parent_departures": 56,
+        "last_leaf": 175,
+        "maximum_multiplicity": 58,
+        "minimum_previous_B_minus_2H_after_162": -54,
+        "minimum_previous_record_margin": 10,
+        "pre_append_pair_classes_for_w": [
+          [
+            48,
+            175,
+            2
+          ],
+          [
+            50,
+            173,
+            1
+          ]
+        ],
+        "previous_post_seed_records": 62,
+        "previous_records_after_162": 16,
+        "successor_after_w": 5,
+        "t": 195,
+        "w": 223,
+        "x": 75
+      },
+      {
+        "B": 93,
+        "D": 103,
+        "H": 123,
+        "M": 177,
+        "checked_repeated_parent_departures": 93,
+        "first_incorrect_departure": {
+          "index": 83,
+          "inserted": 49,
+          "official": 52,
+          "source": 63
+        },
+        "incorrect_first_parent_departures": 57,
+        "last_leaf": 177,
+        "maximum_multiplicity": 59,
+        "minimum_previous_B_minus_2H_after_162": -55,
+        "minimum_previous_record_margin": 10,
+        "pre_append_pair_classes_for_w": [
+          [
+            46,
+            177,
+            3
+          ],
+          [
+            48,
+            175,
+            2
+          ],
+          [
+            50,
+            173,
+            1
+          ],
+          [
+            62,
+            161,
+            1
+          ]
+        ],
+        "previous_post_seed_records": 63,
+        "previous_records_after_162": 17,
+        "successor_after_w": 9,
+        "t": 197,
+        "w": 223,
+        "x": 62
+      }
+    ]
+  },
+  "panel": {
+    "K_below_28": [
+      [
+        80,
+        25
+      ],
+      [
+        82,
+        24
+      ]
+    ],
+    "first_anchor_miss": [
+      461,
+      143,
+      352
+    ],
+    "last_three_step_two": 0,
+    "min_K_on_anchor_misses_and_index": [
+      143,
+      461
+    ],
+    "min_K_post82_and_index": [
+      30,
+      162
+    ],
+    "negative_B_minus_2H": [
+      [
+        162,
+        -4
+      ]
+    ],
+    "post82": 5283,
+    "record_rows_sha256": "e3d2467c6cd677c362cd50e5326b2c45e106598ce4415bb955cd86275ea76c8b",
+    "records": 5289,
+    "seed_anchor_covered": 153,
+    "seed_anchor_misses": 5136,
+    "seed_covers_low_K_indices": [
+      80,
+      82
+    ],
+    "visits_1_2_3_4plus": [
+      2665,
+      1698,
+      690,
+      236
+    ]
+  },
+  "record_mutation_control": "Changing H on the first post-seed record was rejected by the independent checker at index 66.",
+  "recurrence": {
+    "last": 706261,
+    "maximum": 708796,
+    "recomputed": 1000000,
+    "records_after_64": 5289
+  },
+  "shield": {
+    "ceiling_at_h": 1415099,
+    "ceiling_at_h_plus_one": 1415985,
+    "certified_through": 1002336,
+    "energy": 2416972,
+    "first_maximizer": 706459,
+    "first_successor": 706065,
+    "first_sum_below_eight_from_ten": 1415502,
+    "last": 706261,
+    "last_block_size": 2334,
+    "max_multiplicity": 10,
+    "max_pairs": 709648,
+    "pairs_at_frontier_and_neighbors": [
+      17,
+      7,
+      25
+    ],
+    "positions": 1000000
+  },
+  "tail": {
+    "end": 1002336,
+    "first": 706065,
+    "last": 707693,
+    "maximum": 710883,
+    "minimum": 702633,
+    "rows_sha256": "d599dec938ca3448c4b8d4f0a7251a038bb777b73b3403ef37c1531b407e7aee",
+    "start": 1000001
+  }
+}

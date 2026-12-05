@@ -1,0 +1,51 @@
+{
+  "schema": "snakemath/campaign-v1",
+  "campaign": "Ordinary-mod-four-density-round-2",
+  "claims": [
+    {
+      "lane": "existence",
+      "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+      "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+      "scope": "universal"
+    },
+    {
+      "lane": "lead",
+      "claim": "modfour/lead",
+      "revision": "4b30e0a6cfcb7ff6dbc1448ee38b683e72062d5eba215fc51df299a20ccc04e8",
+      "scope": "universal"
+    },
+    {
+      "lane": "reverse",
+      "claim": "modfour/reverse",
+      "revision": "1e76e361ef4c06dfc245f4b34b5eb2886f07ef70a303997f5e2dda0d0c4fe209",
+      "scope": "universal"
+    },
+    {
+      "lane": "spectrum",
+      "claim": "modfour/spectrum",
+      "revision": "42c4eb9454815ed2531f5041e3f14ac8c04e051ba93944dae1675f018588a9de",
+      "scope": "finite"
+    }
+  ],
+  "budget": {
+    "per_lane": 4,
+    "total_attempts": 16,
+    "seconds_per_attempt": 14400,
+    "total_seconds": 230400
+  },
+  "derivations": [],
+  "members": {
+    "inputs/modfour.json": {
+      "bytes": 733,
+      "sha256": "95303c79484e1e2b9ec1a6b8b14397152bbca0c16d656e11105da8f0539884fa"
+    },
+    "inputs/objectives.json": {
+      "bytes": 697,
+      "sha256": "77570c1086e895c3a7222ca865d1761d4727175f85d4086c0f0ba91d03380517"
+    },
+    "inputs/round1.zip": {
+      "bytes": 297779,
+      "sha256": "c452d2827d33f1676c0964fca8f6fa661dea6798ec036eb6ffbf0bcdbe1ef297"
+    }
+  }
+}

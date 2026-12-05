@@ -1,0 +1,10 @@
+{
+  "compute_budget_seconds": 480,
+  "lean_commit": "9eff2f0c9a99a20a3509096edee655025c1c44f1",
+  "lean_sha256": "4459085e4456715e35a5dad9efba25ae79edbf0ffd0821434f26854da6084c03",
+  "ledger_commit": "26f1fd95111749e430b3da5e06fa4db7e5d66b7d",
+  "ledger_source": "docs/research/p0364-cooccupied-return/README.md",
+  "plan": "Prove the fixed-stage reserve equivalence and the parity specialization. Compare with direct residue assignment on all small residual sets and adversarial shared-label cases. Test small-prime strategies on 7013 and 7561. Replay the reported exclusion to 7561 by two periodic wheels. Look for a stronger bounded interval up to 20000. Record the first uncovered branch if a relaxation fails.",
+  "stop": "Finite controls, specified interval and surviving uniform obligation or a proof of the universal statement. One local finite campaign.",
+  "target": "Erdos467.erdos_467"
+}

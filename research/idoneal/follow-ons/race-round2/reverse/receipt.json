@@ -1,0 +1,13 @@
+{
+  "census_sha256": "9a813e175dba97ecbd3d8816543fdd096f2dec478b077cd198cedb5273c4cb18",
+  "positive_kernel_factors": 11,
+  "exponent_vectors": 140072625,
+  "sum_radius_units": 28,
+  "targets_including_zero": 340,
+  "positive_zero_hits": 11,
+  "constant_hits": 1,
+  "tilt_over_maximum_lower": "253/1000000000",
+  "head_supremum_upper": 103,
+  "tail_energy_upper": "75/100000000",
+  "strict_reverse_density_lower": "2/1000000000"
+}

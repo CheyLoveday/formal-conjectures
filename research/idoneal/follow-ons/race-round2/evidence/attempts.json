@@ -1,0 +1,84 @@
+{
+  "attempts": [
+    {
+      "identity": "existence-a",
+      "lane": "existence",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "lead-a",
+      "lane": "lead",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "reverse-a",
+      "lane": "reverse",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "spectrum-a",
+      "lane": "spectrum",
+      "reserved": 14400,
+      "state": "qualified"
+    }
+  ],
+  "budget": {
+    "per_lane": 4,
+    "seconds_per_attempt": 14400,
+    "total_attempts": 16,
+    "total_seconds": 230400
+  },
+  "campaign": "Ordinary-mod-four-density-round-2",
+  "campaign_sha256": "19d7b7d8cab23faeed4a663eb01b88559c49b61fce22dea873b094aaa5edcf8a",
+  "dispatch": "NOT_REQUESTED",
+  "execution_engine": "Snakemake",
+  "lanes": [
+    {
+      "lane": "existence",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+        "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "lead",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour/lead",
+        "revision": "4b30e0a6cfcb7ff6dbc1448ee38b683e72062d5eba215fc51df299a20ccc04e8",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "reverse",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour/reverse",
+        "revision": "1e76e361ef4c06dfc245f4b34b5eb2886f07ef70a303997f5e2dda0d0c4fe209",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "spectrum",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "modfour/spectrum",
+        "revision": "42c4eb9454815ed2531f5041e3f14ac8c04e051ba93944dae1675f018588a9de",
+        "scope": "finite",
+        "witness": null
+      }
+    }
+  ],
+  "owner_acceptance": "NOT_REQUESTED",
+  "provider_budget_usd": 0,
+  "recorded_events": 8,
+  "schema": "snakemath/status-v1"
+}

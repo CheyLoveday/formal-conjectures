@@ -1,0 +1,196 @@
+{
+  "a399995_seed": {
+    "first_minimizer": 11,
+    "minimum_pair_count": 8,
+    "next_term": 391,
+    "prefix": 512
+  },
+  "a399995_table": {
+    "central_pairs": 64,
+    "collision_moment": {
+      "end_energy": 2416972,
+      "first_minimizer": 78,
+      "min_slack": 58,
+      "prefixes": [
+        64,
+        1000000
+      ]
+    },
+    "controls": [
+      {
+        "complete": 16,
+        "occupied": 71,
+        "pairs": 64,
+        "target": 508
+      },
+      {
+        "complete": 18,
+        "occupied": 54,
+        "pairs": 48,
+        "target": 184725
+      }
+    ],
+    "deadline": "floor(4*s/5)",
+    "maximum": 708796,
+    "source_rows": 1000000,
+    "source_sha256": "ed9692473c538baf3c14d1198e8e3bb07d42e05efab8a1fc7eda318525953e5b",
+    "windows": [
+      {
+        "count": 3489,
+        "first_minimizer": 512,
+        "min_occupied": 72,
+        "targets": [
+          512,
+          4000
+        ]
+      },
+      {
+        "count": 704796,
+        "first_minimizer": 237986,
+        "min_occupied": 73,
+        "targets": [
+          4001,
+          708796
+        ]
+      }
+    ]
+  },
+  "erdos936": {
+    "cyclotomic_controls": {
+      "max_index": 42,
+      "phi_21": 2359,
+      "phi_6": 3,
+      "squarefree_indices": 27
+    },
+    "filtered_rules_before_mersenne_127": 9589,
+    "forced_distinct_primes": 30,
+    "forced_divisor": "4096158684919761334778633274144254321537434617109076947879394481243891344614393270970597633781562478824498948392642838551387681826112495574",
+    "prime_cap": 100000,
+    "rejected_square_divisors": [
+      1093,
+      3511
+    ],
+    "required_per_mod_8_class": 268435455,
+    "required_prime_cubes": 536870911,
+    "seed": 2,
+    "trace": [
+      {
+        "order": 2,
+        "prime": "3"
+      },
+      {
+        "order": 3,
+        "prime": "7"
+      },
+      {
+        "order": 14,
+        "prime": "43"
+      },
+      {
+        "order": 7,
+        "prime": "127"
+      },
+      {
+        "order": 21,
+        "prime": "337"
+      },
+      {
+        "order": 43,
+        "prime": "431"
+      },
+      {
+        "order": 431,
+        "prime": "863"
+      },
+      {
+        "order": 258,
+        "prime": "1033"
+      },
+      {
+        "order": 381,
+        "prime": "2287"
+      },
+      {
+        "order": 762,
+        "prime": "3049"
+      },
+      {
+        "order": 431,
+        "prime": "3449"
+      },
+      {
+        "order": 5178,
+        "prime": "5179"
+      },
+      {
+        "order": 42,
+        "prime": "5419"
+      },
+      {
+        "order": 3099,
+        "prime": "6199"
+      },
+      {
+        "order": 6898,
+        "prime": "6899"
+      },
+      {
+        "order": 43,
+        "prime": "9719"
+      },
+      {
+        "order": 13722,
+        "prime": "13723"
+      },
+      {
+        "order": 6899,
+        "prime": "13799"
+      },
+      {
+        "order": 381,
+        "prime": "15241"
+      },
+      {
+        "order": 337,
+        "prime": "18199"
+      },
+      {
+        "order": 674,
+        "prime": "21569"
+      },
+      {
+        "order": 5334,
+        "prime": "37339"
+      },
+      {
+        "order": 7077,
+        "prime": "42463"
+      },
+      {
+        "order": 2586,
+        "prime": "43963"
+      },
+      {
+        "order": 6199,
+        "prime": "61991"
+      },
+      {
+        "order": 74218,
+        "prime": "74219"
+      },
+      {
+        "order": 82338,
+        "prime": "82339"
+      },
+      {
+        "order": 96586,
+        "prime": "96587"
+      },
+      {
+        "order": 127,
+        "prime": "170141183460469231731687303715884105727"
+      }
+    ]
+  },
+  "schema": "formal-conjectures/round-checks-v1"
+}

@@ -1,0 +1,165 @@
+{
+  "birth_totals_within_distinct_targets": {
+    "bridge": 5527,
+    "old": 16750
+  },
+  "examples": {
+    "distinct_parents_both_fail_then_union_passes": {
+      "births": {
+        "bridge": 1,
+        "old": 1
+      },
+      "first": 4842,
+      "first_parent": 3369,
+      "first_row": [
+        [
+          246,
+          4679
+        ]
+      ],
+      "literal_at_first": 3295,
+      "literal_before_return": 3424,
+      "s": 3514,
+      "second": 4945,
+      "second_parent": 3397,
+      "second_row": [
+        [
+          69,
+          4857
+        ]
+      ]
+    },
+    "new_birth_essential": {
+      "births": {
+        "bridge": 6
+      },
+      "first": 84,
+      "first_parent": 52,
+      "first_row": [],
+      "literal_at_first": 57,
+      "literal_before_return": 63,
+      "s": 56,
+      "second": 104,
+      "second_parent": 54,
+      "second_row": [
+        [
+          4,
+          98
+        ],
+        [
+          4,
+          102
+        ],
+        [
+          4,
+          103
+        ],
+        [
+          5,
+          98
+        ],
+        [
+          5,
+          102
+        ],
+        [
+          5,
+          103
+        ]
+      ]
+    },
+    "rescues_previous_round_failed": {
+      "births": {
+        "old": 6
+      },
+      "first": 79,
+      "first_parent": 43,
+      "first_row": [
+        [
+          6,
+          72
+        ],
+        [
+          6,
+          77
+        ],
+        [
+          8,
+          72
+        ],
+        [
+          8,
+          77
+        ],
+        [
+          17,
+          43
+        ],
+        [
+          17,
+          61
+        ]
+      ],
+      "literal_at_first": 59,
+      "literal_before_return": 59,
+      "s": 49,
+      "second": 81,
+      "second_parent": 61,
+      "second_row": []
+    },
+    "strict_gain_requires_new_birth": {
+      "births": {
+        "bridge": 1,
+        "old": 1
+      },
+      "first": 4842,
+      "first_parent": 3369,
+      "first_row": [
+        [
+          246,
+          4679
+        ]
+      ],
+      "literal_at_first": 3295,
+      "literal_before_return": 3424,
+      "s": 3514,
+      "second": 4945,
+      "second_parent": 3397,
+      "second_row": [
+        [
+          69,
+          4857
+        ]
+      ]
+    },
+    "union_fails": {
+      "births": {},
+      "first": 85,
+      "first_parent": 56,
+      "first_row": [],
+      "literal_at_first": 56,
+      "literal_before_return": 57,
+      "s": 59,
+      "second": 87,
+      "second_parent": 58,
+      "second_row": []
+    }
+  },
+  "rule_counts": {
+    "arrivals": 4772,
+    "distinct_parents_both_fail_then_union_passes": 4,
+    "first_parent_passes": 1823,
+    "first_parent_prebirth_passes": 1740,
+    "first_row_acquires_pair_after_anchor": 574,
+    "loses_previous_round_passed": 712,
+    "new_birth_essential": 369,
+    "old_only_passes": 2549,
+    "rescues_previous_round_failed": 695,
+    "return_parent_passes": 1750,
+    "same_supplier": 0,
+    "strict_gain_requires_new_birth": 3,
+    "union_fails": 1854,
+    "union_passes": 2918
+  },
+  "seed_sha256": "9c186d1900fcd737401daba281ec741ea371defde181f1bb164b68cbb8f87d3f"
+}

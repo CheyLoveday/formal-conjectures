@@ -1,0 +1,32 @@
+{
+  "adverse": "Can the forced-before counts together with exact positive-pair budgets force every hypothetical first 5 to underpay? Handle both ranks, test whether any fixed number of rows suffices, and use the high-label additive constraint on arbitrarily long excursions rather than assuming one free position.",
+  "card_sha256": "92ec91b27770cf8ec19eed5bdfd30fec2641c1d716c97eed675bb6ba3811240e",
+  "claim_revision": "9b947257cad6c780a7239aa22d30dbe37d396c7cb284dc78d5f4c21d425aff94",
+  "conclusions": [
+    "five"
+  ],
+  "gap": "open_premise",
+  "id": "child-2aa3feef4354e2175e90d6896fc9c1781ce481d5ed8f66428bc22eaa8dbb38a3",
+  "inputs": [
+    "ed0a08c86de286482d7c33084f12b26b8b89ec470947bc40d59156d8ed59473e",
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "07616f4a63ccb575d5c659647e93335c6899d79c60df9f28973b750825b155ad",
+    "2a7d6f29d8e619db4a5b7daec9a091e2c38603447e4e020cde1abed34967720e",
+    "45a9460485950a242328af4926da30dfbff6e746f8cd8e994637d4a0edf1b20b",
+    "b054c4687518b7bd9a6edccbfdc58231c767d909fa7c2ad7ace064ec696f414b",
+    "9a9ebcb3a902b248298124d3f2ad5a2c125b96fafc01faf276b1b20cc8ff9469",
+    "c6a5a8d0c7d4f5de4cab75a148129f47be1ef2e4bb2202254382674e5f6336f1"
+  ],
+  "method": "Prove or refute the exact missing lemma.",
+  "obligation": "five",
+  "parent": "child-de0029b221b6198f1e5ee8ad79325da0bdd9b920cd1064c77d0116352c0fbf1b",
+  "preservation": "Every new pair has two distinct positions, both present when required. A true history survives every necessary restriction.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "One ordered word, its positive pairs at actual deadlines, and final departures by parent.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "followup-d9a47f318f3aff213249ac1d",
+  "route": "missing_lemma",
+  "seconds": 3600,
+  "stop": "Return a proof, an independently checked adverse history or a precise residual at this scope.",
+  "stop_reason": null
+}

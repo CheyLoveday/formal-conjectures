@@ -1,0 +1,60 @@
+{
+  "by_exponent": {
+    "1": {
+      "maximal": 9,
+      "nonmaximal": 4,
+      "orders": 13
+    },
+    "2": {
+      "maximal": 56,
+      "nonmaximal": 32,
+      "orders": 88
+    },
+    "3": {
+      "maximal": 17,
+      "nonmaximal": 12,
+      "orders": 29
+    },
+    "4": {
+      "maximal": 203,
+      "nonmaximal": 282,
+      "orders": 485
+    },
+    "5": {
+      "maximal": 27,
+      "nonmaximal": 4,
+      "orders": 31
+    },
+    "6": {
+      "maximal": 432,
+      "nonmaximal": 804,
+      "orders": 1236
+    },
+    "7": {
+      "maximal": 33,
+      "nonmaximal": 7,
+      "orders": 40
+    },
+    "8": {
+      "maximal": 778,
+      "nonmaximal": 1551,
+      "orders": 2329
+    }
+  },
+  "maximal_orders": 1555,
+  "nonmaximal_orders": 2696,
+  "pari_full_invariants_and_maximality_checked": 4251,
+  "pari_version": "2.17.3",
+  "ross_revision": "119301b8bcae42a891062d4877b77b6dbc8e820f",
+  "source_sha256": {
+    "Imaginary_quadratic_fields_with_small_exponents.txt": "fac4beaef3848afb3311eea6037d457e7c98fffd0aed0fa0cdebd6418c68773d",
+    "Table-1.txt": "272bf444d3a93a9599ef52459e69ad514c40b892b23dc779ba10577d185a9f25",
+    "Table-2.txt": "2ef62dcb0c72650930a05f4077f4d1cdbd283e7a7d5f1ddf9c7f03a8a040374b",
+    "Table-3.txt": "09b6714b76d51fa25b46404197a40e204757292311bbe7f0c7b23f73e9bc6144",
+    "Table-4.txt": "7f89b1d971ae6ae028d590cfcfcfeb8f5737a1467c267f9c63af2a49c66eb868",
+    "Table-5.txt": "13d6c399430d1dac4c9eb106ca49aafaa2f98c4744dbfd03a8a1e7fa5bc7413d",
+    "Table-6.txt": "4ad98dad1f21f4622da3e477f625554674e9127c1dfedf40862142263631b1fe",
+    "Table-7.txt": "fc49ae0646ba19f1a5c9b05ec9e5fd32f5ef3e77290265f2bcf6bed194f43328",
+    "Table-8.txt": "9ac6d519b997f7046e0aa4ae3d226fbbe21bed627e276597523e4fcb469a0c01"
+  }
+}

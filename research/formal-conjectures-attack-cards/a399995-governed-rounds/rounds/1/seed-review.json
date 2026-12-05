@@ -1,0 +1,69 @@
+{
+  "certificates": [
+    {
+      "checked_witness_pairs": 304,
+      "forbidden_values_in_seed": false,
+      "prefix_length": 64,
+      "recurrence_edges": 63,
+      "seed_successor": 44,
+      "target_range": [
+        10,
+        47
+      ],
+      "verdict": "VERIFIED_FINITE_SEED_ONLY",
+      "witnesses_with_zero": 98
+    },
+    {
+      "checked_witness_pairs": 4016,
+      "forbidden_values_in_seed": false,
+      "prefix_length": 512,
+      "recurrence_edges": 511,
+      "seed_successor": 391,
+      "target_range": [
+        10,
+        511
+      ],
+      "verdict": "VERIFIED_FINITE_SEED_ONLY",
+      "witnesses_with_zero": 990
+    },
+    {
+      "checked_witness_pairs": 93616,
+      "forbidden_values_in_seed": false,
+      "prefix_length": 16384,
+      "recurrence_edges": 16383,
+      "seed_successor": 11695,
+      "target_range": [
+        10,
+        11711
+      ],
+      "verdict": "VERIFIED_FINITE_SEED_ONLY",
+      "witnesses_with_zero": 32254
+    }
+  ],
+  "checked_witnesses": 97936,
+  "controls": {
+    "duplicate": "wrong count or repeated pair for target10",
+    "missing": "incomplete or extra target coverage",
+    "rehashed_term": "illegal source transition at official index9",
+    "reorder": "accepted",
+    "shorter": "wrong target interval or pair count"
+  },
+  "seed_64_low_total_and_positive": {
+    "6": [
+      12,
+      4
+    ],
+    "7": [
+      8,
+      6
+    ],
+    "8": [
+      14,
+      10
+    ],
+    "9": [
+      8,
+      8
+    ]
+  }
+}

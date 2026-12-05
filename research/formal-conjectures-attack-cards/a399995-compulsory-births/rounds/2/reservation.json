@@ -1,0 +1,12 @@
+{
+  "schema": "snakemath/attempt-event-v2",
+  "campaign_sha256": "b57bf26587dc42d7f83632aeaa06e09dce50e2dd3d9ceb72ad8e0cdc68b07c74",
+  "event": {
+    "event_id": "controller.reserve.2",
+    "attempt": "round-2",
+    "lane": "child-de0029b221b6198f1e5ee8ad79325da0bdd9b920cd1064c77d0116352c0fbf1b",
+    "revision": "b331853c133374e09e128bff8a5974fb1692d1a0406377c731d6b6bf775aed2d",
+    "action": "reserve",
+    "seconds": 3600
+  }
+}

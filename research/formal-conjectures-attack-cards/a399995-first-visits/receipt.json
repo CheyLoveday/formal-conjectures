@@ -1,0 +1,268 @@
+{
+  "assessment": {
+    "admission_policy_sha256": "1139540ed4737b98ded510697755955b8939970ed7c39e57a9f20a7524118383",
+    "blocked": {},
+    "campaign_sha256": "fbd54bdd3192595f91416ed87d99ed1b6d20f2f6cfe72509382f14d7984d5f22",
+    "claims": [
+      {
+        "grounded": true,
+        "lane": "finite"
+      }
+    ],
+    "evidence": {
+      "e7e96eec3a2d20cdcc5809bf61ae4b9838d065c83028733e54e01be6347001a8": {
+        "availability": "AVAILABLE",
+        "integrity": "MATCHED",
+        "members": [
+          "checks.json"
+        ],
+        "qualification": "POLICY_SELECTED",
+        "scope": "finite",
+        "sha256": "833fb37869349dbdd62817227475aa35aaf2abf9d7b2646f828029400741cefc"
+      }
+    },
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v2",
+    "supported": [
+      "e7e96eec3a2d20cdcc5809bf61ae4b9838d065c83028733e54e01be6347001a8"
+    ]
+  },
+  "attempt_events": [
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "reserve",
+        "attempt": "first-visits-1",
+        "event_id": "first-visits-open",
+        "lane": "first-visits",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "reserve",
+        "attempt": "repeat-counts-1",
+        "event_id": "repeat-counts-open",
+        "lane": "repeat-counts",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "reserve",
+        "attempt": "first-failure-1",
+        "event_id": "first-failure-open",
+        "lane": "first-failure",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "no_progress",
+        "attempt": "first-visits-1",
+        "event_id": "first-visits-close",
+        "lane": "first-visits",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "no_progress",
+        "attempt": "repeat-counts-1",
+        "event_id": "repeat-counts-close",
+        "lane": "repeat-counts",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "event": {
+        "action": "no_progress",
+        "attempt": "first-failure-1",
+        "event_id": "first-failure-close",
+        "lane": "first-failure",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "05c68697e43d478c98cbdbf54ed617d78901c4934b68081efd0329bc87527891",
+      "event": {
+        "action": "reserve",
+        "attempt": "common-child-1",
+        "event_id": "common-child-open",
+        "lane": "common-child",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "05c68697e43d478c98cbdbf54ed617d78901c4934b68081efd0329bc87527891",
+      "event": {
+        "action": "no_progress",
+        "attempt": "common-child-1",
+        "event_id": "common-child-close",
+        "lane": "common-child",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    }
+  ],
+  "attempt_status": [
+    {
+      "allocation_scope": "PROJECT_LOCAL_LEGACY",
+      "attempts": [
+        {
+          "identity": "first-visits-1",
+          "lane": "first-visits",
+          "reserved": 480,
+          "state": "no_progress"
+        },
+        {
+          "identity": "repeat-counts-1",
+          "lane": "repeat-counts",
+          "reserved": 480,
+          "state": "no_progress"
+        },
+        {
+          "identity": "first-failure-1",
+          "lane": "first-failure",
+          "reserved": 480,
+          "state": "no_progress"
+        }
+      ],
+      "budget": {
+        "per_lane": 1,
+        "seconds_per_attempt": 480,
+        "total_attempts": 3,
+        "total_seconds": 1440
+      },
+      "campaign": "a399995-first-visits",
+      "campaign_sha256": "a2482236950115d44d5bdd5eaa21ea211401ed91569cfee68a0376b1d149f62c",
+      "dispatch": "NOT_REQUESTED",
+      "execution_engine": "Snakemake",
+      "lanes": [
+        {
+          "lane": "first-visits",
+          "stop": "ATTEMPT_BUDGET",
+          "target": {
+            "claim": "A399995/record-gap-seven",
+            "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+            "scope": "universal",
+            "witness": null
+          }
+        },
+        {
+          "lane": "repeat-counts",
+          "stop": "ATTEMPT_BUDGET",
+          "target": {
+            "claim": "A399995/record-gap-fifteen",
+            "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+            "scope": "universal",
+            "witness": null
+          }
+        },
+        {
+          "lane": "first-failure",
+          "stop": "ATTEMPT_BUDGET",
+          "target": {
+            "claim": "OeisA399995.five_and_nine_never_occur",
+            "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+            "scope": "universal",
+            "witness": null
+          }
+        }
+      ],
+      "owner_acceptance": "NOT_REQUESTED",
+      "provider_budget_usd": 0,
+      "recorded_events": 6,
+      "schema": "snakemath/status-v1"
+    },
+    {
+      "allocation_scope": "PROJECT_LOCAL_LEGACY",
+      "attempts": [
+        {
+          "identity": "common-child-1",
+          "lane": "common-child",
+          "reserved": 480,
+          "state": "no_progress"
+        }
+      ],
+      "budget": {
+        "per_lane": 1,
+        "seconds_per_attempt": 480,
+        "total_attempts": 1,
+        "total_seconds": 480
+      },
+      "campaign": "a399995-common-child-followup",
+      "campaign_sha256": "05c68697e43d478c98cbdbf54ed617d78901c4934b68081efd0329bc87527891",
+      "dispatch": "NOT_REQUESTED",
+      "execution_engine": "Snakemake",
+      "lanes": [
+        {
+          "lane": "common-child",
+          "stop": "ATTEMPT_BUDGET",
+          "target": {
+            "claim": "A399995/record-gap-seven",
+            "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+            "scope": "universal",
+            "witness": null
+          }
+        }
+      ],
+      "owner_acceptance": "NOT_REQUESTED",
+      "provider_budget_usd": 0,
+      "recorded_events": 2,
+      "schema": "snakemath/status-v1"
+    }
+  ],
+  "changed_packet": {
+    "exit": 1,
+    "message": "snakemath: archive differs from the independently selected campaign bytes"
+  },
+  "finite_statement": "The first 1500000 official values have the retained recurrence replay. Every pair sum has margin >=15 through prefix 1500000 starting at 64. The forward record bound reaches position 1502039, exclusion of 5 reaches 1502871, and exclusion of 9 reaches 1502870. The frozen coefficient and parent censuses, synthetic witnesses and common-child tests have the reported outcomes.",
+  "five_universal": "OPEN",
+  "independent_review": [
+    "first-visit epoch and definition correspondence",
+    "first-anchor and forced-child balances",
+    "direct parent census and forward indices"
+  ],
+  "nine_universal": "OPEN",
+  "odskills": "public 0.1.0-experimental.h246b3c12c125",
+  "packet": {
+    "archive_sha256": "755d58c4c7022dbc4bb9de87d2ef263c7fcf540dbc9af3a2f76bc478e13de1eb",
+    "bytes": 2450444,
+    "campaign_sha256": "fbd54bdd3192595f91416ed87d99ed1b6d20f2f6cfe72509382f14d7984d5f22",
+    "operation": "verify",
+    "release": "NOT_REQUESTED",
+    "schema": "snakemath/packet-result-v1"
+  },
+  "rounds": 4,
+  "snakemath": "snakemath 0.1.0a1",
+  "target": "OeisA399995.five_and_nine_never_occur",
+  "workflow": {
+    "outputs": {
+      "assessment.json": "55257ded324fd561bc60e03ded614074b3ce5c9586bde7d72886dacf24e9add7",
+      "plan.json": "0c2ebe337a254439e092f17db39df19b4225bbf1427bc53c880935659ea780d0",
+      "research.zip": "755d58c4c7022dbc4bb9de87d2ef263c7fcf540dbc9af3a2f76bc478e13de1eb"
+    },
+    "state": "VERIFIED"
+  }
+}

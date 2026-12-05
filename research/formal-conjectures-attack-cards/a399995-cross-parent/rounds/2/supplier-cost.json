@@ -1,0 +1,50 @@
+{
+  "literal_control_instances": 4374,
+  "first": [
+    {
+      "budget": 0,
+      "height": 1061663,
+      "capacity": 208401,
+      "earlier_children": 208402,
+      "minimum_positive_pairs_at_supplier": 644860
+    },
+    {
+      "budget": 1,
+      "height": 1061663,
+      "capacity": 208402,
+      "earlier_children": 208403,
+      "minimum_positive_pairs_at_supplier": 644858
+    },
+    {
+      "budget": 2,
+      "height": 1061663,
+      "capacity": 208403,
+      "earlier_children": 208404,
+      "minimum_positive_pairs_at_supplier": 644856
+    },
+    {
+      "budget": 3,
+      "height": 1061663,
+      "capacity": 208404,
+      "earlier_children": 208405,
+      "minimum_positive_pairs_at_supplier": 644854
+    }
+  ],
+  "second": [
+    {
+      "budget": 0,
+      "height": 1061783,
+      "capacity": 208459,
+      "earlier_children": 208460,
+      "minimum_positive_pairs_at_supplier": 644864
+    },
+    {
+      "budget": 1,
+      "height": 1061783,
+      "capacity": 208460,
+      "earlier_children": 208461,
+      "minimum_positive_pairs_at_supplier": 644862
+    }
+  ],
+  "second_joint_lower": 1289726
+}

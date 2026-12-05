@@ -1,0 +1,125 @@
+{
+  "arithmetic_adverse_controls": {
+    "changed wheel slack": "unproved seed split",
+    "lost edge": "incomplete conflict roster",
+    "reused prime": "invalid pair label"
+  },
+  "assessment": {
+    "admission_policy_sha256": "87ad0969d0a872741c0329ef4a745251aa738370eeeb3b2b52d6a5d36fe45bd4",
+    "blocked": {},
+    "campaign_sha256": "be71058c1d591ab3a4386de9afb6f1cfa24b9458810624f9348f4dc3262e2ef4",
+    "claims": [
+      {
+        "grounded": true,
+        "lane": "wheel-and-matching"
+      }
+    ],
+    "evidence": {
+      "40136ea86e95e9be122fb11acfcdbea341a564d160615e1c8e85e1ccd3998d87": {
+        "availability": "AVAILABLE",
+        "integrity": "MATCHED",
+        "members": [
+          "checks.json"
+        ],
+        "qualification": "POLICY_SELECTED",
+        "scope": "finite",
+        "sha256": "1e36b77e35db7d4b83104f61e585bd65dd0921bd18d83ec60e30b4a6b7384214"
+      }
+    },
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v2",
+    "supported": [
+      "40136ea86e95e9be122fb11acfcdbea341a564d160615e1c8e85e1ccd3998d87"
+    ]
+  },
+  "attempt_events": [
+    {
+      "campaign_sha256": "a2d84f681032102de1b1d16512d448d7dbc967799d1c4638c6b801fd48a273e0",
+      "event": {
+        "action": "reserve",
+        "attempt": "erdos467-reserve-1",
+        "event_id": "erdos467-reserve-1-open",
+        "lane": "reserve",
+        "revision": "4459085e4456715e35a5dad9efba25ae79edbf0ffd0821434f26854da6084c03",
+        "seconds": 480
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "a2d84f681032102de1b1d16512d448d7dbc967799d1c4638c6b801fd48a273e0",
+      "event": {
+        "action": "no_progress",
+        "attempt": "erdos467-reserve-1",
+        "event_id": "erdos467-reserve-1-close",
+        "lane": "reserve",
+        "revision": "4459085e4456715e35a5dad9efba25ae79edbf0ffd0821434f26854da6084c03",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    }
+  ],
+  "changed_packet_control": {
+    "exit": 1,
+    "response": "snakemath: archive differs from the independently selected campaign bytes"
+  },
+  "finite_statement": "All x <= 20000 are excluded for the pinned two-team cover. The eight fixed small-prime strategies at 7013 and 7561 have the reported optimal reserve deficits. The direct finite panels agree with the matching and phase criteria.",
+  "fixed_stage_result": "Erdos467.Reserve.extension_iff_other_team_matching",
+  "journal_sha256": "c424003b3be3bdbefe53b0e46326625b5801372cb982022680b61368d04d0e74",
+  "lean_assurance_sha256": "aca6c59c03015d657d29ae43fbbe13103dae876591589b2bb2aa4b4e2e3faa3c",
+  "odskills": "odskills-public/0.1.0-experimental.h246b3c12c125",
+  "packet_verification": {
+    "archive_sha256": "c41e4592c356865863004d303549c5b4696e7724e794e580e863144dde96b6fb",
+    "bytes": 1217215,
+    "campaign_sha256": "be71058c1d591ab3a4386de9afb6f1cfa24b9458810624f9348f4dc3262e2ef4",
+    "operation": "verify",
+    "release": "NOT_REQUESTED",
+    "schema": "snakemath/packet-result-v1"
+  },
+  "snakemath": "snakemath 0.1.0a1",
+  "status": {
+    "allocation_scope": "PROJECT_LOCAL_LEGACY",
+    "attempts": [
+      {
+        "identity": "erdos467-reserve-1",
+        "lane": "reserve",
+        "reserved": 480,
+        "state": "no_progress"
+      }
+    ],
+    "budget": {
+      "per_lane": 1,
+      "seconds_per_attempt": 480,
+      "total_attempts": 1,
+      "total_seconds": 480
+    },
+    "campaign": "erdos467-reserve-research",
+    "campaign_sha256": "a2d84f681032102de1b1d16512d448d7dbc967799d1c4638c6b801fd48a273e0",
+    "dispatch": "NOT_REQUESTED",
+    "execution_engine": "Snakemake",
+    "lanes": [
+      {
+        "lane": "reserve",
+        "stop": "ATTEMPT_BUDGET",
+        "target": {
+          "claim": "Erdos467.erdos_467",
+          "revision": "4459085e4456715e35a5dad9efba25ae79edbf0ffd0821434f26854da6084c03",
+          "scope": "universal",
+          "witness": null
+        }
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "provider_budget_usd": 0,
+    "recorded_events": 2,
+    "schema": "snakemath/status-v1"
+  },
+  "universal_status": "OPEN",
+  "workflow": {
+    "outputs": {
+      "assessment.json": "d725c021bb0302fa48a5eb3885d7e0c8a1106293417eef8e63c4c4d783ecde82",
+      "plan.json": "bb71bebe71e02924e32d07e302c39851ea1adbda6312701383e60223ae81bc0d",
+      "research.zip": "c41e4592c356865863004d303549c5b4696e7724e794e580e863144dde96b6fb"
+    },
+    "state": "VERIFIED"
+  }
+}

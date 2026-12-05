@@ -1,0 +1,129 @@
+{
+  "controls": {
+    "artificial_14_16_residue_after_deleting_the_14_to_7_edge": {
+      "14": [
+        2
+      ],
+      "16": [
+        2
+      ]
+    },
+    "first_three_consecutive_composites": [
+      8,
+      9,
+      10
+    ],
+    "higher_power_three_site_shapes": [
+      {
+        "separating_prime": 16139,
+        "sites": [
+          16129,
+          16256,
+          16384
+        ]
+      },
+      {
+        "separating_prime": 32261,
+        "sites": [
+          32258,
+          32512,
+          32768
+        ]
+      },
+      {
+        "separating_prime": 6563,
+        "sites": [
+          6561,
+          6723,
+          6889
+        ]
+      }
+    ],
+    "revealing_deletion_trace": [
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ]
+  },
+  "endpoint_cap": 200000,
+  "exact_residuals": [
+    {
+      "prime_endpoints": [
+        523,
+        541
+      ],
+      "remaining_matching": {
+        "525": 5,
+        "528": 3,
+        "539": 7,
+        "540": 2
+      },
+      "remaining_support": {
+        "525": [
+          3,
+          5,
+          7
+        ],
+        "528": [
+          2,
+          3,
+          11
+        ],
+        "539": [
+          7,
+          11
+        ],
+        "540": [
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "prime_endpoints": [
+        11743,
+        11777
+      ],
+      "remaining_matching": {
+        "11745": 5,
+        "11760": 3,
+        "11774": 2
+      },
+      "remaining_support": {
+        "11745": [
+          3,
+          5,
+          29
+        ],
+        "11760": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "11774": [
+          2,
+          7,
+          29
+        ]
+      }
+    }
+  ],
+  "large_prime_test": "prime > interior diameter",
+  "nonempty_runs": 17982,
+  "prime_segments_including_empty": 17983,
+  "runs_with_different_peel_assignments": 17979,
+  "runs_with_initial_private_only_residue": 1559,
+  "runs_with_iterative_residue": 2,
+  "runs_with_large_only_residue": 1824
+}

@@ -1,0 +1,12 @@
+{
+  "exponent7": "Under RH for zeta and primitive quadratic Dirichlet L-functions, every negative fundamental discriminant with ideal class group of exact exponent seven belongs to the 33 fields tabulated in Elsenhans, Klueners and Nicolae, Theorem 1. Use the published inclusive 3.1e20 search as an external premise.",
+  "prime_race": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+  "source": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+  "authority": "local computation and research packet, zero provider spend",
+  "inputs": {
+    "field_search": "https://arxiv.org/abs/1803.02056",
+    "least_split": "https://zenodo.org/records/24658307",
+    "class_number": "https://arxiv.org/abs/1309.3595",
+    "prime_race": "https://arxiv.org/abs/1210.6946"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "boundary_controls": {
+    "duplicated_midpoint": {
+      "complete_unequal": 0,
+      "empty_unequal": 1,
+      "extra": 0,
+      "midpoint_pairs": 1,
+      "missing_midpoint": 0,
+      "positive_pairs": 1,
+      "support": -1
+    },
+    "missing_midpoint": {
+      "complete_unequal": 0,
+      "empty_unequal": 0,
+      "extra": 0,
+      "midpoint_pairs": 0,
+      "missing_midpoint": 1,
+      "positive_pairs": 0,
+      "support": -1
+    },
+    "one_midpoint": {
+      "complete_unequal": 0,
+      "empty_unequal": 1,
+      "extra": 0,
+      "midpoint_pairs": 0,
+      "missing_midpoint": 0,
+      "positive_pairs": 0,
+      "support": -1
+    },
+    "overlap_counted_twice": 10,
+    "overlap_literal": 5,
+    "sum3_after_insertion_by_zero_count_0_to_3": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "histogram_box": {
+    "exposed_targets": 31403,
+    "first_matched": [
+      [
+        4,
+        4,
+        6,
+        8,
+        14
+      ],
+      {
+        "hazard": [
+          [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0
+          ],
+          5
+        ],
+        "safe": [
+          [
+            1,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          6
+        ]
+      }
+    ],
+    "histograms": 4096,
+    "matched_record_cases_with_length_and_energy": 13,
+    "nonzero_and_parity_counts": {
+      "empty_unequal": 16833,
+      "even": 16111,
+      "extra": 14824,
+      "midpoint_pairs": 6690,
+      "missing_midpoint": 6076,
+      "odd": 15292
+    }
+  },
+  "matched_families": [
+    {
+      "M": 100,
+      "rows": [
+        {
+          "energy": 489,
+          "high_at_m_minus_1": 3,
+          "high_at_m_minus_3": 9,
+          "length": 205,
+          "minimum_positive_pairs": 3,
+          "next": 5,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 84,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 199
+        },
+        {
+          "energy": 489,
+          "high_at_m_minus_1": 9,
+          "high_at_m_minus_3": 3,
+          "length": 205,
+          "minimum_positive_pairs": 9,
+          "next": 11,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 84,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 199
+        }
+      ]
+    },
+    {
+      "M": 102,
+      "rows": [
+        {
+          "energy": 497,
+          "high_at_m_minus_1": 3,
+          "high_at_m_minus_3": 9,
+          "length": 209,
+          "minimum_positive_pairs": 3,
+          "next": 5,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 86,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 203
+        },
+        {
+          "energy": 497,
+          "high_at_m_minus_1": 9,
+          "high_at_m_minus_3": 3,
+          "length": 209,
+          "minimum_positive_pairs": 9,
+          "next": 11,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 86,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 203
+        }
+      ]
+    },
+    {
+      "M": 222,
+      "rows": [
+        {
+          "energy": 977,
+          "high_at_m_minus_1": 3,
+          "high_at_m_minus_3": 9,
+          "length": 449,
+          "minimum_positive_pairs": 3,
+          "next": 5,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 206,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 443
+        },
+        {
+          "energy": 977,
+          "high_at_m_minus_1": 9,
+          "high_at_m_minus_3": 3,
+          "length": 449,
+          "minimum_positive_pairs": 9,
+          "next": 11,
+          "positive_frequency_profile": {
+            "1": 7,
+            "2": 206,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "record": 443
+        }
+      ]
+    }
+  ],
+  "relaxed_cases": [
+    {
+      "D": 98,
+      "M": 100,
+      "interval": [
+        101,
+        199
+      ],
+      "minimum_positive_pairs_on_interval": 3,
+      "modified": false,
+      "next": 5,
+      "record": 199,
+      "sums_with_at_most_three": [
+        199
+      ]
+    },
+    {
+      "D": 98,
+      "M": 100,
+      "hybrid_bound183": 10,
+      "interval": [
+        101,
+        199
+      ],
+      "minimum_positive_pairs_on_interval": 9,
+      "modified": true,
+      "next": 11,
+      "positions183": [
+        [
+          182,
+          184
+        ],
+        [
+          182,
+          185
+        ],
+        [
+          183,
+          184
+        ],
+        [
+          183,
+          185
+        ]
+      ],
+      "record": 199,
+      "sums_with_at_most_three": [],
+      "target183": {
+        "complete_unequal": 9,
+        "empty_unequal": 2,
+        "extra": 33,
+        "midpoint_pairs": 0,
+        "missing_midpoint": 0,
+        "positive_pairs": 42,
+        "support": 7
+      }
+    },
+    {
+      "D": 100,
+      "M": 102,
+      "interval": [
+        103,
+        203
+      ],
+      "minimum_positive_pairs_on_interval": 3,
+      "modified": false,
+      "next": 5,
+      "record": 203,
+      "sums_with_at_most_three": [
+        203
+      ]
+    },
+    {
+      "D": 100,
+      "M": 102,
+      "interval": [
+        103,
+        203
+      ],
+      "minimum_positive_pairs_on_interval": 9,
+      "modified": true,
+      "next": 11,
+      "record": 203,
+      "sums_with_at_most_three": []
+    },
+    {
+      "D": 220,
+      "M": 222,
+      "interval": [
+        223,
+        443
+      ],
+      "minimum_positive_pairs_on_interval": 3,
+      "modified": false,
+      "next": 5,
+      "record": 443,
+      "sums_with_at_most_three": [
+        443
+      ]
+    },
+    {
+      "D": 220,
+      "M": 222,
+      "interval": [
+        223,
+        443
+      ],
+      "minimum_positive_pairs_on_interval": 9,
+      "modified": true,
+      "next": 11,
+      "record": 443,
+      "sums_with_at_most_three": []
+    }
+  ]
+}

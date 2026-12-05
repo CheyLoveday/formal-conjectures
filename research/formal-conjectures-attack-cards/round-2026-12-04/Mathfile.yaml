@@ -1,0 +1,76 @@
+{
+  "budget": {
+    "per_lane": 1,
+    "seconds_per_attempt": 60,
+    "total_attempts": 2,
+    "total_seconds": 120
+  },
+  "campaign": "formal-conjectures-dec04-finite-results",
+  "claims": [
+    {
+      "claim": "research/A399995/first-million",
+      "lane": "a399995-first-million",
+      "revision": "5bd12473b70056dfa919933a54c99ecc71cd1c5ea5ea88668f7b825bab2a4524",
+      "scope": "finite"
+    },
+    {
+      "claim": "research/Erdos936/even-forcing-trace",
+      "lane": "erdos936-forced-divisors",
+      "revision": "73dfd275f88e1805267776bc55657aec8d8b751a21c6ee6f3cdc0e4f1baf374f",
+      "scope": "finite"
+    }
+  ],
+  "derivations": [
+    {
+      "conclusion": {
+        "claim": "research/A399995/first-million",
+        "revision": "5bd12473b70056dfa919933a54c99ecc71cd1c5ea5ea88668f7b825bab2a4524",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "bb9a98ca4a45207b77becc3fe092376ca2686a2debb7c390c4771b078adbb218",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    },
+    {
+      "conclusion": {
+        "claim": "research/Erdos936/even-forcing-trace",
+        "revision": "73dfd275f88e1805267776bc55657aec8d8b751a21c6ee6f3cdc0e4f1baf374f",
+        "scope": "finite",
+        "witness": null
+      },
+      "evidence": "bf3610f410acd447a066ec8e2df52e26aa049d37a8acee93bd28d97299f32172",
+      "joins": [],
+      "kind": "finite_check",
+      "premises": []
+    }
+  ],
+  "members": {
+    "README.md": {
+      "bytes": 14115,
+      "sha256": "8d84f148716392781d91f30b461f7f12c43a18c5a08328b433bae1b9ee8a109a"
+    },
+    "attempt-Mathfile.yaml": {
+      "bytes": 1670,
+      "sha256": "138a85b065db89c29b1e6c10b3d14d59f4b5622087300c46b9da3422849d9dbc"
+    },
+    "check_a399995_recurrence.cpp": {
+      "bytes": 2261,
+      "sha256": "364f62ac947e71a4016ce16b662bf6dfcca95e565868bb7acf74bb9567a4643a"
+    },
+    "check_round.py": {
+      "bytes": 9114,
+      "sha256": "f76051a72a6b4aa1146de29e2b1340ce34853c42862937ea2468f5ef1d8ef33e"
+    },
+    "checks.json": {
+      "bytes": 3633,
+      "sha256": "bf3610f410acd447a066ec8e2df52e26aa049d37a8acee93bd28d97299f32172"
+    },
+    "recurrence.json": {
+      "bytes": 78,
+      "sha256": "bb9a98ca4a45207b77becc3fe092376ca2686a2debb7c390c4771b078adbb218"
+    }
+  },
+  "schema": "snakemath/campaign-v1"
+}

@@ -1,0 +1,52 @@
+{
+  "attempts": [
+    {
+      "identity": "field-local",
+      "lane": "field",
+      "reserved": 14400,
+      "state": "qualified"
+    },
+    {
+      "identity": "race-local",
+      "lane": "race",
+      "reserved": 14400,
+      "state": "qualified"
+    }
+  ],
+  "budget": {
+    "per_lane": 3,
+    "seconds_per_attempt": 14400,
+    "total_attempts": 6,
+    "total_seconds": 86400
+  },
+  "campaign": "Idoneal-exponent7-and-prime-race",
+  "campaign_sha256": "97c0e406c436b1bcc71813ba4dcafe31adcf8059c9a549f1b417fc0104cbbbed",
+  "dispatch": "NOT_REQUESTED",
+  "execution_engine": "Snakemake",
+  "lanes": [
+    {
+      "lane": "field",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "fundamental/exponent-seven",
+        "revision": "24e953a52fa2892362b97a95c1994ef83e6bcbf1e2abcaea195257ce25220834",
+        "scope": "universal",
+        "witness": null
+      }
+    },
+    {
+      "lane": "race",
+      "stop": "QUALIFIED_RETURN",
+      "target": {
+        "claim": "ChebyshevBias.rubinstein_sarnak_unconditional_chebyshev_bias",
+        "revision": "add6090a9d54e052fb3d54cd365b3fd2f358908d059b83b9b0aa5626bbab1c87",
+        "scope": "universal",
+        "witness": null
+      }
+    }
+  ],
+  "owner_acceptance": "NOT_REQUESTED",
+  "provider_budget_usd": 0,
+  "recorded_events": 4,
+  "schema": "snakemath/status-v1"
+}

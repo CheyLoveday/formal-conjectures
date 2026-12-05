@@ -1,0 +1,29 @@
+verify_profiles
+4703: explicit-formula lower interval [71.6923996, 71.6926520], previous log upper 70.4385294
+3511: explicit-formula lower interval [61.0511485, 61.0514009], previous log upper 60.5779856
+3319: explicit-formula lower interval [59.2687654, 59.2690178], previous log upper 58.5318876
+Resulting upper bound on least split prime: 3319
+
+verify_ramified
+parity=1 X=4051 lower-bound interval=[62.9849890, 62.9852290] charged primes=0 previous log upper=58.4809181
+parity=1 X=3079 lower-bound interval=[54.1997797, 54.2000197] charged primes=20 previous log upper=51.2266087
+parity=1 X=2731 lower-bound interval=[50.6845024, 50.6847423] charged primes=29 previous log upper=49.5804553
+parity=0 X=4297 lower-bound interval=[66.2247851, 66.2250346] charged primes=0
+parity=0 X=3023 lower-bound interval=[54.6842966, 54.6845461] charged primes=24
+parity=0 X=2647 lower-bound interval=[50.2139223, 50.2141689] charged primes=0
+Imaginary exponent-six conclusion: least split prime <= 2731, |D| <= 1659549428793044399524
+
+yu_certificate
+Number of possible least split primes tested: 342
+Smallest and largest surviving prime: 701 3169
+Number of surviving primes: 324
+Remaining discriminant upper bound: 12838540801993873675201156
+First rejected prime: 3181
+3137 log p >= 57.5368000 log(4q^7) = 57.7434498
+3163 log p >= 57.6170000 log(4q^7) = 57.8012279
+3167 log p >= 57.6953940 log(4q^7) = 57.8100747
+3169 log p >= 57.7735135 log(4q^7) = 57.8144939
+3181 log p >= 57.8514968 log(4q^7) = 57.8409506
+3187 log p >= 57.9286660 log(4q^7) = 57.8541416
+3191 log p >= 58.0054300 log(4q^7) = 57.8629217
+3203 log p >= 58.0819246 log(4q^7) = 57.8891964

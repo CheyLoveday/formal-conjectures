@@ -1,0 +1,327 @@
+{
+  "families": [
+    {
+      "s": 131,
+      "p": 130,
+      "case": "first5",
+      "demand": 21,
+      "budget": 3,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        80,
+        7
+      ]
+    },
+    {
+      "s": 131,
+      "p": 130,
+      "case": "return2",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        80,
+        7
+      ]
+    },
+    {
+      "s": 131,
+      "p": 126,
+      "case": "return3",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        76,
+        7
+      ]
+    },
+    {
+      "s": 131,
+      "p": 130,
+      "case": "first9",
+      "demand": 21,
+      "budget": 7,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 10,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        80,
+        7
+      ]
+    },
+    {
+      "s": 133,
+      "p": 132,
+      "case": "first5",
+      "demand": 21,
+      "budget": 3,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        82,
+        7
+      ]
+    },
+    {
+      "s": 133,
+      "p": 132,
+      "case": "return2",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        82,
+        7
+      ]
+    },
+    {
+      "s": 133,
+      "p": 128,
+      "case": "return3",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        78,
+        7
+      ]
+    },
+    {
+      "s": 133,
+      "p": 132,
+      "case": "first9",
+      "demand": 21,
+      "budget": 7,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 10,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        82,
+        7
+      ]
+    },
+    {
+      "s": 181,
+      "p": 180,
+      "case": "first5",
+      "demand": 21,
+      "budget": 3,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        130,
+        7
+      ]
+    },
+    {
+      "s": 181,
+      "p": 180,
+      "case": "return2",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        130,
+        7
+      ]
+    },
+    {
+      "s": 181,
+      "p": 176,
+      "case": "return3",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        126,
+        7
+      ]
+    },
+    {
+      "s": 181,
+      "p": 180,
+      "case": "first9",
+      "demand": 21,
+      "budget": 7,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 10,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        130,
+        7
+      ]
+    },
+    {
+      "s": 301,
+      "p": 300,
+      "case": "first5",
+      "demand": 21,
+      "budget": 3,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        250,
+        7
+      ]
+    },
+    {
+      "s": 301,
+      "p": 300,
+      "case": "return2",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        250,
+        7
+      ]
+    },
+    {
+      "s": 301,
+      "p": 296,
+      "case": "return3",
+      "demand": 21,
+      "budget": 1,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 6,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        246,
+        7
+      ]
+    },
+    {
+      "s": 301,
+      "p": 300,
+      "case": "first9",
+      "demand": 21,
+      "budget": 7,
+      "free_pair_budget": 0,
+      "zero_cost_gains": [
+        0,
+        2
+      ],
+      "return_with_exact_supplier_and_one_extra_pair": 10,
+      "least_supplier_deficit_with_exact_child": 1,
+      "changed_donor": 50,
+      "free_tokens_with_changed_donor": [
+        250,
+        7
+      ]
+    }
+  ],
+  "known_words": [
+    {
+      "kind": "genuine second visit",
+      "s": 126,
+      "p": 119,
+      "hidden_positions": 114,
+      "required_gain": 117,
+      "free_pair_cost": 121
+    },
+    {
+      "kind": "relaxed first visit",
+      "s": 109,
+      "p": 57,
+      "hidden_positions": 6,
+      "required_gain": 4,
+      "free_pair_cost": 3
+    }
+  ],
+  "small_multisets": 266
+}

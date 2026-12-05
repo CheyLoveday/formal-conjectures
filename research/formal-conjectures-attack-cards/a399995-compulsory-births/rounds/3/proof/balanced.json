@@ -1,0 +1,311 @@
+[
+  {
+    "n": 1,
+    "route": 1,
+    "target": 380637184,
+    "threshold": 2,
+    "max_multiplicity": 90116,
+    "positive_support": 332680,
+    "spacers": 332632,
+    "rows": 4,
+    "expensive_filler": 380636032,
+    "filler_count": 4223,
+    "nonspacer_positive_support": 48,
+    "checkpoint_positive_low_mass": 90178,
+    "eligible_parent_upper": 48,
+    "spacer_output_ceiling": 90180,
+    "postcheckpoint_errors": [
+      [
+        380636160,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "first_artificial_child": 169170261,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 1,
+    "route": 2,
+    "target": 253924408,
+    "threshold": 2,
+    "max_multiplicity": 63744,
+    "positive_support": 281452,
+    "spacers": 281401,
+    "rows": 9,
+    "expensive_filler": 190446249,
+    "filler_count": 2987,
+    "nonspacer_positive_support": 51,
+    "checkpoint_positive_low_mass": 86340,
+    "eligible_parent_upper": 51,
+    "spacer_output_ceiling": 86342,
+    "postcheckpoint_errors": [
+      [
+        190446377,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 84641469,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 1,
+    "route": 3,
+    "target": 507555864,
+    "threshold": 2,
+    "max_multiplicity": 90120,
+    "positive_support": 180293,
+    "spacers": 180241,
+    "rows": 9,
+    "expensive_filler": 380669838,
+    "filler_count": 4224,
+    "nonspacer_positive_support": 52,
+    "checkpoint_positive_low_mass": 135237,
+    "eligible_parent_upper": 52,
+    "spacer_output_ceiling": 135239,
+    "postcheckpoint_errors": [
+      [
+        380669966,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 169185286,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 4,
+    "route": 1,
+    "target": 909125632,
+    "threshold": 5,
+    "max_multiplicity": 139268,
+    "positive_support": 1269658,
+    "spacers": 1269598,
+    "rows": 10,
+    "expensive_filler": 909124480,
+    "filler_count": 6527,
+    "nonspacer_positive_support": 60,
+    "checkpoint_positive_low_mass": 139330,
+    "eligible_parent_upper": 60,
+    "spacer_output_ceiling": 139332,
+    "postcheckpoint_errors": [
+      [
+        909124608,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "first_artificial_child": 404051285,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 4,
+    "route": 2,
+    "target": 606338104,
+    "threshold": 5,
+    "max_multiplicity": 98496,
+    "positive_support": 558152,
+    "spacers": 558089,
+    "rows": 15,
+    "expensive_filler": 454762665,
+    "filler_count": 4617,
+    "nonspacer_positive_support": 63,
+    "checkpoint_positive_low_mass": 133380,
+    "eligible_parent_upper": 63,
+    "spacer_output_ceiling": 133382,
+    "postcheckpoint_errors": [
+      [
+        454762793,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 202112701,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 4,
+    "route": 3,
+    "target": 1212223512,
+    "threshold": 5,
+    "max_multiplicity": 139272,
+    "positive_support": 338467,
+    "spacers": 338403,
+    "rows": 15,
+    "expensive_filler": 909176718,
+    "filler_count": 6528,
+    "nonspacer_positive_support": 64,
+    "checkpoint_positive_low_mass": 208965,
+    "eligible_parent_upper": 64,
+    "spacer_output_ceiling": 208967,
+    "postcheckpoint_errors": [
+      [
+        909176846,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 404074502,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 10,
+    "route": 1,
+    "target": 2645579776,
+    "threshold": 11,
+    "max_multiplicity": 237572,
+    "positive_support": 4774846,
+    "spacers": 4774762,
+    "rows": 22,
+    "expensive_filler": 2645578624,
+    "filler_count": 11135,
+    "nonspacer_positive_support": 84,
+    "checkpoint_positive_low_mass": 237634,
+    "eligible_parent_upper": 84,
+    "spacer_output_ceiling": 237636,
+    "postcheckpoint_errors": [
+      [
+        2645578752,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "first_artificial_child": 1175803221,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 10,
+    "route": 2,
+    "target": 1764150328,
+    "threshold": 11,
+    "max_multiplicity": 168008,
+    "positive_support": 1807766,
+    "spacers": 1807679,
+    "rows": 27,
+    "expensive_filler": 1323134121,
+    "filler_count": 7875,
+    "nonspacer_positive_support": 87,
+    "checkpoint_positive_low_mass": 227468,
+    "eligible_parent_upper": 87,
+    "spacer_output_ceiling": 227470,
+    "postcheckpoint_errors": [
+      [
+        1323134249,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 588050109,
+    "genuine_term_65": 44
+  },
+  {
+    "n": 10,
+    "route": 3,
+    "target": 3527528472,
+    "threshold": 11,
+    "max_multiplicity": 237576,
+    "positive_support": 870091,
+    "spacers": 870003,
+    "rows": 27,
+    "expensive_filler": 2645667726,
+    "filler_count": 11136,
+    "nonspacer_positive_support": 88,
+    "checkpoint_positive_low_mass": 356421,
+    "eligible_parent_upper": 88,
+    "spacer_output_ceiling": 356423,
+    "postcheckpoint_errors": [
+      [
+        2645667854,
+        1
+      ]
+    ],
+    "terminal_visits": [
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        5
+      ]
+    ],
+    "first_artificial_child": 1175842822,
+    "genuine_term_65": 44
+  }
+]

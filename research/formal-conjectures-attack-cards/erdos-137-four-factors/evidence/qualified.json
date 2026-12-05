@@ -1,0 +1,12 @@
+{
+  "campaign_sha256": "9e107196ef68649d7823a8f732ca5a9eadb3a724e23472defe81b18e1de40c93",
+  "event": {
+    "action": "qualified",
+    "attempt": "d6-r1",
+    "event_id": "d6-qualified",
+    "lane": "D6",
+    "revision": "2cb1912e6e8b0a1ea673d456d6ee89284b8a84dea9c56e7e1f2289f67eae8367",
+    "seconds": 0
+  },
+  "schema": "snakemath/attempt-event-v1"
+}

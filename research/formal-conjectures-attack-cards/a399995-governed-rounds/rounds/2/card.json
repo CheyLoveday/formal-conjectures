@@ -1,0 +1,35 @@
+{
+  "adverse": "Can exact ordered departures and two incoming transitions bound the repeat loss by the first-visit gap minus seven on the surviving crossing strip, and can they distinguish the matched high-endpoint histories that emit 5 and 11? Include unguarded predecessors.",
+  "card_sha256": "8cccab2505970d883d7fccfc806d1bba42624a5c4cf1d0f710181483b02a0a75",
+  "claim_revision": "fea4ebabfe43112a5d6392e21460e3659836dbd5d6f4e11353b0654554802dc4",
+  "conclusions": [
+    "history"
+  ],
+  "gap": "open_premise",
+  "id": "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32",
+  "inputs": [
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "1e8ebdcc8c7547b73b9cc5d5b8ba6701f9ee5e3e3e558bb8af2921d1f8b619b8",
+    "2ed953624cac2c0dddbd27afdcb7ec06846eb8840862ad00777e275e1bb8ded2",
+    "42c0d92a97d7cd4fa280d70332acfb37ae6a27d5cdb513fc22317db4d79d3821",
+    "623ce5ac38817f03d6e5b6e6379055e9fa8dfb8f517a49e157b4093195a8c600",
+    "9aa9d1fdcae5880cc966ee8ffdcbdca1456fe4ea5ddcbcc1019241f3afa10f82",
+    "a420adc8f15c03da1d8fce9f41c8f6be25a921d15454c23df5e8cea7482bca13",
+    "bc036cbb0a6b072b4d2c57f3fefadbc9ef45235943d8c3eb545ea8423b5a5f61",
+    "bf81ff0f9f61163d77f5d2658df04bc400c9ec1a16609fbb3538ec6a175f513a",
+    "f8ae6de43614c410343e92d8897da234c5474738f0b27a7f7e15e87f844c07f4",
+    "7040e5fb74f56085dd5c3392b48cacfd68e3ef65f00c48e2d83dc0ab81a07eff"
+  ],
+  "method": "Prove or refute the exact missing lemma.",
+  "obligation": "history",
+  "parent": "record-slots",
+  "preservation": "Keep parent times, distinct positions, positive sums and actual versus relaxed source membership.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "Exact ordered recurrence and complement slots for each newly exposed target.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "followup-b9e53f8535d8eeaa55b85d7b",
+  "route": "missing_lemma",
+  "seconds": 3600,
+  "stop": "Return a proof, exact counterexample or scoped residual with replayable checks.",
+  "stop_reason": null
+}

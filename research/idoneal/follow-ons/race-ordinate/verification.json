@@ -1,0 +1,112 @@
+{
+  "assessment": {
+    "admission_policy_sha256": "e8464ee0e8318d3515ddd4f821e59ba1ab970a4f947e75771266c2bfeddaf5de",
+    "blocked": {
+      "0d34e7af5ca84959818667efcafce3d0e31e4a6fa7ceda4db90a9c900d15a5f3": "ADMISSION_MISSING",
+      "0d7d1b6a09f100639f171caaefa081ac8eedc5fb142fcfcf9737cdc43d7eebec": "ADMISSION_MISSING",
+      "103b579f1978b3e732b5b5c6c29b615955cb0533d887520a6c6be98e2083d615": "ADMISSION_MISSING",
+      "25d590f856953329cbc8296a8a9f0015e4f8af0ec458d81facbf05b4818b92f6": "ADMISSION_MISSING",
+      "3e1c3026ccc2a9bf7cef005bc4857c932c3f20e6635f712b01fd41e22c519c3c": "ADMISSION_MISSING",
+      "4d1c4a2ed947b3d6b5b2eb98ddf4d0e6764b0f16efa09c368c9d2e0483aff70e": "ADMISSION_MISSING",
+      "7283d92475d57b723e820e6890e60289ef2e6fb02458a283984e01073174cd51": "ADMISSION_MISSING",
+      "801f0226dd3e1bc72bdbfb8addd3b9f4f756e0d820683446b9135585feed5370": "ADMISSION_MISSING",
+      "8049440ca3332d78aee6d20a0873ad82a0ad002a90ca1406e2dc20eeeaf185e8": "ADMISSION_MISSING",
+      "d3f57645e3636dea04777d50c8f534f7006f069a1d9070987fa238541337f716": "ADMISSION_MISSING",
+      "ddc9eb6d32dab5215e5478ba7141c9cab48e0646013f492ade243a2f6df7b7b6": "ADMISSION_MISSING",
+      "e47369cab8cdd8171e54e0f5a7e7617fa9a0537f872de6b6114da921395f247d": "ADMISSION_MISSING",
+      "eb85abd229b151152ba0f5196a194f4503282ab0637e5b1cc66b8c6cd219d84e": "ADMISSION_MISSING",
+      "ef0801fd638413e4359b52dc60e4a393ef5b4ba2be4fe86922b4a2cbd627c2f4": "ADMISSION_MISSING",
+      "fee1cf8e2052113fa308c0f70fdff426a515b9a35513703d016b5881b82b48f1": "ADMISSION_MISSING"
+    },
+    "campaign_sha256": "5c2d49b46c58bf3b2c82bf2d6f8a88ae5501cb8b564fc8eb60f5d5118e23ac5b",
+    "claims": [
+      {
+        "grounded": false,
+        "lane": "existence"
+      },
+      {
+        "grounded": false,
+        "lane": "inputs"
+      },
+      {
+        "grounded": false,
+        "lane": "tail"
+      },
+      {
+        "grounded": false,
+        "lane": "masked"
+      },
+      {
+        "grounded": false,
+        "lane": "annular"
+      },
+      {
+        "grounded": false,
+        "lane": "models"
+      },
+      {
+        "grounded": false,
+        "lane": "one"
+      },
+      {
+        "grounded": false,
+        "lane": "two"
+      },
+      {
+        "grounded": false,
+        "lane": "global-small"
+      },
+      {
+        "grounded": false,
+        "lane": "global-positive"
+      },
+      {
+        "grounded": false,
+        "lane": "ordinary-lead"
+      },
+      {
+        "grounded": false,
+        "lane": "atom-bound"
+      },
+      {
+        "grounded": false,
+        "lane": "weights"
+      },
+      {
+        "grounded": false,
+        "lane": "jump"
+      },
+      {
+        "grounded": false,
+        "lane": "integral-order"
+      },
+      {
+        "grounded": false,
+        "lane": "signed-four"
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v1",
+    "supported": []
+  },
+  "independent_export_matches": true,
+  "native_state": "VERIFIED",
+  "output_digests": {
+    "assessment.json": "5c5912f3d6a07078d23e61410f264d3e7ecb40d6f5ee226f6df64961120ac663",
+    "plan.json": "0eae1eabe593adf85e73bb74a71458c4a66ae0f9dac5b27326b5273b9d7d5992",
+    "research.zip": "605992ec38625c834f58d00689eb39007161d107dac39e0ac091ff5a56fed6f1"
+  },
+  "science_outputs": [
+    "source",
+    "translations",
+    "arithmetic",
+    "analytic",
+    "concentration",
+    "ordinate",
+    "positive",
+    "order",
+    "atom",
+    "signed"
+  ],
+  "single_byte_mutation_rejected": true
+}

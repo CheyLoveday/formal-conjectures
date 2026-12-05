@@ -1,0 +1,153 @@
+{
+  "assessment": {
+    "admission_policy_sha256": "2287eee738fbd15dfc1426063fdf429e8fbdd20274b7350949cea2fc62c479f7",
+    "blocked": {},
+    "campaign_sha256": "3e5df309ecb8be315895d93f4f67d2408ad1ef2b2518cb9a4ac4ce4df32ae86e",
+    "claims": [
+      {
+        "grounded": true,
+        "lane": "a399995-first-million"
+      },
+      {
+        "grounded": true,
+        "lane": "erdos936-forced-divisors"
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "schema": "snakemath/assessment-v1",
+    "supported": [
+      "0780e9d012bcee030435557f54b4c9274fe3cfd1af2e13c92173efd7f110404f",
+      "276c2db8d1d7ca06fabc6fa2f8cd894b19643bc70bfa71d22058733485ccb7ca"
+    ]
+  },
+  "attempt_events": [
+    {
+      "campaign_sha256": "8c4e444bb94ba555f286ab5ee7521ce3130f0a2cecc1a2a3dc899ff77fdbbbf3",
+      "event": {
+        "action": "reserve",
+        "attempt": "a399995-dec04",
+        "event_id": "a399995-reserve",
+        "lane": "a399995",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 360
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "8c4e444bb94ba555f286ab5ee7521ce3130f0a2cecc1a2a3dc899ff77fdbbbf3",
+      "event": {
+        "action": "no_progress",
+        "attempt": "a399995-dec04",
+        "event_id": "a399995-close",
+        "lane": "a399995",
+        "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "8c4e444bb94ba555f286ab5ee7521ce3130f0a2cecc1a2a3dc899ff77fdbbbf3",
+      "event": {
+        "action": "reserve",
+        "attempt": "erdos936-dec04",
+        "event_id": "erdos936-reserve",
+        "lane": "erdos936",
+        "revision": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+        "seconds": 120
+      },
+      "schema": "snakemath/attempt-event-v1"
+    },
+    {
+      "campaign_sha256": "8c4e444bb94ba555f286ab5ee7521ce3130f0a2cecc1a2a3dc899ff77fdbbbf3",
+      "event": {
+        "action": "no_progress",
+        "attempt": "erdos936-dec04",
+        "event_id": "erdos936-close",
+        "lane": "erdos936",
+        "revision": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+        "seconds": 0
+      },
+      "schema": "snakemath/attempt-event-v1"
+    }
+  ],
+  "attempt_outcome_meaning": "no_progress applies to the two universal closure targets. Both finite evidence selections were grounded under the local policy.",
+  "attempt_status": {
+    "attempts": [
+      {
+        "identity": "a399995-dec04",
+        "lane": "a399995",
+        "reserved": 360,
+        "state": "no_progress"
+      },
+      {
+        "identity": "erdos936-dec04",
+        "lane": "erdos936",
+        "reserved": 120,
+        "state": "no_progress"
+      }
+    ],
+    "budget": {
+      "per_lane": 1,
+      "seconds_per_attempt": 360,
+      "total_attempts": 2,
+      "total_seconds": 480
+    },
+    "campaign": "formal-conjectures-dec04-research",
+    "campaign_sha256": "8c4e444bb94ba555f286ab5ee7521ce3130f0a2cecc1a2a3dc899ff77fdbbbf3",
+    "dispatch": "NOT_REQUESTED",
+    "execution_engine": "Snakemake",
+    "lanes": [
+      {
+        "lane": "a399995",
+        "stop": "ATTEMPT_BUDGET",
+        "target": {
+          "claim": "OeisA399995.five_and_nine_never_occur",
+          "revision": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+          "scope": "universal",
+          "witness": null
+        }
+      },
+      {
+        "lane": "erdos936",
+        "stop": "ATTEMPT_BUDGET",
+        "target": {
+          "claim": "Erdos936.erdos_936.variants.two_pow_sub_one",
+          "revision": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "scope": "universal",
+          "witness": null
+        }
+      }
+    ],
+    "owner_acceptance": "NOT_REQUESTED",
+    "provider_budget_usd": 0,
+    "recorded_events": 4,
+    "schema": "snakemath/status-v1"
+  },
+  "date": "2026-12-04",
+  "journal_sha256": "82cb8734fdf8b28e6302821e1ef99f5893e104c127ecea7a9830f5ec9e8cc1b0",
+  "lean_verification": "NOT_RUN",
+  "packet_sha256_at_universal_attempt_close": "e7158bde2973d106cdd1978a074333d3f5eda312333238afe0698cd77007321e",
+  "packet_update": "Wording clarified after close. Both finite derivation identities are unchanged.",
+  "packet_verification": {
+    "archive_sha256": "736d197289f4f2b55316ce7490dc82144fb056dd2d651ebb3e311b107fdfc123",
+    "bytes": 35077,
+    "campaign_sha256": "3e5df309ecb8be315895d93f4f67d2408ad1ef2b2518cb9a4ac4ce4df32ae86e",
+    "operation": "verify",
+    "release": "NOT_REQUESTED",
+    "schema": "snakemath/packet-result-v1"
+  },
+  "recurrence_mutation_control": "Unexpected term at 9: 5 versus 6",
+  "recurrence_replay_wall_seconds": 63.668,
+  "schema": "formal-conjectures/round-receipt-v1",
+  "snakemath_version": "0.1.0a1",
+  "workflow": {
+    "outputs": {
+      "assessment.json": "b5b7e717faaffec4cdf059d89cb669151e3a2cd0cc97169a89ef4ed04461271d",
+      "plan.json": "362edfc4b6de04a31d4ae7e6212d4abab98c9147e49a65d8d8ad1966687124a5",
+      "research.zip": "736d197289f4f2b55316ce7490dc82144fb056dd2d651ebb3e311b107fdfc123"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  }
+}

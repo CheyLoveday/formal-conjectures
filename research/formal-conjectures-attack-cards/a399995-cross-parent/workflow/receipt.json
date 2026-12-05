@@ -1,0 +1,83 @@
+{
+  "plan_commit": "915cb22448dfc2486aeafab588af7a536b566bb0",
+  "snakemath_revision": "cea4f8351ea8feb9d4461f35c7393e1a712222ac",
+  "campaign_sha256": "ed0714acdd11c9bada3911e359ff3cdf6f827617f335a52c71c79a8f9cb05e2d",
+  "packet_sha256": "9c981ffef4c46ec36b63673768c491acb352b274636be64c0d129a79b2369ca1",
+  "runs": [
+    {
+      "card": "cross-parent",
+      "native_flags": [
+        "--round",
+        "first-visits"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "d3f203bf666d4e5b6577b610e522efdb22c72e45ca9f0244ad84615926563d23",
+      "children": [
+        "child-63252cf85c9336665fafe90c89019d87e6f6e7f51f7ed36d7d072a0a4e11f62d"
+      ],
+      "outputs": {
+        "assessment.json": "56e11f89a46041820068e6085eeb5ef59faf5682e402c1a96b8ef4c74dff4e30",
+        "plan.json": "eb39e9dc8f4492ba3575411e53409f4cc523b3bfc01038f9d768b1903048841c",
+        "research.zip": "69e43fbffdf139308d06bf341830fdc02a63c54d23c8d16539f7bb8f071db52c"
+      }
+    },
+    {
+      "card": "child-63252cf85c9336665fafe90c89019d87e6f6e7f51f7ed36d7d072a0a4e11f62d",
+      "native_flags": [
+        "--advance"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "triage_followup",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "459733c3dfd8269578d1aba264bec2cd6305baeedac68ce2832536c740c26c48",
+      "children": [
+        "child-ce3ac43f861aafea82979c03df66b41c1806e0ededd286a1311ffd66ffaf14da"
+      ],
+      "outputs": {
+        "assessment.json": "f705f04429ca7337b7e870800fd237167e946268073b463f473366a2cc980ac1",
+        "plan.json": "0df1f52ba2f4b52569d1afdf1c7d1eab6f9fc1616d90b63095b3ea127de7ea65",
+        "research.zip": "bb6a9779fe46baad706a087720d79ef8da7812b586f4ca5d42da2d1ca968076a"
+      }
+    },
+    {
+      "card": "child-ce3ac43f861aafea82979c03df66b41c1806e0ededd286a1311ffd66ffaf14da",
+      "native_flags": [
+        "--advance"
+      ],
+      "rules": [
+        "card",
+        "inspect_frontier",
+        "all",
+        "plan",
+        "assess",
+        "packet",
+        "all"
+      ],
+      "checkpoint_sha256": "01b8fe449302896575930bb59a5ab4691b3740293db65af82cf7a6df0d5698d3",
+      "children": [],
+      "outputs": {
+        "assessment.json": "f705f04429ca7337b7e870800fd237167e946268073b463f473366a2cc980ac1",
+        "plan.json": "5bab37f8cecb6d845b4eb8c8cffd677c19cf1167dca15a93331f1881bee401fd",
+        "research.zip": "9c981ffef4c46ec36b63673768c491acb352b274636be64c0d129a79b2369ca1"
+      }
+    }
+  ],
+  "universal_five": "OPEN",
+  "universal_nine": "OPEN"
+}

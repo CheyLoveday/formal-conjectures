@@ -1,0 +1,122 @@
+{
+  "orbit": {
+    "controls_with_strict_window": 8,
+    "multiplier_denominator": 128,
+    "residue_cycle": [
+      [
+        5,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "value_denominator": 32
+  },
+  "two_coordinates": {
+    "constant_and_linear_pass": 405,
+    "constant_row_pass": 158311,
+    "prime": 53,
+    "regular_chart_points": 8039358,
+    "residue_solutions": [
+      {
+        "chart": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "jacobian_minor_determinant": 30
+      },
+      {
+        "chart": [
+          0,
+          4,
+          0,
+          20
+        ],
+        "jacobian_minor_determinant": 26
+      },
+      {
+        "chart": [
+          0,
+          22,
+          0,
+          21
+        ],
+        "jacobian_minor_determinant": 34
+      },
+      {
+        "chart": [
+          0,
+          31,
+          0,
+          21
+        ],
+        "jacobian_minor_determinant": 34
+      },
+      {
+        "chart": [
+          0,
+          49,
+          0,
+          20
+        ],
+        "jacobian_minor_determinant": 26
+      }
+    ]
+  },
+  "univariate": {
+    "gap_degree": 22,
+    "gap_lead": 966,
+    "jacobian": [
+      [
+        50,
+        0
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "multiplier_numerator_ascending": [
+      151,
+      0,
+      -23728,
+      0,
+      488024,
+      0,
+      -3736576,
+      0,
+      13922560,
+      0,
+      -28659712,
+      0,
+      34748416,
+      0,
+      -25427968,
+      0,
+      11042816,
+      0,
+      -2621440,
+      0,
+      262144
+    ],
+    "prime": 73,
+    "residue_solutions": [
+      [
+        0,
+        72
+      ]
+    ]
+  }
+}

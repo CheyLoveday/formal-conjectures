@@ -1,0 +1,58 @@
+{
+  "controls": {
+    "empty": {
+      "all_pairs_by_time": {
+        "old-new": 1,
+        "old-old": 56
+      },
+      "arrivals": [
+        85,
+        87
+      ],
+      "first_departure": 58,
+      "first_row_pairs": [],
+      "second_row_pairs": [],
+      "suppliers": [
+        56,
+        58
+      ],
+      "target": 59
+    },
+    "strict_gain": {
+      "all_pairs_by_time": {
+        "old-new": 11,
+        "old-old": 275
+      },
+      "arrivals": [
+        411,
+        433
+      ],
+      "first_departure": 277,
+      "first_row_pairs": [
+        [
+          348,
+          42
+        ]
+      ],
+      "second_row_pairs": [
+        [
+          421,
+          12
+        ]
+      ],
+      "suppliers": [
+        240,
+        298
+      ],
+      "target": 284
+    }
+  },
+  "panel": {
+    "either_supplier_alone_two": 2458,
+    "eligible": 4772,
+    "first_supplier_two": 1457,
+    "last_supplier_two": 1421,
+    "one_each": 51,
+    "union_two": 2509
+  }
+}

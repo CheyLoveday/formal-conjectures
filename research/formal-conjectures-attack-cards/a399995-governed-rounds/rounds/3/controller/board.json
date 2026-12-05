@@ -1,0 +1,96 @@
+{
+  "schema": "a399995/governed-controller-board-v1",
+  "campaign_sha256": "e694dd79abb2f12bbe90d3906a2706ca4097ebdc2243b232a3d42c0d917b6056",
+  "plan_commit": "6f6f0514b86f6ecc1b5643bb0837f715060d0223",
+  "legacy_board_sha256": "f8ae6de43614c410343e92d8897da234c5474738f0b27a7f7e15e87f844c07f4",
+  "native_journal_owner": "SnakeMath v2",
+  "agent_dispatch": "Controller messages after each native reservation. Root supplied independent reviews. SnakeMath generated the two follow-ups from the selected findings.",
+  "nodes": [
+    {
+      "round": 1,
+      "card": "record-slots",
+      "native_parent": null,
+      "controller_card_sha256": "ea2a4f20f201d2ce5d1e06c7e073ec2fe3ba8e11c43c2ae82572debf39197d42",
+      "native_card_file_sha256": "8e0f61ff8b49753102a84760c060e13eadd4ec72239655879b7610e8d224f559",
+      "attempt": "round-1",
+      "reservation_event": "coordinator.reserve.1",
+      "worker_artifacts": {
+        "proof/round1.md": "989ef354e22c3b2812fd8c00e9178e0cfcf3d7b16306e2642946065ce8ca5413",
+        "proof/round1_checks.json": "c64403858fa8a323118e3a4de709285eb1720abaf5a05d6ac90787aa651ba94e",
+        "proof/round1_checks.py": "ae8f2688aef7f76b001a12a4fc35fa45638f11174b2e6f4ea3ef8635fd72f175",
+        "adverse/round1.json": "ae73b98064b650cfc64fb9569b950959503d8b3a42525380fcaa0db0412e0103",
+        "adverse/round1.md": "735fc60c5c3bf0774d50fb7c0fbdca0636871ef56ec1576182bd41c89ce2b4b7",
+        "adverse/round1.py": "b278918e1cb5b16b397fc104bdc5ad977b8ddc3381ddcc159b8007431ccc501c"
+      },
+      "mathematical_return": "Exact reflection accounting confines the failure of the four-pair threshold to at most 7−g levels, where g is the record gap. Equal scalar profiles can give 5 or 11.",
+      "child_card": "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32",
+      "native_parent_return_sha256": "7040e5fb74f56085dd5c3392b48cacfd68e3ef65f00c48e2d83dc0ab81a07eff",
+      "finding": {
+        "claim": "history",
+        "detail": "Can exact ordered departures and two incoming transitions bound the repeat loss by the first-visit gap minus seven on the surviving crossing strip, and can they distinguish the matched high-endpoint histories that emit 5 and 11? Include unguarded predecessors.",
+        "kind": "missing_lemma"
+      },
+      "checkpoint_sha256": "b6efe9cf3c0ccf48208da7d6882b319379c0695823d88890a84fd92e865f24cd"
+    },
+    {
+      "round": 2,
+      "card": "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32",
+      "native_parent": "record-slots",
+      "controller_card_sha256": "1c7f1b312aa368a24c30f2566cabb8fc81c3147914ec01b6d06ff8fe03e9f648",
+      "native_card_file_sha256": "023fb8e8498cc08bf36d12841a585d8c90cd72449b7ad4fdd982207bc544c26b",
+      "attempt": "round-2",
+      "reservation_event": "coordinator.reserve.2",
+      "worker_artifacts": {
+        "proof/round2.md": "ff007a067ec38337fc2a3cc31cda15da49f16b3a799df03b214b55add943b4a6",
+        "proof/round2_checks.json": "28c1d0f91be9c1dd586e5cb71c51d3711768b42aeb2d43abb1d0bb2d45ad2d65",
+        "proof/round2_checks.py": "981f166ca0da80c546b194998c9dd99c205466f9948fe9128f11490f662918ce",
+        "adverse/round2.json": "bb7284a7bc6c0937f7d425b847bd4285e9d6bc3c4a7d7b95f71f5273a8c95428",
+        "adverse/round2.md": "71f489d7e4ea92abe638449bf347297283fb067fa08003167d37e39516ed6f72",
+        "adverse/round2.py": "1926445beedc43a18ec2fc84575b2fe8235cf6a374f8b49cc80372de9d9bd319"
+      },
+      "mathematical_return": "Disjoint interval demands detect an incorrect intermediate child despite the right total demand. Exact inspected incoming rows and finite guarded suffixes still permit artificial 5 from a fresh record.",
+      "child_card": "child-53031dd146c183370f02aa1229710a43fee0159c91166fdef6184176641930d8",
+      "native_parent_return_sha256": "d9c83a09ba44661aefd2cdaea52a96d3eabdea77c8f4daec8f155d6892d5c121",
+      "finding": {
+        "claim": "five-history",
+        "detail": "At a genuine departure emitting s, can the earlier children z of that same predecessor supply the one or three missing pairs via z+(s-z), together with the forced 2 or 3 after a first visit when testing a second-visit 5? Classify the resulting source cases and test a surviving case against complete row histories.",
+        "kind": "missing_lemma"
+      },
+      "checkpoint_sha256": "b73cb357e73005f10c9757006774170960208a7ddb36d1919301d1b6bb5b6fe3"
+    },
+    {
+      "round": 3,
+      "card": "child-53031dd146c183370f02aa1229710a43fee0159c91166fdef6184176641930d8",
+      "native_parent": "child-f51416020ae35f8d0843aee4d800b5b48adba4ed08ce8e46755f1aa887e78c32",
+      "controller_card_sha256": "58c5d09f7e38856dfefb493d79d0541cc55ebb0c062350d09443320269a7430b",
+      "native_card_file_sha256": "03a8b9c4d407df714c3b24b611b627bedcc55712a547a55cd1462490f44795fc",
+      "attempt": "round-3",
+      "reservation_event": "coordinator.reserve.3",
+      "worker_artifacts": {
+        "proof/round3.md": "72d137c56a97b0de9a1ab935f5773c8da151494c2c34c55c5a2432a589b499b5",
+        "proof/round3_checks.json": "a954e7df7f0cc7fd9d1408e40946f4197fadd1b03f89dadb31d14cc62d816e89",
+        "proof/round3_checks.py": "b78b3c6f8d2b7352b148241dfc3192cbdff70407d35736c43635c2be30bbd6e1",
+        "adverse/round3.json": "c704e3191ba015c3896eb85334a12d97dbb8bb45b5870ebc2f4b703408964547",
+        "adverse/round3.md": "050a4f79aa78bb2737fee75d9927c7d9b7e25078bab184763060b991c6ec0071",
+        "adverse/round3.py": "febee5f1067f0d9837e4c726fdb3e5cf3c8331469528c8f2df98a9f0705d3e1a"
+      },
+      "mathematical_return": "Large children of 2 carry at least their supplier visit rank in positive pairs. A future dangerous child of 3 requires at least 802615 or 802641 visits to 2 at that supplier, for first- and second-visit hazards. Remaining real histories have respectively three or one positive pairs."
+    }
+  ],
+  "controller_checks": {
+    "guarded-suffix-review.json": "2082e8d7f4ab1e3c121dc25bfcbd23dace5bb574b50534c19542a61f0f83cb68",
+    "INCOMING-THREE-CONTROL.md": "feb22484b8957ba647ce4fa0a044f969c35484ea3727aa573cdfb96e11cabfc9",
+    "incoming_three_control.py": "b3f203485a7464d7662e007bc76dea47309d654a84d844174435f742828a1a8d",
+    "incoming-three-control.json": "ea56a13fdcda450365145f3c4ad06d555dbed935f82efe4d16634bf93aaf076d",
+    "verify_three_budget.py": "66f4bad52b3751622225c99fd082bfc0a5b7ee1351ff17b7c61ee54ab9262b17",
+    "three-budget-review.json": "bdf9815e4c72038284ce5ee2b2c432216b425915af0e585f5ddf5d23e35a15ab"
+  },
+  "controller_event_bytes_sha256": "bb8606702f0c52528885c34d583cab69b0f9e1c30aed8c4e0283b4b220d6dea4",
+  "last_controller_action": "Three bounded rounds delivered for final native review. The separately frozen campaign checkpoint supplies the terminal native state.",
+  "universal_source_status": {
+    "record_gap_seven": "open",
+    "five_absence": "open",
+    "record_gap_fifteen": "open",
+    "nine_absence": "open"
+  }
+}
