@@ -1,0 +1,12 @@
+Modulus.lean:17:54: error: unexpected token ':='; expected no space before or term
+Modulus.lean:20:71: error: unexpected token ':='; expected no space before or term
+Modulus.lean:23:86: error: unexpected token ':='; expected no space before or term
+Modulus.lean:27:40: error: unexpected token '+'; expected no space before or term
+Modulus.lean:32:32: error: unexpected token ':='; expected no space before or term
+Modulus.lean:36:64: error: unexpected token '+'; expected no space before or term
+Modulus.lean:42:30: error: unexpected token '∧'; expected no space before or term
+Modulus.lean:46:38: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:47:38: error: unexpected token '!'; expected ':=', 'where' or '|'
+'Erdos939Modulus.two_choose_le_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Modulus.two_choose_dvd_factorial_bound' depends on axioms: [sorryAx]
+'Erdos939Modulus.exists_prime_factorial_modulus' depends on axioms: [sorryAx]

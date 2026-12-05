@@ -1,0 +1,54 @@
+Package.lean:19:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Package.lean:32:38: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:32:51: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:47:33: warning: Variable name `hBq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:48:5: warning: Variable name `hVq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:83:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:94:53: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:187:40: error: Type mismatch
+  Dvd.dvd.trans (gcd_dvd hDmem) ?m.209
+has type
+  (constructSet r t q B).gcd ?m.202 ∣ ?m.208
+but is expected to have type
+  p ∣ (q ^ r - B ^ r) ^ r
+'constructSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_coprime' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'constructSet_pos_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_full_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

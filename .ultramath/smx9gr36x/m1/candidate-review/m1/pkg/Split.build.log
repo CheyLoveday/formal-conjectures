@@ -1,0 +1,13 @@
+'choose_three_mul_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'split_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_range_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Split.lean:68:67: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'splitCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'splitCoeff_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sum_splitCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,28 @@
+--- candidate-review/m1/OddIdentity.lean	2026-12-04 21:04:10.897314022 +0000
++++ candidate-review/m1/OddIdentity.replay.lean	2026-12-04 21:08:15.507182201 +0000
+@@ -60,3 +60,25 @@
+             exact sum_congr rfl (fun j hj => (hterm j hj).symm)
+ 
+ #print axioms odd_binomial_int
++
++lemma review_odd_identity_6 (x y : ℤ) :
++    (x + y) ^ 6 = (x - y) ^ 6 +
++      ∑ j ∈ range 7, if Odd j then
++        2 * (x ^ (6 - j) * y ^ j * ((6 : ℕ).choose j : ℤ)) else 0 :=
++  odd_binomial_int x y 6
++
++lemma review_odd_identity_7 (x y : ℤ) :
++    (x + y) ^ 7 = (x - y) ^ 7 +
++      ∑ j ∈ range 8, if Odd j then
++        2 * (x ^ (7 - j) * y ^ j * ((7 : ℕ).choose j : ℤ)) else 0 :=
++  odd_binomial_int x y 7
++
++lemma review_odd_identity_8 (x y : ℤ) :
++    (x + y) ^ 8 = (x - y) ^ 8 +
++      ∑ j ∈ range 9, if Odd j then
++        2 * (x ^ (8 - j) * y ^ j * ((8 : ℕ).choose j : ℤ)) else 0 :=
++  odd_binomial_int x y 8
++
++#print axioms review_odd_identity_6
++#print axioms review_odd_identity_7
++#print axioms review_odd_identity_8

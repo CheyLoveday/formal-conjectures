@@ -1,0 +1,3 @@
+CROSSCHECK_OK shared raw rows 19312 shared ordered exponent pairs 6
+kernel/term header lines 5 identical (only PARAM mode differs)
+all_log_sha256 8d430f9449112c95fe713a11acce6c39f762de54fbf5b889c6ec7450295878d1

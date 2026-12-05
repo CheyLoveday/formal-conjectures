@@ -1,0 +1,7 @@
+generating 3-full through 200000000
+3-full count=2104 unique=2104
+generating 4-full through 100000000
+4-full summand count=464
+progress i=0/464 pairs=463 local=185 sum_hits=0 seeds=0
+DONE B=100000000 sum_bound=200000000 summands=464 sums3=2104 unordered_distinct_pairs=107416 local_survivors=19709 sum_hits_before_gcd=11 coprime_opposite_parity_seeds=0
+wall=0.00 cpu=0.00 maxrss_kb=4268

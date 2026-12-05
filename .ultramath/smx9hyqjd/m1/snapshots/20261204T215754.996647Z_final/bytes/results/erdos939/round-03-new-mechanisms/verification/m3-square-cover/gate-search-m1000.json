@@ -1,0 +1,7 @@
+{
+  "m_limit": 1000,
+  "scope": "Exact bounded check of the square-cover condition only; not an exhaustive claim above this m bound.",
+  "square_sum_T_positive_pairs_tested": 81,
+  "status": "PASS",
+  "witnesses": []
+}

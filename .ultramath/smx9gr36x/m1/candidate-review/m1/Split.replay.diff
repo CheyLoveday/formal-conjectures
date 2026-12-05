@@ -1,0 +1,35 @@
+--- candidate-review/m1/Split.v1.lean	2026-12-04 21:06:07.770976030 +0000
++++ candidate-review/m1/Split.replay.lean	2026-12-04 21:08:15.492181920 +0000
+@@ -112,3 +112,32 @@
+ #print axioms splitCoeff_pos
+ #print axioms splitCoeff_injOn
+ #print axioms sum_splitCoeff
++
++lemma review_splitCoeff_6 : splitCoeff 6 1 0 = 40 := by
++  norm_num [splitCoeff, Nat.choose]
++lemma review_splitCoeff_7 : splitCoeff 7 1 0 = 70 := by
++  norm_num [splitCoeff, Nat.choose]
++lemma review_splitCoeff_8_early : splitCoeff 8 2 0 = 1 := by
++  norm_num [splitCoeff, Nat.choose]
++lemma review_splitCoeff_8_last : splitCoeff 8 2 1 = 111 := by
++  norm_num [splitCoeff, Nat.choose]
++lemma review_splitCoeff_9_early : splitCoeff 9 2 0 = 1 := by
++  norm_num [splitCoeff, Nat.choose]
++lemma review_splitCoeff_9_last : splitCoeff 9 2 1 = 167 := by
++  norm_num [splitCoeff, Nat.choose]
++
++lemma review_split_sum_6 :
++    ∑ i ∈ range 1, splitCoeff 6 1 i = 2 * Nat.choose 6 3 :=
++  sum_splitCoeff (by omega) rfl
++lemma review_split_sum_7 :
++    ∑ i ∈ range 1, splitCoeff 7 1 i = 2 * Nat.choose 7 3 :=
++  sum_splitCoeff (by omega) rfl
++
++#print axioms review_splitCoeff_6
++#print axioms review_splitCoeff_7
++#print axioms review_splitCoeff_8_early
++#print axioms review_splitCoeff_8_last
++#print axioms review_splitCoeff_9_early
++#print axioms review_splitCoeff_9_last
++#print axioms review_split_sum_6
++#print axioms review_split_sum_7

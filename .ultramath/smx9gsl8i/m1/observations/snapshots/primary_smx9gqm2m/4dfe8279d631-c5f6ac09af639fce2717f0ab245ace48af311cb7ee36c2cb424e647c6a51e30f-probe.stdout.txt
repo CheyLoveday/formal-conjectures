@@ -1,0 +1,69 @@
+Finset.sum_range_reflect.{u_3} {M : Type u_3} [AddCommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∑ j ∈ Finset.range n, f (n - 1 - j) = ∑ j ∈ Finset.range n, f j
+Finset.sum_range_sub.{u_3} {G : Type u_3} [AddCommGroup G] (f : ℕ → G) (n : ℕ) :
+  ∑ i ∈ Finset.range n, (f (i + 1) - f i) = f n - f 0
+Finset.sum_range_sub'.{u_3} {G : Type u_3} [AddCommGroup G] (f : ℕ → G) (n : ℕ) :
+  ∑ i ∈ Finset.range n, (f i - f (i + 1)) = f 0 - f n
+Finset.sum_bij.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [AddCommMonoid M] {s : Finset ι}
+  {t : Finset κ} {f : ι → M} {g : κ → M} (i : (a : ι) → a ∈ s → κ) (hi : ∀ (a : ι) (ha : a ∈ s), i a ha ∈ t)
+  (i_inj : ∀ (a₁ : ι) (ha₁ : a₁ ∈ s) (a₂ : ι) (ha₂ : a₂ ∈ s), i a₁ ha₁ = i a₂ ha₂ → a₁ = a₂)
+  (i_surj : ∀ b ∈ t, ∃ a, ∃ (ha : a ∈ s), i a ha = b) (h : ∀ (a : ι) (ha : a ∈ s), f a = g (i a ha)) :
+  ∑ x ∈ s, f x = ∑ x ∈ t, g x
+Finset.sum_bij'.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {M : Type u_3} [AddCommMonoid M] {s : Finset ι}
+  {t : Finset κ} {f : ι → M} {g : κ → M} (i : (a : ι) → a ∈ s → κ) (j : (a : κ) → a ∈ t → ι)
+  (hi : ∀ (a : ι) (ha : a ∈ s), i a ha ∈ t) (hj : ∀ (a : κ) (ha : a ∈ t), j a ha ∈ s)
+  (left_neg : ∀ (a : ι) (ha : a ∈ s), j (i a ha) ⋯ = a) (right_neg : ∀ (a : κ) (ha : a ∈ t), i (j a ha) ⋯ = a)
+  (h : ∀ (a : ι) (ha : a ∈ s), f a = g (i a ha)) : ∑ x ∈ s, f x = ∑ x ∈ t, g x
+Finset.sum_ite.{u_1, u_2} {ι : Type u_1} {M : Type u_2} [AddCommMonoid M] {s : Finset ι} {p : ι → Prop}
+  [DecidablePred p] (f g : ι → M) : (∑ x ∈ s, if p x then f x else g x) = ∑ x ∈ s with p x, f x + ∑ x ∈ s with ¬p x, g x
+Finset.sum_filter.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s : Finset ι} [AddCommMonoid M] (p : ι → Prop)
+  [DecidablePred p] (f : ι → M) : ∑ a ∈ s with p a, f a = ∑ a ∈ s, if p a then f a else 0
+Finset.filter_or.{u_1} {α : Type u_1} (p q : α → Prop) [DecidablePred p] [DecidablePred q] [DecidableEq α]
+  (s : Finset α) : {a ∈ s | p a ∨ q a} = Finset.filter p s ∪ Finset.filter q s
+Odd.neg_one_pow.{u_2} {α : Type u_2} [Monoid α] [HasDistribNeg α] {n : ℕ} (h : Odd n) : (-1) ^ n = -1
+Even.neg_one_pow.{u_2} {α : Type u_2} [Monoid α] [HasDistribNeg α] {n : ℕ} (h : Even n) : (-1) ^ n = 1
+Nat.even_or_odd (n : ℕ) : Even n ∨ Odd n
+Nat.even_iff {n : ℕ} : Even n ↔ n % 2 = 0
+Nat.odd_iff {n : ℕ} : Odd n ↔ n % 2 = 1
+Nat.choose_symm {n k : ℕ} (hk : k ≤ n) : n.choose (n - k) = n.choose k
+Probe.lean:17:7: error(lean.unknownIdentifier): Unknown constant `Nat.choose_symm_diff`
+Nat.factorization_mul {a b : ℕ} (ha : a ≠ 0) (hb : b ≠ 0) : (a * b).factorization = a.factorization + b.factorization
+Nat.factorization_pow (n k : ℕ) : (n ^ k).factorization = k • n.factorization
+Nat.factorization_eq_zero_of_not_dvd {n p : ℕ} (h : ¬p ∣ n) : n.factorization p = 0
+Nat.Prime.factorization_self {p : ℕ} (hp : Nat.Prime p) : p.factorization p = 1
+Nat.Coprime.pow {k l : ℕ} (m n : ℕ) (H1 : k.Coprime l) : (k ^ m).Coprime (l ^ n)
+Probe.lean:23:7: error(lean.unknownIdentifier): Unknown constant `Nat.Coprime.sub`
+Probe.lean:24:7: error(lean.unknownIdentifier): Unknown constant `Nat.Coprime.sub_left`
+Probe.lean:25:7: error(lean.unknownIdentifier): Unknown constant `Nat.Coprime.sub_right`
+Probe.lean:26:7: error(lean.unknownIdentifier): Unknown constant `Nat.dvd_sub'`
+Finset.card_image_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {f : α → β} [DecidableEq β] :
+  (Finset.image f s).card = s.card ↔ Set.InjOn f ↑s
+Finset.card_image_of_injective.{u_1, u_2} {α : Type u_1} {β : Type u_2} {f : α → β} [DecidableEq β] (s : Finset α)
+  (H : Function.Injective f) : (Finset.image f s).card = s.card
+Finset.sum_image.{u_1, u_2, u_4} {ι : Type u_1} {κ : Type u_2} {M : Type u_4} [AddCommMonoid M] {f : ι → M}
+  [DecidableEq ι] {s : Finset κ} {g : κ → ι} : Set.InjOn g ↑s → ∑ x ∈ Finset.image g s, f x = ∑ x ∈ s, f (g x)
+Finset.disjoint_left.{u_2} {α : Type u_2} {s t : Finset α} : Disjoint s t ↔ ∀ ⦃a : α⦄, a ∈ s → a ∉ t
+Finset.card_union_of_disjoint.{u_1} {α : Type u_1} {s t : Finset α} [DecidableEq α] :
+  Disjoint s t → (s ∪ t).card = s.card + t.card
+Finset.sum_union.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s₁ s₂ : Finset ι} [AddCommMonoid M] {f : ι → M}
+  [DecidableEq ι] (h : Disjoint s₁ s₂) : ∑ x ∈ s₁ ∪ s₂, f x = ∑ x ∈ s₁, f x + ∑ x ∈ s₂, f x
+Nat.exists_infinite_primes (n : ℕ) : ∃ p, n ≤ p ∧ Nat.Prime p
+Nat.dvd_factorial {m n : ℕ} : 0 < m → m ≤ n → m ∣ n.factorial
+Nat.choose_le_choose {a b : ℕ} (c : ℕ) (h : a ≤ b) : a.choose c ≤ b.choose c
+Nat.choose_two_right (n : ℕ) : n.choose 2 = n * (n - 1) / 2
+Finset.sum_range_id (n : ℕ) : ∑ i ∈ Finset.range n, i = n * (n - 1) / 2
+Nat.factorization_pow_self {p n : ℕ} (hp : Nat.Prime p) : (p ^ n).factorization p = n
+Nat.Prime.pow_dvd_iff_le_factorization {p k n : ℕ} (pp : Nat.Prime p) (hn : n ≠ 0) : p ^ k ∣ n ↔ k ≤ n.factorization p
+Nat.dvd_gcd {k m n : ℕ} : k ∣ m → k ∣ n → k ∣ m.gcd n
+Finset.dvd_gcd.{u_2, u_3} {α : Type u_2} {β : Type u_3} [CommMonoidWithZero α] [NormalizedGCDMonoid α] {s : Finset β}
+  {f : β → α} {a : α} : (∀ b ∈ s, a ∣ f b) → a ∣ s.gcd f
+Finset.gcd_dvd.{u_2, u_3} {α : Type u_2} {β : Type u_3} [CommMonoidWithZero α] [NormalizedGCDMonoid α] {s : Finset β}
+  {f : β → α} {b : β} (hb : b ∈ s) : s.gcd f ∣ f b
+Nat.ne_one_iff_exists_prime_dvd {n : ℕ} : n ≠ 1 ↔ ∃ p, Nat.Prime p ∧ p ∣ n
+Nat.Prime.dvd_mul {p m n : ℕ} (pp : Nat.Prime p) : p ∣ m * n ↔ p ∣ m ∨ p ∣ n
+Nat.Prime.dvd_of_dvd_pow {p m n : ℕ} (pp : Nat.Prime p) (h : p ∣ m ^ n) : p ∣ m
+Nat.Coprime.pow_right {k m : ℕ} (n : ℕ) (H1 : k.Coprime m) : k.Coprime (m ^ n)
+Nat.Coprime.pow_left {m k : ℕ} (n : ℕ) (H1 : m.Coprime k) : (m ^ n).Coprime k
+Nat.Coprime.dvd_of_dvd_mul_right {k n m : ℕ} (H1 : k.Coprime n) (H2 : k ∣ m * n) : k ∣ m
+Nat.Coprime.dvd_of_dvd_mul_left {k m n : ℕ} (H1 : k.Coprime m) (H2 : k ∣ m * n) : k ∣ n
+Nat.Coprime.symm {n m : ℕ} : n.Coprime m → m.Coprime n

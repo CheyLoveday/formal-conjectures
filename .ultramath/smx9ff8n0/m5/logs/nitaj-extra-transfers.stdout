@@ -1,0 +1,13 @@
+CUBIC_IDENTITY_EXACT True gcd_A_B 1 A_eq_B False
+cubic a^3(a+2b)+c^3(b-a)=b^3(2a+b) leg_digits [32, 36, 36]
+LEG 0 bad_primes [(53, 1), (107, 1), (270217, 1)] factors_limited {53: 1, 107: 1, 271: 9, 270217: 1}
+LEG 1 bad_primes [(2267, 1), (324811, 1)] factors_limited {919: 9, 2267: 1, 324811: 1}
+LEG 2 bad_primes [(5, 1), (7, 1), (17, 1), (307, 1), (2179, 1)] factors_limited {2: 10, 3: 15, 5: 1, 7: 1, 17: 1, 73: 9, 307: 1, 2179: 1}
+CUBIC_SCOPED_REJECT exact bad primes 53^1|A and 2267^1|B
+DEGREE5_IDENTITY_EXACT True gcd_A5_B5 27 A5_eq_B5 False
+degree5 27c^5(b-a)+a^3(3a+5b)^2(3a+2b)=b^3(5a+3b)^2(2a+3b) leg_digits [55, 51, 55]
+LEG 0 bad_primes [(3, 3), (2267, 1), (324811, 1)] factors_limited {3: 3, 919: 15, 2267: 1, 324811: 1}
+LEG 1 bad_primes [(3, 3), (7, 2), (182902513, 2), (524068543, 1)] factors_limited {3: 3, 7: 2, 271: 9, 182902513: 2, 524068543: 1}
+LEG 2 bad_primes [(23, 2), (609277, 2), (1154276083, 1)] factors_limited {2: 10, 3: 15, 13: 4, 23: 2, 73: 9, 609277: 2, 1154276083: 1}
+DEGREE5_SCOPED_REJECT gcd=27; additionally 3^3||A5
+DONE no witness in these two specific instances

@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-04T21:49:47.176195+00:00",
+  "state": "INDEPENDENTLY-RECHECKED",
+  "scope": "read-only git rev-parse/show and byte hashes only; no working-tree write or proof judgment",
+  "HEAD": "9f0e8b3aadd2773d3deaee11b9e820b7938ca681",
+  "files": [
+    {
+      "path": "FormalConjectures/ErdosProblems/939.lean",
+      "worktree_sha256": "d0be86b6940893ffd1a73a25597187ab3625578889ceeddeb3348eba14a7a180",
+      "HEAD_sha256": "d0be86b6940893ffd1a73a25597187ab3625578889ceeddeb3348eba14a7a180",
+      "worktree_equals_HEAD": true,
+      "bytes": 6506
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Data/Nat/Full.lean",
+      "worktree_sha256": "b91b72a3ebd38b686a0b695acd87799fa40053fc447a161e20a12de7f3b43e3f",
+      "HEAD_sha256": "b91b72a3ebd38b686a0b695acd87799fa40053fc447a161e20a12de7f3b43e3f",
+      "worktree_equals_HEAD": true,
+      "bytes": 3208
+    },
+    {
+      "path": "FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean",
+      "worktree_sha256": "e2aebf6f2be4c919d989e70934ccf3454b72d7a929c18a72bfcb748aaf316f08",
+      "HEAD_sha256": "e2aebf6f2be4c919d989e70934ccf3454b72d7a929c18a72bfcb748aaf316f08",
+      "worktree_equals_HEAD": true,
+      "bytes": 1106
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+INDEPENDENT_FACTOR_CHECK_PASS
+near-miss factors: {2: 7, 3: 4}, {7: 4}, {113: 2}
+square-cover c=13617878638081: {17: 4, 113: 4}; a remains defective

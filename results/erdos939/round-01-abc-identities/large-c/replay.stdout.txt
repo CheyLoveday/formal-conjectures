@@ -1,0 +1,95 @@
+{
+  "c_full_rows": 630346,
+  "completeness_scope": "Every row of this discovered-triples byte stream was scanned; the interval itself is not asserted to have been exhaustively enumerated by ABC@home.",
+  "declared_source_interval": "[10^18, 2^63)",
+  "decompressed_bytes": 335600136,
+  "decompressed_sha256": "be3b1e70c1707d498f5fe8f1da4d34cecf64c404d24641b32982d4b2f20ced03",
+  "elapsed_seconds": 35.78566880594008,
+  "exactly_two_of_three_legs_full_rows": 32620,
+  "expected_rows": 9345651,
+  "first_c_a": [
+    1000000000000000000,
+    1
+  ],
+  "full4_count": 439775,
+  "generator": "independent canonical increasing-prime valuation recursion; every emitted exponent >=4",
+  "generator_inclusive_bound": 9223372036854775807,
+  "last_c_a": [
+    9223371645694661875,
+    131854322526743011
+  ],
+  "lexicographic_pair_order_violations_diagnostic": 0,
+  "max_c": 9223371645694661875,
+  "min_c": 1000000000000000000,
+  "parser_controls": {
+    "at_upper_bound": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "below_lower_bound": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "blank_line": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "decreasing_c": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "duplicate_row": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "equal_legs": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "extra_whitespace": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "good_boundary_row": {
+      "accepted": true,
+      "rows": 1
+    },
+    "noncoprime": {
+      "accepted": false,
+      "exception": "ValueError"
+    },
+    "truncated_gzip": {
+      "accepted": false,
+      "exception": "EOFError"
+    },
+    "unterminated_final_row": {
+      "accepted": false,
+      "exception": "ValueError"
+    }
+  },
+  "predicate_controls": [
+    1,
+    16,
+    81,
+    3888,
+    512,
+    2,
+    4,
+    8,
+    432
+  ],
+  "primary_replay_sets_byte_equal": true,
+  "primary_sorted_u64le_sha256": "d87dd370e5079e0d582a6d5d9242ee99090f987c665c238a246f6f26c9a57dc3",
+  "replay_sorted_u64le_sha256": "d87dd370e5079e0d582a6d5d9242ee99090f987c665c238a246f6f26c9a57dc3",
+  "rows": 9345651,
+  "schema": "erdos939-r4-large-c-independent-replay-v1",
+  "small_factor_reference_bound": 200000,
+  "small_factor_reference_count": 72,
+  "source_gzip": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos939/round-01-abc-identities/data/big_triples.gz",
+  "source_gzip_bytes": 138738310,
+  "source_gzip_sha256": "a7e6b9c755a156f44407fb944d425faf688e9a1398ca66015f8ca6afd0979c2b",
+  "status": "PASS",
+  "total_seconds": 36.54184143291786,
+  "witness_count": 0,
+  "witnesses": []
+}

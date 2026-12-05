@@ -1,0 +1,31 @@
+Split.lean:16:22: warning: This simp argument is unused:
+  Nat.succ_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Split.lean:16:40: warning: This simp argument is unused:
+  Nat.mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.succ_sub_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Split.lean:76:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑ i ∈ Finset.range (t - 1), weight t C i
+in the target expression
+  ∑ x ∈ Finset.range (t - 1), weight (t - 1 + 1) C x + weight (t - 1 + 1) C (t - 1) = C
+
+t C : ℕ
+ht : 0 < t
+hC : t * t < C
+hlast : t < C - t * (t - 1) / 2
+hfirst : ∑ i ∈ Finset.range (t - 1), weight t C i = ∑ i ∈ Finset.range (t - 1), (i + 1)
+⊢ ∑ x ∈ Finset.range (t - 1), weight (t - 1 + 1) C x + weight (t - 1 + 1) C (t - 1) = C
+Split.lean:81:61: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

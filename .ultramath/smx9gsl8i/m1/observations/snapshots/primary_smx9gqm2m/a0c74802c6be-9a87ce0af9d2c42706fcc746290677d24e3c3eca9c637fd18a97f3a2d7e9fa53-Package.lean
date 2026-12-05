@@ -1,0 +1,164 @@
+import OddIdentity
+import Split
+import Guards
+
+open scoped BigOperators
+open Finset
+
+def oddIndices (r : ℕ) : Finset ℕ := (range (r + 1)).filter Odd
+def mainIndices (r : ℕ) : Finset ℕ := (oddIndices r).erase 3
+def unsplitLeg (r q B j : ℕ) : ℕ := leg r q B (2 * r.choose j) j
+def splitLeg (r t q B i : ℕ) : ℕ := leg r q B (splitCoeff r t i) 3
+
+def constructSet (r t q B : ℕ) : Finset ℕ :=
+  insert ((q ^ r - B ^ r) ^ r)
+    ((mainIndices r).image (unsplitLeg r q B) ∪
+      (range t).image (splitLeg r t q B))
+
+lemma oddIndices_mem_iff {r j : ℕ} : j ∈ oddIndices r ↔ j ≤ r ∧ Odd j := by
+  simp [oddIndices, Nat.lt_succ_iff]
+
+lemma mainIndices_mem_iff {r j : ℕ} : j ∈ mainIndices r ↔ j ≠ 3 ∧ j ≤ r ∧ Odd j := by
+  rw [mainIndices, mem_erase, oddIndices_mem_iff]
+
+lemma odd_of_mem_main {r j : ℕ} (hj : j ∈ mainIndices r) : Odd j := (mainIndices_mem_iff.mp hj).2.2
+lemma le_of_mem_main {r j : ℕ} (hj : j ∈ mainIndices r) : j ≤ r := (mainIndices_mem_iff.mp hj).2.1
+lemma ne_three_of_mem_main {r j : ℕ} (hj : j ∈ mainIndices r) : j ≠ 3 := (mainIndices_mem_iff.mp hj).1
+lemma pos_of_mem_main {r j : ℕ} (hj : j ∈ mainIndices r) : 0 < j := (odd_of_mem_main hj).pos
+
+lemma choose_coeff_pos {r j : ℕ} (hj : j ≤ r) : 0 < 2 * r.choose j :=
+  Nat.mul_pos (by decide) (Nat.choose_pos hj)
+
+lemma unsplitLeg_injOn {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
+    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q) :
+    Set.InjOn (unsplitLeg r q B) (↑(mainIndices r) : Set ℕ) := by
+  intro j hj k hk heq
+  have hjr := le_of_mem_main hj
+  have hkr := le_of_mem_main hk
+  have hqc : ¬ q ∣ 2 * r.choose j := nat_prime_not_dvd_of_pos_of_lt hq (choose_coeff_pos hjr) (hUq j hjr)
+  have hqd : ¬ q ∣ 2 * r.choose k := nat_prime_not_dvd_of_pos_of_lt hq (choose_coeff_pos hkr) (hUq k hkr)
+  have hqB : ¬ q ∣ B := nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq
+  have hf := leg_factorization_inj hq (choose_coeff_pos hjr).ne' (choose_coeff_pos hkr).ne'
+    (by omega : B ≠ 0) hqc hqd hqB heq
+  omega
+
+lemma splitLeg_injOn {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
+    (hVq : ∀ i, i < t → splitCoeff r t i < q) :
+    Set.InjOn (splitLeg r t q B) (↑(range t) : Set ℕ) := by
+  intro i hi j hj heq
+  apply splitCoeff_injOn hr ht hi hj
+  have heq' : splitCoeff r t i *
+      ((q ^ r) ^ (r - 3) * (B ^ r) ^ 3) =
+      splitCoeff r t j * ((q ^ r) ^ (r - 3) * (B ^ r) ^ 3) := by
+    simpa only [splitLeg, leg, mul_assoc] using heq
+  have hF : 0 < (q ^ r) ^ (r - 3) * (B ^ r) ^ 3 := by
+    have : 0 < q := hq.pos
+    have : 0 < B := by omega
+    positivity
+  exact Nat.eq_of_mul_eq_mul_right hF heq' 
+
+lemma unsplit_disjoint_split {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
+    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q)
+    (hVq : ∀ i, i < t → splitCoeff r t i < q) :
+    Disjoint ((mainIndices r).image (unsplitLeg r q B))
+      ((range t).image (splitLeg r t q B)) := by
+  rw [Finset.disjoint_left]
+  intro a ha hb
+  obtain ⟨j, hj, rfl⟩ := mem_image.mp ha
+  obtain ⟨i, hi, heq⟩ := mem_image.mp hb
+  have hjr := le_of_mem_main hj
+  have hit := mem_range.mp hi
+  have hcp := splitCoeff_pos hr ht hit
+  have hqc : ¬ q ∣ 2 * r.choose j := nat_prime_not_dvd_of_pos_of_lt hq (choose_coeff_pos hjr) (hUq j hjr)
+  have hqd : ¬ q ∣ splitCoeff r t i := nat_prime_not_dvd_of_pos_of_lt hq hcp (hVq i hit)
+  have hqB : ¬ q ∣ B := nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq
+  have hf := leg_factorization_inj hq (choose_coeff_pos hjr).ne' hcp.ne'
+    (by omega : B ≠ 0) hqc hqd hqB heq.symm
+  have : j = 3 := by omega
+  exact ne_three_of_mem_main hj this
+
+lemma diff_not_mem_unsplit {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q) :
+    (q ^ r - B ^ r) ^ r ∉ (mainIndices r).image (unsplitLeg r q B) := by
+  intro h
+  obtain ⟨j, hj, heq⟩ := mem_image.mp h
+  have hYX : B ^ r ≤ q ^ r := by gcongr
+  have hqB : q.Coprime B := hq.coprime_iff_not_dvd.mpr
+    (nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq)
+  have hcop := diff_coprime_B (by omega : 0 < r) hYX hqB
+  exact diff_ne_leg (by omega) (pos_of_mem_main hj) (by omega) hcop heq.symm
+
+lemma diff_not_mem_split {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q) :
+    (q ^ r - B ^ r) ^ r ∉ (range t).image (splitLeg r t q B) := by
+  intro h
+  obtain ⟨i, hi, heq⟩ := mem_image.mp h
+  have hYX : B ^ r ≤ q ^ r := by gcongr
+  have hqB : q.Coprime B := hq.coprime_iff_not_dvd.mpr
+    (nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq)
+  have hcop := diff_coprime_B (by omega : 0 < r) hYX hqB
+  exact diff_ne_leg (by omega) (by decide : 0 < 3) (by omega) hcop heq.symm
+
+lemma constructSet_card {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
+    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q)
+    (hVq : ∀ i, i < t → splitCoeff r t i < q) :
+    (constructSet r t q B).card = r - 2 := by
+  have hUinj := unsplitLeg_injOn hr ht hq hB hBq hUq
+  have hVinj := splitLeg_injOn hr ht hq hB hBq hVq
+  have hdisj := unsplit_disjoint_split hr ht hq hB hBq hUq hVq
+  have hDU := diff_not_mem_unsplit hr ht hq hB hBq
+  have hDV := diff_not_mem_split hr ht hq hB hBq
+  have hD : (q ^ r - B ^ r) ^ r ∉
+      (mainIndices r).image (unsplitLeg r q B) ∪ (range t).image (splitLeg r t q B) := by
+    simp only [mem_union, not_or]
+    exact ⟨hDU, hDV⟩
+  have h3 : 3 ∈ oddIndices r := oddIndices_mem_iff.mpr ⟨by omega, by decide⟩
+  rw [constructSet, card_insert_of_notMem hD,
+    card_union_of_disjoint hdisj, card_image_iff.mpr hUinj, card_image_iff.mpr hVinj,
+    mainIndices, card_erase_of_mem h3, odd_range_card, card_range]
+  omega
+
+lemma sum_splitLegs {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hVinj : Set.InjOn (splitLeg r t q B) (↑(range t) : Set ℕ)) :
+    ∑ a ∈ (range t).image (splitLeg r t q B), a = unsplitLeg r q B 3 := by
+  rw [sum_image hVinj]
+  calc
+    ∑ i ∈ range t, splitLeg r t q B i =
+        (∑ i ∈ range t, splitCoeff r t i) * ((q ^ r) ^ (r - 3) * (B ^ r) ^ 3) := by
+      rw [Finset.sum_mul]
+      apply sum_congr rfl
+      intro i hi
+      simp only [splitLeg, leg, mul_assoc]
+    _ = unsplitLeg r q B 3 := by
+      rw [sum_splitCoeff hr ht]
+      simp only [unsplitLeg, leg, mul_assoc]
+
+lemma constructSet_sum {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
+    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
+    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q)
+    (hVq : ∀ i, i < t → splitCoeff r t i < q) (hYX : B ^ r ≤ q ^ r) :
+    ∑ a ∈ constructSet r t q B, a = (q ^ r + B ^ r) ^ r := by
+  have hUinj := unsplitLeg_injOn hr ht hq hB hBq hUq
+  have hVinj := splitLeg_injOn hr ht hq hB hBq hVq
+  have hdisj := unsplit_disjoint_split hr ht hq hB hBq hUq hVq
+  have hDU := diff_not_mem_unsplit hr ht hq hB hBq
+  have hDV := diff_not_mem_split hr ht hq hB hBq
+  have hD : (q ^ r - B ^ r) ^ r ∉
+      (mainIndices r).image (unsplitLeg r q B) ∪ (range t).image (splitLeg r t q B) := by
+    simp only [mem_union, not_or]
+    exact ⟨hDU, hDV⟩
+  have h3 : 3 ∈ oddIndices r := oddIndices_mem_iff.mpr ⟨by omega, by decide⟩
+  rw [constructSet, sum_insert hD, sum_union hdisj,
+    sum_image hUinj, sum_splitLegs hr ht hVinj]
+  have he := Finset.sum_erase_add (oddIndices r) (unsplitLeg r q B) h3
+  rw [mainIndices]
+  rw [add_assoc, add_comm (∑ a ∈ (oddIndices r).erase 3, unsplitLeg r q B a) (unsplitLeg r q B 3),
+    ← add_assoc, he]
+  exact odd_binomial_nat (q ^ r) (B ^ r) r hYX
+
+#print axioms constructSet_card
+#print axioms constructSet_sum

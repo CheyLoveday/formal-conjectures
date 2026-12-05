@@ -1,0 +1,79 @@
+/opt/mathlib/Mathlib/NumberTheory/SumTwoSquares.lean:192:      obtain ⟨g, x₁, y₁, _, h₂, h₃, h₄⟩ := Nat.exists_coprime' hg
+/opt/mathlib/Mathlib/NumberTheory/Zsqrtd/Basic.lean:326:theorem exists_coprime_of_gcd_pos {a : ℤ√d} (hgcd : 0 < Int.gcd a.re a.im) :
+/opt/mathlib/Mathlib/NumberTheory/Zsqrtd/Basic.lean:732:      let ⟨m, n, co, (hx : x = m * g), (hy : y = n * g)⟩ := Nat.exists_coprime _ _
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:64:theorem exists_dvd_of_not_prime {n : ℕ} (n2 : 2 ≤ n) (np : ¬Prime n) : ∃ m, m ∣ n ∧ m ≠ 1 ∧ m ≠ n :=
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:68:theorem exists_dvd_of_not_prime2 {n : ℕ} (n2 : 2 ≤ n) (np : ¬Prime n) :
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:79:theorem not_prime_iff_exists_dvd_ne {n : ℕ} (h : 2 ≤ n) : (¬Prime n) ↔ ∃ m, m ∣ n ∧ m ≠ 1 ∧ m ≠ n :=
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:80:  ⟨exists_dvd_of_not_prime h, fun ⟨_, h1, h2, h3⟩ => not_prime_of_dvd_of_ne h1 h2 h3⟩
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:82:theorem not_prime_iff_exists_dvd_lt {n : ℕ} (h : 2 ≤ n) : (¬Prime n) ↔ ∃ m, m ∣ n ∧ 2 ≤ m ∧ m < n :=
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:83:  ⟨exists_dvd_of_not_prime2 h, fun ⟨_, h1, h2, h3⟩ => not_prime_of_dvd_of_lt h1 h2 h3⟩
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:85:theorem not_prime_iff_exists_mul_eq {n : ℕ} (h : 2 ≤ n) :
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:87:  rw [prime_iff_not_exists_mul_eq, and_iff_right h, Classical.not_not]
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:93:  obtain ⟨p, hp⟩ := exists_prime_and_dvd ha
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:247:theorem ne_one_iff_exists_prime_dvd : ∀ {n}, n ≠ 1 ↔ ∃ p : ℕ, p.Prime ∧ p ∣ n
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:256:theorem eq_one_iff_not_exists_prime_dvd {n : ℕ} : n = 1 ↔ ∀ p : ℕ, p.Prime → ¬p ∣ n := by
+/opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean:257:  simpa using not_iff_not.mpr ne_one_iff_exists_prime_dvd
+/opt/mathlib/Mathlib/NumberTheory/SmoothNumbers.lean:77:  obtain ⟨p, hp₁, hp₂⟩ := exists_infinite_primes (1 + Finset.sup s id)
+/opt/mathlib/Mathlib/NumberTheory/FLT/Four.lean:278:  obtain hdvd | ⟨p, hpprime, hdvd, hpodd⟩ := Nat.four_dvd_or_exists_odd_prime_and_dvd_of_two_lt h
+/opt/mathlib/Mathlib/NumberTheory/FLT/Three.lean:575:  exact ⟨exists_associated_pow_of_associated_pow_mul S.isCoprime_x_y h₃,
+/opt/mathlib/Mathlib/NumberTheory/FLT/Three.lean:576:    exists_associated_pow_of_associated_pow_mul S.isCoprime_x_y.symm (mul_comm _ S.x ▸ h₃),
+/opt/mathlib/Mathlib/NumberTheory/Padics/RingHoms.lean:322:  rcases Nat.exists_eq_add_of_lt hp_prime.1.pos with ⟨p', rfl⟩
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Discriminant/Different.lean:108:  refine Ideal.isCoprime_iff_exists.mpr ⟨u * discr K₁, ?_, v * discr K₂, ?_, ?_⟩
+/opt/mathlib/Mathlib/NumberTheory/PrimesCongruentOne.lean:26:/-- For any positive `k : ℕ` there exists an arbitrarily large prime `p` such that
+/opt/mathlib/Mathlib/NumberTheory/PrimesCongruentOne.lean:28:theorem exists_prime_gt_modEq_one {k : ℕ} (n : ℕ) (hk0 : k ≠ 0) :
+/opt/mathlib/Mathlib/NumberTheory/PrimesCongruentOne.lean:31:  · rcases exists_infinite_primes (n + 1) with ⟨p, hnp, hp⟩
+/opt/mathlib/Mathlib/NumberTheory/PrimesCongruentOne.lean:64:  obtain ⟨p, hp⟩ := exists_prime_gt_modEq_one n hk0
+/opt/mathlib/Mathlib/NumberTheory/NumberField/ExistsRamified.lean:35:  obtain ⟨p, hp1, hp2⟩ := (discr K).exists_prime_and_dvd (by linarith)
+/opt/mathlib/Mathlib/NumberTheory/Modular.lean:282:    Filter.Tendsto.exists_within_forall_le hs (tendsto_normSq_coprime_pair z)
+/opt/mathlib/Mathlib/NumberTheory/Modular.lean:294:theorem exists_row_one_eq_and_min_re {cd : Fin 2 → ℤ} (hcd : IsCoprime (cd 0) (cd 1)) :
+/opt/mathlib/Mathlib/NumberTheory/Modular.lean:430:  obtain ⟨g, hg, hg'⟩ := exists_row_one_eq_and_min_re z (bottom_row_coprime g₀)
+/opt/mathlib/Mathlib/NumberTheory/WellApproximable.lean:226:    obtain ⟨p, hp, hp'⟩ := n.exists_infinite_primes
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:434:theorem not_exists_int_prime_dvd_sub_of_prime_pow_ne_two
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:472:theorem not_exists_int_prime_dvd_sub_of_prime_ne_two
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:476:  refine not_exists_int_prime_dvd_sub_of_prime_pow_ne_two hζ (fun h ↦ ?_)
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:482:theorem not_exists_int_prime_dvd_sub_of_prime_ne_two'
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Basic.lean:488:  exact not_exists_int_prime_dvd_sub_of_prime_ne_two hζ hodd
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Three.lean:111:  · exact hζ.not_exists_int_prime_dvd_sub_of_prime_ne_two' (by decide) hcong
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Three.lean:112:  · apply hζ.not_exists_int_prime_dvd_sub_of_prime_ne_two' (by decide)
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Three.lean:118:  · exact (hζ.pow_of_coprime 2 (by decide)).not_exists_int_prime_dvd_sub_of_prime_ne_two'
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Cyclotomic/Three.lean:120:  · apply (hζ.pow_of_coprime 2 (by decide)).not_exists_int_prime_dvd_sub_of_prime_ne_two'
+/opt/mathlib/Mathlib/NumberTheory/Bernoulli.lean:671:    obtain ⟨p, hp, hdvd⟩ := ne_one_iff_exists_prime_dvd.mp h
+/opt/mathlib/Mathlib/NumberTheory/ModularForms/Cusps.lean:39:    obtain ⟨g, hg0, hg1⟩ := (IsFractionRing.num_den_reduced A q).isCoprime.exists_SL2_col 0
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:63:* `Nat.forall_exists_prime_gt_and_eq_mod` states that for any natural number `n`
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:443:theorem forall_exists_prime_gt_and_eq_mod (ha : IsUnit a) (n : ℕ) :
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:445:  obtain ⟨p, hp₁, hp₂⟩ := Set.infinite_iff_exists_gt.mp (infinite_setOfPred_prime_and_eq_mod ha) n
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:451:theorem forall_exists_prime_gt_and_zmodEq (n : ℕ) {q : ℕ} {a : ℤ} (hq : q ≠ 0) (h : IsCoprime a q) :
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:456:  obtain ⟨p, hpn, hpp, heq⟩ := forall_exists_prime_gt_and_eq_mod this n
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:463:theorem forall_exists_prime_gt_and_modEq (n : ℕ) {q a : ℕ} (hq : q ≠ 0) (h : a.Coprime q) :
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:465:  simpa using forall_exists_prime_gt_and_zmodEq n (q := q) (a := a) hq (by simpa)
+/opt/mathlib/Mathlib/NumberTheory/LSeries/PrimesInAP.lean:472:  obtain ⟨p, hn, hp, ha⟩ := forall_exists_prime_gt_and_modEq n hq h
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:41:- `Nat.exists_infinite_pseudoprimes`: there are infinitely many pseudoprimes to any base `b ≥ 1`
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:182:The primary purpose of this definition is to help prove `exists_infinite_pseudoprimes`. For a proof
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:194:The primary purpose of this lemma is to help prove `exists_infinite_pseudoprimes`.
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:292:to create it. The primary purpose of this lemma is to help prove `exists_infinite_pseudoprimes`.
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:306:Given in this form: for all numbers `b ≥ 1` and `m`, there exists a pseudoprime `n` to base `b` such
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:307:that `m ≤ n`. This form is similar to `Nat.exists_infinite_primes`.
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:309:theorem exists_infinite_pseudoprimes {b : ℕ} (h : 1 ≤ b) (m : ℕ) :
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:318:  · have h := Nat.exists_infinite_primes (b * (b ^ 2 - 1) + 1 + m)
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:346:  obtain ⟨p, hp⟩ := exists_infinite_pseudoprimes h n
+/opt/mathlib/Mathlib/NumberTheory/FermatPsp.lean:349:/-- Infinite set variant of `Nat.exists_infinite_pseudoprimes`
+/opt/mathlib/Mathlib/NumberTheory/FactorisationProperties.lean:175:  obtain ⟨b, h1, h2⟩ := exists_infinite_primes a.succ
+/opt/mathlib/Mathlib/NumberTheory/FactorisationProperties.lean:191:  obtain ⟨p, ⟨_, h2⟩⟩ := exists_infinite_primes (max (n + 1) 3)
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:199:theorem exists_prime_lt_and_le_two_mul_eventually (n : ℕ) (n_large : 512 ≤ n) :
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:216:theorem exists_prime_lt_and_le_two_mul_succ {n} (q) {p : ℕ} (prime_p : Nat.Prime p)
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:225:theorem exists_prime_lt_and_le_two_mul (n : ℕ) (hn0 : n ≠ 0) :
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:231:  · exact exists_prime_lt_and_le_two_mul_eventually n h
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:240:        `(tactic| refine exists_prime_lt_and_le_two_mul_succ $i (by norm_num1) (by norm_num1) ?_)
+/opt/mathlib/Mathlib/NumberTheory/Bertrand.lean:243:alias bertrand := Nat.exists_prime_lt_and_le_two_mul
+/opt/mathlib/Mathlib/NumberTheory/LucasPrimality.lean:53:/-- If `p` is prime, then there exists an `a` such that `a^(p-1) = 1 mod p`
+/opt/mathlib/Mathlib/NumberTheory/LucasPrimality.lean:71:/-- A number `p` is prime if and only if there exists an `a` such that
+/opt/mathlib/Mathlib/NumberTheory/Wilson.lean:122:  obtain ⟨m, hm1, hm2 : 1 < m, hm3⟩ := exists_dvd_of_not_prime2 h1 h2
+/opt/mathlib/Mathlib/NumberTheory/FrobeniusNumber.lean:14:of this problem. We also show the Frobenius number exists for any set of coprime natural numbers
+/opt/mathlib/Mathlib/NumberTheory/NumberField/Ideal/Basic.lean:47:  obtain ⟨p, hp, h₂⟩ := Nat.exists_prime_and_dvd hI
+/opt/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:19:`ZMod.exists_sq_eq_prime_iff_of_mod_four_eq_one` and
+/opt/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:20:`ZMod.exists_sq_eq_prime_iff_of_mod_four_eq_three`.
+/opt/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:155:theorem exists_sq_eq_prime_iff_of_mod_four_eq_one (hp1 : p % 4 = 1) (hq1 : q ≠ 2) :
+/opt/mathlib/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean:164:theorem exists_sq_eq_prime_iff_of_mod_four_eq_three (hp3 : p % 4 = 3) (hq3 : q % 4 = 3)
+/opt/mathlib/Mathlib/NumberTheory/NumberField/DirichletDensity.lean:23:when this limit exists. The sum in the denominator runs over all nonzero prime ideals of `𝓞 K`.
+/opt/mathlib/Mathlib/NumberTheory/Ostrowski.lean:159:  rw [Nat.prime_iff_not_exists_mul_eq]
+/opt/mathlib/Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean:166:        mem_primeFactorsList (NeZero.ne b), ← Int.natCast_dvd, Int.natCast_dvd_natCast, exists_prop,

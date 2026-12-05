@@ -1,0 +1,16 @@
+{
+  "X_is_4_full": true,
+  "bisection_pair_count": 306824607475,
+  "completed_bound_inclusive": 100000000000000000000,
+  "first_full4_above_X": 100001681864144640000,
+  "first_full4_factorization_exponents": {
+    "2": 11,
+    "3": 12,
+    "43": 5,
+    "5": 4
+  },
+  "full4_count_through_X": 815514,
+  "generator": "independent canonical increasing-prime valuation recursion",
+  "scope": "Generator, boundary and pair-count audit only; the full 3565-second coprime-hit search was not rerun by the lead.",
+  "status": "PASS"
+}

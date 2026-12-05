@@ -1,0 +1,8 @@
+generating 3-full through 20000000000
+3-full count=10627 unique=10627
+generating 4-full through 10000000000
+4-full summand count=1741
+progress i=0/1741 pairs=1740 local=736 sum_hits=0 seeds=0
+progress i=1000/1741 pairs=1241240 local=211923 sum_hits=24 seeds=0
+DONE B=10000000000 sum_bound=20000000000 summands=1741 sums3=10627 unordered_distinct_pairs=1514670 local_survivors=255776 sum_hits_before_gcd=27 coprime_opposite_parity_seeds=0
+wall=0.01 cpu=0.00 maxrss_kb=4664

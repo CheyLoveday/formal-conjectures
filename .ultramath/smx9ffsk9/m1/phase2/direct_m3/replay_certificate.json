@@ -1,0 +1,29 @@
+{
+  "pair_coverage_review": "For every full a<=b with a+b<=X, a<=X/2, the b loop ends at upper_bound(X-a), and H contains every full sum<=X. Sums cannot overflow because they are <=X. Thus every target with c<=X is tested. Positive distinct target legs remain preserved; any repeated coprime full legs would be 1,1 with sum 2, not 4-full.",
+  "runs": [
+    {
+      "all_sum_hits": 88627,
+      "bound_inclusive": 100000000000000,
+      "complete_line_verified": true,
+      "coprime_hits_including_repeated": 0,
+      "cpp_count": 21661,
+      "generator_subset_equal_cardinality_implies_equality": true,
+      "own_complete_generator_count": 21661,
+      "own_generator_representations": 41372,
+      "tested_a_le_b_pairs": 215276034
+    },
+    {
+      "all_sum_hits": 1383570,
+      "bound_inclusive": 1000000000000000000,
+      "complete_line_verified": true,
+      "coprime_hits_including_repeated": 0,
+      "cpp_count": 246653,
+      "generator_subset_equal_cardinality_implies_equality": true,
+      "own_complete_generator_count": 246653,
+      "own_generator_representations": 513206,
+      "tested_a_le_b_pairs": 28031495188
+    }
+  ],
+  "scope": "Bounded negatives only; no claim for X=1e20 without a COMPLETE row and no finiteness claim.",
+  "status": "PASS"
+}

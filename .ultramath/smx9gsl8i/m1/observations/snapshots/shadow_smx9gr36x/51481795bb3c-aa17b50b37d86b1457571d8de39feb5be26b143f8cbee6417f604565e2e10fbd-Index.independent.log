@@ -1,0 +1,12 @@
+candidate-review/m2/Index.lean:91:13: error: unsolved goals
+h : Set.InjOn (fun x => 7) ↑{0, 1}
+⊢ ?m.19 = 0 ∨ ?m.19 = 1
+candidate-review/m2/Index.lean:91:23: error: unsolved goals
+h : Set.InjOn (fun x => 7) ↑{0, 1}
+⊢ ?m.21 = 0 ∨ ?m.21 = 1
+candidate-review/m2/Index.lean:89:68: error: unsolved goals
+h : Set.InjOn (fun x => 7) ↑{0, 1}
+⊢ False
+'Erdos939Index.tags_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.mem_tags_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.odd_code_le' depends on axioms: [propext, Quot.sound]

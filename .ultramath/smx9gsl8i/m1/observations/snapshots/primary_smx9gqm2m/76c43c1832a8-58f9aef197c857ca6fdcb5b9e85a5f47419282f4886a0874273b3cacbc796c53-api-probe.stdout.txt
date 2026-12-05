@@ -1,0 +1,15 @@
+Nat.dvd_sub {k m n : ℕ} (h₁ : k ∣ m) (h₂ : k ∣ n) : k ∣ m - n
+Nat.dvd_sub_mod {n : ℕ} (k : ℕ) : n ∣ k - k % n
+Nat.dvd_add_iff_left {k m n : ℕ} (h : k ∣ n) : k ∣ m ↔ k ∣ m + n
+Nat.dvd_add_iff_right {k m n : ℕ} (h : k ∣ m) : k ∣ n ↔ k ∣ m + n
+ApiProbe.lean:6:7: error(lean.unknownIdentifier): Unknown identifier `dvd_add_iff_left`
+ApiProbe.lean:7:7: error(lean.unknownIdentifier): Unknown identifier `dvd_add_iff_right`
+Nat.dvd_add_self_left {m n : ℕ} : m ∣ m + n ↔ m ∣ n
+Nat.dvd_add_self_right {m n : ℕ} : m ∣ n + m ↔ m ∣ n
+Nat.pow_lt_pow_left {a b n : ℕ} (hab : a < b) (h : n ≠ 0) : a ^ n < b ^ n
+Nat.pow_le_pow_left {n m : ℕ} (h : n ≤ m) (i : ℕ) : n ^ i ≤ m ^ i
+Finset.mem_union.{u_1} {α : Type u_1} [DecidableEq α] {s t : Finset α} {a : α} : a ∈ s ∪ t ↔ a ∈ s ∨ a ∈ t
+ApiProbe.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_union`
+Nat.Coprime (m n : ℕ) : Prop
+Nat.prime_dvd_prime_iff_eq {p q : ℕ} (pp : Nat.Prime p) (qp : Nat.Prime q) : p ∣ q ↔ p = q
+Nat.Prime.coprime_iff_not_dvd {p n : ℕ} (pp : Nat.Prime p) : p.Coprime n ↔ ¬p ∣ n

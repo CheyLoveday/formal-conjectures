@@ -1,0 +1,63 @@
+{
+  "observed_at": "2026-12-04T21:05:04.406011+00:00",
+  "permission_denials": [
+    {
+      "observed_in": ".ultramath/smx9gqm2m/transcripts/m1.jsonl",
+      "line": 61,
+      "tool": "fs_create",
+      "arguments": {
+        "content": "import Mathlib\n\n#check Finset.sum_range_reflect\n#check Finset.sum_range_sub\n#check Finset.sum_range_sub'\n#check Finset.sum_bij\n#check Finset.sum_bij'\n#check Finset.sum_ite\n#check Finset.sum_filter\n#check Finset.filter_or\n#check Odd.neg_one_pow\n#check Even.neg_one_pow\n#check Nat.even_or_odd\n#check Nat.even_iff\n#check Nat.odd_iff\n#check Nat.choose_symm\n#check Nat.choose_symm_diff\n#check Nat.factorization_mul\n#check Nat.factorization_pow\n#check Nat.factorization_eq_zero_of_not_dvd\n#check Nat.Prime.factorization_self\n#check Nat.Coprime.pow\n#check Nat.Coprime.sub\n#check Nat.Coprime.sub_left\n#check Nat.Coprime.sub_right\n#check Nat.dvd_sub'\n#check Finset.card_image_iff\n#check Finset.card_image_of_injective\n#check Finset.sum_image\n#check Finset.disjoint_left\n#check Finset.card_union_of_disjoint\n#check Finset.sum_union\n#check Nat.exists_infinite_primes\n#check Nat.dvd_factorial\n#check Nat.choose_le_choose\n#check Nat.choose_two_right\n#check Finset.sum_range_id\n#check Nat.factorization_pow_self\n#check Nat.Prime.pow_dvd_iff_le_factorization\n#check Nat.dvd_gcd\n#check Finset.dvd_gcd\n#check Finset.gcd_dvd\n#check Nat.ne_one_iff_exists_prime_dvd\n#check Nat.Prime.dvd_mul\n#check Nat.Prime.dvd_of_dvd_pow\n#check Nat.Coprime.pow_right\n#check Nat.Coprime.pow_left\n#check Nat.Coprime.dvd_of_dvd_mul_right\n#check Nat.Coprime.dvd_of_dvd_mul_left\n#check Nat.Coprime.symm\n",
+        "path": "Probe.lean"
+      },
+      "result": {
+        "error": {
+          "code": "permission_denied",
+          "message": "resource is outside this environment's held tool scopes"
+        }
+      },
+      "evidence_state": "OBSERVED",
+      "denial_state": "DENIED"
+    },
+    {
+      "observed_in": ".ultramath/smx9gqm2m/transcripts/m2.jsonl",
+      "line": 43,
+      "tool": "fs_create",
+      "arguments": {
+        "content": "import FormalConjectures.ErdosProblems.\u00ab939\u00bb\n\n#check Erdos939.Erdos939Sums\n#check Nat.Full\n#check Finset.Coprime\n",
+        "path": "probe_numeric.lean"
+      },
+      "result": {
+        "error": {
+          "code": "permission_denied",
+          "message": "resource is outside this environment's held tool scopes"
+        }
+      },
+      "evidence_state": "OBSERVED",
+      "denial_state": "DENIED"
+    },
+    {
+      "observed_in": ".ultramath/smx9gr36x/transcripts/m1.jsonl",
+      "line": 27,
+      "tool": "fs_create",
+      "arguments": {
+        "content": "# Independent semantic checklist (frozen before primary/candidate inspection)\n\nThis checklist was written from the task statement alone, before reading the frozen brief, canonical Lean, journals, reviews, or candidate bytes.\n\n## Exact target\n\nThe only acceptable target is definitional/elaborated equality with\n\n```lean\n\u2200 r \u2265 6, (Erdos939Sums r).Nonempty\n```\n\nwith the existing canonical `Erdos939Sums`, not a replacement definition, weaker theorem, finite list of instances, or theorem with extra hypotheses.\n\n## Semantics that a witness must establish\n\n1. **Type:** a witness is a `Finset Nat` (natural-number finite set), not a list/multiset, integer set, or set with a separate duplicate-suppression step left unjustified.\n2. **Cardinality:** its cardinality is exactly `r - 2` in `Nat` (with the canonical expression elaborated as written), for every quantified `r`.\n3. **Positivity:** every member is positive (`0` is excluded).\n4. **Distinctness:** all `r - 2` elements are distinct. Since the witness is a `Finset`, this also requires checking every construction/conversion and the cardinality proof; a list of length `r - 2` alone is insufficient.\n5. **Coprimality:** canonical `Finset.Coprime` is joint coprimality of all elements (the finset gcd is `1`), not pairwise coprimality. A pairwise proof is stronger only if a valid implication to the exact joint predicate is supplied; a joint proof must not be misreported as pairwise.\n6. **Full summands:** every summand satisfies the existing canonical `r.Full` predicate (or `Nat.Full r`, according to actual namespace/elaboration), not merely positivity or a numeric bound.\n7. **Full sum:** the sum of all summands also satisfies the same canonical `r.Full` predicate. It is not enough for each element individually to be full.\n8. **Universality:** the proof covers all `r \u2265 6`, including `r = 6`, both parities, and arbitrarily large `r`. Separate even/odd formulas must have complete overlap/gap and guard analysis at the boundary.\n9. **Guard derivations:** every denominator, quotient `q`, base `B`, gcd, divisibility, inequality, parity split, and `Full` side condition is checked under exactly the hypotheses available; no inverse verification from a smaller or altered statement.\n10. **Kernel/dependencies:** the exact target elaborates in the pinned Lean environment with no `sorry`, `admit`, added axioms, unsafe shortcuts, or dependence on canonical sorry-backed declarations. Compilation/import of `939.lean` alone is not an axiom audit: inspect the target's transitive axioms.\n11. **Independent replays:** independently elaborate candidate code and exact target; replay claimed `r = 6`, even and odd checks; compare elaborated pretty-printed type to the frozen statement; run duplicate-list and wrong-cardinality adverse controls.\n\n## Required evidence and disposition\n\n- Preserve actual commands, logs, candidate hashes, target/type output, `#print axioms` output, and diffs.\n- Do not accept merely compiling alternate names/statements or examples.\n- If no complete candidate arrives, deliver these semantic controls and precise unresolved checks, marked `NOT_RUN` where applicable.\n- No admission/release, `r = 4`, or infinitude claim is in scope.\n",
+        "path": "semantic-checklist.md"
+      },
+      "result": {
+        "error": {
+          "code": "permission_denied",
+          "message": "resource is outside this environment's held tool scopes"
+        }
+      },
+      "evidence_state": "OBSERVED",
+      "denial_state": "DENIED"
+    }
+  ],
+  "shadow_checklist_hash_recheck": {
+    "state": "INDEPENDENTLY-RECHECKED",
+    "scope": "byte hash only, not independence",
+    "sha256": "86e1d5dfd1cdd18b259dad0d1efe16efd82a5b0780c77d9408a3ce3aef2b927e",
+    "matches_saved_manifest": true,
+    "saved_manifest": "86e1d5dfd1cdd18b259dad0d1efe16efd82a5b0780c77d9408a3ce3aef2b927e  semantic-checklist.md\n"
+  }
+}

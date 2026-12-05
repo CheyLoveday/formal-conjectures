@@ -1,0 +1,3 @@
+Nat.exists_infinite_primes (n : ℕ) : ∃ p, n ≤ p ∧ Nat.Prime p
+'prime_gt_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'prime_not_dvd_of_lt_of_pos' depends on axioms: [propext, Quot.sound]

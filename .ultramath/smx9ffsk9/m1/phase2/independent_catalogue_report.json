@@ -1,0 +1,33 @@
+{
+  "c_full_rows": 1269560,
+  "c_nondecreasing_and_gcd_domain_checks": "PASS",
+  "decompressed_bytes": 461648558,
+  "decompressed_sha256": "a1f8a67ce3825fb2baf22de2b14a140ff7ef65c04f0a4714b3c2b0ee5f5aff6e",
+  "duplicate_c_a_any_distance_within_c_group": 0,
+  "exactly_two_of_three_legs_full_rows": 100171,
+  "expected_rows_from_source_description": 14482065,
+  "first_c_a": [
+    9,
+    1
+  ],
+  "full4_count": 246653,
+  "generation_seconds_diagnostic": 0.18509583501145244,
+  "generator": "all positive x^4*y^5*z^6*w^7 <= bound; set deduplication",
+  "generator_representations": 513206,
+  "last_c_a": [
+    999999998000000001,
+    1
+  ],
+  "lexicographic_pair_order_violations_diagnostic": 0,
+  "max_c": 999999998000000001,
+  "rows": 14482065,
+  "schema": "erdos939-r4-independent-catalogue-v1",
+  "scope": "Exact scan of every row of this byte stream. Universal catalogue completeness remains a cited source assertion, not a theorem proved by this scan.",
+  "source_gzip": "../../smx9ff8n0/m1/abctriples_below_1018.gz",
+  "source_gzip_sha256": "8d40b46d6962aa14b2f4723eafcbaa68644a786a5b35db0d706a22ce51fd912c",
+  "status": "PASS",
+  "strict_c_bound_exclusive": 1000000000000000000,
+  "total_seconds_diagnostic": 28.771000382024795,
+  "witness_count": 0,
+  "witnesses": []
+}

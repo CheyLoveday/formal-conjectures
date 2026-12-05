@@ -1,0 +1,18 @@
+Guards.lean:47:32: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Guards.lean:106:44: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'leg_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'leg_factorization_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'full_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'leg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'diff_coprime_B' depends on axioms: [propext, Quot.sound]
+'diff_ne_leg' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+index_url=https://pub.math.leidenuniv.nl/~smitbde/abc/index.php?set=1
+http_status=503
+retrieved_utc=2026-12-04T20:25:18Z

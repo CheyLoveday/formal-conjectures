@@ -1,0 +1,7 @@
+ROW 0 p_mult_n_k 7 21 4 1
+HA digits 258 isprime False perfect_power False elapsed 3.6716461181640625e-05
+HB digits 515 isprime False perfect_power False elapsed 0.0007627010345458984
+ROW 3 p_mult_n_k 17 17 4 1
+HA digits 1089 isprime False perfect_power False elapsed 0.011147499084472656
+HB digits 2178 isprime False perfect_power False elapsed 4.267692565917969e-05
+BOTH_COFACTOR_PAIRS_ARE_COMPOSITE_AND_NOT_PERFECT_POWERS; THIS_IS_NOT_A_4FULL_NEGATIVE_CERTIFICATE

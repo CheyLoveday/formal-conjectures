@@ -1,0 +1,2 @@
+R=4 X=100000000000000 N=21661 root_sieve=3163 gen_seconds=0.00318706
+COMPLETE R=4 X=100000000000000 N=21661 tested_a_le_b_pairs=215276034 all_sum_hits=88627 coprime_hits_including_repeated=0 table_capacity=65536 search_seconds=1.31764 total_seconds=1.32125

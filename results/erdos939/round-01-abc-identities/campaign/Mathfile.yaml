@@ -1,0 +1,62 @@
+schema: snakemath/campaign-v2
+campaign: erdos939-r4-exact-witness-r1
+claims:
+- lane: main
+  claim: integration/erdos939_r4_exact_witness
+  revision: 9d8c059346934c22d37b9580fcd8779c9c30838493a1956a5636f643dc56529d
+  # SnakeMath v0.1.0a1 supports only finite/universal.  This exact proposition
+  # requires a reviewed witness argument, not a finite_check coverage claim.
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 5400
+  total_seconds: 5400
+members:
+  statement.md:
+    bytes: 6757
+    sha256: 9d8c059346934c22d37b9580fcd8779c9c30838493a1956a5636f643dc56529d
+research:
+  source:
+    owner: Erdos 939 exact r=4 witness request
+    commit: 9f0e8b3aadd2773d3deaee11b9e820b7938ca681
+    path: FormalConjectures/ErdosProblems/939.lean
+    member: statement.md
+    sha256: 9d8c059346934c22d37b9580fcd8779c9c30838493a1956a5636f643dc56529d
+  allocation:
+    id: v2-stress-control
+    authority_sha256: 40c1f3b614cc0fd9b63350b3a62681d9c4645b34ed21ce01171c0b5195fe0ecd
+  cards:
+  - id: erdos939-r4-witness-r1
+    round: r1
+    obligation: main
+    # The installed vocabulary has no missing_witness label; open_premise is
+    # the same controller category used by the checked witness fixture.
+    gap: open_premise
+    route: abc_identity_and_structured_search
+    representation: Exact integer witness, complete factorizations, executable checkers
+      and optional standalone Lean proof
+    preservation: Preserve positivity, two distinct summands, coprimality, c=a+b and
+      the actual 4.Full semantics; never relax to 3-full or pure-power-only cases.
+    method: Screen existing ABC identities and attack structured binomial, transfer
+      and valuation-parametric families through six distinct routes with independent
+      adversarial and operational observation.
+    inputs:
+    - 9d8c059346934c22d37b9580fcd8779c9c30838493a1956a5636f643dc56529d
+    conclusions:
+    - main
+    adverse: Reject missing/exponent-1/2/3 legs, non-coprime or repeated summands,
+      floating-point acceptance, threshold catalogues advertised as exhaustive across
+      4/3, unverified row semantics, and bounded negatives promoted to nonexistence.
+    stop: Stop at 5400 seconds, after one independently checked exact witness, or
+      at a fully recorded scoped exhaustion with exact residuals. Do not launch another
+      attempt automatically.
+    reentry: Re-enter only after reconciling this attempt and naming a new untested
+      source/family or an exact defect in its checker; no automatic repeat.
+    return_contract: Exact a,b,c with full factorizations and independent checks,
+      or a source-linked scoped computation/transformation with exact domain, coverage,
+      controls, logs, hashes and first residual. No finiteness or admission/release
+      claim.
+    seconds: 5400
+    parent: null

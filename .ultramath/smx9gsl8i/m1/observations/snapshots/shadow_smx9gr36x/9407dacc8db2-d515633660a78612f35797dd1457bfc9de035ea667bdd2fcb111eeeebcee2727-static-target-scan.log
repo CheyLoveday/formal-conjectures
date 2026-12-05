@@ -1,0 +1,7 @@
+candidate-review/m2/Bridge.lean:89:#print axioms Erdos939Bridge.Full.mul
+candidate-review/m2/Bridge.lean:90:#print axioms Erdos939Bridge.Full.pow_self
+candidate-review/m2/Bridge.lean:91:#print axioms Erdos939Bridge.full_mul_pow_of_dvd
+candidate-review/m2/Bridge.lean:92:#print axioms Erdos939Bridge.coprime_insert_of_mem
+candidate-review/m2/Bridge.lean:93:#print axioms Erdos939Bridge.factorization_prime_pow_mul
+candidate-review/m2/Bridge.lean:94:#print axioms Erdos939Bridge.ne_of_prime_pow_mul_eq_ne_exponent
+candidate-review/m2/probe_numeric.lean:3:#check Erdos939.Erdos939Sums

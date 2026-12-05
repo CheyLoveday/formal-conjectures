@@ -1,0 +1,11 @@
+--- ../../../FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean	2026-12-02 17:23:27.585707325 +0000
++++ FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean	2026-12-04 21:00:19.599240950 +0000
+@@ -15,7 +15,7 @@
+ -/
+ module
+ 
+-public import Batteries.Data.Nat.Gcd
++-- SHADOW ADAPTER: Batteries.Data.Nat.Gcd is absent in the active pinned toolchain.
+ public import Mathlib.Algebra.GCDMonoid.Finset
+ public import Mathlib.Algebra.GCDMonoid.Nat
+ 

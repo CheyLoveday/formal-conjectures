@@ -1,0 +1,20 @@
+{
+  "c_full_rows": 630346,
+  "elapsed_seconds": 18.80053891404532,
+  "exactly_two_of_three_legs_full_rows": 32620,
+  "expected_rows": 9345651,
+  "generator_inclusive_bound": 9223372036854775807,
+  "last_pair_c_a": [
+    9223371645694661875,
+    131854322526743011
+  ],
+  "max_c": 9223371645694661875,
+  "row_format": "exact ASCII decimal c,a; 10^18 <= c, 0<a<b<c<2^63; nondecreasing c; gcd(a,b)=1",
+  "rows": 9345651,
+  "set": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos939/round-01-abc-identities/large-c/primary-full4-u64le.bin",
+  "set_count": 439775,
+  "source": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/results/erdos939/round-01-abc-identities/data/big_triples.gz",
+  "source_scope": "Every row of the discovered large-c file; no claim that ABC@home exhaustively enumerated the interval.",
+  "witness_count": 0,
+  "witnesses": []
+}

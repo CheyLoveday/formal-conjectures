@@ -1,0 +1,89 @@
+Package.lean:19:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Package.lean:32:38: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:32:51: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:47:33: warning: Variable name `hBq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:48:5: warning: Variable name `hVq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:83:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:94:53: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:122:39: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  #(filter Odd (range (?r + 1)))
+in the target expression
+  #(oddIndices r) - 1 + #(range t) + 1 = r - 2
+
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUq : ∀ j ≤ r, 2 * r.choose j < q
+hVq : ∀ i < t, splitCoeff r t i < q
+hUinj : Set.InjOn (unsplitLeg r q B) ↑(mainIndices r)
+hVinj : Set.InjOn (splitLeg r t q B) ↑(range t)
+hdisj : Disjoint (image (unsplitLeg r q B) (mainIndices r)) (image (splitLeg r t q B) (range t))
+hDU : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r)
+hDV : (q ^ r - B ^ r) ^ r ∉ image (splitLeg r t q B) (range t)
+hD : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r) ∪ image (splitLeg r t q B) (range t)
+h3 : 3 ∈ oddIndices r
+⊢ #(oddIndices r) - 1 + #(range t) + 1 = r - 2
+Package.lean:159:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a + ?b + ?c
+in the target expression
+  (q ^ r - B ^ r) ^ r + (∑ x ∈ (oddIndices r).erase 3, unsplitLeg r q B x + unsplitLeg r q B 3) = (q ^ r + B ^ r) ^ r
+
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUq : ∀ j ≤ r, 2 * r.choose j < q
+hVq : ∀ i < t, splitCoeff r t i < q
+hYX : B ^ r ≤ q ^ r
+hUinj : Set.InjOn (unsplitLeg r q B) ↑(mainIndices r)
+hVinj : Set.InjOn (splitLeg r t q B) ↑(range t)
+hdisj : Disjoint (image (unsplitLeg r q B) (mainIndices r)) (image (splitLeg r t q B) (range t))
+hDU : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r)
+hDV : (q ^ r - B ^ r) ^ r ∉ image (splitLeg r t q B) (range t)
+hD : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r) ∪ image (splitLeg r t q B) (range t)
+h3 : 3 ∈ oddIndices r
+he : ∑ x ∈ (oddIndices r).erase 3, unsplitLeg r q B x + unsplitLeg r q B 3 = ∑ x ∈ oddIndices r, unsplitLeg r q B x
+⊢ (q ^ r - B ^ r) ^ r + (∑ x ∈ (oddIndices r).erase 3, unsplitLeg r q B x + unsplitLeg r q B 3) = (q ^ r + B ^ r) ^ r
+'constructSet_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'constructSet_sum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

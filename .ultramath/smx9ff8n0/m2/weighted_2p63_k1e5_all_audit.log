@@ -1,0 +1,4 @@
+AUDIT_OK weighted_2p63_k1e5_all.log
+scope 9223372036854775807 100000 all pairs 61139842832 raw 821385 valid 0
+unique_bases_factored CacheInfo(hits=7353793, misses=38672, maxsize=None, currsize=38672)
+sha256 8d430f9449112c95fe713a11acce6c39f762de54fbf5b889c6ec7450295878d1

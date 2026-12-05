@@ -1,0 +1,9 @@
+{
+  "binary_bytes": 3518200,
+  "count": 439775,
+  "elapsed_seconds": 1.3983494089916348,
+  "generator_inclusive_bound": 9223372036854775807,
+  "limit_exclusive_rows": 9223372036854775808,
+  "representations": 929308,
+  "source_scanner": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/m1/full4_catalogue.py"
+}

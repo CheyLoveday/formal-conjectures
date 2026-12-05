@@ -1,0 +1,47 @@
+PARAM N 100000 K 1 mode all
+KERNELS 1 values 1
+TERMS exponent 4 deduplicated 17
+TERMS exponent 5 deduplicated 10
+TERMS exponent 6 deduplicated 6
+TERMS exponent 7 deduplicated 5
+BEGIN_PAIR 4 4 left 17 right 17
+RAW 16 16 32 exponents 4 4 5 coeff 1 1 1 bases 2 2 2 gcd(a,b) 16 distinct 0 VALID 0
+END_PAIR 4 4 pairs 272 raw 1 valid 0
+BEGIN_PAIR 4 5 left 17 right 10
+END_PAIR 4 5 pairs 148 raw 0 valid 0
+BEGIN_PAIR 4 6 left 17 right 6
+END_PAIR 4 6 pairs 100 raw 0 valid 0
+BEGIN_PAIR 4 7 left 17 right 5
+END_PAIR 4 7 pairs 80 raw 0 valid 0
+BEGIN_PAIR 5 4 left 10 right 17
+END_PAIR 5 4 pairs 148 raw 0 valid 0
+BEGIN_PAIR 5 5 left 10 right 10
+RAW 32768 32768 65536 exponents 5 5 4 coeff 1 1 1 bases 8 8 16 gcd(a,b) 32768 distinct 0 VALID 0
+RAW 32 32 64 exponents 5 5 6 coeff 1 1 1 bases 2 2 2 gcd(a,b) 32 distinct 0 VALID 0
+END_PAIR 5 5 pairs 80 raw 2 valid 0
+BEGIN_PAIR 5 6 left 10 right 6
+END_PAIR 5 6 pairs 53 raw 0 valid 0
+BEGIN_PAIR 5 7 left 10 right 5
+END_PAIR 5 7 pairs 43 raw 0 valid 0
+BEGIN_PAIR 6 4 left 6 right 17
+END_PAIR 6 4 pairs 100 raw 0 valid 0
+BEGIN_PAIR 6 5 left 6 right 10
+END_PAIR 6 5 pairs 53 raw 0 valid 0
+BEGIN_PAIR 6 6 left 6 right 6
+RAW 64 64 128 exponents 6 6 7 coeff 1 1 1 bases 2 2 2 gcd(a,b) 64 distinct 0 VALID 0
+END_PAIR 6 6 pairs 36 raw 1 valid 0
+BEGIN_PAIR 6 7 left 6 right 5
+END_PAIR 6 7 pairs 29 raw 0 valid 0
+BEGIN_PAIR 7 4 left 5 right 17
+END_PAIR 7 4 pairs 80 raw 0 valid 0
+BEGIN_PAIR 7 5 left 5 right 10
+END_PAIR 7 5 pairs 43 raw 0 valid 0
+BEGIN_PAIR 7 6 left 5 right 6
+END_PAIR 7 6 pairs 29 raw 0 valid 0
+BEGIN_PAIR 7 7 left 5 right 5
+RAW 128 128 256 exponents 7 7 4 coeff 1 1 1 bases 2 2 4 gcd(a,b) 128 distinct 0 VALID 0
+RAW 16384 16384 32768 exponents 7 7 5 coeff 1 1 1 bases 4 4 8 gcd(a,b) 16384 distinct 0 VALID 0
+END_PAIR 7 7 pairs 24 raw 2 valid 0
+SUMMARY pairs 1318 raw_matches 6 valid_witnesses 0 stopped_on_hit 0
+COMPLETENESS exhaustive_for_declared_term_sets_and_signatures
+SEARCH_EXIT=1

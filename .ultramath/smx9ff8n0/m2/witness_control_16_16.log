@@ -1,0 +1,9 @@
+FACTORIZATION 16 = 2^4
+FACTORIZATION 16 = 2^4
+FACTORIZATION 32 = 2^5
+CHECK positive True
+CHECK distinct False
+CHECK gcd(a,b)=1 False
+CHECK a is 4-full True
+CHECK b is 4-full True
+CHECK c=a+b is 4-full True

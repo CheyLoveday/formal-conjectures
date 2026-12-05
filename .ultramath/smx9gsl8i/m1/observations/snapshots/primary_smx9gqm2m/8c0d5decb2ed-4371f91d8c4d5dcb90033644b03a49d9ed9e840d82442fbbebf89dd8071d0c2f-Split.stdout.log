@@ -1,0 +1,20 @@
+Split.lean:16:22: warning: This simp argument is unused:
+  Nat.succ_sub_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Split.lean:16:40: warning: This simp argument is unused:
+  Nat.mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.succ_sub_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Split.lean:83:61: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

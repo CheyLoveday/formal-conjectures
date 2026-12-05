@@ -1,0 +1,20 @@
+{
+  "all_three_sets_equal": true,
+  "binary_count": 246653,
+  "full_bound": 1000000000000000000,
+  "independent_prime_valuation_count": 246653,
+  "independent_sorted_sha256": "479e8bb8acfd37fa4e6529c3467f19aafa22bad5ae53bc5d9e45a59b4f356a1a",
+  "parser_adverse_controls_rejected": [
+    "blank line: ValueError",
+    "unterminated final row: ValueError",
+    "decreasing c: ValueError",
+    "duplicate row: ValueError",
+    "c equals boundary: ValueError",
+    "extra whitespace: ValueError",
+    "noncoprime row: ValueError",
+    "truncated gzip: EOFError"
+  ],
+  "regenerated_count": 246653,
+  "regenerated_representations": 513206,
+  "status": "PASS"
+}

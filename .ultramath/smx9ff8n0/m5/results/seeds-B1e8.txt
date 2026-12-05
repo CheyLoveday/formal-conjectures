@@ -1,0 +1,1 @@
+# a b c=a+b | a,b 4-full, coprime, opposite parity; c 3-full; B=100000000

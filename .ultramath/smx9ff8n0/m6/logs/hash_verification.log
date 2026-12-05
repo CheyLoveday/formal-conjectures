@@ -1,0 +1,15 @@
+notes.md: OK
+run_summary.json: OK
+src/exact_checker.py: OK
+src/core_generator_test.py: OK
+src/scan_jacobians.sage: OK
+src/search_torsion_and_rank2.sage: OK
+logs/final_search.log: OK
+logs/final_search_40000.log: OK
+logs/exact_checker_selftest.log: OK
+logs/core_generator_test.log: OK
+logs/software_versions.log: OK
+sources/acquisition.log: OK
+sources/source_hashes.sha256: OK
+sources/joaquimmj_README.md: OK
+sources/erdosproblems_939.html: OK

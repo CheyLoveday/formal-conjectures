@@ -1,0 +1,32 @@
+CASE 16 9 d= 16/81 disc= 16777216/531441
+torsion [(0 : 1 : 0), (-8/9 : 0 : 1), (0 : 0 : 1), (8/9 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 16 25 d= 16/625 disc= 16777216/244140625
+torsion [(0 : 1 : 0), (-8/25 : 0 : 1), (0 : 0 : 1), (8/25 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 81 4 d= 81/16 disc= 531441
+torsion [(0 : 1 : 0), (-9/2 : 0 : 1), (0 : 0 : 1), (9/2 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 81 25 d= 81/625 disc= 2176782336/244140625
+torsion [(0 : 1 : 0), (-18/25 : 0 : 1), (0 : 0 : 1), (18/25 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 1296 25 d= 1296/625 disc= 8916100448256/244140625
+torsion [(0 : 1 : 0), (-72/25 : 0 : 1), (0 : 0 : 1), (72/25 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 32 9 d= 32/81 disc= 134217728/531441
+torsion [(0 : 1 : 0), (0 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 16 9 d= 16/81 disc= 16777216/531441
+torsion [(0 : 1 : 0), (-8/9 : 0 : 1), (0 : 0 : 1), (8/9 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []
+CASE 2592 25 d= 2592/625 disc= 71328803586048/244140625
+torsion [(0 : 1 : 0), (0 : 0 : 1)]
+rank bound 0 analytic rank 0
+gens []

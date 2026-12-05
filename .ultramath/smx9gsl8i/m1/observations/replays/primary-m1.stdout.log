@@ -1,0 +1,83 @@
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:53:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:55:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:44:14: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:153:67: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:246:32: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:305:44: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:331:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:344:38: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:344:51: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:359:33: warning: Variable name `hBq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:360:5: warning: Variable name `hVq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:395:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:406:53: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean:480:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]

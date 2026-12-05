@@ -1,0 +1,24 @@
+PASS polynomial quartic identity (sympy exact expansion)
+square/4-full control E=36: 36 = {2: 2, 3: 2}; powerful=True; 4-full=False
+E^2: 1296 = {2: 4, 3: 4}; powerful=True; 4-full=True
+nonsquare 4-full 4ab: 10368 = {2: 7, 3: 4}; powerful=True; 4-full=True
+separate c guard in nonsquare control: 113 = {113: 1}; powerful=False; 4-full=False
+powerful d in nonsquare control: 49 = {7: 2}; powerful=True; 4-full=False
+PASS adverse square guard: 4ab is 4-full and d^2+4ab=c^2, but no integer E exists
+near-miss a: 16 = {2: 4}; powerful=True; 4-full=True
+near-miss b: 81 = {3: 4}; powerful=True; 4-full=True
+near-miss c=a+b: 97 = {97: 1}; powerful=False; 4-full=False
+near-miss d=b-a: 65 = {5: 1, 13: 1}; powerful=False; 4-full=False
+near-miss 4ab: 5184 = {2: 6, 3: 4}; powerful=True; 4-full=True
+PASS inverse transfer on primitive (65,72,97), with expected powerful-c,d failure
+PASS standard parameters (s,t)=(9,4) recover (a,b)=(t^2,s^2)=(16,81)
+PASS adverse even-D/odd-E orientation rejected; half-values are 25/2,169/2
+PASS quartic gcd and factor-split equivalences for all 1<=Y<X<=60
+Gaussian near-miss A: 83521 = {17: 4}; powerful=True; 4-full=True
+Gaussian near-miss B: 840000 = {2: 6, 3: 1, 5: 4, 7: 1}; powerful=False; 4-full=False
+Gaussian near-miss C: 923521 = {31: 4}; powerful=True; 4-full=True
+PASS fourth-norm near miss fully factored; uncontrolled odd factors are 3^1 and 7^1
+same-parity A: 16 = {2: 4}; powerful=True; 4-full=True
+same-parity B: 240 = {2: 4, 3: 1, 5: 1}; powerful=False; 4-full=False
+same-parity C: 256 = {2: 8}; powerful=True; 4-full=True
+PASS adverse parity control: identity holds, gcd(A,B)=16

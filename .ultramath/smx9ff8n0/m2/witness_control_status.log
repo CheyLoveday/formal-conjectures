@@ -1,0 +1,7 @@
+16_81_exit=1
+16_16_exit=1
+1_0_exit=1
+PYTHON_AST_OK controls_and_validate.py
+PYTHON_AST_OK audit_large_log.py
+PYTHON_AST_OK crosscheck_scopes.py
+PYTHON_AST_OK verify_witness.py

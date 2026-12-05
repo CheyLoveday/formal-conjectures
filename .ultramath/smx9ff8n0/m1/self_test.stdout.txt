@@ -1,0 +1,1 @@
+{"adverse_controls": [2, 4, 8, 432], "factor_generator_bound": 200000, "factor_generator_count": 72, "positive_controls": [1, 16, 81, 3888], "self_test": "PASS", "two_passing_legs_failing_sum": [16, 81, 97]}

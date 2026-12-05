@@ -1,0 +1,7 @@
+independent-controls.md: FAILED
+independent_controls.py: FAILED
+independent_controls.log: OK
+independent-controls.pre-square-correction.md: OK
+independent_controls.pre-square-correction.py: OK
+independent_controls.pre-square-correction.log: OK
+independent-controls.pre-square-correction.sha256: OK

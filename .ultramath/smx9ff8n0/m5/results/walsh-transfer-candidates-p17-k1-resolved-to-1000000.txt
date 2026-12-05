@@ -1,0 +1,6 @@
+UNRESOLVED_NO_BAD_PRIME_TO_BOUND row=0 p=7 mult=21 n=4 k=1 prime_bound=1000000 statuses=[('A', None), ('B', None)]
+CERTIFIED_NOT_4FULL row=1 p=13 mult=13 n=4 k=2 prime_bound=1000000 statuses=[('A', (11059, 1))]
+CERTIFIED_NOT_4FULL row=2 p=13 mult=39 n=4 k=1 prime_bound=1000000 statuses=[('A', (13799, 1))]
+UNRESOLVED_NO_BAD_PRIME_TO_BOUND row=3 p=17 mult=17 n=4 k=1 prime_bound=1000000 statuses=[('A', None), ('B', None)]
+CERTIFIED_NOT_4FULL row=4 p=17 mult=51 n=2 k=0 prime_bound=1000000 statuses=[('A', None), ('B', (27109, 1))]
+DONE {'bad': 3, 'unresolved': 2, 'possible_full': 0}

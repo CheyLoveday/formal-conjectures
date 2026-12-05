@@ -1,0 +1,18 @@
+{
+  "c_full_rows": 1269560,
+  "elapsed_seconds": 20.39789763186127,
+  "exactly_two_of_three_legs_full_rows": 100171,
+  "expected_rows": 14482065,
+  "last_pair_c_a": [
+    999999998000000001,
+    1
+  ],
+  "max_c": 999999998000000001,
+  "row_format": "exact ASCII decimal c,a; 0<a<b<c<10^18; nondecreasing c; gcd(a,b)=1",
+  "rows": 14482065,
+  "set": "full4_u64le.bin",
+  "set_count": 246653,
+  "source": "abctriples_below_1018.gz",
+  "witness_count": 0,
+  "witnesses": []
+}

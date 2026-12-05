@@ -1,0 +1,4 @@
+url=https://pub.math.leidenuniv.nl/~desmit/abc/abctriples_below_1018.gz
+start_utc=2026-12-04T20:20:03Z
+curl_status=0
+end_utc=2026-12-04T20:20:22Z

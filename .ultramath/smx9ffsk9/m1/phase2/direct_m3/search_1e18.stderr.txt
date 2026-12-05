@@ -1,0 +1,26 @@
+progress batches=8192 next_i=65544/246653
+progress batches=20480 next_i=163848/246653
+progress batches=24576 next_i=196616/246653
+	Command being timed: "./search_r4_128 4 1000000000000000000 2"
+	User time (seconds): 660.03
+	System time (seconds): 1.48
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:38.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 25232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6347
+	Voluntary context switches: 63
+	Involuntary context switches: 277004
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

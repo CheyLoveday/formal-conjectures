@@ -1,0 +1,13 @@
+generating 3-full through 2000000000000
+3-full count=52213 unique=52213
+generating 4-full through 1000000000000
+4-full summand count=6236
+progress i=0/6236 pairs=6235 local=2683 sum_hits=0 seeds=0
+progress i=1000/6236 pairs=5740735 local=967900 sum_hits=30 seeds=0
+progress i=2000/6236 pairs=10475235 local=1737540 sum_hits=49 seeds=0
+progress i=3000/6236 pairs=14209735 local=2331959 sum_hits=74 seeds=0
+progress i=4000/6236 pairs=16944235 local=2770092 sum_hits=87 seeds=0
+progress i=5000/6236 pairs=18678735 local=3046658 sum_hits=96 seeds=0
+progress i=6000/6236 pairs=19413235 local=3162574 sum_hits=104 seeds=0
+DONE B=1000000000000 sum_bound=2000000000000 summands=6236 sums3=52213 unordered_distinct_pairs=19440730 local_survivors=3166877 sum_hits_before_gcd=104 coprime_opposite_parity_seeds=0
+wall=0.25 cpu=0.12 maxrss_kb=7284

@@ -1,0 +1,1 @@
+{"monitor": {"member_steps": 100, "members": 1, "minutes": 90, "model": "moonshotai/kimi-k3.1-pro"}, "primary": {"member_steps": 100, "members": 2, "minutes": 90, "model": "moonshotai/kimi-k3.1-pro"}, "shadow": {"member_steps": 100, "members": 1, "minutes": 90, "model": "moonshotai/kimi-k3.1-pro"}}

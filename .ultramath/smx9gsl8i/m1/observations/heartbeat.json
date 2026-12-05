@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-12-04T21:51:20.496586+00:00",
+  "observer": "smx9gsl8i/m1",
+  "attempt": "um-80fb2cf3149d63ea436164c6951198fd3a9193b75465fef21f3a5cb5c7afdf0e",
+  "tracked_file_records": 294,
+  "transcript_line_records": 3,
+  "scope": "read-only sources; writes only in .ultramath/smx9gsl8i/m1"
+}

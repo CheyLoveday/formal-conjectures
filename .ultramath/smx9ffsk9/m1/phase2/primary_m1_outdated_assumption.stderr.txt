@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ffsk9/m1/phase2/audit_primary_m1.py", line 25, in <module>
+    assert 512 in reference and 512 not in restricted
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,11 @@
+--- candidate-review/m1/pkg/Package.lean	2026-12-04 21:10:52.425122777 +0000
++++ candidate-review/m1/pkg/Package.reviewfix.lean	2026-12-04 21:11:44.875178584 +0000
+@@ -157,7 +157,7 @@
+     sum_image hUinj, sum_splitLegs hr ht hVinj]
+   have he := Finset.sum_erase_add (oddIndices r) (unsplitLeg r q B) h3
+   rw [mainIndices, he]
+-  exact odd_binomial_nat (q ^ r) (B ^ r) r hYX
++  exact (odd_binomial_nat (q ^ r) (B ^ r) r hYX).symm
+ 
+ #print axioms constructSet_card
+ #print axioms constructSet_sum

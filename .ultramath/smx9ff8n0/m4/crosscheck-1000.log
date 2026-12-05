@@ -1,0 +1,4 @@
+ALGEBRA_AND_COPRIMALITY_CONTROLS_PASS u<=200
+DIRECT_SD_CROSSCHECK_PASS max_u=1000 preliminary=0 all6=0
+preliminary_pairs=[]
+all6_pairs=[]

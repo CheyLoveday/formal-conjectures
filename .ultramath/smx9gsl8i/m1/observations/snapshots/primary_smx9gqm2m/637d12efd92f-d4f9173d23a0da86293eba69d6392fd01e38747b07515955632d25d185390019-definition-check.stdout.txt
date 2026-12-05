@@ -1,0 +1,5 @@
+PASS: canonical Erdos939Sums declaration occurs verbatim in candidate
+PASS: canonical Nat.Full declaration occurs (modulo source spacing) in candidate
+PASS: canonical Finset.Coprime declaration occurs verbatim in candidate
+canonical 939 sha256=d0be86b6940893ffd1a73a25597187ab3625578889ceeddeb3348eba14a7a180
+candidate sha256=c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0

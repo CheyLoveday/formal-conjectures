@@ -1,0 +1,9 @@
+{
+  "initial_primary_count": 439776,
+  "independent_replay_count": 439775,
+  "missing_from_replay": [9223372036854775808],
+  "extra_in_replay": [],
+  "diagnosis": "The primary wrapper passed 2^63 to an inclusive-bound generator even though the row domain is c<2^63. The independent generator used the correct inclusive maximum 2^63-1. The independent replay failed its pre-scan count control and did not scan the catalogue.",
+  "effect_on_initial_primary_zero": "No logical effect on its membership scan: 2^63 cannot be c, a or b when 0<a<b<c<2^63. Both implementations are nevertheless being rerun after correction.",
+  "additional_metadata_failure": "The reused scanner printed the old below-1e18 row_format description. The corrected wrapper writes the actual [1e18,2^63) scope explicitly while retaining the raw module stdout."
+}

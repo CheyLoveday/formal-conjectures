@@ -1,0 +1,9 @@
+Split.lean:7:2: error: 'calc' expression has type
+  (6 * r.choose 3 = 3) = (6 * r.choose 3 = 3)
+but is expected to have type
+  6 * r.choose 3 = r * (r - 1) * (r - 2)
+Split.lean:8:22: error: unexpected token '!'; expected command
+'choose_three_mul_six' depends on axioms: [sorryAx]
+'split_large' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'split_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'odd_range_card' depends on axioms: [propext, Classical.choice, Quot.sound]

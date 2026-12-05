@@ -1,0 +1,1 @@
+FactProbe.lean:3:38: error: unexpected token '*'; expected no space before or term

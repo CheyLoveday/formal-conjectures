@@ -1,0 +1,3 @@
+'Erdos939Modulus.two_choose_le_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Modulus.two_choose_dvd_factorial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Modulus.exists_prime_factorial_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

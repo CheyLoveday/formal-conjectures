@@ -1,0 +1,6 @@
+Working directory: .ultramath/smx9ffsk9/m1/
+Final command:
+python3 phase1/precheck.py > phase1/stdout.txt 2> phase1/stderr.txt
+Final exit status: see exit-status.txt (0).
+Language/runtime: Python 3 standard library only; arbitrary-precision ints.
+Primary artifacts read before this bundle was hashed: none.

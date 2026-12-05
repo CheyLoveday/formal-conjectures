@@ -1,0 +1,13 @@
+PASS predicate positive/adverse controls: 16,81,2^4*3^5; 2,4,8,2^4*3^3; 72/24/113
+PASS coprime two-leg near miss: 10368+2401=12769; a=2^7*3^4, b=7^4, c=113^2
+EXPECTED_REJECT sum valuation (113,2); H=113 is not powerful; no candidate emitted
+PASS dropped-factor rejection: dropping 16 gives 648+2401=3049 != 12769
+PASS parity/coprime defect rejection: 768+16=784, both summands even, gcd=16
+PASS exact Jacobian round trip: A=8, (U,V)=(6/7,113/49) <-> (X,Z)=(9,21)
+PASS descended point relation: 21^2=9^3-4*8*9; X=S^2=9,Z=ST=21
+PASS square-cover identity at (m,n,S)=(35,12,37): T=241,F=1921
+PASS fourth-power sum factorization: 13617878638081=17^4*113^4
+EXPECTED_REJECT first leg: Odd4(mn(m^2-n^2)) fails; earliest bad valuation (3,1); no candidate emitted
+RAD_QUALITY NOT_RUN: no witness candidate
+TARGET_LEAN_NONEMPTY NOT_RUN: no witness candidate
+ALL_CHECKS_PASSED; witness_count=0; no search/completeness claim

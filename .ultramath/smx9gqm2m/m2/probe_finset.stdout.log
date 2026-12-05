@@ -1,0 +1,22 @@
+Finset.card_union_of_disjoint.{u_1} {α : Type u_1} {s t : Finset α} [DecidableEq α] :
+  Disjoint s t → (s ∪ t).card = s.card + t.card
+probe_finset.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Finset.card_disjointUnion`
+Finset.card_insert_of_notMem.{u_1} {α : Type u_1} {s : Finset α} {a : α} [DecidableEq α] (h : a ∉ s) :
+  (insert a s).card = s.card + 1
+Finset.card_image_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {f : α → β} [DecidableEq β] :
+  (Finset.image f s).card = s.card ↔ Set.InjOn f ↑s
+Finset.card_erase_of_mem.{u_1} {α : Type u_1} {s : Finset α} {a : α} [DecidableEq α] :
+  a ∈ s → (s.erase a).card = s.card - 1
+Finset.card_range (n : ℕ) : (Finset.range n).card = n
+Finset.disjoint_left.{u_2} {α : Type u_2} {s t : Finset α} : Disjoint s t ↔ ∀ ⦃a : α⦄, a ∈ s → a ∉ t
+Finset.sum_union.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s₁ s₂ : Finset ι} [AddCommMonoid M] {f : ι → M}
+  [DecidableEq ι] (h : Disjoint s₁ s₂) : ∑ x ∈ s₁ ∪ s₂, f x = ∑ x ∈ s₁, f x + ∑ x ∈ s₂, f x
+Finset.sum_insert.{u_1, u_4} {ι : Type u_1} {M : Type u_4} {s : Finset ι} {a : ι} [AddCommMonoid M] {f : ι → M}
+  [DecidableEq ι] : a ∉ s → ∑ x ∈ insert a s, f x = f a + ∑ x ∈ s, f x
+Finset.mem_biUnion.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {t : α → Finset β} [DecidableEq β] {b : β} :
+  b ∈ s.biUnion t ↔ ∃ a ∈ s, b ∈ t a
+Nat.two_mul_div_two_add_one_of_odd {n : ℕ} (h : Odd n) : 2 * (n / 2) + 1 = n
+probe_finset.lean:14:7: error(lean.unknownIdentifier): Unknown constant `Nat.add_one_div_two`
+Nat.div_add_mod (m n : ℕ) : n * (m / n) + m % n = m
+Nat.even_iff {n : ℕ} : Even n ↔ n % 2 = 0
+Nat.odd_iff {n : ℕ} : Odd n ↔ n % 2 = 1

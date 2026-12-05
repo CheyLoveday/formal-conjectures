@@ -1,0 +1,71 @@
+{
+  "observed_at": "2026-12-04T21:49:06.081253+00:00",
+  "evidence_state": "OBSERVED",
+  "chronology_event_counts_since_2126": {
+    "MONITOR_SCAN_START": 1,
+    "FILE_CHANGED": 2,
+    "MONITOR_SCAN_END": 1
+  },
+  "controller_head": {
+    "event_hash": "3777ce9f50cd58cec533c45cd87e30b13fe8ec79405e0de2860ee2259943b7d6",
+    "log_sha256": "b063111e161390572d9c80601b44a6b1aa72dada41bc3ae6b58a5c6e571830d4",
+    "schema": "snakemath-ultramath/gate-head-v2",
+    "sequence": 4
+  },
+  "controller_event_log_sha256": "b063111e161390572d9c80601b44a6b1aa72dada41bc3ae6b58a5c6e571830d4",
+  "candidates": {
+    ".ultramath/smx9gqm2m/m1/Erdos939SixPlus.lean": {
+      "sha256": "c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0",
+      "size": 25652,
+      "mtime_ns": 1796418992641672609
+    },
+    ".ultramath/smx9gqm2m/m2/Candidate.lean": {
+      "sha256": "37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d",
+      "size": 26201,
+      "mtime_ns": 1796418924356797141
+    },
+    ".ultramath/smx9gqm2m/m1/Final.lean": {
+      "sha256": "296224859f54b36d0a5d0bec117cc9cd9f97dc36a4a08aee4f416592683ede00",
+      "size": 2465,
+      "mtime_ns": 1796418857005083042
+    }
+  },
+  "transcripts": {
+    ".ultramath/smx9gqm2m/transcripts/m1.jsonl": {
+      "sha256": "481653fddfd260ebb48674a21f8dbd9b4e1b71c55094e669dd330658b7bf75b9",
+      "lines": 197,
+      "mtime_ns": 1796419186003364259,
+      "submit_call_lines": [
+        196
+      ]
+    },
+    ".ultramath/smx9gqm2m/transcripts/m2.jsonl": {
+      "sha256": "369c93cbaecf70881d55734140fe65205434390548588d9ac6599217b833020f",
+      "lines": 205,
+      "mtime_ns": 1796419021005214124,
+      "submit_call_lines": [
+        204
+      ]
+    },
+    ".ultramath/smx9gr36x/transcripts/m1.jsonl": {
+      "sha256": "1c020e8378ac833fbdbcff7bfb44a6c1d2a83f56983c170035ab82d85edcaccb",
+      "lines": 231,
+      "mtime_ns": 1796419031778419805,
+      "submit_call_lines": []
+    }
+  },
+  "processes": [
+    {
+      "pid": 2176090,
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9gsl8i/transcripts/m1.jsonl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "ps": "2176090 3899890    3115 Fri Dec  4 20:57:09 2026"
+    }
+  ],
+  "limitations": [
+    "Point-in-time process view only; exact exits/restarts between polls are unobserved.",
+    "A submission receipt is not a judge verdict.",
+    "No future controller gate is inferred."
+  ]
+}

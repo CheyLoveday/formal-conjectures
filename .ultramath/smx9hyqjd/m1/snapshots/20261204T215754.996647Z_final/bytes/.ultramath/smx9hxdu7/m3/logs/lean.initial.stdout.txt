@@ -1,0 +1,8 @@
+Bridge.lean:25:2: error: ring failed, ring expressions not equal
+A S T : ℤ
+h : S ^ 4 - T ^ 2 = 4 * A
+⊢ S ^ 2 * T ^ 2 * 2 + S ^ 2 * A * 8 - S ^ 6 * 2 = 0
+'coupled_identity' depends on axioms: [propext, Quot.sound]
+'jacobian_descent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'quartic_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'square_cover_identity' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+python3 src/check_bridge.py > logs/check_bridge.stdout.txt 2> logs/check_bridge.stderr.txt
+python3 src/independent_factor_check.py > logs/independent-factor.stdout.txt 2> logs/independent-factor.stderr.txt
+lean Bridge.lean > logs/lean.stdout.txt 2> logs/lean.stderr.txt
+sha256sum -c artifacts.sha256

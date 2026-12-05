@@ -1,0 +1,36 @@
+CONTROL: cube-square representation of powerful integers
+  PASS 1=1^3*1^2
+  PASS 16=1^3*4^2
+  PASS 72=2^3*3^2
+  PASS 16200000=5^3*360^2
+  PASS adverse 12=2^2*3 is not powerful
+CONTROL: two 4-full legs whose sum fails
+  PASS 16=2^4, 81=3^4, but 97=97^1
+CONTROL: positive sum/fullness predicate, with coprime defect
+  PASS 1296+2592=3888; all 4-full, but gcd=1296
+CONTROL: partial primitive transfer and dropped-factor defect
+  PASS E2=4388797504=2^6 * 7^4 * 13^4 is 4-full
+  PASS W=27 is powerful but dropping A=365 fails: D=9855=3^3 * 5^1 * 73^1
+  C=66977=66977^1; valid_witness=False
+CONTROL: parity defect
+  PASS rejected (1,2): need 0<m<n, odd m,n, and gcd(m,n)=1; unguarded halves would be 9/2,7/2
+CONTROL: coprime defect
+  PASS rejected (3,9): need 0<m<n, odd m,n, and gcd(m,n)=1
+  PASS raw R,S=(378,351) have gcd=27; final gcd=282429536481
+ALL CONTROLS PASSED; no full r=4 witness is asserted
+CANDIDATE PARAMETERS m=1, n=3
+R=14 = 2^1 * 7^1
+S=13 = 13^1
+A=365 = 5^1 * 73^1
+W=27 = 3^3
+D=9855 = 3^3 * 5^1 * 73^1
+E2=4388797504 = 2^6 * 7^4 * 13^4
+C=66977 = 66977^1
+primitive guards: gcd(R,S)=1, R parity=0, S parity=1
+E2 is 4-full: True
+A powerful: False; C powerful: False
+D powerful iff A powerful: True
+exact witness identity: 4388797504+97121025=4485918529: True
+gcd(a,b)=1; distinct=True
+FULL VALID WITNESS: False
+rad/quality branch: NOT_RUN (no valid candidate)

@@ -1,0 +1,43 @@
+cores 5000 20 square cores 11
+POSSIBLE 1 729 d 1/729 rank_bound 1 analytic 1
+POSSIBLE 16 729 d 16/729 rank_bound 1 analytic 1
+POSSIBLE 32 729 d 32/729 rank_bound 1 analytic 1
+POSSIBLE 128 1 d 128 rank_bound 1 analytic 1
+POSSIBLE 128 81 d 128/81 rank_bound 1 analytic 1
+POSSIBLE 128 625 d 128/625 rank_bound 1 analytic 1
+POSSIBLE 128 2401 d 128/2401 rank_bound 1 analytic 1
+POSSIBLE 243 1 d 243 rank_bound 1 analytic 1
+POSSIBLE 243 16 d 243/16 rank_bound 1 analytic 1
+POSSIBLE 243 256 d 243/256 rank_bound 1 analytic 1
+POSSIBLE 243 625 d 243/625 rank_bound 1 analytic 1
+POSSIBLE 243 2401 d 243/2401 rank_bound 1 analytic 1
+POSSIBLE 243 4096 d 243/4096 rank_bound 1 analytic 1
+POSSIBLE 256 729 d 256/729 rank_bound 1 analytic 1
+POSSIBLE 512 729 d 512/729 rank_bound 1 analytic 1
+POSSIBLE 625 729 d 625/729 rank_bound 1 analytic 1
+POSSIBLE 729 1 d 729 rank_bound 1 analytic 1
+POSSIBLE 729 16 d 729/16 rank_bound 1 analytic 1
+POSSIBLE 729 256 d 729/256 rank_bound 1 analytic 1
+POSSIBLE 729 625 d 729/625 rank_bound 1 analytic 1
+POSSIBLE 729 2401 d 729/2401 rank_bound 1 analytic 1
+POSSIBLE 729 4096 d 729/4096 rank_bound 1 analytic 1
+POSSIBLE 2048 1 d 2048 rank_bound 1 analytic 1
+POSSIBLE 2048 81 d 2048/81 rank_bound 1 analytic 1
+POSSIBLE 2048 625 d 2048/625 rank_bound 1 analytic 1
+POSSIBLE 2048 2401 d 2048/2401 rank_bound 1 analytic 1
+PROGRESS 100 seconds 0.14 possible 26
+POSSIBLE 2401 729 d 2401/729 rank_bound 1 analytic 1
+POSSIBLE 3125 1 d 3125 rank_bound 1 analytic 1
+POSSIBLE 3125 16 d 3125/16 rank_bound 1 analytic 1
+POSSIBLE 3125 64 d 3125/64 rank_bound 1 analytic 1
+POSSIBLE 3125 81 d 3125/81 rank_bound 1 analytic 1
+POSSIBLE 3125 256 d 3125/256 rank_bound 1 analytic 1
+POSSIBLE 3125 1024 d 3125/1024 rank_bound 1 analytic 1
+POSSIBLE 3125 1296 d 3125/1296 rank_bound 1 analytic 1
+POSSIBLE 3125 2401 d 3125/2401 rank_bound 1 analytic 1
+POSSIBLE 3125 4096 d 3125/4096 rank_bound 1 analytic 1
+POSSIBLE 3888 1 d 3888 rank_bound 1 analytic 1
+POSSIBLE 3888 625 d 3888/625 rank_bound 1 analytic 1
+POSSIBLE 3888 2401 d 3888/2401 rank_bound 1 analytic 1
+POSSIBLE 4096 729 d 4096/729 rank_bound 1 analytic 1
+DONE curves 127 possible 40 seconds 0.1760098934173584

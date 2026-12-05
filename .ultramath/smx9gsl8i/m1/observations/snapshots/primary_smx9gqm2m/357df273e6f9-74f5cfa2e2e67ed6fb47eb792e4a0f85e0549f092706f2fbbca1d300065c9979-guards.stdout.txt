@@ -1,0 +1,39 @@
+Guards.lean:13:2: error: unsolved goals
+r q B c j : ℕ
+hq : Nat.Prime q
+hc : c ≠ 0
+hB : B ≠ 0
+hqc : ¬q ∣ c
+hqB : ¬q ∣ B
+⊢ (r - j) * r = r * (r - j)
+Guards.lean:16:28: error: failed to synthesize
+  Zero ?m.34
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Guards.lean:17:28: error: failed to prove nonzeroness, but it would be possible to prove nonnegativity if desired
+Guards.lean:10:53: error: unsolved goals
+case hb
+r q B c j : ℕ
+hq : Nat.Prime q
+hc : c ≠ 0
+hB : B ≠ 0
+hqc : ¬q ∣ c
+hqB : ¬q ∣ B
+⊢ (B ^ r) ^ j ≠ 0
+Guards.lean:38:4: error: linarith failed to find a contradiction
+q B c d j k : ℕ
+hq : Nat.Prime q
+hc : c ≠ 0
+hd : d ≠ 0
+hB : B ≠ 0
+hqc : ¬q ∣ c
+hqd : ¬q ∣ d
+hqB : ¬q ∣ B
+hf : 0 * (0 - j) = 0 * (0 - k)
+h : c = d
+hcval : c ≠ 0
+hdval : d ≠ 0
+⊢ False
+failed
+'leg_factorization' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'leg_factorization_inj' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

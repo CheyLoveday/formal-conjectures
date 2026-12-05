@@ -1,0 +1,417 @@
+{
+  "adverse_triples": {
+    "noncoprime_distinct": {
+      "a": 1296,
+      "a_ne_b": true,
+      "b": 2592,
+      "c": 3888,
+      "factorizations": [
+        "2^4 * 3^4",
+        "2^5 * 3^4",
+        "2^4 * 3^5"
+      ],
+      "gcd_a_b": 1296,
+      "legs_4_full": [
+        true,
+        true,
+        true
+      ],
+      "pairwise_coprime": false,
+      "positive": true,
+      "quality_gt_4_3_exact_power_test": true,
+      "rad_abc": 6,
+      "valid_witness": false
+    },
+    "repeated": {
+      "a": 16,
+      "a_ne_b": false,
+      "b": 16,
+      "c": 32,
+      "factorizations": [
+        "2^4",
+        "2^4",
+        "2^5"
+      ],
+      "gcd_a_b": 16,
+      "legs_4_full": [
+        true,
+        true,
+        true
+      ],
+      "pairwise_coprime": false,
+      "positive": true,
+      "quality_gt_4_3_exact_power_test": true,
+      "rad_abc": 2,
+      "valid_witness": false
+    },
+    "two_legs_only": {
+      "a": 16,
+      "a_ne_b": true,
+      "b": 81,
+      "c": 97,
+      "factorizations": [
+        "2^4",
+        "3^4",
+        "97^1"
+      ],
+      "gcd_a_b": 1,
+      "legs_4_full": [
+        true,
+        true,
+        false
+      ],
+      "pairwise_coprime": true,
+      "positive": true,
+      "quality_gt_4_3_exact_power_test": false,
+      "rad_abc": 582,
+      "valid_witness": false
+    }
+  },
+  "bound_comparisons": [
+    {
+      "bound_inclusive": 1,
+      "count": 1,
+      "maximum": 1
+    },
+    {
+      "bound_inclusive": 15,
+      "count": 1,
+      "maximum": 1
+    },
+    {
+      "bound_inclusive": 16,
+      "count": 2,
+      "maximum": 16
+    },
+    {
+      "bound_inclusive": 80,
+      "count": 4,
+      "maximum": 64
+    },
+    {
+      "bound_inclusive": 81,
+      "count": 5,
+      "maximum": 81
+    },
+    {
+      "bound_inclusive": 97,
+      "count": 5,
+      "maximum": 81
+    },
+    {
+      "bound_inclusive": 255,
+      "count": 7,
+      "maximum": 243
+    },
+    {
+      "bound_inclusive": 256,
+      "count": 8,
+      "maximum": 256
+    },
+    {
+      "bound_inclusive": 1023,
+      "count": 11,
+      "maximum": 729
+    },
+    {
+      "bound_inclusive": 1024,
+      "count": 12,
+      "maximum": 1024
+    },
+    {
+      "bound_inclusive": 4095,
+      "count": 19,
+      "maximum": 3888
+    },
+    {
+      "bound_inclusive": 4096,
+      "count": 20,
+      "maximum": 4096
+    },
+    {
+      "bound_inclusive": 10000,
+      "count": 25,
+      "maximum": 10000
+    },
+    {
+      "bound_inclusive": 100000,
+      "count": 57,
+      "maximum": 100000
+    },
+    {
+      "bound_inclusive": 1000000,
+      "count": 117,
+      "maximum": 1000000
+    }
+  ],
+  "controls": [
+    {
+      "expected": true,
+      "factorization": "1",
+      "is_4_full": true,
+      "n": 1
+    },
+    {
+      "expected": true,
+      "factorization": "2^4",
+      "is_4_full": true,
+      "n": 16
+    },
+    {
+      "expected": true,
+      "factorization": "3^4",
+      "is_4_full": true,
+      "n": 81
+    },
+    {
+      "expected": true,
+      "factorization": "2^4 * 3^5",
+      "is_4_full": true,
+      "n": 3888
+    },
+    {
+      "expected": false,
+      "factorization": "2^1",
+      "is_4_full": false,
+      "n": 2
+    },
+    {
+      "expected": false,
+      "factorization": "2^2",
+      "is_4_full": false,
+      "n": 4
+    },
+    {
+      "expected": false,
+      "factorization": "2^3",
+      "is_4_full": false,
+      "n": 8
+    },
+    {
+      "expected": false,
+      "factorization": "2^4 * 3^3",
+      "is_4_full": false,
+      "n": 432
+    },
+    {
+      "expected": false,
+      "factorization": "97^1",
+      "is_4_full": false,
+      "n": 97
+    }
+  ],
+  "definition": "n>0 is 4-full iff every exponent in its complete prime factorization is >=4; 1 qualifies vacuously",
+  "duplicate_1024_representations_x_y_z_w": [
+    [
+      1,
+      4,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      2,
+      1
+    ]
+  ],
+  "exponent_certificate_samples": [
+    {
+      "coefficients_4_5_6_7": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "e": 4
+    },
+    {
+      "coefficients_4_5_6_7": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "e": 5
+    },
+    {
+      "coefficients_4_5_6_7": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "e": 6
+    },
+    {
+      "coefficients_4_5_6_7": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "e": 7
+    },
+    {
+      "coefficients_4_5_6_7": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "e": 8
+    },
+    {
+      "coefficients_4_5_6_7": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "e": 9
+    },
+    {
+      "coefficients_4_5_6_7": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "e": 10
+    },
+    {
+      "coefficients_4_5_6_7": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "e": 11
+    },
+    {
+      "coefficients_4_5_6_7": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "e": 12
+    },
+    {
+      "coefficients_4_5_6_7": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "e": 13
+    },
+    {
+      "coefficients_4_5_6_7": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "e": 14
+    },
+    {
+      "coefficients_4_5_6_7": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "e": 15
+    },
+    {
+      "coefficients_4_5_6_7": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "e": 16
+    },
+    {
+      "coefficients_4_5_6_7": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "e": 17
+    },
+    {
+      "coefficients_4_5_6_7": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "e": 18
+    },
+    {
+      "coefficients_4_5_6_7": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "e": 19
+    },
+    {
+      "coefficients_4_5_6_7": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "e": 20
+    }
+  ],
+  "exponent_certificates_checked_through": 10000,
+  "first_30_values": [
+    1,
+    16,
+    32,
+    64,
+    81,
+    128,
+    243,
+    256,
+    512,
+    625,
+    729,
+    1024,
+    1296,
+    2048,
+    2187,
+    2401,
+    2592,
+    3125,
+    3888,
+    4096,
+    5184,
+    6561,
+    7776,
+    8192,
+    10000,
+    10368,
+    11664,
+    14641,
+    15552,
+    15625
+  ],
+  "generator_rows_with_multiplicity": 156,
+  "generator_unique_count": 117,
+  "integer_acceptance_only": true,
+  "largest_reference_value": 1000000,
+  "primary_artifacts_read": false,
+  "primary_lean_finset_replay": "NOT_RUN (Phase 1)",
+  "reference_count": 117,
+  "reference_limit_inclusive": 1000000,
+  "schema": "erdos939-r4-independent-phase1-v1",
+  "status": "PASS: controls and exact bounded cross-checks; not a witness search and not a nonexistence claim",
+  "witness_replay": "NOT_RUN (Phase 1)"
+}

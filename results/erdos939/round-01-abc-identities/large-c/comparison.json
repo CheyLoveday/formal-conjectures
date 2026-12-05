@@ -1,0 +1,33 @@
+{
+  "comparisons_primary_replay": {
+    "c_full_rows": [
+      630346,
+      630346
+    ],
+    "exactly_two_rows": [
+      32620,
+      32620
+    ],
+    "full4_count": [
+      439775,
+      439775
+    ],
+    "max_c": [
+      9223371645694661875,
+      9223371645694661875
+    ],
+    "rows": [
+      9345651,
+      9345651
+    ],
+    "witness_count": [
+      0,
+      0
+    ]
+  },
+  "failures_preserved": "superseded/",
+  "primary_exit": 0,
+  "replay_exit": 0,
+  "source_scope": "All rows of big_triples.gz; catalogue interval not asserted exhaustively covered.",
+  "status": "PASS"
+}

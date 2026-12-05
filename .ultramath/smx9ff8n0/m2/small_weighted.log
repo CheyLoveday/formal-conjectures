@@ -1,0 +1,41 @@
+PARAM N 100000 K 64 mode perm456
+KERNELS 4 values 1 16 32 64
+TERMS exponent 4 deduplicated 30
+TERMS exponent 5 deduplicated 19
+TERMS exponent 6 deduplicated 13
+TERMS exponent 7 deduplicated 13
+BEGIN_PAIR 4 5 left 30 right 19
+RAW 16 16 32 exponents 4 5 6 coeff 1 16 32 bases 2 1 1 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 4 5 6 coeff 32 1 1 bases 1 2 2 gcd(a,b) 32 distinct 0 VALID 0
+RAW 512 512 1024 exponents 4 5 6 coeff 32 16 16 bases 2 2 2 gcd(a,b) 512 distinct 0 VALID 0
+RAW 1024 1024 2048 exponents 4 5 6 coeff 64 1 32 bases 2 4 2 gcd(a,b) 1024 distinct 0 VALID 0
+END_PAIR 4 5 pairs 517 raw 4 valid 0
+BEGIN_PAIR 4 6 left 30 right 13
+RAW 16 16 32 exponents 4 6 5 coeff 1 16 1 bases 2 1 2 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 4 6 5 coeff 32 32 64 bases 1 1 1 gcd(a,b) 32 distinct 0 VALID 0
+RAW 1024 1024 2048 exponents 4 6 5 coeff 64 16 64 bases 2 2 2 gcd(a,b) 1024 distinct 0 VALID 0
+END_PAIR 4 6 pairs 375 raw 3 valid 0
+BEGIN_PAIR 5 4 left 19 right 30
+RAW 512 512 1024 exponents 5 4 6 coeff 16 32 16 bases 2 2 2 gcd(a,b) 512 distinct 0 VALID 0
+RAW 1024 1024 2048 exponents 5 4 6 coeff 1 64 32 bases 4 2 2 gcd(a,b) 1024 distinct 0 VALID 0
+RAW 16 16 32 exponents 5 4 6 coeff 16 1 32 bases 1 2 1 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 5 4 6 coeff 1 32 1 bases 2 1 2 gcd(a,b) 32 distinct 0 VALID 0
+END_PAIR 5 4 pairs 517 raw 4 valid 0
+BEGIN_PAIR 5 6 left 19 right 13
+RAW 2048 2048 4096 exponents 5 6 4 coeff 64 32 1 bases 2 2 8 gcd(a,b) 2048 distinct 0 VALID 0
+RAW 16 16 32 exponents 5 6 4 coeff 16 16 32 bases 1 1 1 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 5 6 4 coeff 1 32 64 bases 2 1 1 gcd(a,b) 32 distinct 0 VALID 0
+END_PAIR 5 6 pairs 229 raw 3 valid 0
+BEGIN_PAIR 6 4 left 13 right 30
+RAW 1024 1024 2048 exponents 6 4 5 coeff 16 64 64 bases 2 2 2 gcd(a,b) 1024 distinct 0 VALID 0
+RAW 16 16 32 exponents 6 4 5 coeff 16 1 1 bases 1 2 2 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 6 4 5 coeff 32 32 64 bases 1 1 1 gcd(a,b) 32 distinct 0 VALID 0
+END_PAIR 6 4 pairs 375 raw 3 valid 0
+BEGIN_PAIR 6 5 left 13 right 19
+RAW 2048 2048 4096 exponents 6 5 4 coeff 32 64 1 bases 2 2 8 gcd(a,b) 2048 distinct 0 VALID 0
+RAW 16 16 32 exponents 6 5 4 coeff 16 16 32 bases 1 1 1 gcd(a,b) 16 distinct 0 VALID 0
+RAW 32 32 64 exponents 6 5 4 coeff 32 1 64 bases 1 2 1 gcd(a,b) 32 distinct 0 VALID 0
+END_PAIR 6 5 pairs 229 raw 3 valid 0
+SUMMARY pairs 2242 raw_matches 20 valid_witnesses 0 stopped_on_hit 0
+COMPLETENESS exhaustive_for_declared_term_sets_and_signatures
+SEARCH_EXIT=1

@@ -1,0 +1,30 @@
+OddIdentity.lean:47:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+OddIdentity.lean:49:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+OddIdentity.lean:38:14: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OddIdentity.lean:72:4: error: Tactic `apply` failed: could not unify the conclusion of `sum_congr rfl`
+  Finset.sum ?m.170 ?m.167 = Finset.sum ?m.170 ?m.168
+with the goal
+  ↑(x - y) ^ r = (↑x - ↑y) ^ r
+
+Note: The full type of `sum_congr rfl` is
+  (∀ x ∈ ?m.170, ?m.167 x = ?m.168 x) → Finset.sum ?m.170 ?m.167 = Finset.sum ?m.170 ?m.168
+
+case e_a
+x y r : ℕ
+hyx : y ≤ x
+h : (↑x + ↑y) ^ r = ↑(x - y) ^ r + ∑ j ∈ range (r + 1), if Odd j then 2 * (↑x ^ (r - j) * ↑y ^ j * ↑(r.choose j)) else 0
+⊢ ↑(x - y) ^ r = (↑x - ↑y) ^ r
+'odd_binomial_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_binomial_nat' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

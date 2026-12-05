@@ -1,0 +1,1023 @@
+{
+  "schema": "erdos939-monitor-snapshot-v1",
+  "label": "initial-20261204T2023Z",
+  "started_utc": "2026-12-04T20:22:34.146558Z",
+  "roots": {
+    "primary": {
+      "path": ".ultramath/smx9ff8n0",
+      "exists": true,
+      "files": [
+        {
+          "path": ".ultramath/smx9ff8n0/m1/__pycache__/full4_catalogue.cpython-312.pyc",
+          "bytes_before": 16816,
+          "bytes_after": 16816,
+          "mtime_ns_before": 1796415745834042403,
+          "mtime_ns_after": 1796415745834042403,
+          "mtime_utc": "2026-12-04T20:22:25.834042+00:00",
+          "sha256": "a3f393ab55f0079c816088574756a30965fb4271476e4c61063913793996269f",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/abctriples_below_1018.gz",
+          "bytes_before": 187442951,
+          "bytes_after": 187442951,
+          "mtime_ns_before": 1796415622281798050,
+          "mtime_ns_after": 1796415622281798050,
+          "mtime_utc": "2026-12-04T20:20:22.281798+00:00",
+          "sha256": "8d40b46d6962aa14b2f4723eafcbaa68644a786a5b35db0d706a22ce51fd912c",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/abctriples_below_1018.gz.sha256",
+          "bytes_before": 91,
+          "bytes_after": 91,
+          "mtime_ns_before": 1796415634492019853,
+          "mtime_ns_after": 1796415634492019853,
+          "mtime_utc": "2026-12-04T20:20:34.492020+00:00",
+          "sha256": "c63c600ae5a8c1f3bacc77941ec2a312fa7348aae4d16f709809743ba3864f3e",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/download.stderr.txt",
+          "bytes_before": 2108,
+          "bytes_after": 2108,
+          "mtime_ns_before": 1796415622281798050,
+          "mtime_ns_after": 1796415622281798050,
+          "mtime_utc": "2026-12-04T20:20:22.281798+00:00",
+          "sha256": "82eb6aa01ab9674d3cfc70b95161fa8b4d7e784d0aafe894d560aa4492c5acbd",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/download.stdout.txt",
+          "bytes_before": 146,
+          "bytes_after": 146,
+          "mtime_ns_before": 1796415622286798141,
+          "mtime_ns_after": 1796415622286798141,
+          "mtime_utc": "2026-12-04T20:20:22.286798+00:00",
+          "sha256": "e092a95afef653108ec0dee85b4ea5ebe8f9584303faec63a34ba98254659f79",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/full4_catalogue.py",
+          "bytes_before": 10799,
+          "bytes_after": 10799,
+          "mtime_ns_before": 1796415737822896880,
+          "mtime_ns_after": 1796415737822896880,
+          "mtime_utc": "2026-12-04T20:22:17.822897+00:00",
+          "sha256": "34acb280c4f9143524bb26c05b9398845a6171561c9fbab46466e0eec357250f",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/self_test.stderr.txt",
+          "bytes_before": 590,
+          "bytes_after": 590,
+          "mtime_ns_before": 1796415740439944419,
+          "mtime_ns_after": 1796415740439944419,
+          "mtime_utc": "2026-12-04T20:22:20.439945+00:00",
+          "sha256": "9318c895cc2c0608a5960ee4f3072da3643cc030d4d25a2cfb2000197b2f8457",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m1/self_test.stdout.txt",
+          "bytes_before": 0,
+          "bytes_after": 0,
+          "mtime_ns_before": 1796415740399943692,
+          "mtime_ns_after": 1796415740399943692,
+          "mtime_utc": "2026-12-04T20:22:20.399944+00:00",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/gen_1e14.log",
+          "bytes_before": 69,
+          "bytes_after": 69,
+          "mtime_ns_before": 1796415740165939441,
+          "mtime_ns_after": 1796415740165939441,
+          "mtime_utc": "2026-12-04T20:22:20.165939+00:00",
+          "sha256": "8fe60909eb328188b629c128ed2ae11812123775f1d4c236edb7e20705f27371",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/search_r4_128",
+          "bytes_before": 45856,
+          "bytes_after": 45856,
+          "mtime_ns_before": 1796415740162939387,
+          "mtime_ns_after": 1796415740162939387,
+          "mtime_utc": "2026-12-04T20:22:20.162939+00:00",
+          "sha256": "75f16d84fdfdabda34e9534810229394e2976e207326d2cbd2099969d2ed2cbe",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/search_r4_128.cpp",
+          "bytes_before": 8247,
+          "bytes_after": 8247,
+          "mtime_ns_before": 1796415739358924782,
+          "mtime_ns_after": 1796415739358924782,
+          "mtime_utc": "2026-12-04T20:22:19.358925+00:00",
+          "sha256": "7559ba62c1013c2893e97f804cf8ce87c2972feafff62b5f539611ec0c54b78d",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/source/REPORT.md",
+          "bytes_before": 10974,
+          "bytes_after": 10974,
+          "mtime_ns_before": 1796415621833703846,
+          "mtime_ns_after": 1796415621833703846,
+          "mtime_utc": "2026-12-04T20:20:21.833704+00:00",
+          "sha256": "d9d8853fda8f7878857bcefd63589271d630ba0ca572df5fa200456bbd4eb3be",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/source/joaquimmj-README.md",
+          "bytes_before": 5574,
+          "bytes_after": 5574,
+          "mtime_ns_before": 1796415614733906345,
+          "mtime_ns_after": 1796415614733906345,
+          "mtime_utc": "2026-12-04T20:20:14.733906+00:00",
+          "sha256": "1747462dac6cd1ed026c54d0745988f373bbc05ffc97574158a970701f12d61a",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/source/search/rpow.py",
+          "bytes_before": 1074,
+          "bytes_after": 1074,
+          "mtime_ns_before": 1796415620246763046,
+          "mtime_ns_after": 1796415620246763046,
+          "mtime_utc": "2026-12-04T20:20:20.246763+00:00",
+          "sha256": "4db17165aad4cb6732456ec81631c3b59215388817566b241fe8237909e6c0ce",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/source/search/search_r4.py",
+          "bytes_before": 1518,
+          "bytes_after": 1518,
+          "mtime_ns_before": 1796415620787412347,
+          "mtime_ns_after": 1796415620787412347,
+          "mtime_utc": "2026-12-04T20:20:20.787412+00:00",
+          "sha256": "1b9b981366532a1172708228cc5b4669186a0f0a102a1340c485aa38d979febe",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/source/search/test_search_r4.py",
+          "bytes_before": 568,
+          "bytes_after": 568,
+          "mtime_ns_before": 1796415621343236672,
+          "mtime_ns_after": 1796415621343236672,
+          "mtime_utc": "2026-12-04T20:20:21.343237+00:00",
+          "sha256": "14917b232e9c44d1d34dac3844d90a921c279cc724d30318646ae457f2142c84",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/validate_generator.py",
+          "bytes_before": 2701,
+          "bytes_after": 2701,
+          "mtime_ns_before": 1796415739360924818,
+          "mtime_ns_after": 1796415739360924818,
+          "mtime_utc": "2026-12-04T20:22:19.360925+00:00",
+          "sha256": "fa58e82a1693d375d081c92269a2af202f61c3278e917080c1f8b9fa4ce3f9d6",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m3/validation_small.log",
+          "bytes_before": 807,
+          "bytes_after": 807,
+          "mtime_ns_before": 1796415746196048979,
+          "mtime_ns_after": 1796415746196048979,
+          "mtime_utc": "2026-12-04T20:22:26.196049+00:00",
+          "sha256": "68bd58ea7adebc27b003a7dd579c5c3750c1aabbfc6e247639284a769873295e",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m5/sources/martin-miao-abc-triples.pdf",
+          "bytes_before": 668952,
+          "bytes_after": 668952,
+          "mtime_ns_before": 1796415694550110818,
+          "mtime_ns_after": 1796415694550110818,
+          "mtime_utc": "2026-12-04T20:21:34.550111+00:00",
+          "sha256": "7c69d8d6a6c660a0e975526dd9e7b5622132c45bf95295ca357481e1b3de5c8b",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m5/sources/martin-miao-abc-triples.txt",
+          "bytes_before": 102364,
+          "bytes_after": 102364,
+          "mtime_ns_before": 1796415694676113107,
+          "mtime_ns_after": 1796415694676113107,
+          "mtime_utc": "2026-12-04T20:21:34.676113+00:00",
+          "sha256": "04c6f35228cfb1412cce7ad191840c6e4dc9115bd6cd03226c2fb2c52d283574",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m5/sources/walsh-2404.03970v1.html",
+          "bytes_before": 84573,
+          "bytes_after": 84573,
+          "mtime_ns_before": 1796415694572111218,
+          "mtime_ns_after": 1796415694572111218,
+          "mtime_utc": "2026-12-04T20:21:34.572111+00:00",
+          "sha256": "9a240fd61c694f661e2c45bf382d7c9aaf16110aed114cf2df42365d2b10d386",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m6/logs/test_jacobian.log",
+          "bytes_before": 1133,
+          "bytes_after": 1133,
+          "mtime_ns_before": 1796415735265850430,
+          "mtime_ns_after": 1796415735265850430,
+          "mtime_utc": "2026-12-04T20:22:15.265851+00:00",
+          "sha256": "fa6fdaf924e155a65e14abce0269a5c7d86f28317e21c3717a06582a65034d91",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/m6/src/test_jacobian.sage",
+          "bytes_before": 473,
+          "bytes_after": 473,
+          "mtime_ns_before": 1796415733081810756,
+          "mtime_ns_after": 1796415733081810756,
+          "mtime_utc": "2026-12-04T20:22:13.081811+00:00",
+          "sha256": "af029bc2d103331c4d30da0a7e4ffdfdb6a2516f672da976e273835e535f2b2a",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m1.jsonl",
+          "bytes_before": 124673,
+          "bytes_after": 124673,
+          "mtime_ns_before": 1796415745874043130,
+          "mtime_ns_after": 1796415745874043130,
+          "mtime_utc": "2026-12-04T20:22:25.874043+00:00",
+          "sha256": "a622aabf66f343346636c0d97c7d89af198c9fa9b4d044ae7eba137914de0480",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m1.jsonl",
+            "bytes": 124673,
+            "mtime_ns": 1796415745874043130,
+            "sha256": "a622aabf66f343346636c0d97c7d89af198c9fa9b4d044ae7eba137914de0480",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 61,
+            "roles": {
+              "user": 1,
+              "assistant": 26,
+              "tool": 34
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 19,
+                "call_id": "call_bbac78aa8f914c2992a41e29",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route A: independently download and stream the complete ABC@home table with c<10^18, with URL/hash/row-count/ordering controls. Build a proved-complete exact generator for all 4-full n<=10^18 (4-smooth exponent valuation signature), validate it against factor-based enumeration on small bounds and predicate controls, then membership-test c,a,b=c-a in every source row, deduplicating candidates. If primary download is blocked, document it and use a controlled mirror only with independent completeness checks."
+                },
+                "result": "{\"direction\":\"d1\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 36,
+                "content": "The primary host’s index is returning 503, but its canonical gzip object responds with HTTP 200 and a 2016 `Last-Modified` header. I’m downloading that object directly, then I’ll validate its size, hash, row syntax, and advertised row count before screening it."
+              },
+              {
+                "line": 42,
+                "content": "The download completed: 187,442,951 gzip bytes, SHA-256 `8d40b46d6962aa14b2f4723eafcbaa68644a786a5b35db0d706a22ce51fd912c`; gzip integrity passes. Its first rows have the expected `c a` format (`9 1`, `32 5`, `49 1`), so I’m now implementing strict row validation and the exact 4-full generator rather than factoring all 14 million rows."
+              }
+            ]
+          }
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m2.jsonl",
+          "bytes_before": 52489,
+          "bytes_after": 52489,
+          "mtime_ns_before": 1796415740913953029,
+          "mtime_ns_after": 1796415740913953029,
+          "mtime_utc": "2026-12-04T20:22:20.913953+00:00",
+          "sha256": "086cde9850a2945832af4b365730ea353eb41f82f4a094cb9a4d3291b214f15e",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m2.jsonl",
+            "bytes": 52489,
+            "mtime_ns": 1796415740913953029,
+            "sha256": "086cde9850a2945832af4b365730ea353eb41f82f4a094cb9a4d3291b214f15e",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 67,
+            "roles": {
+              "user": 1,
+              "assistant": 31,
+              "tool": 35
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 37,
+                "call_id": "call_ddca68823186425f82609b01",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route B: independently acquire and screen ABC@home big_triples (10^18<=c<2^63 advertised discovered identities) and curated high-quality/high-merit/unbeaten ABC tables. Record source URLs, hashes, domains, schemas and row counts; investigate each source's completeness/coverage claims rather than assuming exhaustive coverage. Parse exactly, test gcd, positivity/distinctness and 4-full valuations of all three legs, and preserve all candidates and diagnostics. Validate the checker against required controls and small brute-force cases."
+                },
+                "result": "{\"error\":{\"code\":\"invalid_input\",\"message\":\"refused: the same direction as d1 (\\\"Route A: independently download and stream the complete ABC@home table with c<10^18, with URL/hash/row-count/ordering controls. Build a proved-complete exact generator for all 4-full n<=10^18 (4-smooth exponent valuation signature), validate it against factor-based enumeration on small bounds and pr…\\\"): Both directions independently acquire ABC@home/catalogue data with provenance and validation controls, then exactly screen its ABC triples for 4-full legs. The different c-range, additional curated tables, and direct valuation checks rather than generator-based membership tests are implementation and coverage variants of the same catalogue-screening approach.. Read the board and choose a genuinely different direction.\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 48,
+                "call_id": "call_6f86c6edd6e444a7a3a55d16",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Change of assigned route: B was refused as duplicating m1/A, so I take the currently unclaimed D subroute based on (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2). I will derive positivity, coprimality and distinctness conditions, then search structured specializations that force the square/difference and residual factor to be 4-full. Exact arithmetic and exhaustive parameter bounds will be recorded; I will not enumerate the c<10^18 ABC catalogue or big_triples."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 50,
+                "call_id": "call_4c0eac9a69ed4b58a26350d5",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route B fallback, changed because broad catalogue screening duplicates A: search only the algebraic D family (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2). Derive coprimality, positivity and distinctness conditions, then enumerate structured specializations forcing all three terms to be 4-full using exact arithmetic and modular filters. Record completed parameter bounds and verify any candidate independently; no ABC catalogue enumeration."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 52,
+                "call_id": "call_89f962f1db484ce38813f94a",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D fallback since B duplicates A: use (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2). Derive coprimality and positivity conditions and search specializations with all terms 4-full. Record exact bounds; no ABC catalogue scan."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 56,
+                "call_id": "call_445075d978f64de88d2ab313",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Use the quartic sum/difference identity to construct and exactly search parametric 4-full ABC candidates, since the assigned catalogue direction is occupied."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 58,
+                "call_id": "call_95614e13375b4d54a912adfc",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Exploit the quartic identity relating a sum and difference of fourth powers. Derive divisibility conditions, enumerate exact specializations, and test every leg for 4-fullness. This avoids all catalogue acquisition, which is already assigned."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 64,
+                "call_id": "call_f65abd413bc549b999e926b5",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D: prove the coprimality constraints for the quartic sum/difference identity, then run exact structured searches for specializations making all three terms 4-full. This is disjoint from catalogue work and from Pell/elliptic lifting."
+                },
+                "result": "{\"error\":{\"code\":\"invalid_input\",\"message\":\"refused: the same direction as d5 (\\\"D-Gaussian: study X+iY=(u+iv)^4 in the assigned identity, making X²+Y²=(u²+v²)^4. Prove gcd/parity constraints and test this norm family only, with explicit bounds and no general completeness claim.\\\"): The proposal repeats the D quartic-identity route: proving coprimality/gcd constraints and testing specialized exact instances whose terms are 4-full. This is the same identity-specific construction and search as d5’s Gaussian fourth-power norm family, not a distinct approach.. Read the board and choose a genuinely different direction.\"}}"
+              }
+            ],
+            "assistant_texts": []
+          }
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m3.jsonl",
+          "bytes_before": 288639,
+          "bytes_after": 288639,
+          "mtime_ns_before": 1796415749412107399,
+          "mtime_ns_after": 1796415749412107399,
+          "mtime_utc": "2026-12-04T20:22:29.412107+00:00",
+          "sha256": "f49bd4a3e757136828e377c24a83c6bde3cead3201ab594818e495674f43f3a1",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m3.jsonl",
+            "bytes": 288639,
+            "mtime_ns": 1796415749412107399,
+            "sha256": "f49bd4a3e757136828e377c24a83c6bde3cead3201ab594818e495674f43f3a1",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 49,
+            "roles": {
+              "user": 1,
+              "assistant": 18,
+              "tool": 30
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 21,
+                "call_id": "call_dbb8711f93114258b60f7569",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route C: direct structured/meet-in-the-middle search for coprime 4-full a,b,c with a+b=c. I will build and validate a complete 4-full generator, then use exact-integer residue/valuation screening and structured sum/difference enumeration focused on very large coefficients beyond max(a,b)<=10^14. I will prioritize bespoke searches over pure re-screening catalogues, record an exact completed bound where achieved, and fully factor/verify any witness."
+                },
+                "result": "{\"direction\":\"d2\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 27,
+                "content": "I’m setting up an exact generator whose canonical variables are pairwise coprime, then I’ll benchmark its size growth before choosing the sum-search domain. The key limits are combinatorial pair growth and proving that no exponent signature is omitted."
+              },
+              {
+                "line": 45,
+                "content": "A public exact search reports no solution through $c\\le 9\\cdot10^{18}$ with $436{,}945$ four-full values, so repeating that interval verbatim would add little. I’m adapting the exhaustive pair method to 128-bit arithmetic and a constant-time membership table, aiming at $c\\le10^{20}$; the run will still be bounded-negative evidence only."
+              }
+            ]
+          }
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m4.jsonl",
+          "bytes_before": 50863,
+          "bytes_after": 50863,
+          "mtime_ns_before": 1796415727510709555,
+          "mtime_ns_after": 1796415727510709555,
+          "mtime_utc": "2026-12-04T20:22:07.510710+00:00",
+          "sha256": "d6cf87f96615eff116eeef02ededdbea95264756c83ae008da5afcd013474a76",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m4.jsonl",
+            "bytes": 50863,
+            "mtime_ns": 1796415727510709555,
+            "sha256": "d6cf87f96615eff116eeef02ededdbea95264756c83ae008da5afcd013474a76",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 47,
+            "roles": {
+              "user": 1,
+              "assistant": 21,
+              "tool": 25
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 21,
+                "call_id": "call_ef034784b1984421ae351c2c",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route D: exploit the exact fourth-power identity (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2). Derive modular/coprimality conditions, search structured coprime parameter families (including singly-even X/Y parity cases and scaled variants) for all three summands being 4-full, with exact integer checks and explicit searched bounds. Independently verify any hit’s identity, full factorizations, gcd, distinctness, radical and quality; if no hit, report precise parameterized scope and residual cases."
+                },
+                "result": "{\"error\":{\"code\":\"invalid_input\",\"message\":\"refused: the same direction as d2 (\\\"Route C: direct structured/meet-in-the-middle search for coprime 4-full a,b,c with a+b=c. I will build and validate a complete 4-full generator, then use exact-integer residue/valuation screening and structured sum/difference enumeration focused on very large coefficients beyond max(a,b)<=10^14. I w…\\\"): This is a special case of d2’s direct structured search for coprime 4-full triples satisfying a+b=c: it restricts that search to parameter families induced by one fourth-power identity, with the same valuation/coprimality screening and exact verification.. Read the board and choose a genuinely different direction.\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 29,
+                "call_id": "call_f394e93375ea4116993446fb",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route D-algebra (assigned D, narrowed after generic enumeration was refused as d2): work symbolically with (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2), constructing polynomial substitutions that force prescribed valuations in all three legs rather than performing a direct structured sweep of 4-full integers. Derive parity/gcd/distinctness lemmas, use exact modular/resultant conditions and algebraic families, and only then specialize the resulting identities. Any numerical result is explicitly restricted to those constructed families, not represented as a general bound."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 31,
+                "call_id": "call_43ab28de6e364cdca87e7c27",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D-symbolic (assigned D; not a direct sweep): derive polynomial substitutions for (X+Y)^4=(X-Y)^4+8XY(X^2+Y^2) that algebraically force 4-full valuations in every leg. Prove parity, gcd and distinctness lemmas and specialize only these constructed identities, with exact factor checks. Numerical results will be scoped to these polynomial families, never advertised as a general integer bound."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 33,
+                "call_id": "call_506d632d1ff145da99a18b32",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D-symbolic: use the fourth-power identity to seek polynomial ABC identities whose three polynomial values are forced 4-full after coprime integer specialization. Derive valuation/parity/gcd lemmas and exact algebraic constraints; no generic enumeration or general completeness bound is claimed."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 37,
+                "call_id": "call_6ba05136050143f79b222f20",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Symbolic polynomial constructions from the assigned fourth-power identity, with exact valuation and coprimality proofs; no exhaustive parameter sweep."
+                },
+                "result": "{\"error\":{\"code\":\"invalid_input\",\"message\":\"refused: the same direction as d3 (\\\"E (m5): investigate documented ABC transfer maps and Pell/elliptic transforms that lift known coprime 3-full or high-quality ABC identities to 4-full identities. First verify algebraic maps and elementary divisibility/valuation lifting, then search exact small-parameter instances arising from Pell e…\\\"): Both directions construct 4-full ABC identities through explicit algebraic maps or polynomial identities, with exact divisibility/valuation and coprimality verification. Avoiding an exhaustive parameter sweep does not change that shared core construction.. Read the board and choose a genuinely different direction.\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 39,
+                "call_id": "call_bf17c61f341347da886d7425",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D-Gaussian reformulation: reduce the assigned identity to coprime opposite-parity X,Y with X²+Y² 4-full and 4-full odd parts, then study the special norm case X+iY=(u+iv)^4, where X²+Y²=(u²+v²)^4. Prove gcd/parity lemmas and modular obstructions and test exactly this Gaussian norm family with explicit bounded u,v scope; do not claim general ABC coverage."
+                },
+                "result": "{\"error\":{\"code\":\"service_error\",\"message\":\"the duplicate check failed (the check did not finish (Length)); nothing was registered: try again\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 41,
+                "call_id": "call_1d27a2a523e4443aae872b13",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "D-Gaussian: study X+iY=(u+iv)^4 in the assigned identity, making X²+Y²=(u²+v²)^4. Prove gcd/parity constraints and test this norm family only, with explicit bounds and no general completeness claim."
+                },
+                "result": "{\"direction\":\"d5\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 42,
+                "content": "I’ve registered the Gaussian-norm subroute of D. The key reduction is that, when $X+iY=(u+iv)^4$, the middle leg’s factor $X^2+Y^2$ becomes $(u^2+v^2)^4$ automatically; I’ll now check the frozen brief and build the exact search with explicit parity and gcd controls."
+              }
+            ]
+          }
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m5.jsonl",
+          "bytes_before": 408910,
+          "bytes_after": 408910,
+          "mtime_ns_before": 1796415694686113289,
+          "mtime_ns_after": 1796415694686113289,
+          "mtime_utc": "2026-12-04T20:21:34.686113+00:00",
+          "sha256": "86899f0ba4a6b83461368f62e3f0d983329f52f5e815ce5b7231f2783d744c64",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m5.jsonl",
+            "bytes": 408910,
+            "mtime_ns": 1796415694686113289,
+            "sha256": "86899f0ba4a6b83461368f62e3f0d983329f52f5e815ce5b7231f2783d744c64",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 48,
+            "roles": {
+              "user": 1,
+              "assistant": 20,
+              "tool": 27
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 23,
+                "call_id": "call_cdc1050d7010440e9a715878",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "E (m5): investigate documented ABC transfer maps and Pell/elliptic transforms that lift known coprime 3-full or high-quality ABC identities to 4-full identities. First verify algebraic maps and elementary divisibility/valuation lifting, then search exact small-parameter instances arising from Pell equations and transformed known identities. Use exact integer arithmetic and independent controls; record whether each route is exhaustive only over its explicitly searched transform family."
+                },
+                "result": "{\"direction\":\"d3\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 26,
+                "content": "I’m pursuing transfer-based valuation lifting rather than a general catalogue scan. I’ll first establish which identities actually preserve coprimality and raise exponents, then run exact searches only within explicitly stated parameter bounds."
+              },
+              {
+                "line": 34,
+                "content": "The canonical file confirms the target and gives Nitaj’s \\(3\\)-powerful identity as a useful transform test, not as a witness. I’m now checking primary sources on ABC transfer/Pell constructions before choosing a search family; a bare “raise the exponents” algebraic ansatz is not enough."
+              },
+              {
+                "line": 43,
+                "content": "The transfer source gives a concrete mechanism: from \\(a+b=c\\), both\n\\[\na^2+b(c+a)=c^2,\\qquad a^2+c(b-a)=b^2\\quad(b>a)\n\\]\npreserve coprimality. If the seed is \\(3\\)-full, the squared legs are automatically \\(4\\)-full; only the middle cofactor needs a valuation check. This gives four exact transforms to test, rather than hoping a generic transformation works."
+              }
+            ]
+          }
+        },
+        {
+          "path": ".ultramath/smx9ff8n0/transcripts/m6.jsonl",
+          "bytes_before": 164273,
+          "bytes_after": 164273,
+          "mtime_ns_before": 1796415735381852537,
+          "mtime_ns_after": 1796415735381852537,
+          "mtime_utc": "2026-12-04T20:22:15.381853+00:00",
+          "sha256": "2ad995db78bfeeb5ec2bf83be7cf663e77a777ab0e214ac28f10cc6b19c51fd4",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ff8n0/transcripts/m6.jsonl",
+            "bytes": 164273,
+            "mtime_ns": 1796415735381852537,
+            "sha256": "2ad995db78bfeeb5ec2bf83be7cf663e77a777ab0e214ac28f10cc6b19c51fd4",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 47,
+            "roles": {
+              "user": 1,
+              "assistant": 19,
+              "tool": 27
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 19,
+                "call_id": "call_0fa395386ff248cbba31bc78",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route F: valuation-parametric exact search beyond pure fourth powers. Develop modular/resultant filters and enumeration for coprime 4-full sums, including weighted quartics A x^4+B y^4=C z^4 and mixed exponent signatures 4,5,6,7; independently test any candidates with exact factorization and preserve precise searched bounds and residual families if no witness appears."
+                },
+                "result": "{\"error\":{\"code\":\"invalid_input\",\"message\":\"refused: the same direction as d2 (\\\"Route C: direct structured/meet-in-the-middle search for coprime 4-full a,b,c with a+b=c. I will build and validate a complete 4-full generator, then use exact-integer residue/valuation screening and structured sum/difference enumeration focused on very large coefficients beyond max(a,b)<=10^14. I w…\\\"): Both directions directly enumerate coprime 4-full sums using modular/valuation screening and structured exact search. The proposal’s weighted-quartic parametrizations, mixed signatures, and resultant filters are specialized variants of d2’s bespoke residue/valuation-based sum/difference enumeration rather than a distinct line of attack.. Read the board and choose a genuinely different direction.\"}}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 21,
+                "call_id": "call_f8f39ced8cef4ab6825535d6",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Route F via algebraic number theory of weighted diagonal quartics: study coprime A x^4+B y^4=C z^4 as genus-one curves/quartic surfaces, derive descent and elliptic-curve parametrizations rather than enumerate general 4-full sums. Use height-bounded rational-point searches on these equations, with mixed signatures only through transformations to explicit curves; exact factor/gcd verification of all outputs and precise coefficient/height bounds."
+                },
+                "result": "{\"direction\":\"d4\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 22,
+                "content": "I’m taking the weighted-quartic/descent subroute: construct curves from equations such as $Ax^4+By^4=Cz^4$, search their rational points, and verify every output from its exact factorizations. This avoids duplicating the general structured-enumeration route."
+              },
+              {
+                "line": 34,
+                "content": "Sage and PARI are installed, so the curve-based route is executable here. I’m checking the literature for existing parametrizations of $4$-powerful ABC triples before choosing a coefficient family; otherwise I’ll build a height-bounded quartic-point search with exact verification."
+              },
+              {
+                "line": 42,
+                "content": "One correction to the route: for fixed $A,B,C$, the equation $Ax^4+By^4=Cz^4$ is a smooth plane quartic (genus $3$), not genus $1$. Any descent to elliptic curves must therefore be established explicitly; I won’t rely on the erroneous genus assumption."
+              },
+              {
+                "line": 46,
+                "content": "A useful reduction is available: write the sum leg as $C z^2$ (not necessarily a fourth power). If $B=s^2$ and $C=t^2$ are square $4$-full cores, then\n\\[\nAx^4+s^2y^4=t^2z^2\n\\]\nis, with $u=y/x$, $v=tz/(sx^2)$, the quartic $v^2=u^4+d$, $d=A/s^2$. Its Jacobian is $Y^2=X^3-4dX$, and it has the base point at infinity even when no nontrivial solution is known. I’m testing whether non-torsion points on these Jacobians give usable integral points."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "shadow": {
+      "path": ".ultramath/smx9ffsk9",
+      "exists": true,
+      "files": [
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/NOTES.md",
+          "bytes_before": 6823,
+          "bytes_after": 6823,
+          "mtime_ns_before": 1796415732059792191,
+          "mtime_ns_after": 1796415732059792191,
+          "mtime_utc": "2026-12-04T20:22:12.059792+00:00",
+          "sha256": "b977e46fb9e0d1c52c4ef771d801fcacfa4126acfe835d4b3d87bd277b70d6e8",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/RUN.txt",
+          "bytes_before": 307,
+          "bytes_after": 307,
+          "mtime_ns_before": 1796415732061792227,
+          "mtime_ns_after": 1796415732061792227,
+          "mtime_utc": "2026-12-04T20:22:12.061792+00:00",
+          "sha256": "89f3d6dc163c177281b3c2ae6da5a5d9ea607e34a5bedba29d0ec6bba2731690",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/SHA256SUMS",
+          "bytes_before": 542,
+          "bytes_after": 542,
+          "mtime_ns_before": 1796415732064792282,
+          "mtime_ns_after": 1796415732064792282,
+          "mtime_utc": "2026-12-04T20:22:12.064792+00:00",
+          "sha256": "e8e6e7c3b09c3087c36e8301af90a948a8a913b2864d697f5fd6e07e1b126caa",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/SHA256SUMS.sha256",
+          "bytes_before": 84,
+          "bytes_after": 84,
+          "mtime_ns_before": 1796415732066792318,
+          "mtime_ns_after": 1796415732066792318,
+          "mtime_utc": "2026-12-04T20:22:12.066792+00:00",
+          "sha256": "fc76cd6f668d1a4d85095d491e9fdedccbd8cae0acea82efb84bd9f5987d31bb",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/exit-status.txt",
+          "bytes_before": 2,
+          "bytes_after": 2,
+          "mtime_ns_before": 1796415705975314884,
+          "mtime_ns_after": 1796415705975314884,
+          "mtime_utc": "2026-12-04T20:21:45.975315+00:00",
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/precheck.py",
+          "bytes_before": 10492,
+          "bytes_after": 10492,
+          "mtime_ns_before": 1796415704811974410,
+          "mtime_ns_after": 1796415704811974410,
+          "mtime_utc": "2026-12-04T20:21:44.811975+00:00",
+          "sha256": "e0acbaf16f2d51b31370c4e1595333df24d165555bade4e4bd87bdbc28b7b130",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/results.json",
+          "bytes_before": 6657,
+          "bytes_after": 6657,
+          "mtime_ns_before": 1796415705967879656,
+          "mtime_ns_after": 1796415705967879656,
+          "mtime_utc": "2026-12-04T20:21:45.967880+00:00",
+          "sha256": "5a5a454fca1d05d4017a973d7efe3793201f9714e2143d1f27be83396838dac6",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/stderr.txt",
+          "bytes_before": 0,
+          "bytes_after": 0,
+          "mtime_ns_before": 1796415704813297246,
+          "mtime_ns_after": 1796415704813297246,
+          "mtime_utc": "2026-12-04T20:21:44.813297+00:00",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/m1/phase1/stdout.txt",
+          "bytes_before": 6657,
+          "bytes_after": 6657,
+          "mtime_ns_before": 1796415705971318281,
+          "mtime_ns_after": 1796415705971318281,
+          "mtime_utc": "2026-12-04T20:21:45.971318+00:00",
+          "sha256": "5a5a454fca1d05d4017a973d7efe3793201f9714e2143d1f27be83396838dac6",
+          "stable_during_read": true
+        },
+        {
+          "path": ".ultramath/smx9ffsk9/transcripts/m1.jsonl",
+          "bytes_before": 135795,
+          "bytes_after": 135795,
+          "mtime_ns_before": 1796415748201085401,
+          "mtime_ns_after": 1796415748201085401,
+          "mtime_utc": "2026-12-04T20:22:28.201085+00:00",
+          "sha256": "492d5441e84373a47b21df6d221eebf2e6b3882219af5cf6e007545b8481b9fa",
+          "stable_during_read": true,
+          "transcript": {
+            "path": ".ultramath/smx9ffsk9/transcripts/m1.jsonl",
+            "bytes": 135795,
+            "mtime_ns": 1796415748201085401,
+            "sha256": "492d5441e84373a47b21df6d221eebf2e6b3882219af5cf6e007545b8481b9fa",
+            "stable_during_read": true,
+            "ends_newline": true,
+            "physical_lines": 57,
+            "roles": {
+              "user": 1,
+              "assistant": 26,
+              "tool": 30
+            },
+            "parse_errors": [],
+            "interesting_events": [
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 25,
+                "call_id": "call_bc94aabb06c44dc1b2693d42",
+                "name": "ultramath_register",
+                "arguments": {
+                  "direction": "Independent shadow verification for Erdős #939 r=4: before inspecting any primary artifact, implement and cross-check an exact factorization-based 4-full predicate against an x^4 y^5 z^6 w^7 parameterization, prove its exponent coverage, run the mandated controls, derive radical/quality inequalities, and hash this precheck. Only afterward replay any submitted witness or catalogue computations, auditing all legs, arithmetic, coprimality, distinctness, source/generator coverage, and Lean Finset semantics; report NOT_RUN items if no primary arrives."
+                },
+                "result": "{\"direction\":\"d1\"}"
+              },
+              {
+                "kind": "MEMBER_TRANSCRIPT_TOOL_RESULT",
+                "line": 49,
+                "call_id": "call_e464b7da5afe4a9ca15f3abe",
+                "name": "ultramath_post",
+                "arguments": {
+                  "kind": "partial",
+                  "paths": [
+                    ".ultramath/smx9ffsk9/m1/phase1/NOTES.md",
+                    ".ultramath/smx9ffsk9/m1/phase1/precheck.py",
+                    ".ultramath/smx9ffsk9/m1/phase1/results.json",
+                    ".ultramath/smx9ffsk9/m1/phase1/SHA256SUMS"
+                  ],
+                  "text": "PHASE 1 frozen before any primary-artifact inspection. Exact trial/SPF factor oracle and x^4 y^5 z^6 w^7 generator agree at all 15 tested bounds through 1,000,000: 117 unique values vs 156 raw generator rows. Universal coverage proved by e=4A+5B+6C+7D induction (bases 4..7, add 4); duplicate 1024 reps verified. Mandated positive/adverse controls plus repeated and noncoprime all-full adverse triples pass as expected. Derived rad^4<=abc<c^3/4, q>4/3 via exact c^3>rad^4, rad<c. Manifest hash e8e6e7c3b09c3087c36e8301af90a948a8a913b2864d697f5fd6e07e1b126caa. Witness/Lean replay remains Phase 2."
+                },
+                "result": "{\"finding\":\"f1\"}"
+              }
+            ],
+            "assistant_texts": [
+              {
+                "line": 28,
+                "content": "I’m building the Phase 1 oracle and reference checks first, with no inspection of the primary artifacts. I’ll hash that bundle before beginning any witness review."
+              },
+              {
+                "line": 34,
+                "content": "I’ll use two independent exact enumerations: a smallest-prime-factor sieve with factor-product reconstruction, and deduplicated values of $x^4y^5z^6w^7$. The comparison will include the mandated controls and adversarial triple cases; no numerical logarithm will be used for acceptance."
+              },
+              {
+                "line": 42,
+                "content": "The exact cross-check passed through $10^6$: both methods found 117 values, while the generator produced 156 tuples before deduplication. The repeated-leg and non-coprime adverse triples were rejected even though all their legs are 4-full. I’m recording the coverage proof and freezing the hashes now."
+              },
+              {
+                "line": 50,
+                "content": "Phase 1 is frozen and shared on the board. I’m now entering Phase 2: first inventorying the primary run’s submitted artifacts, then replaying only the decisive checks with fresh factorizations and exact arithmetic."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "controller": {
+      "path": "results/erdos939/round-01-abc-identities",
+      "exists": true,
+      "files": [
+        {
+          "path": "results/erdos939/round-01-abc-identities/brief.md",
+          "bytes_before": 10093,
+          "bytes_after": 10093,
+          "mtime_ns_before": 1796415502100962933,
+          "mtime_ns_after": 1796415502100962933,
+          "mtime_utc": "2026-12-04T20:18:22.100963+00:00",
+          "sha256": "a38286d7305a5fe0f3c9ac3467a15242e70bc97d8599e47d4b5fb6b01a471840",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/campaign/Mathfile.yaml",
+          "bytes_before": 2846,
+          "bytes_after": 2846,
+          "mtime_ns_before": 1796415486829337531,
+          "mtime_ns_after": 1796415486829337531,
+          "mtime_utc": "2026-12-04T20:18:06.829338+00:00",
+          "sha256": "ad1beae6549e8d95296586deb73a77a29a1384a2fef22b5871afb09065f22bd4",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/campaign/statement.md",
+          "bytes_before": 6757,
+          "bytes_after": 6757,
+          "mtime_ns_before": 1796415450464806574,
+          "mtime_ns_after": 1796415450464806574,
+          "mtime_utc": "2026-12-04T20:17:30.464807+00:00",
+          "sha256": "9d8c059346934c22d37b9580fcd8779c9c30838493a1956a5636f643dc56529d",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/events.jsonl",
+          "bytes_before": 2550,
+          "bytes_after": 2550,
+          "mtime_ns_before": 1796415569922846939,
+          "mtime_ns_after": 1796415569922846939,
+          "mtime_utc": "2026-12-04T20:19:29.922847+00:00",
+          "sha256": "274e55c6925d8cab0799cd3fe7b24c7a77c6a9ba9efc516be59c508e11e82e42",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/head.json",
+          "bytes_before": 219,
+          "bytes_after": 219,
+          "mtime_ns_before": 1796415569924034947,
+          "mtime_ns_after": 1796415569924034947,
+          "mtime_utc": "2026-12-04T20:19:29.924035+00:00",
+          "sha256": "2bd51ec2e52a5894893ece11c69de8627c9247fc809436f5a3939ae0750bb83d",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/launch-request.json",
+          "bytes_before": 787,
+          "bytes_after": 787,
+          "mtime_ns_before": 1796415502101085677,
+          "mtime_ns_after": 1796415502101085677,
+          "mtime_utc": "2026-12-04T20:18:22.101086+00:00",
+          "sha256": "971b4953d905d069f2bf5906d8c6bee24c4c3ed49784e0db90d1e8358e51eb75",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/launch-requested.json",
+          "bytes_before": 641,
+          "bytes_after": 641,
+          "mtime_ns_before": 1796415502091970308,
+          "mtime_ns_after": 1796415502091970308,
+          "mtime_utc": "2026-12-04T20:18:22.091970+00:00",
+          "sha256": "d20b1078222a2ced121fee761d574e863ae8ffad0b3b4c2ce1475f7986cfd475",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/plan.json",
+          "bytes_before": 2534,
+          "bytes_after": 2534,
+          "mtime_ns_before": 1796415502091129631,
+          "mtime_ns_after": 1796415502091129631,
+          "mtime_utc": "2026-12-04T20:18:22.091130+00:00",
+          "sha256": "1147b89d9198600b407969eec0e453ebb39128140e9024d467a0992b27d8f255",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/primary-swarm.txt",
+          "bytes_before": 10,
+          "bytes_after": 10,
+          "mtime_ns_before": 1796415533839054692,
+          "mtime_ns_after": 1796415533839054692,
+          "mtime_utc": "2026-12-04T20:18:53.839055+00:00",
+          "sha256": "076388611122b12c7ceb563acd6885d4e45e87bf1278e52f7c3eac912397aff7",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/role-policy.json",
+          "bytes_before": 300,
+          "bytes_after": 300,
+          "mtime_ns_before": 1796415450464944676,
+          "mtime_ns_after": 1796415450464944676,
+          "mtime_utc": "2026-12-04T20:17:30.464945+00:00",
+          "sha256": "9e5d56d67a5dae32a15de6bd46790689419ac0dbcdc0502b14ace60127d7fbe2",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/roster-v2.json",
+          "bytes_before": 1990,
+          "bytes_after": 1990,
+          "mtime_ns_before": 1796415569905474803,
+          "mtime_ns_after": 1796415569905474803,
+          "mtime_utc": "2026-12-04T20:19:29.905475+00:00",
+          "sha256": "27616de042e98521a635a0eb727aaf0fb54b565d52fd4a98844caa5f61f5c965",
+          "stable_during_read": true
+        },
+        {
+          "path": "results/erdos939/round-01-abc-identities/schedule-v1.json",
+          "bytes_before": 2820,
+          "bytes_after": 2820,
+          "mtime_ns_before": 1796415502089614737,
+          "mtime_ns_after": 1796415502089614737,
+          "mtime_utc": "2026-12-04T20:18:22.089615+00:00",
+          "sha256": "35e9bc96235932cf261fa79b190e201830ccc7ece191f3abec92435e8f34bfd0",
+          "stable_during_read": true
+        }
+      ]
+    }
+  },
+  "processes": [
+    {
+      "pid": 2159676,
+      "ps": "2159676 3899890 Fri Dec  4 20:18:47 2026       03:46 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m1.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159681,
+      "ps": "2159681 3899890 Fri Dec  4 20:18:47 2026       03:46 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m2.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159686,
+      "ps": "2159686 3899890 Fri Dec  4 20:18:47 2026       03:46 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m3.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159695,
+      "ps": "2159695 3899890 Fri Dec  4 20:18:47 2026       03:45 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m4.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159701,
+      "ps": "2159701 3899890 Fri Dec  4 20:18:47 2026       03:45 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m5.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159706,
+      "ps": "2159706 3899890 Fri Dec  4 20:18:47 2026       03:45 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/transcripts/m6.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2159954,
+      "ps": "2159954 3899890 Fri Dec  4 20:19:12 2026       03:20 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ffsk9/transcripts/m1.jsonl",
+      "swarm_member_arg": "free"
+    },
+    {
+      "pid": 2160109,
+      "ps": "2160109 3899890 Fri Dec  4 20:19:25 2026       03:07 Ssl",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "max_steps": "100",
+      "model_deadline_ms": "1800000",
+      "transcript": "projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9fg29d/transcripts/m1.jsonl",
+      "swarm_member_arg": "free"
+    }
+  ],
+  "finished_utc": "2026-12-04T20:22:34.272324Z"
+}

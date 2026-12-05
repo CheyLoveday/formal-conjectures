@@ -1,0 +1,3 @@
+363b9b203ab86d196d0d7cf177f427489dfb965cd28e2a1debd9888fe6740dda  .ultramath/smx9fg29d/m1/final-hashes.sha256
+f030dff611d7d717421107ba86276d9277c87cfdf7396795ba14a038abee5ca9  .ultramath/smx9fg29d/m1/final-observations.md
+95cfa982c707530d50ca07ea68c8c03be4aeddfa2783561d190db6faf4962b5e  .ultramath/smx9fg29d/m1/final-artifact-hashes.tsv

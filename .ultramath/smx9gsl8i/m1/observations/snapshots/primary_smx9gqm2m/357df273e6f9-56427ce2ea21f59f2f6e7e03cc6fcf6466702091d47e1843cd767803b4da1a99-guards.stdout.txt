@@ -1,0 +1,14 @@
+Guards.lean:44:6: error: Failed to rewrite using equation theorems for `Nat.Full`
+Guards.lean:83:2: error: Type mismatch
+  Dvd.dvd.mul_right hp1 ?m.307
+has type
+  p ^ r ∣ (q ^ r) ^ (r - j) * ?m.307
+but is expected to have type
+  p ^ r ∣ leg r q B c j
+Guards.lean:89:6: error(lean.unknownIdentifier): Unknown identifier `coprime_sub_self_left`
+'leg_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'leg_factorization_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'full_pow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'leg_full' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'diff_coprime_B' depends on axioms: [propext, sorryAx, Quot.sound]
+'diff_ne_leg' depends on axioms: [propext, Quot.sound]

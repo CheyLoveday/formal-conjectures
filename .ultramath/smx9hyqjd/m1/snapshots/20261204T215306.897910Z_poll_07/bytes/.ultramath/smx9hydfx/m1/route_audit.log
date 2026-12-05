@@ -1,0 +1,76 @@
+== P1 cube/Pell transfer: symbolic identities ==
+PASS R^4-S^4=(mn)^3*(m^6+n^6)/2 and the displayed C formula
+P1 control (m,n)=(1,3), R,S=14,13
+a=S^4: 28561 = {13: 4}; powerful=True; 4-full=True
+b=R^4: 38416 = {2: 4, 7: 4}; powerful=True; 4-full=True
+c=a+b: 66977 = {66977: 1}; powerful=False; 4-full=False
+d=b-a: 9855 = {3: 3, 5: 1, 73: 1}; powerful=False; 4-full=False
+A=(m^6+n^6)/2: 365 = {5: 1, 73: 1}; powerful=False; 4-full=False
+4ab: 4388797504 = {2: 6, 7: 4, 13: 4}; powerful=True; 4-full=True
+original alpha=4ab: 4388797504 = {2: 6, 7: 4, 13: 4}; powerful=True; 4-full=True
+original beta=d^2: 97121025 = {3: 6, 5: 2, 73: 2}; powerful=True; 4-full=False
+original gamma=c^2: 4485918529 = {mpz(66977): mpz(2)}; powerful=True; 4-full=False
+P1 control (m,n)=(1,7), R,S=172,171
+a=S^4: 855036081 = {3: 8, 19: 4}; powerful=True; 4-full=True
+b=R^4: 875213056 = {2: 8, 43: 4}; powerful=True; 4-full=True
+c=a+b: 1730249137 = {17: 1, 241: 1, 422321: 1}; powerful=False; 4-full=False
+d=b-a: 20176975 = {5: 2, 7: 3, 13: 1, 181: 1}; powerful=False; 4-full=False
+A=(m^6+n^6)/2: 58825 = {5: 2, 13: 1, 181: 1}; powerful=False; 4-full=False
+4ab: 2993354965769094144 = {2: 10, 3: 8, 19: 4, 43: 4}; powerful=True; 4-full=True
+original alpha=4ab: 2993354965769094144 = {2: 10, 3: 8, 19: 4, 43: 4}; powerful=True; 4-full=True
+original beta=d^2: 407110320150625 = {5: 4, 7: 6, 13: 2, 181: 2}; powerful=True; 4-full=False
+original gamma=c^2: 2993762076089244769 = {17: 2, 241: 2, mpz(422321): mpz(2)}; powerful=True; 4-full=False
+PASS P1 original squared transport; exact residual is A powerful AND C powerful
+
+== P2 sixth-power/Pell branch: symbolic identities ==
+PASS Gaussian-sixth coordinates, norm=(u^2+v^2)^6, and quadratic factor split
+Pell k=1: (u,v)=(4,1), raw X=495, raw Y=4888
+Pell k=2: (u,v)=(15,4), raw X=100529, raw Y=13997160
+Pell k=3: (u,v)=(56,15), raw X=19564831, raw Y=37966929840
+Pell k=4: (u,v)=(209,56), raw X=3796349985, raw Y=102614974750288
+PASS exact product residual criterion on Pell k=1..4
+3-adic Pell control k=1: v3(u,v,A,L,R,S)=[0, 0, 1, 1, 0, 0]; X,Y totals=2,0
+3-adic Pell control k=4: v3(u,v,A,L,R,S)=[0, 0, 2, 1, 0, 0]; X,Y totals=3,0
+3-adic Pell control k=13: v3(u,v,A,L,R,S)=[0, 0, 3, 1, 0, 0]; X,Y totals=4,0
+3-adic Pell control k=26: v3(u,v,A,L,R,S)=[3, 0, 0, 0, 0, 1]; X,Y totals=0,4
+3-adic Pell control k=27: v3(u,v,A,L,R,S)=[0, 3, 0, 0, 1, 0]; X,Y totals=0,4
+PASS split-weight control: at k=13 the product AL passes at 3 although L alone has exponent 1
+Pell/quartic A: 372430133805601 = {23: 4, 191: 4}; powerful=True; 4-full=True
+Pell/quartic B: 467218371597120 = {2: 6, 3: 2, 5: 1, 11: 1, 13: 1, 17: 6, 47: 1}; powerful=False; 4-full=False
+Pell/quartic C: 839648505402721 = {7: 4, 769: 4}; powerful=True; 4-full=True
+PASS sixth-power Pell near miss; norm 17^6 is not an integer fourth power
+
+== P3 quartic/Jacobian transport and original-integer controls ==
+P3 (A,d,U,V)=(128,2401,3,113): r=49, X=1764, Z=57624
+a=A*U^4: 10368 = {2: 7, 3: 4}; powerful=True; 4-full=True
+b=d: 2401 = {7: 4}; powerful=True; 4-full=True
+c=V^2: 12769 = {113: 2}; powerful=True; 4-full=False
+V: 113 = {113: 1}; powerful=False; 4-full=False
+  gcd(U,d)=1, gcd(a,b)=1, distinct=True
+  exact doubling transport: U2=-33222/7967, V2=12868460017/63473089
+P3 (A,d,U,V)=(32,729,9,459): r=27, X=324, Z=1944
+a=A*U^4: 209952 = {2: 5, 3: 8}; powerful=True; 4-full=True
+b=d: 729 = {3: 6}; powerful=True; 4-full=True
+c=V^2: 210681 = {3: 6, 17: 2}; powerful=True; 4-full=False
+V: 459 = {3: 3, 17: 1}; powerful=False; 4-full=False
+  gcd(U,d)=9, gcd(a,b)=729, distinct=True
+PASS P3 forward/inverse map, exact doubling control, and missing gcd(U,d) adverse case
+powerful representation V=72: (3, 2)
+powerful representation V=3888: (12, 3)
+powerful representation V=113: None
+powerful representation V=459: None
+PASS V=m^2*n^3 is only a representation of powerful V, not a new constraint
+OLD-SCOPE MATCH: REJECT_TWO_LEG 128 2401 1 ('k', 2) x,y,Sbits 3 1 7 obstruction (113, 1)
+CONFIRMED: the initial P3 draft used an old m6 rejection
+
+== FINAL P3 coupled identity and square-cover bridge ==
+PASS 16fg(f+g)^2+T^4=H^2 and polynomial square-cover identity
+P3 final near a: 10368 = {2: 7, 3: 4}; powerful=True; 4-full=True
+P3 final near b: 2401 = {7: 4}; powerful=True; 4-full=True
+P3 final near c: 12769 = {113: 2}; powerful=True; 4-full=False
+PASS final P3 near miss, dropped 16, and exact Jacobian round trip
+PASS final P3 same-parity adverse control: 768+16=784, gcd(a,b)=16
+P3 square-cover a: 13614505235520 = {2: 6, 3: 1, 5: 1, 7: 1, 23: 1, 37: 4, 47: 1}; powerful=False; 4-full=False
+P3 square-cover b: 3373402561 = {241: 4}; powerful=True; 4-full=True
+P3 square-cover c: 13617878638081 = {17: 4, 113: 4}; powerful=True; 4-full=True
+PASS final P3 square-cover control; only Odd4(A) fails

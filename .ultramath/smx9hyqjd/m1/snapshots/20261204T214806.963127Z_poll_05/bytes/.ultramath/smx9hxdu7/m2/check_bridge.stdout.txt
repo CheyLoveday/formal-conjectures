@@ -1,0 +1,123 @@
+=== Deterministic sixth-Gaussian/Pell transport ===
+{
+  "n": "1",
+  "r": "2",
+  "v": "1",
+  "u": "4",
+  "z": "17",
+  "A": "15",
+  "K": "1",
+  "L": "33",
+  "R": "47",
+  "S": "13",
+  "X": "495",
+  "Y": "4888",
+  "odd_condition": "False"
+}
+{
+  "label": "pell_n1_two_power_legs_middle_defective",
+  "a": "372430133805601",
+  "b": "467218371597120",
+  "c": "839648505402721",
+  "a_factorization": "23^4 * 191^4",
+  "b_factorization": "2^6 * 3^2 * 5^1 * 11^1 * 13^1 * 17^6 * 47^1",
+  "c_factorization": "7^4 * 769^4",
+  "a_defects": [],
+  "b_defects": [
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      47,
+      1
+    ]
+  ],
+  "c_defects": [],
+  "gcd_a_b": 1,
+  "distinct_a_b": true,
+  "a_full": true,
+  "b_full": false,
+  "c_full": true,
+  "rad_abc": "81056837351490",
+  "rad4_le_abc": false,
+  "4abc_lt_c3": true,
+  "quality_logc_lograd": "1.072997571313"
+}
+=== Dropped-factor control: omit Z^6 from b ===
+{
+  "a": "372430133805601",
+  "b_dropped": "19356480",
+  "c": "839648505402721",
+  "c_minus_a_minus_b_dropped": "467218352240640",
+  "identity_passes": false
+}
+=== Fullness-positive but parity/coprime-adverse common scaling ===
+{
+  "label": "common_scale_full_but_not_coprime",
+  "a": "10000",
+  "b": "800000",
+  "c": "810000",
+  "a_factorization": "2^4 * 5^4",
+  "b_factorization": "2^8 * 5^5",
+  "c_factorization": "2^4 * 3^4 * 5^4",
+  "a_defects": [],
+  "b_defects": [],
+  "c_defects": [],
+  "gcd_a_b": 10000,
+  "distinct_a_b": true,
+  "a_full": true,
+  "b_full": true,
+  "c_full": true,
+  "rad_abc": "30",
+  "rad4_le_abc": true,
+  "4abc_lt_c3": true,
+  "quality_logc_lograd": "4.000000000000"
+}
+=== Two-leg near miss whose sum fails ===
+{
+  "label": "two_full_legs_but_sum_97_fails",
+  "a": "16",
+  "b": "81",
+  "c": "97",
+  "a_factorization": "2^4",
+  "b_factorization": "3^4",
+  "c_factorization": "97^1",
+  "a_defects": [],
+  "b_defects": [],
+  "c_defects": [
+    [
+      97,
+      1
+    ]
+  ],
+  "gcd_a_b": 1,
+  "distinct_a_b": true,
+  "a_full": true,
+  "b_full": true,
+  "c_full": false,
+  "rad_abc": "582",
+  "rad4_le_abc": false,
+  "4abc_lt_c3": true,
+  "quality_logc_lograd": "0.718563137308"
+}
+=== Checker unit controls ===
+{
+  "vacuous_one": true,
+  "positive_full_product": true,
+  "valuation_1_2_3_rejection": true
+}
+ALL_ASSERTIONS_PASSED
+NO_WITNESS: the required odd-prime condition is unresolved, not disproved.

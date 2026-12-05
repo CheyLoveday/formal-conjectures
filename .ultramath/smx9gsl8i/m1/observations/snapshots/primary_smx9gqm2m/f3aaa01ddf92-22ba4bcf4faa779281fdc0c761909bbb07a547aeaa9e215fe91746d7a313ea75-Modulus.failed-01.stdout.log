@@ -1,0 +1,12 @@
+Modulus.lean:17:52: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:20:69: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:23:84: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:27:38: error: unexpected token '!'; expected ')'
+Modulus.lean:32:30: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:36:62: error: unexpected token '!'; expected ')'
+Modulus.lean:42:28: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:46:38: error: unexpected token '!'; expected ':=', 'where' or '|'
+Modulus.lean:47:38: error: unexpected token '!'; expected ':=', 'where' or '|'
+'Erdos939Modulus.two_choose_le_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Modulus.two_choose_dvd_factorial_bound' depends on axioms: [propext, sorryAx]
+'Erdos939Modulus.exists_prime_factorial_modulus' depends on axioms: [propext, sorryAx]

@@ -1,0 +1,4 @@
+Erdos939.main (r : ℕ) : r ≥ 6 → (Erdos939.Erdos939Sums r).Nonempty
+def Erdos939.Erdos939Sums : ℕ → Set (Finset ℕ) :=
+fun r => {S | S.card = r - 2 ∧ S.Coprime ∧ r.Full (∑ s ∈ S, s) ∧ ∀ s ∈ S, 0 < s ∧ r.Full s}
+'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]

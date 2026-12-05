@@ -1,0 +1,67 @@
+{
+  "compressed_replacements": [
+    {
+      "decompressed_sha256": "8d430f9449112c95fe713a11acce6c39f762de54fbf5b889c6ec7450295878d1",
+      "gzip_test": "PASS",
+      "path": "results/erdos939/round-01-abc-identities/evidence-compressed/weighted_2p63_k1e5_all.log.gz",
+      "sha256": "d25c7fe33267cd9f4e40afbe4917f90e151964f739651cb6db5dac82702afc01"
+    }
+  ],
+  "entrypoint": "results/erdos939/README.md",
+  "excluded_generated": [
+    ".research-venv/",
+    ".scratch/",
+    "__pycache__/",
+    "*.pyc",
+    "*.olean",
+    "*.ilean",
+    "native ELF executables",
+    "temporary build directories"
+  ],
+  "included_swarm_roots": [
+    "smx9ff8n0",
+    "smx9ffsk9",
+    "smx9fg29d",
+    "smx9gqm2m",
+    "smx9gr36x",
+    "smx9gsl8i",
+    "smx9hxdu7",
+    "smx9hydfx",
+    "smx9hyqjd"
+  ],
+  "large_local_artifacts": [
+    {
+      "bytes": 187442951,
+      "path": ".ultramath/smx9ff8n0/m1/abctriples_below_1018.gz",
+      "sha256": "8d40b46d6962aa14b2f4723eafcbaa68644a786a5b35db0d706a22ce51fd912c",
+      "treatment": "local canonical ABC dataset; not committed"
+    },
+    {
+      "bytes": 138738310,
+      "path": "results/erdos939/round-01-abc-identities/data/big_triples.gz",
+      "sha256": "a7e6b9c755a156f44407fb944d425faf688e9a1398ca66015f8ca6afd0979c2b",
+      "treatment": "local canonical discovered-only dataset; not committed"
+    },
+    {
+      "bytes": 128760463,
+      "path": ".ultramath/smx9ff8n0/m2/weighted_2p63_k1e5_all.log",
+      "sha256": "8d430f9449112c95fe713a11acce6c39f762de54fbf5b889c6ec7450295878d1",
+      "treatment": "raw log not committed; complete gzip copy committed"
+    }
+  ],
+  "rounds": {
+    "r1": "bounded catalogue/direct/mixed/Gaussian/transfer/Jacobian searches with shadow and monitor replay",
+    "r2": "two standalone r>=6 Lean existence proofs with clean target axiom reports",
+    "r3": "cube/Pell, sixth-Gaussian/Pell, and coupled Jacobian/square-cover bridges",
+    "r4": "upstream transport queue only"
+  },
+  "schema": "erdos939/commit-inventory-v1",
+  "status": {
+    "canonical_transport": "QUEUED_NOT_STARTED",
+    "finiteness": "OUT_OF_SCOPE",
+    "owner_acceptance": "NOT_REQUESTED",
+    "r4_exact_witness": "OPEN_NO_CANDIDATE",
+    "r6_standalone_proofs": "TWO_LEAD_ACCEPTED_ARTIFACTS",
+    "snakemath_admission": "NOT_REQUESTED"
+  }
+}

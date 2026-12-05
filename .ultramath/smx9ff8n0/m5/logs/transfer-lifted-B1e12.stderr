@@ -1,0 +1,15 @@
+generating 2-full through 2000000000000
+2-full values=3054692
+2-full flat-set bytes=67108864 load_numerator=3054692 denominator=8388608
+liftable summands=8342
+progress i=0/8342 pairs=8341 local=3687 c_hits=1 coprime_c_hits=1 witnesses=0
+progress i=1000/8342 pairs=7848841 local=984111 c_hits=122 coprime_c_hits=4 witnesses=0
+progress i=2000/8342 pairs=14689341 local=1809226 c_hits=220 coprime_c_hits=4 witnesses=0
+progress i=3000/8342 pairs=20529841 local=2501770 c_hits=303 coprime_c_hits=4 witnesses=0
+progress i=4000/8342 pairs=25370341 local=3070157 c_hits=376 coprime_c_hits=4 witnesses=0
+progress i=5000/8342 pairs=29210841 local=3527719 c_hits=430 coprime_c_hits=5 witnesses=0
+progress i=6000/8342 pairs=32051341 local=3856611 c_hits=445 coprime_c_hits=5 witnesses=0
+progress i=7000/8342 pairs=33891841 local=4073435 c_hits=455 coprime_c_hits=5 witnesses=0
+progress i=8000/8342 pairs=34732341 local=4172405 c_hits=456 coprime_c_hits=5 witnesses=0
+DONE B=1000000000000 sum_bound=2000000000000 liftable_summands=8342 powerful=3054692 unordered_distinct_pairs=34790311 local_survivors=4179002 c_2full_hits_before_gcd=456 coprime_c_2full_hits=5 transfer_witness_seeds=0
+wall=1.08 cpu=0.42 maxrss_kb=93836

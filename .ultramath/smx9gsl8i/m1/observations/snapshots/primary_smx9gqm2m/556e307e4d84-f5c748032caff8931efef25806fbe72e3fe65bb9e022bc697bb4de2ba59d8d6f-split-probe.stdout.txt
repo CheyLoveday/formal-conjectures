@@ -1,0 +1,34 @@
+Nat.descFactorial_eq_factorial_mul_choose (n k : ℕ) : n.descFactorial k = k.factorial * n.choose k
+Nat.descFactorial (n : ℕ) : ℕ → ℕ
+Nat.descFactorial_succ (n k : ℕ) : n.descFactorial (k + 1) = (n - k) * n.descFactorial k
+.scratch-probe.lean:5:7: error(lean.unknownIdentifier): Unknown constant `Nat.descFactorial_succ_cons`
+.scratch-probe.lean:6:7: error(lean.unknownIdentifier): Unknown constant `Nat.descFactorial_two`
+Nat.choose_mul_succ_eq (n k : ℕ) : n.choose k * (n + 1) = (n + 1).choose k * (n + 1 - k)
+.scratch-probe.lean:8:7: error(lean.unknownIdentifier): Unknown constant `Nat.succ_mul_choose_eq`
+Nat.choose_succ_right_eq (n k : ℕ) : n.choose (k + 1) * (k + 1) = n.choose k * (n - k)
+Nat.choose_succ_left (n k : ℕ) (hk : 0 < k) : (n + 1).choose k = n.choose (k - 1) + n.choose k
+Odd.{u_2} {α : Type u_2} [Semiring α] (a : α) : Prop
+.scratch-probe.lean:12:7: error(lean.unknownIdentifier): Unknown constant `Nat.odd_iff_exists_bit1`
+.scratch-probe.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Nat.odd_iff_exists_two_mul_add_one`
+Finset.card_erase_of_mem.{u_1} {α : Type u_1} {s : Finset α} {a : α} [DecidableEq α] :
+  a ∈ s → (s.erase a).card = s.card - 1
+Finset.sum_erase_add.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [AddCommMonoid M] [DecidableEq ι] (s : Finset ι)
+  (f : ι → M) {a : ι} (h : a ∈ s) : ∑ x ∈ s.erase a, f x + f a = ∑ x ∈ s, f x
+Finset.sum_erase.{u_1, u_4} {ι : Type u_1} {M : Type u_4} [AddCommMonoid M] [DecidableEq ι] (s : Finset ι) {f : ι → M}
+  {a : ι} (h : f a = 0) : ∑ x ∈ s.erase a, f x = ∑ x ∈ s, f x
+Finset.sum_range_add.{u_4} {M : Type u_4} [AddCommMonoid M] (f : ℕ → M) (n m : ℕ) :
+  ∑ x ∈ Finset.range (n + m), f x = ∑ x ∈ Finset.range n, f x + ∑ x ∈ Finset.range m, f (n + x)
+Finset.sum_range_succ.{u_4} {M : Type u_4} [AddCommMonoid M] (f : ℕ → M) (n : ℕ) :
+  ∑ x ∈ Finset.range (n + 1), f x = ∑ x ∈ Finset.range n, f x + f n
+Finset.sum_range_add_sum_Ico.{u_3} {M : Type u_3} [AddCommMonoid M] (f : ℕ → M) {m n : ℕ} (h : m ≤ n) :
+  ∑ k ∈ Finset.range m, f k + ∑ k ∈ Finset.Ico m n, f k = ∑ k ∈ Finset.range n, f k
+.scratch-probe.lean:20:63: error: unsolved goals
+r : ℕ
+⊢ (r - 2) * ((r - 1) * r) = r * (r - 1) * (r - 2)
+.scratch-probe.lean:23:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Nat.factorial ?k * Nat.choose ?n ?k
+in the target expression
+  6 * r.choose 3 = r * (r - 1) * (r - 2)
+
+r : ℕ
+⊢ 6 * r.choose 3 = r * (r - 1) * (r - 2)

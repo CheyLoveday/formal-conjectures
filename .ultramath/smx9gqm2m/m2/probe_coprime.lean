@@ -1,0 +1,19 @@
+import Mathlib
+
+#check Nat.Coprime.mul_right
+#check Nat.Coprime.mul_left
+#check Nat.Coprime.pow
+#check Nat.Coprime.pow_left
+#check Nat.Coprime.pow_right
+#check Nat.coprime_sub_self_left
+#check Nat.coprime_sub_self_right
+#check Nat.coprime_self_sub_left
+#check Nat.coprime_self_sub_right
+#check Nat.Coprime.of_dvd_right
+#check Nat.pow_sub_pow_factor
+#check Nat.sub_dvd_pow_sub_pow
+#check pow_sub_pow_factor
+#check Nat.exists_infinite_primes
+#check Finset.prod_pos
+#check Finset.dvd_prod_of_mem
+#check Nat.le_of_dvd

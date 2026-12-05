@@ -1,0 +1,26 @@
+--- draft-or-initial-review-claims (no primary source file edited)
++++ final-independently-checked-review
+@@ original transfer output @@
+-The original target is the halved seed (a,b,c), so require C itself 4-full
++The original target is (alpha,beta,gamma)=(4ab,d^2,c^2), or (E^2,D^2,C^2).
++It suffices exactly that 4ab be 4-full and c,d (equivalently E,D,C for the
++appropriate leg) be powerful. Do not impose 4-fullness on the square root C.
+@@ integer Pythagorean seed translation @@
+-4ab 4-full automatically gives an integer E with E^2=4ab
++Additionally require ab square for the halved-seed/integer-triple translation.
++Counterexample to 4-full=>square: 4ab=2^7*3^4. This guard is not required for
++the raw squared original output.
+@@ P1 residual @@
+-A0 powerful and C 4-full (based on the wrong output map)
++A0 powerful and C powerful, yielding the actual output (E^2,D^2,C^2).
+@@ P2 factor splitting @@
+-Require each polynomial factor separately 4-full and treat gcd(A,L)=1
++Use the exact products: AL 4-full and oddpart(uvRS) 4-full. At (u,v)=(4,1),
++gcd(A,L)=3. At Pell index 13, v3(A)=3 and v3(L)=1, so only their product
++passes at 3; at index 26, v3(u)=3 combines with v3(S)=1.
+@@ P3 draft/final distinction @@
+-Judge the abandoned V=m^2*n^3 rename as the final P3 mechanism
++The draft rename reused an old m6 near miss and is rejected as novel structure.
++The final route instead imposes H=F^2, derives F^2+T^2=2S^4, and gives a new
++primitive square-cover identity 16mn(m^2-n^2)(m^2+n^2)^2+T^4=F^4.
++Its exact residual is Odd4(mn(m^2-n^2)) under the stated primitive guards.

@@ -1,0 +1,4 @@
+AUDIT_OK pure_1e18.log
+scope 1000000000000000000 1 all pairs 1273347729 raw 187 valid 0
+unique_bases_factored CacheInfo(hits=1461, misses=222, maxsize=None, currsize=222)
+sha256 79e1adf2cdce3fc5e1f2a81209f06d05866d53753072a423de7a59c33fce6226

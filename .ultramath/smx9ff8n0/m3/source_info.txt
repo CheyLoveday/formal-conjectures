@@ -1,0 +1,26 @@
+Retrieval date: 2026-12-04 (VM/project clock).
+Purpose: corroborating prior bounded-search lead only; no external catalogue was used for the c<=10^20 result.
+
+Repository: https://github.com/joaquimmj/erdos-939.git
+HEAD observed by `git ls-remote ... HEAD`: 4505d3af259251b352c483be1160163bf2b6ba40
+Host for git HEAD query: github.com
+Public README claim (source text, not assumed here): r=4 exhaustive c<=9e18, N=436945.
+Independent check against that text: this route's generator also returned N=436945 at that X.
+
+Downloaded files (all curl exits 0), host raw.githubusercontent.com:
+https://raw.githubusercontent.com/joaquimmj/erdos-939/main/README.md
+  5574 bytes; sha256 1747462dac6cd1ed026c54d0745988f373bbc05ffc97574158a970701f12d61a
+https://raw.githubusercontent.com/joaquimmj/erdos-939/main/search/rpow.py
+  sha256 4db17165aad4cb6732456ec81631c3b59215388817566b241fe8237909e6c0ce
+https://raw.githubusercontent.com/joaquimmj/erdos-939/main/search/search_r4.py
+  sha256 1b9b981366532a1172708228cc5b4669186a0f0a102a1340c485aa38d979febe
+https://raw.githubusercontent.com/joaquimmj/erdos-939/main/search/test_search_r4.py
+  sha256 14917b232e9c44d1d34dac3844d90a921c279cc724d30318646ae457f2142c84
+https://raw.githubusercontent.com/joaquimmj/erdos-939/main/REPORT.md
+  sha256 d9d8853fda8f7878857bcefd63589271d630ba0ca572df5fa200456bbd4eb3be
+
+Executed external implementation only at X=10^14: 21661 values, zero coprime solutions including a=1.
+See independent_public_1e14.{stdout,stderr}. This is a small corroboration, not a second 10^20 run.
+
+ABC@home Leiden files, big_triples, curated ABC tables: NOT_ACCESSED by m3 (outside this direct-search route); no rows or coverage claims made from them. Their failures/successes in other swarm directions are not imported as premises here.
+No source-download failures occurred in the five curl retrievals above. Search-engine and HTML exploratory reads are not inputs to the computation and are not preserved as evidence.

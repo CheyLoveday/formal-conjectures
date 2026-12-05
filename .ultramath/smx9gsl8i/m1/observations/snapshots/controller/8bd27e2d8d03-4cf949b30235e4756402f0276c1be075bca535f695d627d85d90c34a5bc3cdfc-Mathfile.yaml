@@ -1,0 +1,56 @@
+schema: snakemath/campaign-v2
+campaign: erdos939-six-plus-lean-r2
+claims:
+- lane: main
+  claim: integration/erdos939_six_plus_nonempty_lean
+  revision: 7b26148ba036235a8a73a99f060d580c9c7c70e6cdd21a564abdc554b245e53e
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 5400
+  total_seconds: 5400
+members:
+  statement.md:
+    bytes: 4667
+    sha256: 7b26148ba036235a8a73a99f060d580c9c7c70e6cdd21a564abdc554b245e53e
+research:
+  source:
+    owner: Erdos 939 r>=6 formal closure support
+    commit: 9f0e8b3aadd2773d3deaee11b9e820b7938ca681
+    path: FormalConjectures/ErdosProblems/939.lean
+    member: statement.md
+    sha256: 7b26148ba036235a8a73a99f060d580c9c7c70e6cdd21a564abdc554b245e53e
+  allocation:
+    id: v2-stress-control
+    authority_sha256: fba889fa647483b56ef53600604f72039e0b65dfbddb03f7aee28c1d247e09f9
+  cards:
+  - id: erdos939-six-plus-lean-r2
+    round: r2
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: Standalone Lean 4 source proving the exact r>=6 existence theorem
+      with compilation and axiom evidence
+    preservation: "Preserve the original Erdos939Sums Finset, cardinality r-2, positivity,\
+      \ joint coprimality, Nat.Full and r\u22656 guards; existence only."
+    method: Formalize the binomial-split construction through a direct mathematical
+      route and a reusable pinned Lean/mathlib bridge, with shadow semantic and axiom
+      review and read-only monitoring.
+    inputs:
+    - 7b26148ba036235a8a73a99f060d580c9c7c70e6cdd21a564abdc554b245e53e
+    conclusions:
+    - main
+    adverse: Reject list-as-Finset without distinctness, pairwise-coprime assumptions
+      not supplied by the source, sorryAx dependencies, target edits, examples substituted
+      for universal r, and uncompiled candidate claims.
+    stop: Stop at 5400 seconds, after one independently replayed exact proof, or at
+      a retained precise first mathematical or Lean blocker. No automatic retry.
+    reentry: Re-enter only at a named unresolved goal with materially new supplier
+      or construction evidence after reconciling this attempt.
+    return_contract: Standalone exact Lean candidate, derivation/discovery notes,
+      boundaries and adverse controls, actual compile/axiom logs, final hashes and
+      residual goals. No infinitude, r=4, admission or release claim.
+    seconds: 5400
+    parent: null

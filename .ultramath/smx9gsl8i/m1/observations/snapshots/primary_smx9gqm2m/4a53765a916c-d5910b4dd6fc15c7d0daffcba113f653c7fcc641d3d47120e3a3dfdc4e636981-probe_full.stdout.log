@@ -1,0 +1,2 @@
+probe_full.lean:3:7: error(lean.unknownIdentifier): Unknown constant `Nat.Full`
+probe_full.lean:4:7: error(lean.unknownIdentifier): Unknown constant `Finset.Coprime`

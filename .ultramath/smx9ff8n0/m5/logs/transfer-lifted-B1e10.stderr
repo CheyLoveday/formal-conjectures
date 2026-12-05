@@ -1,0 +1,8 @@
+generating 2-full through 20000000000
+2-full values=303309
+2-full flat-set bytes=4194304 load_numerator=303309 denominator=524288
+liftable summands=2345
+progress i=0/2345 pairs=2344 local=1020 c_hits=1 coprime_c_hits=1 witnesses=0
+progress i=1000/2345 pairs=1845844 local=234102 c_hits=103 coprime_c_hits=4 witnesses=0
+progress i=2000/2345 pairs=2689344 local=335523 c_hits=132 coprime_c_hits=4 witnesses=0
+DONE B=10000000000 sum_bound=20000000000 liftable_summands=2345 powerful=303309 unordered_distinct_pairs=2748340 local_survivors=342011 c_2full_hits_before_gcd=132 coprime_c_2full_hits=4 transfer_witness_seeds=0

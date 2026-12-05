@@ -1,0 +1,5 @@
+script_sha256=971243196451cdfa93d77e06cf7fab984f9ff17b9a3d91e52c53bd13b65a5a7c
+CONTROLS_PASS
+limit_s=100000000000000 odd_4full_count=5682
+odd_4full_min=1 odd_4full_max=99919525939093
+SEARCH_EXHAUSTED s_limit=100000000000000 unordered_s_d_pairs=16139721 coprime_s_d=8700106 uv_odd_parts_pass=0 f1_pass=0 f2_tested=0 witnesses=0 elapsed_seconds=6.154291

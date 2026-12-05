@@ -1,0 +1,3 @@
+# a b c=a+b d=b-a d_is_2full | coprime powerful-sum seeds, B=100000000
+1 8 9 7 0
+2401 10368 12769 7967 0

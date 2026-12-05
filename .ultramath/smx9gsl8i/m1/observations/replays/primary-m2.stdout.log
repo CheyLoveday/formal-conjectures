@@ -1,0 +1,107 @@
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:53:32: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:112:44: warning: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'leg_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'leg_factorization_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'full_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'leg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'diff_coprime_B' depends on axioms: [propext, Quot.sound]
+'diff_ne_leg' depends on axioms: [propext, Quot.sound]
+'choose_three_mul_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'split_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_range_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:195:67: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'splitCoeff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'splitCoeff_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sum_splitCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:289:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:291:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:280:14: warning: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'odd_binomial_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_binomial_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:344:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:357:38: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:357:51: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:372:33: warning: Variable name `hBq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:373:5: warning: Variable name `hVq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:408:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:419:53: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean:493:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'constructSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_pos_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_full_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos939.main (r : ℕ) : r ≥ 6 → (Erdos939.Erdos939Sums r).Nonempty
+def Erdos939.Erdos939Sums : ℕ → Set (Finset ℕ) :=
+fun r => {S | #S = r - 2 ∧ S.Coprime ∧ r.Full (∑ s ∈ S, s) ∧ ∀ s ∈ S, 0 < s ∧ r.Full s}
+'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]

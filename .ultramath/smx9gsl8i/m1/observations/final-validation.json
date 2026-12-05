@@ -1,0 +1,97 @@
+{
+  "observed_at": "2026-12-04T21:51:20.536615+00:00",
+  "state": "INDEPENDENTLY-RECHECKED",
+  "scope": "artifact and log consistency only; no proof judgment",
+  "chronology_lines": 1221,
+  "scanner_issue_counts": {
+    "READ_UNSTABLE_OR_DENIED": 0,
+    "TRANSCRIPT_PARSE_ERROR": 0,
+    "FILE_NOT_SEEN": 1,
+    "TRANSCRIPT_TRUNCATED_OR_REPLACED": 0,
+    "DENIED": 0
+  },
+  "scanner_issues": {
+    "READ_UNSTABLE_OR_DENIED": [],
+    "TRANSCRIPT_PARSE_ERROR": [],
+    "FILE_NOT_SEEN": [
+      {
+        "attempt": "um-80fb2cf3149d63ea436164c6951198fd3a9193b75465fef21f3a5cb5c7afdf0e",
+        "event": "FILE_NOT_SEEN",
+        "evidence_state": "OBSERVED",
+        "limitation": "May be deletion, rename, or scan error; no cause inferred.",
+        "observed_at": "2026-12-04T21:09:55.172611+00:00",
+        "observer": "smx9gsl8i/m1",
+        "source_key": "primary_smx9gqm2m:/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9gqm2m/m1/Split.olean.tmp.2182469"
+      }
+    ],
+    "TRANSCRIPT_TRUNCATED_OR_REPLACED": [],
+    "DENIED": []
+  },
+  "actual_ultramath_call_counts": {
+    ".ultramath/smx9gqm2m/transcripts/m1.jsonl": {
+      "ultramath_board": 16,
+      "ultramath_register": 1,
+      "ultramath_post": 5,
+      "ultramath_submit": 1
+    },
+    ".ultramath/smx9gqm2m/transcripts/m2.jsonl": {
+      "ultramath_board": 11,
+      "ultramath_register": 1,
+      "ultramath_post": 8,
+      "ultramath_submit": 1
+    },
+    ".ultramath/smx9gr36x/transcripts/m1.jsonl": {
+      "ultramath_board": 11,
+      "ultramath_register": 1,
+      "ultramath_post": 4
+    }
+  },
+  "replays": {
+    "primary-m1": {
+      "run": {
+        "label": "primary-m1",
+        "start": "2026-12-04T21:26:51.818201535Z",
+        "end": "2026-12-04T21:26:54.557959650Z",
+        "command": "lean observations/replays/primary-m1-c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0.lean",
+        "exit_status": 0,
+        "evidence_state": "INDEPENDENTLY-RECHECKED",
+        "scope": "direct Lean elaboration and printed axioms of hashed copy; no proof judgment, canonical import, or lifecycle decision"
+      },
+      "source_sha256_declared": "c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0",
+      "source_sha256_current": "c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0",
+      "copy_sha256": "c667db07ac64ede4ea9db64512e2b4bc013d851193e63b3721c246510f6117f0",
+      "manifest_exit_status": "0",
+      "main_axiom_lines": [
+        "'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "primary-m2": {
+      "run": {
+        "label": "primary-m2",
+        "start": "2026-12-04T21:26:54.574812951Z",
+        "end": "2026-12-04T21:26:57.595485962Z",
+        "command": "lean observations/replays/primary-m2-37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d.lean",
+        "exit_status": 0,
+        "evidence_state": "INDEPENDENTLY-RECHECKED",
+        "scope": "direct Lean elaboration and printed axioms of hashed copy; no proof judgment, canonical import, or lifecycle decision"
+      },
+      "source_sha256_declared": "37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d",
+      "source_sha256_current": "37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d",
+      "copy_sha256": "37b7c9efc53bfc69b48540cf856029a354f24634122321d24a8a6b760f4c366d",
+      "manifest_exit_status": "0",
+      "main_axiom_lines": [
+        "'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Erdos939.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  },
+  "controller_head": {
+    "event_hash": "3777ce9f50cd58cec533c45cd87e30b13fe8ec79405e0de2860ee2259943b7d6",
+    "log_sha256": "b063111e161390572d9c80601b44a6b1aa72dada41bc3ae6b58a5c6e571830d4",
+    "schema": "snakemath-ultramath/gate-head-v2",
+    "sequence": 4
+  },
+  "controller_event_log_sha256": "b063111e161390572d9c80601b44a6b1aa72dada41bc3ae6b58a5c6e571830d4",
+  "controller_final_snapshot_sha256": "f6ace4fe6e5125eca2b875538d870c549397aa3110e31d6f11c38e62fa13b076",
+  "observation_caveat": "Final scan/read is a point in time; later events unobserved."
+}

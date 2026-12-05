@@ -1,0 +1,130 @@
+{
+  "duplicate_diagnostic": "Primary rejects only adjacent duplicate rows; the nonadjacent same-c duplicate is accepted. Our independent full scan tracks all a within each c group and found zero duplicates in the real source.",
+  "own_count": 246653,
+  "own_sorted_set_sha256": "479e8bb8acfd37fa4e6529c3467f19aafa22bad5ae53bc5d9e45a59b4f356a1a",
+  "parser_controls": {
+    "adjacent_duplicate_row": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "duplicate row at 2"
+    },
+    "blank_line": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "invalid/blank/unterminated row 2: b'\\n'"
+    },
+    "c_above_bound": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "bad c,a domain at row 1: 1000000000000000001 1"
+    },
+    "c_equals_exclusive_bound": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "bad c,a domain at row 1: 1000000000000000000 1"
+    },
+    "c_just_below_bound": {
+      "accepted": true,
+      "rows": [
+        [
+          1,
+          999999999999999999,
+          1,
+          999999999999999998
+        ]
+      ]
+    },
+    "decreasing_c": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "c order failure at row 2"
+    },
+    "equal_legs": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "bad c,a domain at row 1: 8 4"
+    },
+    "extra_whitespace": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "invalid/blank/unterminated row 1: b'9  1\\n'"
+    },
+    "good_order_and_repeated_c": {
+      "accepted": true,
+      "rows": [
+        [
+          1,
+          9,
+          1,
+          8
+        ],
+        [
+          2,
+          32,
+          5,
+          27
+        ],
+        [
+          3,
+          81,
+          1,
+          80
+        ],
+        [
+          4,
+          81,
+          32,
+          49
+        ]
+      ]
+    },
+    "nonadjacent_duplicate_same_c": {
+      "accepted": true,
+      "rows": [
+        [
+          1,
+          9,
+          1,
+          8
+        ],
+        [
+          2,
+          9,
+          2,
+          7
+        ],
+        [
+          3,
+          9,
+          1,
+          8
+        ]
+      ]
+    },
+    "noncoprime": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "gcd failure at row 1"
+    },
+    "truncated_gzip": {
+      "accepted": false,
+      "exception": "EOFError"
+    },
+    "unterminated_final_row": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "invalid/blank/unterminated row 1: b'9 1'"
+    },
+    "zero_a": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "bad c,a domain at row 1: 9 0"
+    }
+  },
+  "primary_binary_path": "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smx9ff8n0/m1/full4_u64le.bin",
+  "primary_binary_sha256": "479e8bb8acfd37fa4e6529c3467f19aafa22bad5ae53bc5d9e45a59b4f356a1a",
+  "primary_count": 246653,
+  "representations_own": 513206,
+  "sets_exactly_equal": true,
+  "status": "PASS with exact duplicate-check limitation recorded"
+}

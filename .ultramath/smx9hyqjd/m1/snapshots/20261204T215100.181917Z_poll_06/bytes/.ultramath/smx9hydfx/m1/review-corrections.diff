@@ -1,0 +1,22 @@
+--- primary-or-initial-claims (untrusted review text; no source file edited)
++++ independently-corrected-review-conditions
+@@ transfer prerequisites @@
+-0<a<b, gcd(a,b)=1, opposite parity; 4ab 4-full; c,d powerful
++0<a<b, gcd(a,b)=1, opposite parity; 4ab 4-full; ab square; c,d powerful
+@@ 4-full/square inference @@
+-4ab is 4-full, so E=2*sqrt(ab) is automatically integral
++Require ab square explicitly. Counterexample: 4ab=2^7*3^4 is 4-full nonsquare.
+@@ P1 original-target residual @@
+-A0 powerful and C powerful
++A0 powerful and C 4-full
+@@ P3 coprimality transport @@
+-A,d coprime 4-full imply gcd(A*U^4,d)=1
++Also require gcd(U,d)=1; keep positivity and distinctness as explicit guards
+@@ P3 mixed-equation novelty @@
+-m^4*n^6-A*U^4=d is a new coupled mixed-exponent mechanism
++This is old V^2-A*U^4=d plus the universal powerful-V representation V=m^2*n^3.
++The same (A,d,U,V)=(128,2401,3,113) occurs in the old m6 replay reject log.
+@@ P2 sixth-power residual split weights @@
+-Make all remaining polynomial factors separately 4-full
++Use the exact odd-part criterion. At 3, v_3(K)=1 when 3|u and v_3(H)=1 when 3|v;
++the contributions combine with uv, requiring the corresponding 3-adic exponent >=3.

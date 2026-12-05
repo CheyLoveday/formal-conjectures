@@ -1,0 +1,4 @@
+AUDIT_OK weighted_1e18_k256.log
+scope 1000000000000000000 256 perm456 pairs 2106833370 raw 526 valid 0
+unique_bases_factored CacheInfo(hits=4654, misses=80, maxsize=None, currsize=80)
+sha256 3e8cf7fe1893486f989d796ce46decc4872c0cbb910f2e974c7cf73959a1abee

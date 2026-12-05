@@ -1,0 +1,3 @@
+../../smx9gqm2m/m2/Bridge.lean:12:def Erdos939Sums (r : ℕ) :=
+../../smx9gqm2m/m2/Bridge.lean:76:    (Erdos939.Erdos939Sums r).Nonempty := by
+../../smx9gqm2m/m2/probe_numeric.lean:3:#check Erdos939.Erdos939Sums

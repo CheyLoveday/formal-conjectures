@@ -1,0 +1,5 @@
+script_sha256=2a88a0d2bc90c73e872be86d12adcae27bdf605a2cfd3fd4f785aaaafb4607dd
+CONTROLS_PASS
+limit_s=1000000 odd_4full_count=35
+odd_4full_values=[1, 81, 243, 625, 729, 2187, 2401, 3125, 6561, 14641, 15625, 16807, 19683, 28561, 50625, 59049, 78125, 83521, 117649, 130321, 151875, 161051, 177147, 194481, 253125, 279841, 371293, 390625, 455625, 531441, 583443, 707281, 759375, 823543, 923521]
+SEARCH_EXHAUSTED s_limit=1000000 unordered_s_d_pairs=595 coprime_s_d=424 uv_odd_parts_pass=0 f1_pass=0 f2_tested=0 witnesses=0 elapsed_seconds=0.000145

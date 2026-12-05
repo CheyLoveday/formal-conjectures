@@ -1,0 +1,3 @@
+PREDICATE_CONTROLS positive [1, 16, 81, 3888] adverse [2, 4, 8, 432] triple (16, 81, 97)
+GENERATOR_EQUALITY bound 100000 4-full 57 reduced-kernels 41
+DUPLICATE_CONTROL 16 representations [(1, 2), (16, 1)]

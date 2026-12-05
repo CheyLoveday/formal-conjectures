@@ -1,0 +1,14 @@
+RECONSTRUCTED rows 49 unique_S 12
+REFINED 1 keys [(128, 1, 16), (2048, 1, 16), (10368, 1, 16), (32768, 1, 16), (165888, 1, 16), (307328, 1, 16), (524288, 1, 16)] Sbits 450 status ('REJECT_PRIME_VAL1', 107137)
+REFINED 2 keys [(128, 1, 20), (128, 923521, 20), (2048, 1, 20), (2048, 923521, 20), (10368, 1, 20), (10368, 923521, 20), (80000, 1, 20), (80000, 923521, 20), (165888, 1, 20), (165888, 923521, 20), (307328, 1, 20), (307328, 923521, 20)] Sbits 703 status ('REJECT_PRIME_VAL1', 2593)
+REFINED 3 keys [(729, 1, 18), (729, 2401, 18), (11664, 1, 18), (11664, 2401, 18), (59049, 1, 18), (59049, 2401, 18), (186624, 1, 18), (186624, 2401, 18), (455625, 1, 18), (455625, 2401, 18), (944784, 1, 18), (944784, 2401, 18)] Sbits 831 status ('REJECT_PRIME_VAL1', 1201)
+REFINED 4 keys [(3125, 1, 20), (50000, 1, 20), (253125, 1, 20), (800000, 1, 20)] Sbits 1295 status ('REJECT_PRIME_VAL1', 25601)
+REFINED 5 keys [(23328, 1, 12), (373248, 1, 12)] Sbits 594 status ('REJECT_PRIME_VAL1', 4513)
+REFINED 6 keys [(23328, 1, 18), (23328, 2401, 18), (373248, 1, 18), (373248, 2401, 18)] Sbits 1337 status ('REJECT_PRIME_VAL1', 1201)
+REFINED 7 keys [(78125, 1, 20)] Sbits 2875 status ('REJECT_PRIME_VAL1', 25601)
+REFINED 8 keys [(200000, 1, 20)] Sbits 734 status ('REJECT_PRIME_VAL1', 2767)
+REFINED 9 keys [(279936, 1, 12)] Sbits 732 status ('REJECT_PRIME_VAL1', 11329)
+REFINED 10 keys [(400000, 1, 20)] Sbits 1479 status ('REJECT_PRIME_VAL1', 3823)
+REFINED 11 keys [(1000000, 1, 10), (1000000, 2401, 10), (1000000, 923521, 10)] Sbits 548 status ('REJECT_PRIME_VAL1', 25601)
+REFINED 12 keys [(1000000, 1, 20)] Sbits 2193 status ('REJECT_PRIME_VAL1', 51521)
+DONE {'reject_prime_val1': 12, 'accept_squareful': 0, 'factor_completed_reject': 0, 'factor_completed_accept': 0, 'timeout': 0, 'unresolved': 0} elapsed 0.010161638259887695

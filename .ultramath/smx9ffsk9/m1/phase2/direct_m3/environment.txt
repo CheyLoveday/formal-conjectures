@@ -1,0 +1,4 @@
+Python 3.12.14
+g++ (conda-forge gcc 16.2.0-7) 16.2.0
+x86_64
+available_cpus=4

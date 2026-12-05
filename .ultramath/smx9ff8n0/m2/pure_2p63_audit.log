@@ -1,0 +1,4 @@
+AUDIT_OK pure_2p63.log
+scope 9223372036854775807 1 all pairs 3727122187 raw 237 valid 0
+unique_bases_factored CacheInfo(hits=1840, misses=293, maxsize=None, currsize=293)
+sha256 49ac09284af547fee6f75f7e407327d11fbe3f935c9806e14d9e861b192be450

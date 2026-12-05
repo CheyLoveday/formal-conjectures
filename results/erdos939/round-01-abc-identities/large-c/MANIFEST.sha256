@@ -1,0 +1,8 @@
+0deaf2df931f691d9e5c2befa07d7e24bc0a417b7343995c49adfeb172e61fdb  results/erdos939/round-01-abc-identities/large-c/primary_scan.py
+d1802581a105ea22682821009feceea4b5ac7e9811be3563bbcd1a81b76a4577  results/erdos939/round-01-abc-identities/large-c/independent_replay.py
+d87dd370e5079e0d582a6d5d9242ee99090f987c665c238a246f6f26c9a57dc3  results/erdos939/round-01-abc-identities/large-c/primary-full4-u64le.bin
+d87dd370e5079e0d582a6d5d9242ee99090f987c665c238a246f6f26c9a57dc3  results/erdos939/round-01-abc-identities/large-c/replay-full4-u64le.bin
+c69bde1f5023034f5df118a1907aabd63e5c97e7fe9de4fcacc974782ca98cb1  results/erdos939/round-01-abc-identities/large-c/primary-report.json
+97301f333b661cb641d7b0358cf125babb4eabc229be9fcbd6d94c01b90bc6a8  results/erdos939/round-01-abc-identities/large-c/replay-report.json
+a9e01e3a6fbe2b706c9181c80ebaad6eb39ba212866fce387e1dc121a042b422  results/erdos939/round-01-abc-identities/large-c/comparison.json
+a7e6b9c755a156f44407fb944d425faf688e9a1398ca66015f8ca6afd0979c2b  results/erdos939/round-01-abc-identities/data/big_triples.gz

@@ -1,0 +1,99 @@
+--- candidate-review/m1/pkg/Package.lean	2026-12-04 21:10:52.425122777 +0000
++++ candidate-review/m1/pkg-v2/Package.lean	2026-12-04 21:14:12.563236018 +0000
+@@ -157,7 +157,95 @@
+     sum_image hUinj, sum_splitLegs hr ht hVinj]
+   have he := Finset.sum_erase_add (oddIndices r) (unsplitLeg r q B) h3
+   rw [mainIndices, he]
+-  exact odd_binomial_nat (q ^ r) (B ^ r) r hYX
++  exact (odd_binomial_nat (q ^ r) (B ^ r) r hYX).symm
++
++lemma mem_constructSet {r t q B a : ℕ} :
++    a ∈ constructSet r t q B ↔ a = (q ^ r - B ^ r) ^ r ∨
++      (∃ j ∈ mainIndices r, unsplitLeg r q B j = a) ∨
++      (∃ i ∈ range t, splitLeg r t q B i = a) := by
++  simp [constructSet]
++
++lemma constructSet_coprime {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
++    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
++    (hUB : ∀ j, j ≤ r → 2 * r.choose j ∣ B) :
++    (constructSet r t q B).Coprime := by
++  have hr0 : 0 < r := by omega
++  have hYX : B ^ r ≤ q ^ r := Nat.pow_le_pow_left hBq.le r
++  have hqnotB : ¬ q ∣ B := nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq
++  have hqcop : q.Coprime B := hq.coprime_iff_not_dvd.mpr hqnotB
++  apply Nat.eq_one_iff_not_exists_prime_dvd.mpr
++  intro p hp hpg
++  apply hp.ne_one
++  apply Nat.dvd_one.mp
++  rw [← hqcop]
++  have hDmem : (q ^ r - B ^ r) ^ r ∈ constructSet r t q B := by
++    rw [mem_constructSet]
++    exact Or.inl rfl
++  have h1mem : unsplitLeg r q B 1 ∈ constructSet r t q B := by
++    rw [mem_constructSet]
++    exact Or.inr (Or.inl ⟨1, mainIndices_mem_iff.mpr ⟨by decide, by omega, by decide⟩, rfl⟩)
++  have hpD : p ∣ (q ^ r - B ^ r) ^ r := hpg.trans (Finset.gcd_dvd hDmem)
++  have hpU : p ∣ unsplitLeg r q B 1 := hpg.trans (Finset.gcd_dvd h1mem)
++  have hpbase : p ∣ q ^ r - B ^ r := hp.dvd_of_dvd_pow hpD
++  have hpq_or_hpB : p ∣ q ∨ p ∣ B := by
++    unfold unsplitLeg leg at hpU
++    rcases hp.dvd_mul.mp hpU with h | h
++    · rcases hp.dvd_mul.mp h with h | h
++      · exact Or.inr (h.trans (hUB 1 (by omega)))
++      · exact Or.inl (hp.dvd_of_dvd_pow (hp.dvd_of_dvd_pow h))
++    · exact Or.inr (hp.dvd_of_dvd_pow (hp.dvd_of_dvd_pow h))
++  have hpq : p ∣ q := by
++    rcases hpq_or_hpB with hpq | hpB
++    · exact hpq
++    · have hpBp : p ∣ B ^ r := hpB.trans (dvd_pow_self B hr0.ne')
++      have hsum := (Nat.dvd_add_iff_left hpBp).mp hpbase
++      rw [Nat.sub_add_cancel hYX] at hsum
++      exact hp.dvd_of_dvd_pow hsum
++  have hpB : p ∣ B := by
++    have hpqp : p ∣ q ^ r := hpq.trans (dvd_pow_self q hr0.ne')
++    have hsum : p ∣ (q ^ r - B ^ r) + B ^ r := by
++      rw [Nat.sub_add_cancel hYX]
++      exact hpqp
++    have hpBp : p ∣ B ^ r := (Nat.dvd_add_iff_right hpbase).mpr hsum
++    exact hp.dvd_of_dvd_pow hpBp
++  exact Nat.dvd_gcd hpq hpB
++
++lemma constructSet_pos_full {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
++    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
++    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q)
++    (hVq : ∀ i, i < t → splitCoeff r t i < q)
++    (hUB : ∀ j, j ≤ r → 2 * r.choose j ∣ B)
++    (hVB : ∀ i, i < t → splitCoeff r t i ∣ B) :
++    ∀ s ∈ constructSet r t q B, 0 < s ∧ r.Full s := by
++  have hr0 : 0 < r := by omega
++  have hqB : ¬ q ∣ B := nat_prime_not_dvd_of_pos_of_lt hq (by omega) hBq
++  have hYX : B ^ r < q ^ r := Nat.pow_lt_pow_left hBq hr0.ne'
++  intro s hs
++  rw [mem_constructSet] at hs
++  rcases hs with rfl | ⟨j, hj, rfl⟩ | ⟨i, hi, rfl⟩
++  · exact ⟨Nat.pow_pos (Nat.sub_pos_of_lt hYX), full_pow _ _ hr0.ne'⟩
++  · have hjr := le_of_mem_main hj
++    have hcp := choose_coeff_pos hjr
++    have hqc := nat_prime_not_dvd_of_pos_of_lt hq hcp (hUq j hjr)
++    exact ⟨leg_pos hq.pos (by omega) hcp,
++      leg_full hr0 (pos_of_mem_main hj) hjr hq (hUB j hjr) hqc hqB⟩
++  · have hit := mem_range.mp hi
++    have hcp := splitCoeff_pos hr ht hit
++    have hqc := nat_prime_not_dvd_of_pos_of_lt hq hcp (hVq i hit)
++    exact ⟨leg_pos hq.pos (by omega) hcp,
++      leg_full hr0 (by decide) (by omega) hq (hVB i hit) hqc hqB⟩
++
++lemma constructSet_full_sum {r t q B : ℕ} (hr : 6 ≤ r) (ht : t = r / 2 - 2)
++    (hq : q.Prime) (hB : 1 < B) (hBq : B < q)
++    (hUq : ∀ j, j ≤ r → 2 * r.choose j < q)
++    (hVq : ∀ i, i < t → splitCoeff r t i < q) :
++    r.Full (∑ s ∈ constructSet r t q B, s) := by
++  rw [constructSet_sum hr ht hq hB hBq hUq hVq (Nat.pow_le_pow_left hBq.le r)]
++  exact full_pow _ _ (by omega)
++
+ 
+ #print axioms constructSet_card
+ #print axioms constructSet_sum
++#print axioms constructSet_coprime
++#print axioms constructSet_pos_full
++#print axioms constructSet_full_sum

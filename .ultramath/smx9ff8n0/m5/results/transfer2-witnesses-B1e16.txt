@@ -1,0 +1,1 @@
+# a b c=a+b d=b-a | exact transfer-seed hits, B=10000000000000000

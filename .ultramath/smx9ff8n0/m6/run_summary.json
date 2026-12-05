@@ -1,0 +1,24 @@
+{
+  "bit_guard": 40000,
+  "claims": "Scoped negative computation only; no global nonexistence or finiteness claim.",
+  "coefficient_pairs": 2706,
+  "elapsed_seconds": 27.786414861679077,
+  "final_stats": {
+    "curves": 972,
+    "duplicate_ratio": 26840,
+    "gens_error": 0,
+    "rank1": 934,
+    "rank2": 38,
+    "raw_points": 53680,
+    "reject": 296,
+    "skip_bits": 0,
+    "trivial": 0,
+    "two_leg": 296,
+    "unresolved": 0,
+    "witness": 0
+  },
+  "scope": "A,B square/4-full pairs described in notes.md, A,B<=1000000; rank-1 k<=20, rank-2 coefficients |i|,|j|<=4 plus torsion",
+  "selected_positive_analytic_rank_pairs": 972,
+  "unique_ratios": 26840,
+  "witness_found": false
+}

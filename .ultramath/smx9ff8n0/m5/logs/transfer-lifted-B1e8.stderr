@@ -1,0 +1,6 @@
+generating 2-full through 200000000
+2-full values=29860
+2-full flat-set bytes=524288 load_numerator=29860 denominator=65536
+liftable summands=632
+progress i=0/632 pairs=631 local=270 c_hits=1 coprime_c_hits=1 witnesses=0
+DONE B=100000000 sum_bound=200000000 liftable_summands=632 powerful=29860 unordered_distinct_pairs=199396 local_survivors=26875 c_2full_hits_before_gcd=33 coprime_c_2full_hits=2 transfer_witness_seeds=0

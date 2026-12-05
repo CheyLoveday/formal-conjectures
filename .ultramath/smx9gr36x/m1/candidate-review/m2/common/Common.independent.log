@@ -1,0 +1,6 @@
+'Erdos939Common.modulus_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Common.one_lt_diff_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Common.coprime_diff_pow_term' depends on axioms: [propext, Quot.sound]
+'Erdos939Common.term_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Common.index_eq_of_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Common.coefficient_eq_of_same_index' depends on axioms: [propext, Classical.choice, Quot.sound]

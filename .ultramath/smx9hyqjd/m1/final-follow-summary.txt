@@ -1,0 +1,5 @@
+FOLLOW_UTC 2026-12-04T21:57:55.051157+00:00
+.ultramath/smx9hxdu7/transcripts/m1.jsonl line 102 offset 311152
+.ultramath/smx9hxdu7/transcripts/m2.jsonl line 88 offset 418190
+.ultramath/smx9hxdu7/transcripts/m3.jsonl line 116 offset 505635
+.ultramath/smx9hydfx/transcripts/m1.jsonl line 204 offset 933167

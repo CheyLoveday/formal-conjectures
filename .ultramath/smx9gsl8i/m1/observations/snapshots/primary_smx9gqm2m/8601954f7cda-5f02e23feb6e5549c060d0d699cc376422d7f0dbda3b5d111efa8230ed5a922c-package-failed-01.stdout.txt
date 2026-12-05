@@ -1,0 +1,152 @@
+Package.lean:19:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Package.lean:23:2: error: No goals to be solved
+Package.lean:40:40: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:41:40: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:42:27: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:57:39: error: failed to prove strict positivity, but it would be possible to prove nonnegativity if desired
+Package.lean:72:40: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:73:42: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:74:27: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:76:35: error: Application type mismatch: The argument
+  heq
+has type
+  splitLeg r t q B i = unsplitLeg r q B j
+but is expected to have type
+  leg ?m.155 q B (2 * r.choose j) ?m.160 = leg ?m.155 q B (splitCoeff r t i) ?m.161
+in the application
+  leg_factorization_inj hq (LT.lt.ne' (choose_coeff_pos hjr)) (LT.lt.ne' hcp) ?m.175 hqc hqd hqB heq
+Package.lean:64:46: error: unsolved goals
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUq : ∀ j ≤ r, 2 * r.choose j < q
+hVq : ∀ i < t, splitCoeff r t i < q
+j : ℕ
+hj : j ∈ mainIndices r
+ha : unsplitLeg r q B j ∈ image (unsplitLeg r q B) (mainIndices r)
+hb : unsplitLeg r q B j ∈ image (splitLeg r t q B) (range t)
+i : ℕ
+hi : i ∈ range t
+heq : splitLeg r t q B i = unsplitLeg r q B j
+hjr : j ≤ r
+hit : i < t
+hcp : 0 < splitCoeff r t i
+hqc : ¬q ∣ 2 * r.choose j
+hqd : ¬q ∣ splitCoeff r t i
+hqB : ¬q ∣ B
+⊢ False
+Package.lean:85:41: error: No goals to be solved
+Package.lean:87:8: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:89:68: error: Application type mismatch: The argument
+  heq
+has type
+  unsplitLeg r q B j = (q ^ r - B ^ r) ^ r
+but is expected to have type
+  (q ^ r - B ^ r) ^ r = leg r q B ?m.127 j
+in the application
+  diff_ne_leg ?m.129 (pos_of_mem_main hj) ?m.132 hcop heq
+Package.lean:82:70: error: unsolved goals
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+h : (q ^ r - B ^ r) ^ r ∈ image (unsplitLeg r q B) (mainIndices r)
+j : ℕ
+hj : j ∈ mainIndices r
+heq : unsplitLeg r q B j = (q ^ r - B ^ r) ^ r
+hYX : B ^ r ≤ q ^ r
+hqB : q.Coprime B
+hcop : ((q ^ r - B ^ r) ^ r).Coprime B
+⊢ False
+Package.lean:96:41: error: No goals to be solved
+Package.lean:98:8: error(lean.invalidField): Invalid field `not_dvd_of_pos_of_lt`: The environment does not contain `Irreducible.not_dvd_of_pos_of_lt`, so it is not possible to project the field `not_dvd_of_pos_of_lt` from an expression
+  hq
+of type `Irreducible q`
+Package.lean:100:67: error: Application type mismatch: The argument
+  heq
+has type
+  splitLeg r t q B i = (q ^ r - B ^ r) ^ r
+but is expected to have type
+  (q ^ r - B ^ r) ^ r = leg r q B ?m.127 3
+in the application
+  diff_ne_leg ?m.129 ?m.137 ?m.138 hcop heq
+Package.lean:93:64: error: unsolved goals
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+h : (q ^ r - B ^ r) ^ r ∈ image (splitLeg r t q B) (range t)
+i : ℕ
+hi : i ∈ range t
+heq : splitLeg r t q B i = (q ^ r - B ^ r) ^ r
+hYX : B ^ r ≤ q ^ r
+hqB : q.Coprime B
+hcop : ((q ^ r - B ^ r) ^ r).Coprime B
+⊢ False
+Package.lean:113:43: error(lean.unknownIdentifier): Unknown identifier `not_mem_union.mpr`
+Package.lean:106:43: error: unsolved goals
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUq : ∀ j ≤ r, 2 * r.choose j < q
+hVq : ∀ i < t, splitCoeff r t i < q
+hUinj : Set.InjOn (unsplitLeg r q B) ↑(mainIndices r)
+hVinj : Set.InjOn (splitLeg r t q B) ↑(range t)
+hdisj : Disjoint (image (unsplitLeg r q B) (mainIndices r)) (image (splitLeg r t q B) (range t))
+hDU : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r)
+hDV : (q ^ r - B ^ r) ^ r ∉ image (splitLeg r t q B) (range t)
+h3 : 3 ∈ oddIndices r
+⊢ #(insert ((q ^ r - B ^ r) ^ r) (image (unsplitLeg r q B) (mainIndices r) ∪ image (splitLeg r t q B) (range t))) =
+    r - 2
+Package.lean:144:32: error(lean.unknownIdentifier): Unknown identifier `not_mem_union.mpr`
+Package.lean:137:59: error: unsolved goals
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUq : ∀ j ≤ r, 2 * r.choose j < q
+hVq : ∀ i < t, splitCoeff r t i < q
+hYX : B ^ r ≤ q ^ r
+hUinj : Set.InjOn (unsplitLeg r q B) ↑(mainIndices r)
+hVinj : Set.InjOn (splitLeg r t q B) ↑(range t)
+hdisj : Disjoint (image (unsplitLeg r q B) (mainIndices r)) (image (splitLeg r t q B) (range t))
+hDU : (q ^ r - B ^ r) ^ r ∉ image (unsplitLeg r q B) (mainIndices r)
+hDV : (q ^ r - B ^ r) ^ r ∉ image (splitLeg r t q B) (range t)
+h3 : 3 ∈ oddIndices r
+⊢ ∑ a ∈ insert ((q ^ r - B ^ r) ^ r) (image (unsplitLeg r q B) (mainIndices r) ∪ image (splitLeg r t q B) (range t)),
+      a =
+    (q ^ r + B ^ r) ^ r
+'constructSet_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'constructSet_sum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

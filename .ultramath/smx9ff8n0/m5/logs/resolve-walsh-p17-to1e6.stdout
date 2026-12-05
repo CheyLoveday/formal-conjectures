@@ -1,0 +1,6 @@
+results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt 0 UNRESOLVED_NO_BAD_PRIME_TO_BOUND elapsed 1.845869541168213
+results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt 1 CERTIFIED_NOT_4FULL elapsed 1.8540139198303223
+results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt 2 CERTIFIED_NOT_4FULL elapsed 1.8821029663085938
+results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt 3 UNRESOLVED_NO_BAD_PRIME_TO_BOUND elapsed 3.8277342319488525
+results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt 4 CERTIFIED_NOT_4FULL elapsed 5.010951519012451
+DONE {'bad': 3, 'unresolved': 2, 'possible_full': 0} output results/walsh-transfer-candidates-p17-k1-resolved-to-1000000.txt

@@ -1,0 +1,44 @@
+$ sha256sum semantic-checklist.md | tee semantic-checklist.sha256
+$ pwd
+$ lean numeric_import_control.lean 2>&1 | tee numeric_import_control.log
+$ ls -ld ../../.. ../../../.lake/build/lib/lean ../../../.lake/build/lib/lean/FormalConjectures/ErdosProblems/939.olean
+$ ls -la ../../..
+$ rg --files ../../.. -g lean-toolchain -g lakefile.lean -g lakefile.toml -g FormalConjecturesUtil.lean
+$ ls -la ../../../.lake; ls -la ../../../.lake/build; rg --files ../../../.lake/build -g 939.olean -g FormalConjecturesUtil.olean
+$ lake --help
+$ ls -la ../../../.lake/packages; cat ../../../lean-toolchain; lean --version
+$ rg -n "def Full|abbrev Full|class Full" /opt/mathlib/Mathlib ../../../FormalConjecturesForMathlib ../../../FormalConjecturesUtil
+$ rg -n "def Coprime" /opt/mathlib/Mathlib/Data/Finset /opt/mathlib/Mathlib
+$ rg -n "Coprime" ../../../FormalConjecturesForMathlib/Data/Finset ../../../FormalConjecturesForMathlib /opt/mathlib/Mathlib/Data/Finset -g "*.lean"
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean -o numeric-build/FormalConjecturesForMathlib/Data/Nat/Full.olean ../../../FormalConjecturesForMathlib/Data/Nat/Full.lean 2>&1 | tee numeric-full-build.log
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean -o numeric-build/FormalConjecturesForMathlib/Data/Nat/Full.olean FormalConjecturesForMathlib/Data/Nat/Full.lean 2>&1 | tee numeric-full-build-copy.log
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean -o numeric-build/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.olean FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean 2>&1 | tee numeric-finset-coprime-build-copy.log
+$ ls -la ../../../.lake/packages/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/Nat; ls -la /opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/Nat; rg --files /opt/mathlib/.lake/packages/batteries/Batteries -g "*Gcd*"
+$ ls /opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Data/Nat; rg --files /opt/mathlib/.lake/packages/batteries/Batteries -g "*Gcd*"; rg -n "Batteries.Data.Nat.Gcd" /opt/mathlib/.lake/packages/batteries/Batteries
+$ diff -u ../../../FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean > numeric-finset-coprime-adapter.diff || test $? = 1
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean -o numeric-build/FormalConjecturesForMathlib/Data/Nat/Prime/Finset.olean FormalConjecturesForMathlib/Data/Nat/Prime/Finset.lean 2>&1 | tee numeric-finset-coprime-build-adapter.log
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean api_controls.lean 2>&1 | tee api_controls.log
+$ LEAN_PATH="$PWD/numeric-build:$LEAN_PATH" lean adverse_duplicate_control.lean 2>&1 | tee adverse_duplicate_control.log; capture Lean exit; test "$st" -ne 0
+$ sha256sum ../../smx9gqm2m/m2/*.lean; diff each against candidate-review/m2 copy
+$ rg -n target/sorry/axiom markers in current candidate sources
+$ lean candidate-review/m2/Bridge.lean 2>&1 | tee candidate-review/m2/Bridge.independent.log
+$ rg -n "exists.*prime|prime.*exists" /opt/mathlib/Mathlib/Data/Nat/Prime/Basic.lean /opt/mathlib/Mathlib/NumberTheory -g "*.lean"
+$ lean boundary_and_q_controls.lean 2>&1 | tee boundary_and_q_controls.log
+$ hash and diff newly arrived m1/m2 Lean artifacts
+$ lean candidate-review/m1/OddIdentity.lean 2>&1 | tee candidate-review/m1/OddIdentity.independent.log
+$ lean candidate-review/m2/Index.lean 2>&1 | tee candidate-review/m2/Index.independent.log
+$ sha256sum ../../smx9gqm2m/m2/Index.lean candidate-review/m2/Index.lean
+$ lean candidate-review/m2/Index.v2.lean 2>&1 | tee candidate-review/m2/Index.v2.independent.log
+$ cp Index.v2.lean Index.replay.lean; append independent odd/parity replay declarations
+$ lean candidate-review/m2/Index.replay.lean 2>&1 | tee candidate-review/m2/Index.replay.log
+$ rg -n target and forbidden markers ../../smx9gqm2m/m1 ../../smx9gqm2m/m2 -g "*.lean"
+$ lean candidate-review/m2/Bridge.v2.lean 2>&1 | tee candidate-review/m2/Bridge.v2.independent.log
+$ lean candidate-review/m1/Split.v1.lean 2>&1 | tee candidate-review/m1/Split.v1.independent.log
+$ lean candidate-review/m2/Split.v1.lean 2>&1 | tee candidate-review/m2/Split.v1.independent.log
+$ current candidate Lean files and target-marker scan
+$ lean candidate-review/m1/Guards.v1.lean 2>&1 | tee candidate-review/m1/Guards.v1.independent.log
+$ copied successful m1 Split/OddIdentity snapshots for appended candidate-specific r6-both-parity controls
+$ lean candidate-review/m1/Split.replay.lean 2>&1 | tee candidate-review/m1/Split.replay.log
+$ lean candidate-review/m1/OddIdentity.replay.lean 2>&1 | tee candidate-review/m1/OddIdentity.replay.log
+$ sleep 90; date -u; rescan candidate Lean filenames, target markers, and main hashes
+$ locate Package helper definitions; snapshot Package and dependency hashes; inspect m2 Common independently next

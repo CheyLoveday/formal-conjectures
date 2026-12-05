@@ -1,0 +1,19 @@
+Nat.Coprime.mul_right {k m n : ℕ} (H1 : k.Coprime m) (H2 : k.Coprime n) : k.Coprime (m * n)
+Nat.Coprime.mul_left {m k n : ℕ} (H1 : m.Coprime k) (H2 : n.Coprime k) : (m * n).Coprime k
+Nat.Coprime.pow {k l : ℕ} (m n : ℕ) (H1 : k.Coprime l) : (k ^ m).Coprime (l ^ n)
+Nat.Coprime.pow_left {m k : ℕ} (n : ℕ) (H1 : m.Coprime k) : (m ^ n).Coprime k
+Nat.Coprime.pow_right {k m : ℕ} (n : ℕ) (H1 : k.Coprime m) : k.Coprime (m ^ n)
+Nat.coprime_sub_self_left {m n : ℕ} (h : m ≤ n) : (n - m).Coprime m ↔ n.Coprime m
+Nat.coprime_sub_self_right {m n : ℕ} (h : m ≤ n) : m.Coprime (n - m) ↔ m.Coprime n
+Nat.coprime_self_sub_left {m n : ℕ} (h : m ≤ n) : (n - m).Coprime n ↔ m.Coprime n
+Nat.coprime_self_sub_right {m n : ℕ} (h : m ≤ n) : n.Coprime (n - m) ↔ n.Coprime m
+Nat.Coprime.of_dvd_right {a b₁ b₂ : ℕ} (hb : b₁ ∣ b₂) (h : a.Coprime b₂) : a.Coprime b₁
+probe_coprime.lean:13:7: error(lean.unknownIdentifier): Unknown constant `Nat.pow_sub_pow_factor`
+Nat.sub_dvd_pow_sub_pow (x y n : ℕ) : x - y ∣ x ^ n - y ^ n
+probe_coprime.lean:15:7: error(lean.unknownIdentifier): Unknown identifier `pow_sub_pow_factor`
+Nat.exists_infinite_primes (n : ℕ) : ∃ p, n ≤ p ∧ Nat.Prime p
+Finset.prod_pos.{u_1, u_2} {ι : Type u_1} {R : Type u_2} [CommMonoidWithZero R] [PartialOrder R] [ZeroLEOneClass R]
+  [PosMulStrictMono R] [Nontrivial R] {f : ι → R} {s : Finset ι} (h0 : ∀ i ∈ s, 0 < f i) : 0 < ∏ i ∈ s, f i
+Finset.dvd_prod_of_mem.{u_1, u_2} {ι : Type u_1} {M : Type u_2} [CommMonoid M] (f : ι → M) {a : ι} {s : Finset ι}
+  (ha : a ∈ s) : f a ∣ ∏ i ∈ s, f i
+Nat.le_of_dvd {m n : ℕ} (h : 0 < n) : m ∣ n → m ≤ n

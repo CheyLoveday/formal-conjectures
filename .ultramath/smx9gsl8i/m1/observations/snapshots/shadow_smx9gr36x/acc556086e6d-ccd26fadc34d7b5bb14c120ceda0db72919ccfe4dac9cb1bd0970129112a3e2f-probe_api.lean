@@ -1,0 +1,19 @@
+import Mathlib
+
+#check Nat.primeFactors_mul
+#check Nat.primeFactors_pow
+#check Nat.factorization_mul
+#check Nat.factorization_pow
+#check Nat.factorization_pow_self
+#check Nat.factorization_eq_zero_of_not_dvd
+#check Nat.Coprime
+#check Nat.coprime_primes
+#check Nat.Prime.coprime_iff_not_dvd
+#check Finset.gcd_insert
+#check Finset.gcd_singleton
+#check Nat.dvd_gcd
+#check Nat.gcd_dvd_left
+#check Nat.exists_prime_gt
+#check Finset.card_image_iff
+#check Finset.card_image_of_injective
+#check Finset.sum_image

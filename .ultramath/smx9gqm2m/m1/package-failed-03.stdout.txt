@@ -1,0 +1,74 @@
+Package.lean:19:20: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [oddIndices]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Package.lean:32:38: warning: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:32:51: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:47:33: warning: Variable name `hBq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hBq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:48:5: warning: Variable name `hVq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:83:55: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:94:53: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Package.lean:178:2: error: Tactic `apply` failed: could not unify the type of `Nat.Prime.ne_one hp`
+  p ≠ 1
+with the goal
+  ¬p ∣ (constructSet r t q B).gcd id
+
+r t q B : ℕ
+hr : 6 ≤ r
+ht : t = r / 2 - 2
+hq : Nat.Prime q
+hB : 1 < B
+hBq : B < q
+hUB : ∀ j ≤ r, 2 * r.choose j ∣ B
+hr0 : 0 < r
+hYX : B ^ r ≤ q ^ r
+hqnotB : ¬q ∣ B
+hqcop : q.Coprime B
+p : ℕ
+hp : Nat.Prime p
+⊢ ¬p ∣ (constructSet r t q B).gcd id
+Package.lean:224:11: error: Function expected at
+  Nat.pow_pos (Nat.sub_pos_of_lt hYX)
+but this term has type
+  0 < (q ^ r - B ^ r) ^ ?m.196
+
+Note: Expected a function because this term is being applied to the argument
+  r
+'constructSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'constructSet_coprime' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'constructSet_pos_full' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'constructSet_full_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

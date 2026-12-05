@@ -1,0 +1,16 @@
+import Mathlib
+#check Nat.dvd_sub
+#check Nat.dvd_sub_mod
+#check Nat.dvd_add_iff_left
+#check Nat.dvd_add_iff_right
+#check dvd_add_iff_left
+#check dvd_add_iff_right
+#check Nat.dvd_add_self_left
+#check Nat.dvd_add_self_right
+#check Nat.pow_lt_pow_left
+#check Nat.pow_le_pow_left
+#check Finset.mem_union
+#check Finset.not_mem_union
+#check Nat.Coprime
+#check Nat.prime_dvd_prime_iff_eq
+#check Nat.Prime.coprime_iff_not_dvd

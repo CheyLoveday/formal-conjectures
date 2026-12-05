@@ -1,0 +1,725 @@
+Radicals in arithmetic
+Palenstijn, W.J.
+
+
+
+
+Citation
+Palenstijn, W. J. (2014, May 22). Radicals in arithmetic. Retrieved from
+https://hdl.handle.net/1887/25833
+
+
+Version:             Corrected Publisher’s Version
+                     Licence agreement concerning inclusion of doctoral thesis in the
+License:
+                     Institutional Repository of the University of Leiden
+Downloaded from:     https://hdl.handle.net/1887/25833
+
+
+Note: To cite this publication please use the final published version (if applicable).
+                                       Cover Page
+
+
+
+
+The handle http://hdl.handle.net/1887/25833 holds various files of this Leiden University
+dissertation
+
+Author: Palenstijn, Willem Jan
+Title: Radicals in Arithmetic
+Issue Date: 2014-05-22
+Chapter 7
+
+Enumerating ABC triples
+
+7.1     Introduction
+The radical rad(n) of a positive integer n is defined to be the product of the prime
+numbers dividing n. We say that positive integers a, b, c form an ABC triple if they
+satisfy the following conditions:
+   • a + b = c;
+   • a ≤ b;
+   • gcd(a, b, c) = 1, and
+   • rad(abc) < c
+    The two smallest examples of ABC triples are 1 + 8 = 9 and 5 + 27 = 32, with
+radicals 2 · 3 = 6 and 2 · 3 · 5 = 30 respectively. There are in fact infinitely many
+ABC triples. For example, for every positive integer n, the sum 1 + (64n − 1) = 26n
+defines an ABC triple since 9 divides (64n − 1) and we have rad((64n − 1)26n ) ≤
+2    n          6n
+3 (64 − 1) ≤ 2 .
+    The quality q(a, b, c) of an ABC triple is defined as
+
+                                               log(c)
+                             q(a, b, c) =                .
+                                           log(rad(abc))
+    By the fourth condition for ABC triples, this quality is always greater than 1.
+    The famous ABC conjecture [33] proposed by Masser and Oesterlé in 1985 states
+that the limsup of the quality of all ABC triples is equal to 1.
+    Over the years, it has become popular to search for triples with high quality
+[26, 29]. The current record is held by the triple 2 + 310 · 109 = 235 with quality
+approximately 1.630, found by Eric Reyssat in 1987.
+    In this chapter, we report results of the project ABC@home, a distributed com-
+puting project built on the BOINC platform [1], for which many people worldwide
+contributed computing resources to enumerate all ABC triples with c < 1018 .
+
+                                            93
+94                                             Chapter 7. Enumerating ABC triples
+
+
+    In Section 7.2 we derive an upper bound for the number of such ABC triples, and
+in Section 7.3 we give the algorithm used by ABC@home to perform the enumeration.
+After that, in Section 7.4 we describe a number of algorithmic implementation details
+to accelerate the process, and finally Section 7.5 contains an overview of the produced
+data.
+    Related efforts have previously been made. In 1993, Elkies and Kanapka used
+a similar, but unpublished, algorithm to enumerate all ABC triples below 232 with
+quality above 1.2. Their results are no longer available from their original location,
+but are mirrored at http://www.abcathome.com/Elkies1993/.
+    In 2007, Jeroen Demeyer computed all ABC triples with c ≤ 267 ≈ 1.4 · 1020
+and quality at least 1.4 (see [11]). His results have been incorporated into the
+tables of known ABC triples with quality at least 1.4 maintained by Nitaj [26] and
+de Smit [29].
+
+
+7.2       Bounds
+In this section we derive an upper bound for the number of ABC triples.
+
+Theorem 7.1. For every ε > 0, the number of ABC triples a + b = c with c < N
+is O(N 2/3+ε ).
+
+     The main ingredient of the proof is the following theorem.
+
+Theorem 7.2. Let α be a real number with 0 < α ≤ 1. Then for every ε > 0, the
+number X(N, α) of positive integers x < N with rad(x) < N α is O(N α+ε ).
+
+Proof. This is Theorem 12 from section II.1 in [34]
+
+
+Corollary 7.3. Let α be a real number with 0 < α ≤ 1. Then for every ε > 0, the
+number Y (N, α) of pairs of coprime positive integers x, y < N with rad(xy) < N α
+is O(N α+ε ).
+
+Proof. Let ε > 0 be an arbitrary positive real number.
+   Let S be a positive integer, and k an integer with 0 < k ≤ S. Define the set Rk
+to be
+
+                       
+                   Rk = x, y ∈ Z≥1 :       x, y < N ;
+                                           x, y coprime;
+                                                          S−k+1
+                                           rad(x) < N α     S     ;
+                                                         k
+                                                        αS
+                                           rad(y) < N                 .
+
+     In log rad(x), log rad(y) space, we can depict Rk as the following rectangle.
+7.2. Bounds                                                                          95
+
+                       log rad(x)
+                         log N
+
+
+                               α
+                       α S−k+1
+                           S
+
+
+
+
+                                         α Sk           α   log rad(y)
+                                                              log N
+
+
+   By using Theorem 7.2 twice, for x and y separately, we can for every δ > 0 bound
+the order of Rk from above by
+                                    S−k+1        k                 1
+                   #Rk = O(N α S +δ N α S +δ ) = O(N α+ S +2δ ).
+                    S
+    Since the union 0<k≤S Rk covers the set we are counting in this Corollary, we
+                                  1
+find Y (N, α) ≤ S · #Rk = O(N α+ S +2δ ).
+    This holds for every δ > 0 and S, so we can choose them such that S1 + 2δ < ε
+to complete the proof.
+   It is often convenient to sort the integers in an ABC triple by radical rather than
+by size. We use the following notation for that purpose.
+Definition 7.4. If a + b = c is a triple of positive integers, let (x, y, z) be a permu-
+tation of (a, b, c) such that
+
+                               rad(x) ≤ rad(y) ≤ rad(z).
+
+   We then define x(a, b, c) = x, y(a, b, c) = y and z(a, b, c) = z.
+Proof of Theorem 7.1. Let a + b = c be an ABC triple with c < N . For brevity, we
+write x = x(a, b, c), y = y(a, b, c) and z = z(a, b, c).
+   We have rad(xy) < rad(xz) < rad(yz), so we can derive
+
+                        rad(xy)3     <      rad(xy)rad(xz)rad(yz)
+                                     =      rad(xyz)2 < c2 < N 2 .
+
+We conclude rad(xy) < N 2/3 .
+   Given any two coprime positive integers x, y, there are at most 2 ABC triples
+({x, y, x + y}, {x, y, |x − y|}) that could correspond to this pair x, y, so we get an
+upper bound
+
+#{ABC triples a + b = c < N } ≤ 2#{x, y ∈ Z≥1 : x, y < N and rad(xy) < N 2/3 }.
+
+   The theorem now immediately follows from Corollary 7.3.
+96                                                Chapter 7. Enumerating ABC triples
+
+
+Lower bound
+The following theorem by Sander Dahmen provides an asymptotic lower bound
+for the number of ABC triples. It builds on earlier results and methods from
+van Frankenhuysen [14] and Stewart and Tijdeman [33].
+Theorem 7.5 (S. Dahmen, [10]). For every ε > 0 and N large enough, the number
+of ABC triples a + b = c with c < N is at least exp((log N )1/2−ε ).
+
+
+7.3        Enumeration algorithm
+Here we describe the main enumeration algorithm used in the ABC@home project.
+    The speed of the algorithm we give below is not asymptotically optimal. One
+could instead enumerate every potential triple and execute a sub-exponential time
+factoring algorithm such as the Quadratic Sieve, or heuristically the General Number
+Field Sieve [27], to obtain a run time of O(N 2/3+ε ) as a consequence of Theorem 7.1.
+    However, in the search range that is currently feasible, the integers to be consid-
+ered are small enough that they can be factored much more efficiently using different
+methods. The algorithm from this section does this using a combination of sieving
+small factors in blocks of numbers simultaneously, and basic trial division.
+Proposition 7.6. For positive integers a and b, the following algorithm enumerates
+all squarefree integers x satisfying a ≤ x < b in factored form.
+Algorithm 7.7.
+     1. Create a list of integers r(n) for a ≤ n < b, initialized to r(n) = 1.
+     2. Create a list of sets P (n) for a ≤ n < b, initialized to P (n) = ∅.
+     3. Loop over all primes p with p2 < b:
+         (a) For all n ≡ 0 mod p and a ≤ n < b:
+               i. Multiply r(n) with p.
+              ii. Add p to P (n).
+         (b) For all n ≡ 0 mod p2 and a ≤ n < b:
+               i. Set r(n) = 0.
+     4. Loop over all n with a ≤ n < b and r(n) 6= 0:
+         (a) If r(n) 6= n, add n/r(n) to P (n).
+         (b) Return the squarefree integer r(n) with its prime factors P (n).
+Proof. If an integer n < b is not squarefree, there is a prime p such that p2 | n. Since
+we then have p2 ≤ n < b, we set r(n) to 0 in step 3b. Conversely, if r(n) is 0, it can
+only have been set to 0 in this step, so n is divisible by the square of a prime. We
+conclude that this algorithm indeed returns all squarefree integers between a and b.
+7.3. Enumeration algorithm                                                            97
+
+
+    Finally, note that r(n) divides n, so the quantity q = n/r(n) added to the set
+P (n) in step 4a is an integer. In fact, q is prime since it has no prime divisors p with
+p2 ≤ n/r(n) ≤ n < b. This implies that P (n) indeed contains exactly the prime
+divisors of n = r(n) = rad(n).
+
+    Before we give the algorithm used to enumerate ABC triples, we first state and
+prove a number of elementary propositions that provide limits for steps in the algo-
+rithm.
+
+Proposition 7.8. Let n be a positive integer not divisible by primes p with p3 ≤ n.
+Then n is either the square of a prime or squarefree.
+
+Proof. Suppose that n is not squarefree and let q be a prime divisor of n with
+ordq (n) ≥ 2. Because we have q 3 > n, we then find that n/q 2 < n1/3 , so n/q 2 = 1
+and n is the square of a prime.
+
+Proposition 7.9. Let n > 1 be an integer not divisible by primes p < P . Then n
+is either a prime power or we have rad(n) > P 2 .
+
+Proof. If n has only one prime divisor, it is a prime power. Otherwise, since n is
+not 1, the radical of n has at least two prime divisors p and q, with p ≥ P and
+q > P , the product of which is greater than P 2 .
+
+Theorem 7.10. Given integers N , mx , Mx , my , My , and squarefree positive inte-
+gers t, g with g | t, Algorithm 7.11 lists exactly all ABC triples a + b = c satisfying
+
+   • c < N;
+
+   • gcd(x, t) = g;
+
+   • mx ≤ rad(x) < Mx ; and
+
+   • my ≤ rad(y) < My ,
+
+where x = x(a, b, c) and y = y(a, b, c).
+
+Algorithm 7.11.
+
+  1. Pre-compute the list of prime numbers below N 1/3 .
+
+  2. Generate list Lx of square-free integers r with gcd(r, t) = g in [mx , Mx ) in
+     factored form.
+
+  3. Generate list Ly of square-free integers coprime with g in [my , My ) in factored
+     form.
+
+  4. Generate list X of positive integers < N with radical in Lx .
+
+  5. Generate list Y of positive integers < N with radical in Ly .
+
+  6. Sort X and Y by size.
+98                                                  Chapter 7. Enumerating ABC triples
+
+
+     7. Partition X into subsets (X1 , . . .) and Y into subsets (Y1 , . . .).
+
+     8. Loop over pairs of sets (Xi , Yj ):
+
+         (a) Generate rectangular table with r(x, y) and s(x, y) for x ∈ Xi , y ∈ Yj .
+         (b) Initialize r(x, y) = 1 (partial radical found so far) and u(x, y) = x + y
+             (unfactored part).
+         (c) Loop over all primes p up to a given sieve bound:
+                i. Sort elements of Xi into their residue classes mod p.
+               ii. Loop over y ∈ Yj :
+                   A. Find all elements x ∈ Xi such that p | x + y, using the pre-sorted
+                       list mod p.
+                   B. Divide all factors p from u(x, y).
+                   C. Multiply r(x, y) with p.
+         (d) Loop over all elements x + y in the table
+                i. If x and y are not coprime, skip this triple.
+               ii. If r(x, y) > c/rad(xy), skip this triple.
+              iii. Perform trial division by consecutive primes p, updating r(x, y) and
+                   u(x, y) as above, until one of the following occurs.
+              iv. If p3 > u(x, y), test if u(x, y) is a square and use Prop. 7.8.
+               v. If p2 · r(x, y) > c/rad(xy), test if u(x, y) is a prime power and use
+                   Prop. 7.9.
+              vi. In either case, if rad(xyz) > c skip this triple. If rad(x) < rad(y) <
+                   rad(z) return this triple. Otherwise, skip it.
+         (e) Repeat the above for a table of elements |x − y| for x ∈ Xi , y ∈ Yj .
+
+Proof. From the block structure of the algorithm it is clear that all potential triples
+with radicals of x and y in the right range are considered. Propositions 7.8 and 7.9
+then ensure that the right ones are returned.
+    The remaining point of attention is verifying that the list of pre-computed primes
+in step 1 is long enough. For listing the squarefree integers using Algorithm 7.7 a
+list of primes up to the square root of the upper bound of the interval is sufficient.
+Since the radicals of x and y are at most N 1/3 and N 1/2 , respectively, we primes up
+to N 1/4 suffice for this step.
+    The trial division loop only needs to loop over primes up to N 1/3 since the
+loop terminates at the latest when u(x, y) is not divisible by any primes p with
+p3 ≤ u(x, y) < N according to Proposition 7.8.
+
+   We use this algorithm to enumerate all ABC triples with c < N .
+   The range of possible values for pairs (rad(x), rad(y)) is determined by the in-
+equalities rad(x) < rad(y) and rad(x)rad(y)2 < N :
+7.4. Implementation details                                                        99
+
+
+              log rad(y)
+
+
+                1
+                                rad(y) > rad(x)
+                2 log N
+
+
+                1
+                3 log N
+                                                    rad(x)rad(y)2 < N
+
+
+
+
+                                     1                      log rad(x)
+                                     3 log N
+
+
+
+   We have covered this triangle by rectangles, and have distributed the resulting
+work units over participating clients using the BOINC framework.
+
+
+7.4     Implementation details
+In this section we describe a number of implementation details that have a significant
+impact on performance.
+
+
+Small prime pre-selection
+
+Algorithm 7.11 processes a block with a prescribed value for gcd(x, t). This allows
+us to ensure gcd(x, y) will not contain primes dividing t, which makes the number of
+discarded potential triples due to a common factor in x and y significantly smaller.
+In practice, we take t = 2·3·5·7 = 210. Adding more primes produced no significant
+extra speed-up.
+
+
+Pre-sorting
+
+In step 6 of Algorithm 7.11, we sort X and Y by size prior to dividing them into
+smaller sets. After doing this, some sub-blocks Xi × Yj will only contain integers so
+small that they can only lead to triples with c smaller than the radicals considered
+in this work unit. We can discard these sub-blocks early.
+
+
+Division strength reduction
+
+In the sieving stage of the enumeration algorithm, we compute the remainders of a
+large number of integers modulo a relatively small set of primes. We have imple-
+mented an approach described in [15].
+100                                           Chapter 7. Enumerating ABC triples
+
+
+Theorem 7.12 (Granlund, Montgomery, [15]). Suppose m, p, k are non-negative
+integers such that p 6= 0 and
+
+                             2M +k ≤ mp ≤ 2M +k + 2k .
+
+Then bn/pc = bmn/2M +k c for every integer n with 0 ≤ n < 2M .
+
+   We have pre-computed such integers m and k for every prime p < 106 with
+M = 64. This allows us to replace an integer division by p by a multiplication with
+m followed by an integer division by a power of two.
+   A remainder operation of n divided by p can then be performed by computing
+n − pbn/pc.
+
+
+Divisibility testing
+
+In the trial division stage, we test divisibility of a large number of integers by a
+relatively small number of primes.
+
+Proposition 7.13. Let p < 2M be an odd prime number. Let q satisfy 0 < q < 2M
+and pq ≡ 1 mod 2M . Then for every integer n with 0 ≤ n < 2M we have
+                                                    M
+                                                    2
+                          p | n ⇐⇒ nq mod 2M <          .
+                                                     p
+
+Here nq mod 2M is the unique non-negative integer smaller than 2M that is congru-
+ent to nq mod 2M .
+
+Proof. Multiplication by p gives a permutation of Z/2M Z and maps the integers
+between 0 and b2M /pc to the multiples of p between 0 and 2M . Multiplication by q
+gives the inverse permutation, so the proposition follows.
+
+
+   By precomputing q and b2M /pc for all primes p < 106 and M = 64, we can
+implement divisibility tests by p as a 64-bit multiplication and a comparison.
+
+
+Delayed bound checking
+
+The tests 8.d.iv and 8.d.v in the inner loop that check if we can stop processing the
+current potential triple are relatively expensive. Instead of performing these tests
+after every prime p, we process 16 primes before every test. This empirically proved
+a good trade-off between not testing too many primes, and not testing the bounds
+too often.
+    To accommodate this, we have to make the list of pre-computed primes 15 ele-
+ments longer than just the primes up to N 1/3 .
+7.5. Data                                                                          101
+
+
+Prime power testing
+In step 8.d.v we have to test if a number is a prime power. Due to the delayed
+bound checking described before, we have already tested divisibility by (at least)
+the first 16 primes, so we need only consider powers of primes at least 57. Since 5711
+is greater than 1018 , we additionally only need check up to 10th powers.
+    We perform tests for squares and cubes by first checking if the number is a
+square or cube, respectively, modulo 63, and if so, doing a binary search through
+the possible range of roots. These two tests check for any squares and cubes, not
+just prime powers.
+    After repeatedly taking 2nd and 3rd roots, we check if the remaining integer is
+a 5th or 7th power of a prime by table lookup in the precomputed set of 902 such
+prime powers.
+
+
+7.5     Data
+As part of the ABC@home project a large number of volunteers have executed
+the algorithm described in the previous sections. The entire search space for the
+enumeration algorithm has been split up into a large number of so-called workunits.
+Each of these workunits has been sent to multiple clients to ensure their outputs
+match.
+    Since many workunits are expected to contain no triples, this output check is not
+yet sufficiently strong to ensure the clients have properly and completely searched
+their section of the search space. To that end, the clients report not only the triples
+they found in their section of the search space, but also a number of internal statis-
+tics and counters. This is possible since the algorithms are fully deterministic and
+platform independent.
+    The search has resulted in a total of 14 482 065 ABC-triples below 1018 . In this
+section we show a number of tables and graphs highlighting parts of these data. The
+full dataset is available for download from the website at:
+                        http://www.abcathome.com/data/
+    The first figure (Figure 7.14) shows the number of triples below each power of ten
+up to 1018 . Figure 7.15 shows the number of triples of a given size graphically, and
+additionally shows how many of these triples have quality larger than 1.1, . . . , 1.5.
+    The next tables show a selection of data on how often specific values of a, b and c
+occur in the set of found triples. Figure 7.16 does this for a set of small values of a.
+Figures 7.17, 7.18, 7.19 show the most common values for a, b and c for c < 1014 ,
+and c < 1016 and c < 1018 , respectively.
+    The next two tables switch to triples avoiding certain primes. Specifically, Fig-
+ure 7.20 gives the number of triples below 1018 where rad(abc) is coprime to a
+selection of small integers. Next, Figure 7.21 gives (indirectly) for each integer p the
+smallest triple which is not divisible by any odd primes up to and including p.
+    Figure 7.22 concludes the set of tables with a list of all seven pairs of triples
+found with identical quality.
+102                                              Chapter 7. Enumerating ABC triples
+
+
+Cover illustration
+The image on the cover, which is reproduced on the opposite page, illustrates the
+distribution of rad(abc) over rad(a), rad(b) and rad(c). More precisely, let S be the
+set of triples x, y, z of (not necessarily positive) coprime integers satisfying x + y =
+z > 0 and rad(|xyz|) < max(|x|, |y|, |z|).
+    Note that if we would restrict to positive integers here, we would get regular
+ABC triples. As it is defined, the set S has 6-fold symmetry: given (x, y, z) ∈ S,
+every permutation of {|x|, |y|, |z|} leads to exactly one triple in S by choosing proper
+signs.
+    If (x, y, z) is a triple in S, define r = rad(|xyz|). Then because x, y, z are coprime,
+we have rad(|x|)rad(|y|)rad(z) = r and therefore
+
+                    log rad(|x|) log rad(|y|) log rad(z)
+                                  +             +             = 1.
+                       log(r)          log(r)       log(r)
+                                                      √
+    If we take an equilateral triangle T with sides 23 3, and P any point inside T ,
+then the sum of the distances of P to the three sides of T equals 1, and these
+distances uniquely define P . We can therefore interpret the three fractions loglog(r)
+                                                                                 rad(|x|)
+                                                                                          ,
+log rad(|y|) log rad(z)
+   log(r) ,    log(r)   as coordinates in T .
+    If the radical of a triple is almost entirely concentrated in a single integer, the
+triple lies near a corner of T . If on the other hand the radical is distributed evenly
+among the three integers, the triple will lie near the center of T . The image now
+displays the distribution over T of triples in S with z < 1018 .
+
+Acknowledgements
+The author would like to thank Jeroen Demeyer for useful discussions and sugges-
+tions on the performance of algorithms for enumerating ABC triples, Alexander
+Petric, Joppe Bos and Alyssa Milburn for assisting with verifying and debugging
+the implementation, Hendrik Verhoek and Alyssa Milburn for setting up and main-
+taining the infrastructure for the project, and all volunteers for contributing.
+7.5. Data   103
+104                                           Chapter 7. Enumerating ABC triples
+
+
+                                     n           #
+                                     1            1
+                                     2            6
+                                     3           31
+                                     4          120
+                                     5          418
+                                     6        1 268
+                                     7        3 499
+                                     8        8 987
+                                     9       22 316
+                                    10       51 677
+                                    11      116 978
+                                    12      252 856
+                                    13      528 275
+                                    14    1 075 319
+                                    15    2 131 671
+                                    16    4 119 410
+                                    17    7 801 334
+                                    18   14 482 065
+
+
+                     Figure 7.14: Number of triples below 10n .
+
+
+ 8
+
+
+
+ 7
+                                                      Q = 1.0
+ 6
+
+                                                      Q = 1.1
+ 5
+
+
+                                                      Q = 1.2
+ 4
+
+                                                      Q = 1.3
+ 3
+
+                                                      Q = 1.4
+ 2
+
+
+
+ 1
+                                                      Q = 1.5
+
+ 0
+     0   2       4       6      8        10     12     14       16   18
+                                N
+             Figure 7.15: 10 log #{triples with c < 10N , quality > Q}
+7.5. Data                                                                                     105
+
+
+
+
+                                  a        #           a        #
+                                  1    45 603         15       222
+                                  2     1 965         16     2 026
+                                  3     2 936         17     2 347
+                                  4     1 967         18       119
+                                  5     3 288         19     2 141
+                                  6       117         20       132
+                                  7     3 233         25     3 696
+                                  8     1 849         27     2 875
+                                  9     3 044         30         8
+                                 10       143         32     2 065
+                                 11     2 929         64     2 006
+                                 12        98        125     3 435
+                                 13     2 655        128     1 894
+                                 14       127        256     2 175
+
+
+             Figure 7.16: Number of triples below 1018 with given a.
+
+
+
+
+             10                              10                           10
+         a        log a     #            b        log b     #         c        log c     #
+                                        16                           20
+         1          0.0   9255         7          13.5     817    5            14.0    1236
+        54          2.8    866         519        13.3     753    716          13.5    1095
+        58          5.6    864         329        13.8     714   1312          13.4     821
+        56          4.2    862        1113        13.5     693    328          13.4     801
+       512          8.4    851         520        14.0     662    518          12.6     791
+        74          3.4    846        1312        13.4     619    329          13.8     704
+        76          5.1    825         328        13.4     606   1112          12.5     650
+        52          1.4    819         518        12.6     570   1113          13.5     637
+        72          1.7    812         715        12.7     570    715          12.7     623
+        59          6.3    800        1711        13.5     535    519          13.3     611
+       510          7.0    795         327        12.9     510    246          13.8     586
+        73          2.5    794         245        13.5     463    327          12.9     550
+        78          6.8    789        2310        13.6     463    244          13.2     543
+        53          2.1    757         326        12.4     445   2310          13.6     532
+        75          4.2    750         246        13.8     438   1711          13.5     497
+
+
+     Figure 7.17: Most frequent values of a, b, c among triples with c < 1014
+106                                                   Chapter 7. Enumerating ABC triples
+
+
+
+             10                          10                           10
+         a        log a      #       b        log b       #       c        log c     #
+                                    22                           18
+         1          0.0   21025    5          15.4      1716    7          15.2    2046
+        58          5.6    1930    333        15.7      1598    522        15.4    1837
+        56          4.2    1916   1115        15.6      1591   1115        15.6    1811
+       512          8.4    1885    718        15.2      1587   1314        15.6    1656
+        54          2.8    1874   1314        15.6      1380    332        15.3    1628
+        76          5.1    1869    332        15.3      1352    333        15.7    1606
+        74          3.4    1860    521        14.7      1262   1912        15.3    1476
+        78          6.8    1849    717        14.4      1103    521        14.7    1409
+       712         10.1    1810   1114        14.6      1083    253        16.0    1326
+        52          1.4    1802    331        14.8      1069   1713        16.0    1304
+        72          1.7    1733    252        15.7      1056   1712        14.8    1252
+        59          6.3    1731    520        14.0      1039    520        14.0    1236
+       510          7.0    1710   1912        15.3      1038    330        14.3    1182
+        73          2.5    1698    330        14.3       974   1114        14.6    1149
+       710          8.5    1684   1313        14.5       912    252        15.7    1148
+
+
+      Figure 7.18: Most frequent values of a, b, c among triples with c < 1016
+
+
+
+
+             10                          10                           10
+         a        log a      #       b        log b       #       c        log c     #
+                                    21                           24
+         1          0.0   45603    7          17.7      3731    5          16.8    4104
+        56          4.2    3999    525        17.5      3448    721        17.7    4075
+       512          8.4    3995   1117        17.7      3340   1316        17.8    3830
+       712         10.1    3973   1316        17.8      3006    720        16.9    3566
+        58          5.6    3969    524        16.8      2960    336        17.2    3399
+        76          5.1    3946    337        17.7      2950    525        17.5    3287
+        78          6.8    3919    720        16.9      2927   1117        17.7    3154
+        54          2.8    3914    336        17.2      2741   1914        17.9    2987
+        74          3.4    3873   1116        16.7      2381    337        17.7    2870
+        52          1.4    3696   1914        17.9      2293   1116        16.7    2838
+       710          8.5    3661   1714        17.2      2245   1714        17.2    2654
+        72          1.7    3636    335        16.7      2194   3112        17.9    2518
+       510          7.0    3586    259        17.8      2187   1315        16.7    2391
+       515         10.5    3560   1315        16.7      2177    259        17.8    2390
+       516         11.2    3538    523        16.1      2163   2912        17.5    2369
+
+
+      Figure 7.19: Most frequent values of a, b, c among triples with c < 1018
+7.5. Data                                                                     107
+
+
+
+
+                                             n           #
+                                             2            0
+                                             3      756 946
+                                             5    2 523 717
+                                             7    4 194 390
+                                            11    6 804 914
+                                            13    7 769 311
+                                            15      126 233
+                                            17    9 207 072
+                                            19    9 744 974
+                                            21      208 359
+                                            23   10 586 016
+                                            35      702 418
+                                            55    1 152 234
+                                      3·5·7          33 105
+                                    3 · 5 · 11       56 056
+                                3 · 5 · 7 · 11       14 314
+                           3 · 5 · 7 · 11 · 13        6 913
+
+
+     Figure 7.20: Number of triples below 1018 with rad(abc) coprime to n.
+
+
+
+
+         p   triple                                                 quality
+         3   4 + 121 = 125                                          1.0271
+         5   169 + 343 = 512                                        1.1987
+         7   128 + 4913 = 5041                                      1.0945
+        17   751 + 130321 = 131072                                  1.1486
+        19   2048 + 705233 = 707281                                 1.0237
+        29   263 + 3442688 = 3442951                                1.0037
+        41   271 + 38272753 = 38273024                              1.0642
+        73   137 + 46268279 = 46268416                              1.0165
+       137   8192 + 26171619209 = 26171627401                       1.0044
+       601   3539721569 + 562949953421312 = 562953493142881         1.0895
+      4871   none with c < 1018
+
+
+ Figure 7.21: Smallest triples with rad(abc) not divisible by any odd primes ≤ p.
+108                                            Chapter 7. Enumerating ABC triples
+
+
+
+
+                   128 +                 3645 =
+                   648 +                 3125 =              3773
+          rad(abc) = 2 · 3 · 5 · 7 · 11 = 2310
+
+                    27 +                12005 =
+                   125 +                11907 =             12032
+          rad(abc) = 2 · 3 · 5 · 7 · 47 = 9870
+
+                   637 +                 52488 =
+                  2704 +                 50421 =            53125
+          rad(abc) = 2 · 3 · 5 · 7 · 13 · 17 = 46410
+
+                   729 +               212960 =
+                81920 +                131769 =            213689
+          rad(abc) = 2 · 3 · 5 · 7 · 11 · 89 = 205590
+
+                  8281 +               218700 =
+                32500 +                194481 =            226981
+          rad(abc) = 2 · 3 · 5 · 7 · 13 · 61 = 166530
+
+               254800 +              23882769 =
+              2843100 +              21294469 =          24137569
+          rad(abc) = 2 · 3 · 5 · 7 · 13 · 17 · 181 = 8400210
+
+              4645188 + 113348636875 =
+          20095029775 +         93258252288 = 113353282063
+          rad(abc) = 2 · 3 · 5 · 7 · 17 · 47 · 53 · 59 · 61 = 32005439130
+
+
+      Figure 7.22: Pairs of ABC triples below 1018 with the same quality.
+

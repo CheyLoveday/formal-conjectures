@@ -1,0 +1,11 @@
+--- candidate-review/m1/pkg/Guards.lean	2026-12-04 21:10:52.425168363 +0000
++++ candidate-review/m1/pkg-v2/Guards.lean	2026-12-04 21:14:12.563292134 +0000
+@@ -9,6 +9,8 @@
+ 
+ end Nat
+ 
++@[reducible] def Finset.Coprime (S : Finset ℕ) : Prop := S.gcd id = 1
++
+ def leg (r q B c j : ℕ) : ℕ := c * (q ^ r) ^ (r - j) * (B ^ r) ^ j
+ 
+ lemma leg_factorization {r q B c j : ℕ} (hq : q.Prime) (hc : c ≠ 0) (hB : B ≠ 0)

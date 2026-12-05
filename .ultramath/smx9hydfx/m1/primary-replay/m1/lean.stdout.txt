@@ -1,0 +1,3 @@
+'CubePellTransfer.pythagorean_squared_even_leg' depends on axioms: [propext, Quot.sound]
+'CubePellTransfer.cube_parameter_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubePellTransfer.control_one_three' depends on axioms: [propext]

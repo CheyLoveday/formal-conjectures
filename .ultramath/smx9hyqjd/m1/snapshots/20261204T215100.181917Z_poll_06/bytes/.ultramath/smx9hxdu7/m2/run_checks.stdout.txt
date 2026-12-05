@@ -1,0 +1,3 @@
+PYTHON transport/factor/controls: PASS
+PARI independent factors/gcds: PASS (empty stderr)
+LEAN algebraic bridge: PASS (no sorry/admit)

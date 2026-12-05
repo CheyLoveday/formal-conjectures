@@ -1,0 +1,22 @@
+Nat.primeFactors_mul {a b : ℕ} (ha : a ≠ 0) (hb : b ≠ 0) : (a * b).primeFactors = a.primeFactors ∪ b.primeFactors
+Nat.primeFactors_pow {k : ℕ} (n : ℕ) (hk : k ≠ 0) : (n ^ k).primeFactors = n.primeFactors
+Nat.factorization_mul {a b : ℕ} (ha : a ≠ 0) (hb : b ≠ 0) : (a * b).factorization = a.factorization + b.factorization
+Nat.factorization_pow (n k : ℕ) : (n ^ k).factorization = k • n.factorization
+Nat.factorization_pow_self {p n : ℕ} (hp : Nat.Prime p) : (p ^ n).factorization p = n
+Nat.factorization_eq_zero_of_not_dvd {n p : ℕ} (h : ¬p ∣ n) : n.factorization p = 0
+Nat.Coprime (m n : ℕ) : Prop
+Nat.coprime_primes {p q : ℕ} (pp : Nat.Prime p) (pq : Nat.Prime q) : p.Coprime q ↔ p ≠ q
+Nat.Prime.coprime_iff_not_dvd {p n : ℕ} (pp : Nat.Prime p) : p.Coprime n ↔ ¬p ∣ n
+Finset.gcd_insert.{u_2, u_3} {α : Type u_2} {β : Type u_3} [CommMonoidWithZero α] [NormalizedGCDMonoid α] {s : Finset β}
+  {f : β → α} [DecidableEq β] {b : β} : (insert b s).gcd f = gcd (f b) (s.gcd f)
+Finset.gcd_singleton.{u_2, u_3} {α : Type u_2} {β : Type u_3} [CommMonoidWithZero α] [NormalizedGCDMonoid α] {f : β → α}
+  {b : β} : {b}.gcd f = normalize (f b)
+Nat.dvd_gcd {k m n : ℕ} : k ∣ m → k ∣ n → k ∣ m.gcd n
+Nat.gcd_dvd_left (m n : ℕ) : m.gcd n ∣ m
+probe_api.lean:16:7: error(lean.unknownIdentifier): Unknown constant `Nat.exists_prime_gt`
+Finset.card_image_iff.{u_1, u_2} {α : Type u_1} {β : Type u_2} {s : Finset α} {f : α → β} [DecidableEq β] :
+  (Finset.image f s).card = s.card ↔ Set.InjOn f ↑s
+Finset.card_image_of_injective.{u_1, u_2} {α : Type u_1} {β : Type u_2} {f : α → β} [DecidableEq β] (s : Finset α)
+  (H : Function.Injective f) : (Finset.image f s).card = s.card
+Finset.sum_image.{u_1, u_2, u_4} {ι : Type u_1} {κ : Type u_2} {M : Type u_4} [AddCommMonoid M] {f : ι → M}
+  [DecidableEq ι] {s : Finset κ} {g : κ → ι} : Set.InjOn g ↑s → ∑ x ∈ Finset.image g s, f x = ∑ x ∈ s, f (g x)

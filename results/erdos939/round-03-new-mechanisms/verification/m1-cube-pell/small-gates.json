@@ -1,0 +1,7 @@
+{
+  "domain": "odd coprime 0<m<n<32",
+  "full_witnesses": [],
+  "partial_gate_examples": [],
+  "scope": "Small discriminating gate test only, not a no-hit claim beyond this domain.",
+  "status": "PASS"
+}

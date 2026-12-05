@@ -1,0 +1,8 @@
+'Erdos939Index.tags_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.mem_tags_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.odd_code_le' depends on axioms: [propext, Quot.sound]
+'Erdos939Index.review_even_last_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.review_odd_last_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.review_even_last_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.review_odd_last_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos939Index.review_excludes_j3_9' depends on axioms: [propext, Classical.choice, Quot.sound]
