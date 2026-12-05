@@ -53,7 +53,9 @@ records the earlier clean extraction. The standalone intake has the packet
 bytes and historical receipts needed to inspect them without fetching other
 repositories.
 
-The [Modal record](../../a223732-a223734/evidence/odproof-modal/README.md)
-states what the existing run established at the recorded time. The
+The [Modal terminal record](../../a223732-a223734/evidence/odproof-modal/README.md#attempt-04-terminal-evidence)
+includes the authenticated receipt, Lake logs, strict audit, protected comparison
+and cleanup confirmation. The overall verdict is incomplete after the separate
+upstream comparator reached the wall deadline. The
 [source register](../sources.json) also points to the
 larger A399995 and Erdős #939 evidence in the project checkout.

@@ -1,0 +1,257 @@
+{
+  "acceptance": "INCOMPLETE",
+  "issues": [
+    "Full verification"
+  ],
+  "run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "sandbox_id": "sb-01M92N1HE49K3FVV6TPARVR39E",
+  "volume_id": "vo-4T4UAac89bUTqqQSnEb1L2",
+  "git_commit": "a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57",
+  "selection_sha256": "dadb5f1855a0cd8e7fe95cfdffb19e8aa5e7061faa829737186a2df29b663b17",
+  "candidate_sha256": "b93877d71179d161fbc6f3db92f58cf519242e6a4abc5d8050468a7dfc46d2a8",
+  "reference_sha256": "a7cff9c77fd19d54fc08d9571159e9f6a7b3be6ac6378c84f03ec694a1b8b2a4",
+  "candidate_modules": [
+    "A22373x",
+    "A22373x.CertificateChecks",
+    "A22373x.ClassicalInputs",
+    "A22373x.Classification",
+    "A22373x.ConductorData",
+    "A22373x.FieldData",
+    "A22373x.FiniteCounts",
+    "A22373x.Reduction",
+    "A22373x.Representations",
+    "A22373x.Theorems"
+  ],
+  "reference_modules": [
+    "A22373x",
+    "A22373x.CertificateChecks",
+    "A22373x.ClassicalInputs",
+    "A22373x.Classification",
+    "A22373x.ConductorData",
+    "A22373x.FieldData",
+    "A22373x.FiniteCounts",
+    "A22373x.Reduction",
+    "A22373x.Reference",
+    "A22373x.Representations"
+  ],
+  "lean": "4.35.0",
+  "dependency_pins": {
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "image": "im-1eZV5Fu5n17PhqLiUHmIwH",
+  "environment_digest": "3cd594fb399a49728757505c0ad8616b56e6e86b4bcbe375d0eeb51fc2e2e620",
+  "tool_identities_digest": "bc71b888449ae1966279a7b0e7bd1fdafc91d16cf7ccdd41585d30b7926f79ff",
+  "nanoda_binary_sha256": "c269a73511572622b7a82143eead18ab0d0fd6c5b181f1787aab6e4630cde52d",
+  "targets": [
+    "A22373x.a223732",
+    "A22373x.a223733",
+    "A22373x.a223734",
+    "A22373x.complete",
+    "A22373x.finiteMatches",
+    "A22373x.count_eq_literal_card"
+  ],
+  "protected_definitions": [
+    "A22373x.IsRepresentation",
+    "A22373x.literalRepresentations",
+    "A22373x.count",
+    "A22373x.representations",
+    "A22373x.ExactlyTwoEqual",
+    "A22373x.repeatedCount",
+    "A22373x.IsZeroPair",
+    "A22373x.zeroCount",
+    "A22373x.OtherResidue",
+    "A22373x.DiscriminantAbs",
+    "A22373x.IsOrderDiscriminantAbs",
+    "A22373x.IsFundamentalAbs",
+    "A22373x.reducedFormWeight",
+    "A22373x.classNumber",
+    "A22373x.eulerFactor",
+    "A22373x.maxUnitIndex",
+    "A22373x.unitIndex",
+    "A22373x.primeProduct",
+    "A22373x.orderNumerator",
+    "A22373x.orderDenominator",
+    "A22373x.smallFundamentalFields",
+    "A22373x.values1",
+    "A22373x.values2",
+    "A22373x.values3"
+  ],
+  "claim_closure_selected": false,
+  "checkers": {
+    "leanchecker": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "leanchecker-paranoid": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker-paranoid",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "lean4lean": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "lean4lean",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "nanoda": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "nanoda",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "con-leche": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-leche",
+      "returncode": 0,
+      "stage": "PASS"
+    },
+    "con-ron": {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-ron",
+      "returncode": 0,
+      "stage": "PASS"
+    }
+  },
+  "checker_commands": {
+    "con-leche": [
+      "/opt/lean/bin/con-leche",
+      "/inputs/export.ndjson"
+    ],
+    "con-ron": [
+      "/opt/lean/bin/con-ron",
+      "/inputs/export.ndjson"
+    ],
+    "lean4lean": [
+      "/opt/lean/bin/lean4lean",
+      "--import",
+      "/inputs/export.ndjson"
+    ],
+    "leanchecker": [
+      "/opt/lean/bin/leanchecker",
+      "--silent",
+      "--from-export",
+      "/inputs/export.ndjson"
+    ],
+    "leanchecker-paranoid": [
+      "/opt/lean/bin/leanchecker-paranoid",
+      "--silent",
+      "--from-export",
+      "/inputs/export.ndjson"
+    ],
+    "nanoda": [
+      "/inputs/selected-nanoda",
+      "/inputs/nanoda.json"
+    ]
+  },
+  "coverage": {
+    "candidate_export_sha256": "6c01df3bfef030352886da6dad21c5dbdb36a056c8fe4120228ee0b6683533cd",
+    "conflicting": [],
+    "extra": [],
+    "kind": "NATIVE_COVERAGE_V2",
+    "matches": true,
+    "missing": [],
+    "project_declarations": 563,
+    "reference": {
+      "conflicting": [],
+      "extra": [],
+      "matches": true,
+      "missing": []
+    },
+    "reference_export_sha256": "37022d8e883d419f945f193941d6d22238a09afca8b22fb08bc158200614cf23"
+  },
+  "comparison": "PASS",
+  "lake_replay": {
+    "status": "PASS",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "timed_out": false,
+    "resource_error": null,
+    "stdout_sha256": "a5d49e03f4b6b6485b5f57729cbe77947369bbb7e0318fdcc6f7065cfbca409c",
+    "stderr_sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+    "log_bytes_retained": 7752
+  },
+  "upstream_comparator": {
+    "status": "TIMED_OUT",
+    "returncode": -9,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "timed_out": true,
+    "resource_error": null,
+    "stdout_sha256": "4f23f95833859de0a7bee48c0acc91ea2af4c12ea8017dcc30490859ae4f70a4",
+    "stderr_sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96",
+    "log_bytes_retained": 7660
+  },
+  "protected_comparison_stage": {
+    "status": "PASS",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "timed_out": false,
+    "resource_error": null,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "log_bytes_retained": 0
+  },
+  "strict_axiom_audit_stage": {
+    "status": "PASS",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "timed_out": false,
+    "resource_error": null,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "log_bytes_retained": 0
+  },
+  "candidate_export_sha256": "6c01df3bfef030352886da6dad21c5dbdb36a056c8fe4120228ee0b6683533cd",
+  "reference_export_sha256": "37022d8e883d419f945f193941d6d22238a09afca8b22fb08bc158200614cf23",
+  "authenticated_result_sha256": "1b7ef8faa2ca63403da9394fdb40fd215cd4993c6d33e26c82f1b99be816c349",
+  "authenticated_request_sha256": "f3599ef43da2675c17dd217f9d05450d34eb95ca191b4c11419e31674f943e78",
+  "authenticated_receipt_sha256": "a918295e5aa257daeb12a6a016f0ff9df99bf80e37b956bb166f99f8b5d6cf4a",
+  "strict_all_exported_axioms_checked": true,
+  "used_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "exported_units": 9549,
+  "modal_cleanup": "CONFIRMED",
+  "native_cleanup": "CONFIRMED",
+  "durations_ms": {
+    "candidate-build": null,
+    "candidate-export": null,
+    "reference-build": null,
+    "reference-export": null,
+    "export-inventory": null,
+    "reference-export-inventory": null,
+    "coverage": null,
+    "checker-leanchecker": null,
+    "checker-leanchecker-paranoid": null,
+    "checker-lean4lean": null,
+    "checker-nanoda": null,
+    "checker-con-leche": null,
+    "checker-con-ron": null,
+    "upstream-check": null,
+    "strict-axiom-audit": null,
+    "comparison": null,
+    "upstream-comparator": null
+  }
+}

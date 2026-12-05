@@ -61,5 +61,23 @@
     },
     "scope": "Pinned height-four census, complete witness sets and menu replay. S8 remains open."
   },
-  "odproof_latest_snapshot": "../../a223732-a223734/evidence/odproof-modal/04-linear/intake-observation.json"
+  "odproof_latest_snapshot": "../../a223732-a223734/evidence/odproof-modal/04-linear/terminal/acceptance.json",
+  "odproof_terminal": {
+    "run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+    "source_commit": "a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57",
+    "selection_sha256": "dadb5f1855a0cd8e7fe95cfdffb19e8aa5e7061faa829737186a2df29b663b17",
+    "upstream_lake_replay": "PASS",
+    "strict_axiom_audit": "PASS",
+    "strict_audit_exported_units": 9549,
+    "protected_comparison": "PASS",
+    "selected_theorems": 6,
+    "protected_definitions": 24,
+    "receipt_remote_validation": "VERIFIED",
+    "receipt_sha256": "a918295e5aa257daeb12a6a016f0ff9df99bf80e37b956bb166f99f8b5d6cf4a",
+    "vm_cleanup": "CONFIRMED",
+    "auxiliary_upstream_comparator": "TIMED_OUT",
+    "overall_verdict": "INCOMPLETE",
+    "inspection_exit_code": 3,
+    "evidence_manifest": "../../a223732-a223734/evidence/odproof-modal/04-linear/terminal/SHA256SUMS"
+  }
 }

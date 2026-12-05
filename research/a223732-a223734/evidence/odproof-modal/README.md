@@ -1,20 +1,46 @@
 # A223732–A223734 Modal verification attempts
 
-**All six checker stages passed in the live odProof progress stream.
-Full assurance remained incomplete at the December 5 intake readback.**
-The candidate and independent reference compiled under Lean 4.35.0,
-and export coverage passed. The controller still reported the upstream
-`lake check` stage. The strict audit, protected comparison and
-authenticated terminal receipt were pending. Cleanup was unconfirmed.
-[Six-checker progress snapshot](04-linear/progress-snapshot.json) ·
-[Dated intake observation](04-linear/intake-observation.json)
+**Attempt 04 ended at 14:27 UTC on 5 December 2026 with a verified receipt
+and confirmed VM cleanup.** All six checkers, the upstream Lake replay,
+the strict axiom audit and the protected comparison passed on repair
+`a9f3d95`. odProof’s overall verdict is **INCOMPLETE** because the
+separate upstream `lake comparator` stage hit the existing wall deadline.
+[Terminal inspection](04-linear/terminal/inspection.json) ·
+[Source-bound stage review](04-linear/terminal/acceptance.json)
 
 | Attempt | Verified outcome |
 | --- | --- |
 | [01, original source](01-elaboration/inspection.json) | Candidate elaboration stopped on three arithmetic branches. The [authenticated build output](01-elaboration/result/stage-logs/candidate-build/stdout.bin) identifies every failed goal. Cleanup confirmed. |
 | [02, repaired source](02-memory/inspection.json) | Candidate and reference built and exported. Coverage was complete. The four checker successes and two resource failures are recorded below. odProof recovered the committed receipt after controller stream loss and confirmed cleanup. |
 | [03, larger memory](03-larger/inspection.json) | Five checkers passed. `con-ron` exited 2 when its expression arena reached capacity in the field-list distinctness theorem. The audit passed and cleanup was confirmed. |
-| [04, linear distinctness proof](04-linear/reviewed-preview.json) | The same 1,225 sorted field rows, exact theorem targets, protected definitions and verification environment. The upstream replay was active at the [latest retained observation](04-linear/intake-observation.json). |
+| [04, linear distinctness proof](04-linear/reviewed-preview.json) | Six checkers, upstream Lake replay, strict audit and protected comparison passed. The separate upstream comparator timed out. The terminal receipt and cleanup are verified. [Result](04-linear/terminal/authenticated-readback/native-result.json) |
+
+## Attempt 04 terminal evidence
+
+| Check | Authenticated outcome |
+| --- | --- |
+| Candidate and reference | Each submitted archive matches all 13 files in its project at `a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57`. Lean 4.35.0 built both, and export coverage matched both inventories. [Bound native request](04-linear/terminal/authenticated-readback/native-request.json) · [Coverage](04-linear/terminal/authenticated-readback/coverage-coverage.json) |
+| Six checkers | `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche` and `con-ron` accepted the candidate export. [Stage outcomes](04-linear/terminal/acceptance.json) |
+| Upstream Lake replay | `lake check --from-export` with `--paranoid` returned 0. The retained output records acceptance by the final Lean kernel. [Authenticated stdout](04-linear/terminal/result/stage-logs/upstream-check/stdout.bin) · [Log binding](04-linear/terminal/result/stage-logs/upstream-check/acquisition.json) |
+| Strict axiom audit | All **9,549 exported units** were audited in proof-only mode. The used axiom set was `propext`, `Classical.choice` and `Quot.sound`. [Exact audit output, gzip](04-linear/terminal/authenticated-readback/strict-axiom-audit-inspect.json.gz) |
+| Protected comparison | **Six selected declarations and 24 protected definitions** matched the independently transcribed reference with binder annotations and lossless interface observations checked. The global declarations retain their explicit `PublishedInputs` hypotheses. [Exact comparison output, gzip](04-linear/terminal/authenticated-readback/comparison-inspect.json.gz) |
+| Auxiliary upstream comparator | The separate `lake comparator` invocation reached its wall deadline during its final Lean kernel replay. The stage recorded `timed_out=true` and exit `-9`. [Authenticated stdout](04-linear/terminal/result/stage-logs/upstream-comparator/stdout.bin) · [Log binding](04-linear/terminal/result/stage-logs/upstream-comparator/acquisition.json) |
+| Terminal receipt and cleanup | The controller authenticated the readback for run `7c8c2bb658c246d690172d9bcbfa5072`. Native and VM cleanup were confirmed. Offline inspection revalidated the receipt and returned exit **3** for incomplete overall verification. [Receipt](04-linear/terminal/result/receipt.json) · [Acquisition context](04-linear/terminal/result.expected.json) |
+
+From this directory, the pinned odProof CLI can inspect the compact terminal
+records again. The authenticated native result binds the uncompressed inspection
+data and both pairs of Lake log streams. The terminal checksum list covers the
+retained files.
+
+~~~sh
+cd 04-linear/terminal
+shasum -a 256 -c SHA256SUMS
+formal-code inspect result --request result.expected.json
+~~~
+
+[Earlier six-checker snapshot](04-linear/progress-snapshot.json) ·
+[Intake observation](04-linear/intake-observation.json) ·
+[Final controller progress](04-linear/terminal/completed-progress.json)
 
 ## Attempt 02 results
 

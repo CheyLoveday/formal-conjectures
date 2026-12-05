@@ -1,0 +1,164 @@
+{
+  "observed_utc": "2026-12-05T14:27:20+00:00",
+  "scope": "Live progress recorded by the existing controller. Stage cleanup and VM cleanup have separate records.",
+  "run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "source_commit": "a9f3d9507d7a944eafb3f4aec0b3f219d0be1e57",
+  "selection_sha256": "dadb5f1855a0cd8e7fe95cfdffb19e8aa5e7061faa829737186a2df29b663b17",
+  "work_deadline_utc": "2026-12-05T14:27:00.706814+00:00",
+  "last_stage": "upstream-comparator",
+  "completed_stage_events": {
+    "candidate-build": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1366909,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "612d98cd6b5e3d9923700f2a7601b4536d83adb653495d801624a4e557c34b93"
+    },
+    "candidate-export": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 23733,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "7770a2aa9dc7a0edc6e3a4b7e270e35954d29927e76436b85c7e857fbdc36776"
+    },
+    "reference-build": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1410467,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "72ad7957ab63d21f62d05595338cfa4e29088d8f9c739070053066f5c022d6f4"
+    },
+    "reference-export": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 23512,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "6304ede53065e884a3191753f1c88a34b8268741cdc526616882ae394a1d7ec4"
+    },
+    "export-inventory": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 18867,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "106c0f92f968ba9a6c3220d0af087fd9bf40587ab06ce6a68256bfdcb3ca19e4"
+    },
+    "reference-export-inventory": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 19029,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "22f5cd5f46681d651d71b83cfc894aaaa61359fe6d86957f1c02cfd3343a94ba"
+    },
+    "coverage": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 5029,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "10c10041f056c9fbf74b2f260c56285018cd55ae650265a62dc5d62ffe1ce023"
+    },
+    "checker-leanchecker": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1281085,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "2b7c0cb14f2a1bc829ee3c94fe5b9d0133a20fc2a07632db5e2218525dfd34ff"
+    },
+    "checker-leanchecker-paranoid": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1923784,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "dbe345aed304779d36192de3ddcdd9b3146878960eb7ed8ad707ab55252f1d07"
+    },
+    "checker-lean4lean": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1670191,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "11f7f784104b369a382cc60161e34b891ed0436e8d5cec691b03c37499e232f3"
+    },
+    "checker-nanoda": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 1630667,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "987ad263fb73e2ecb2c3bd8ee3b5791ff104ac136f1edb9a8e6862447111c82f"
+    },
+    "checker-con-leche": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 329399,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "cf140887b4d1fc4d8fa94f9403f5530992f95c386525d04f0db3f6ef57a8e041"
+    },
+    "checker-con-ron": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 110155,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "3f4b4bab21f72601deb3cf558efde4c9bffd7378714b897b0ced4aa89e258762"
+    },
+    "upstream-check": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 6124255,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "76f4db4df07511a7a5ad705e8f747387108717117ee81eec307e8c235b4ed191"
+    },
+    "strict-axiom-audit": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 19587,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "5ceae51d86452ccccfdf17aec78a8f315d7a5d94304e14af335524a016e41bbb"
+    },
+    "comparison": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 36190,
+      "returncode": 0,
+      "cleanup_confirmed": true,
+      "reason": null,
+      "event_sha256": "9e0920a4740a751ee3a53e37e7f895b2d10021e70f2c34416e3e6b8847e0391e"
+    },
+    "upstream-comparator": {
+      "event": "stage-finished",
+      "complete": true,
+      "elapsed_ms": 5514121,
+      "returncode": -9,
+      "cleanup_confirmed": true,
+      "reason": "Stage wall deadline reached",
+      "event_sha256": "5f840268529ed49d4bdbbe309d99917d4ad0fb481a9ca3398e3febb99e1d1a92"
+    }
+  }
+}
