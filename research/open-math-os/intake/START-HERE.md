@@ -54,8 +54,8 @@ bytes and historical receipts needed to inspect them without fetching other
 repositories.
 
 The [Modal terminal record](../../a223732-a223734/evidence/odproof-modal/README.md#attempt-04-terminal-evidence)
-includes the authenticated receipt, Lake logs, strict audit, protected comparison
-and cleanup confirmation. The overall verdict is incomplete after the separate
-upstream comparator reached the wall deadline. The
+includes the original receipt, Lake logs, strict audit, protected comparison
+and cleanup confirmation. The [supplemental comparator replay](../../a223732-a223734/evidence/odproof-modal/05-upstream-lake-replay/README.md)
+passed on the original exports with verified receipt and cleanup. The
 [source register](../sources.json) also points to the
 larger A399995 and Erdős #939 evidence in the project checkout.

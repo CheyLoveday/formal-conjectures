@@ -1,0 +1,75 @@
+{
+  "app": "formal-code-platform-smoke",
+  "command": [
+    "/opt/lean/bin/lake",
+    "comparator",
+    "--config",
+    "/inputs/upstream.json",
+    "--challenge-from-export",
+    "/inputs/reference.ndjson",
+    "--solution-from-export",
+    "/inputs/export.ndjson",
+    "--paranoid",
+    "--inadvisably-no-sandbox"
+  ],
+  "cpu": [
+    8,
+    8
+  ],
+  "image_id": "im-1eZV5Fu5n17PhqLiUHmIwH",
+  "inputs": {
+    "candidate": {
+      "bytes": 39015708,
+      "file": "candidate.ndjson",
+      "sha256": "6c01df3bfef030352886da6dad21c5dbdb36a056c8fe4120228ee0b6683533cd"
+    },
+    "comparator_config": {
+      "bytes": 277,
+      "file": "comparator.json",
+      "sha256": "7624902eed083be9e6e163e68e65225ed46654fd715e7489d39d26f1e4989b5b"
+    },
+    "inspector": {
+      "bytes": 4763,
+      "file": "inspector_driver.py",
+      "sha256": "c68a1f8e646f87b9d48083647b6a8b722255f8964c9d182e041945863bf60995"
+    },
+    "reference": {
+      "bytes": 39014137,
+      "file": "reference.ndjson",
+      "sha256": "37022d8e883d419f945f193941d6d22238a09afca8b22fb08bc158200614cf23"
+    }
+  },
+  "kind": "UPSTREAM_LAKE_COMPARATOR_REPLAY_REQUEST_V1",
+  "memory_mib": [
+    131072,
+    131072
+  ],
+  "name": "a22373x-lake-comparator-a35dca488697400ea9d3b41f17e38551",
+  "native_result_sha256": "1b7ef8faa2ca63403da9394fdb40fd215cd4993c6d33e26c82f1b99be816c349",
+  "original_receipt_sha256": "a918295e5aa257daeb12a6a016f0ff9df99bf80e37b956bb166f99f8b5d6cf4a",
+  "original_run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "per_stage_timeout_seconds": null,
+  "provider_lease_seconds": 21600,
+  "run_id": "a35dca488697400ea9d3b41f17e38551",
+  "selection_sha256": "dadb5f1855a0cd8e7fe95cfdffb19e8aa5e7061faa829737186a2df29b663b17",
+  "targets": [
+    "A22373x.a223732",
+    "A22373x.a223733",
+    "A22373x.a223734",
+    "A22373x.complete",
+    "A22373x.finiteMatches",
+    "A22373x.count_eq_literal_card"
+  ],
+  "tools": {
+    "con-leche": "23a32522ea2c79f4ec8b48916272b37a423bda171e57cd83cfcf142eec50e621",
+    "con-ron": "60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec",
+    "lake": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1",
+    "lean": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+    "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+    "leanchecker": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+    "leanchecker-paranoid": "ca74d1e9a856149ed05acb600d8931a574dd9f465745beeaf93e3de7b7cbe274"
+  },
+  "volume_id": "vo-4T4UAac89bUTqqQSnEb1L2",
+  "volume_prefix": "upstream-comparator-replays/a35dca488697400ea9d3b41f17e38551",
+  "worker_sha256": "b7e6e6faec296e8f8facefe59c6a5f244ca33a9ede174ed6b4b95994bfaec51b"
+}

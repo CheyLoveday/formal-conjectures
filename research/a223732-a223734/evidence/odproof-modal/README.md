@@ -1,12 +1,11 @@
 # A223732–A223734 Modal verification attempts
 
-**Attempt 04 ended at 14:27 UTC on 5 December 2026 with a verified receipt
-and confirmed VM cleanup.** All six checkers, the upstream Lake replay,
-the strict axiom audit and the protected comparison passed on repair
-`a9f3d95`. odProof’s overall verdict is **INCOMPLETE** because the
-separate upstream `lake comparator` stage hit the existing wall deadline.
-[Terminal inspection](04-linear/terminal/inspection.json) ·
-[Source-bound stage review](04-linear/terminal/acceptance.json)
+**The comparator-only replay passed at 16:26 UTC on 5 December 2026.**
+It used the exact challenge export, solution export and comparator
+configuration retained by attempt 04. Its receipt and Modal cleanup are
+verified. Attempt 04’s original odProof receipt remains **INCOMPLETE**
+at the earlier comparator timeout. [Supplemental replay](05-upstream-lake-replay/README.md) ·
+[Original terminal inspection](04-linear/terminal/inspection.json)
 
 | Attempt | Verified outcome |
 | --- | --- |
@@ -14,6 +13,7 @@ separate upstream `lake comparator` stage hit the existing wall deadline.
 | [02, repaired source](02-memory/inspection.json) | Candidate and reference built and exported. Coverage was complete. The four checker successes and two resource failures are recorded below. odProof recovered the committed receipt after controller stream loss and confirmed cleanup. |
 | [03, larger memory](03-larger/inspection.json) | Five checkers passed. `con-ron` exited 2 when its expression arena reached capacity in the field-list distinctness theorem. The audit passed and cleanup was confirmed. |
 | [04, linear distinctness proof](04-linear/reviewed-preview.json) | Six checkers, upstream Lake replay, strict audit and protected comparison passed. The separate upstream comparator timed out. The terminal receipt and cleanup are verified. [Result](04-linear/terminal/authenticated-readback/native-result.json) |
+| [05, upstream comparator only](05-upstream-lake-replay/README.md) | All six kernels accepted the solution in `lake comparator --paranoid` on the original exports. The comparator returned 0, the receipt was read back and verified, and Modal reported terminal exit 0. [Verification](05-upstream-lake-replay/verification.json) |
 
 ## Attempt 04 terminal evidence
 

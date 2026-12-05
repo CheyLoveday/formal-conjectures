@@ -1,0 +1,188 @@
+{
+  "argv": [
+    "/usr/bin/bwrap",
+    "--unshare-user",
+    "--unshare-pid",
+    "--unshare-net",
+    "--unshare-ipc",
+    "--unshare-uts",
+    "--unshare-cgroup",
+    "--disable-userns",
+    "--cap-drop",
+    "ALL",
+    "--new-session",
+    "--die-with-parent",
+    "--clearenv",
+    "--setenv",
+    "LANG",
+    "C",
+    "--setenv",
+    "HOME",
+    "/work/home",
+    "--setenv",
+    "TMPDIR",
+    "/work/tmp",
+    "--ro-bind",
+    "/usr",
+    "/usr",
+    "--symlink",
+    "usr/bin",
+    "/bin",
+    "--symlink",
+    "usr/lib",
+    "/lib",
+    "--symlink",
+    "usr/lib64",
+    "/lib64",
+    "--proc",
+    "/proc",
+    "--dir",
+    "/dev",
+    "--dev-bind",
+    "/dev/null",
+    "/dev/null",
+    "--dev-bind",
+    "/dev/zero",
+    "/dev/zero",
+    "--dev-bind",
+    "/dev/urandom",
+    "/dev/urandom",
+    "--bind",
+    "/tmp/comparator-8dwqqwiu",
+    "/work",
+    "--ro-bind",
+    "/opt/lean",
+    "/opt/lean",
+    "--ro-bind",
+    "/evidence/inputs/inspector_driver.py",
+    "/inspector_driver.py",
+    "--ro-bind",
+    "/evidence/inputs/candidate.ndjson",
+    "/inputs/export.ndjson",
+    "--ro-bind",
+    "/evidence/inputs/reference.ndjson",
+    "/inputs/reference.ndjson",
+    "--ro-bind",
+    "/evidence/inputs/comparator.json",
+    "/inputs/upstream.json",
+    "--dir",
+    "/work/home",
+    "--dir",
+    "/work/tmp",
+    "--setenv",
+    "PATH",
+    "/opt/lean/bin:/usr/local/bin:/usr/bin:/bin",
+    "--setenv",
+    "LEAN_ABORT_ON_PANIC",
+    "1",
+    "--setenv",
+    "LEAN_NUM_THREADS",
+    "1",
+    "--setenv",
+    "LEAN_STACK_SIZE_KB",
+    "16384",
+    "--remount-ro",
+    "/",
+    "--chdir",
+    "/work",
+    "--",
+    "/usr/bin/python3",
+    "-I",
+    "-B",
+    "/inspector_driver.py",
+    "upstream-comparator"
+  ],
+  "elapsed_seconds": 5911.925,
+  "finished_utc": "2026-12-05T16:26:13+00:00",
+  "inputs_after": {
+    "candidate": {
+      "bytes": 39015708,
+      "sha256": "6c01df3bfef030352886da6dad21c5dbdb36a056c8fe4120228ee0b6683533cd"
+    },
+    "comparator_config": {
+      "bytes": 277,
+      "sha256": "7624902eed083be9e6e163e68e65225ed46654fd715e7489d39d26f1e4989b5b"
+    },
+    "inspector": {
+      "bytes": 4763,
+      "sha256": "c68a1f8e646f87b9d48083647b6a8b722255f8964c9d182e041945863bf60995"
+    },
+    "reference": {
+      "bytes": 39014137,
+      "sha256": "37022d8e883d419f945f193941d6d22238a09afca8b22fb08bc158200614cf23"
+    }
+  },
+  "inputs_before": {
+    "candidate": {
+      "bytes": 39015708,
+      "sha256": "6c01df3bfef030352886da6dad21c5dbdb36a056c8fe4120228ee0b6683533cd"
+    },
+    "comparator_config": {
+      "bytes": 277,
+      "sha256": "7624902eed083be9e6e163e68e65225ed46654fd715e7489d39d26f1e4989b5b"
+    },
+    "inspector": {
+      "bytes": 4763,
+      "sha256": "c68a1f8e646f87b9d48083647b6a8b722255f8964c9d182e041945863bf60995"
+    },
+    "reference": {
+      "bytes": 39014137,
+      "sha256": "37022d8e883d419f945f193941d6d22238a09afca8b22fb08bc158200614cf23"
+    }
+  },
+  "kind": "UPSTREAM_LAKE_COMPARATOR_REPLAY_V1",
+  "logs": {
+    "stderr.bin": {
+      "bytes": 56,
+      "sha256": "f5116b885fb9675a2e3518a60a8f0540ad3b6bd72e6ca28a52db834ec4cccf96"
+    },
+    "stdout.bin": {
+      "bytes": 7668,
+      "sha256": "8465f9ba49ce45109fef9612aeb335c50ddaae08d566f8aacaa42b75a8399f11"
+    }
+  },
+  "original_receipt_sha256": "a918295e5aa257daeb12a6a016f0ff9df99bf80e37b956bb166f99f8b5d6cf4a",
+  "original_run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "request_sha256": "a2184a1d72dbfc42903d64785972ba473b19f495eb7ac9add7145ba47cd75a60",
+  "returncode": 0,
+  "run_id": "a35dca488697400ea9d3b41f17e38551",
+  "started_utc": "2026-12-05T14:47:41+00:00",
+  "status": "PASS",
+  "tools": {
+    "con-leche": {
+      "bytes": 17613744,
+      "sha256": "23a32522ea2c79f4ec8b48916272b37a423bda171e57cd83cfcf142eec50e621"
+    },
+    "con-ron": {
+      "bytes": 2945520,
+      "sha256": "60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec"
+    },
+    "lake": {
+      "bytes": 13416,
+      "sha256": "8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1"
+    },
+    "lean": {
+      "bytes": 9024,
+      "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+    },
+    "lean4lean": {
+      "bytes": 36897680,
+      "sha256": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97"
+    },
+    "leanchecker": {
+      "bytes": 59656,
+      "sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6"
+    },
+    "leanchecker-paranoid": {
+      "bytes": 8858080,
+      "sha256": "ca74d1e9a856149ed05acb600d8931a574dd9f465745beeaf93e3de7b7cbe274"
+    },
+    "nanoda_bin": {
+      "bytes": 1339280,
+      "sha256": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5"
+    }
+  },
+  "usage": {
+    "maximum_rss_kib": 17284
+  }
+}

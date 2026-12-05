@@ -1,0 +1,12 @@
+{
+  "comparator_status": "PASS",
+  "elapsed_seconds": 5911.925,
+  "original_run_id": "7c8c2bb658c246d690172d9bcbfa5072",
+  "readback_utc": "2026-12-05T16:27:02+00:00",
+  "receipt_sha256": "515c85b40ba20ab6fbf45aeedd7a15e886f92057b570cd86f326fc9eec638e46",
+  "request_sha256": "a2184a1d72dbfc42903d64785972ba473b19f495eb7ac9add7145ba47cd75a60",
+  "run_id": "a35dca488697400ea9d3b41f17e38551",
+  "sandbox_id": "sb-01M93ASM3GD9SD1R666XM7WDTM",
+  "terminal_provider_exit_code": 0,
+  "vm_cleanup": "CONFIRMED"
+}
