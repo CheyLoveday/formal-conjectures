@@ -1,0 +1,17 @@
+{
+  "role": "Python cross-check of numerical certificate predicates",
+  "fields": 1225,
+  "conductor_initial_cases": 4609,
+  "positive_conductors_with_totient_at_most_48": 101,
+  "max_such_conductor": 210,
+  "orders": 1933,
+  "candidates": 598,
+  "largest_candidate": 4075,
+  "literal_count_cases": 4076,
+  "complete_witness_sets": 392,
+  "controls": [
+    "repeat allowed at 3",
+    "common gcd at 793",
+    "omitting f=5 loses 4075"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "scope": "clean checkout intake, replay, generated data, and offline source preparation",
+  "replay": {
+    "output_files_matched": 16,
+    "counts": {
+      "1": 60,
+      "2": 147,
+      "3": 185
+    },
+    "maxima": {
+      "1": 793,
+      "2": 1885,
+      "3": 4075
+    },
+    "verified_witness_sets": 392,
+    "pari_control": {
+      "status": "matched",
+      "orders": 1933,
+      "version": "GP/PARI CALCULATOR Version 2.17.3 (released)\n         arm64 running darwin (aarch64/GMP-6.3.0 kernel) 64-bit version\n      compiled: Nov 11 2025, Apple clang version 17.0.0 (clang-1700.4.4.1)\n                           threading engine: pthread\n                (readline v8.3 disabled, extended help enabled)"
+    }
+  },
+  "lean_source_inventories_match": true,
+  "generated_lean_data_matches": true,
+  "portable_preview_matches_historical_bytes": true,
+  "preview_sha256": "e84e367f9743dcde949b2ae35cc3654c2da1a9c8d6a56eac5e6c2f4ba1391cae",
+  "provider_submission": false
+}

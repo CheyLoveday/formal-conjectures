@@ -1,0 +1,142 @@
+{
+  "candidate": {
+    "files": [
+      {
+        "path": "A22373x/CertificateChecks.lean",
+        "size": 2417,
+        "sha256": "bb29dbf65ade916c511197be351112c2ef1d0674757d8910494477a3104cfab1"
+      },
+      {
+        "path": "A22373x/ClassicalInputs.lean",
+        "size": 3650,
+        "sha256": "a38e49520db47ae550b6e8dc1db19d9e8aa71d69aaa437e049d6ae662be4226d"
+      },
+      {
+        "path": "A22373x/Classification.lean",
+        "size": 6049,
+        "sha256": "d5b6f0e001393d479c99ab011323d679255c66382a62a35c73ea4e21b5e2fcee"
+      },
+      {
+        "path": "A22373x/ConductorData.lean",
+        "size": 7056,
+        "sha256": "814bc718191823d076e22d80d9d59435796bde433b7f9d843e8bf34edff7bb97"
+      },
+      {
+        "path": "A22373x/FieldData.lean",
+        "size": 35193,
+        "sha256": "90c6b4263d8746f8bbbd2a9c10cdf8894a6db30dcfe13888d53477e5d425b111"
+      },
+      {
+        "path": "A22373x/FiniteCounts.lean",
+        "size": 11489,
+        "sha256": "89ff741652ea509af6e68ded615073a876e08361891c7caf0633161301972316"
+      },
+      {
+        "path": "A22373x/Reduction.lean",
+        "size": 7490,
+        "sha256": "9bef190bd495f6c79406f6113e8631a87762161a14c838cfb4fd641eef0621a5"
+      },
+      {
+        "path": "A22373x/Representations.lean",
+        "size": 6754,
+        "sha256": "b9b07ff9cb79e6f5af3f5575fb0a550d72da4fccf0d53ea92eab26e442f2a7f0"
+      },
+      {
+        "path": "A22373x/Theorems.lean",
+        "size": 1400,
+        "sha256": "7e3b8ea871a654d4faa21ca29ef5b58d455fa246018583ec1978a28326d3b125"
+      },
+      {
+        "path": "A22373x.lean",
+        "size": 24,
+        "sha256": "a3f728f2b96b8e3d7761132572a0ce271545d0e129a2df10bb1050dea5515680"
+      },
+      {
+        "path": "lake-manifest.json",
+        "size": 3537,
+        "sha256": "8e4e1e3ec73d5d77007aaa21c73eedc66457128b9f000b5ccac643042f6b9a2f"
+      },
+      {
+        "path": "lakefile.toml",
+        "size": 213,
+        "sha256": "d42e96a5add239cf559e40e6160333b31b004764e675b35d692df7b16dce56cf"
+      },
+      {
+        "path": "lean-toolchain",
+        "size": 25,
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+      }
+    ],
+    "inventory_sha256": "8f7c8f33d1833c6bed8fbf8b5a0d73b6de2605b2151b2661242ab756ba16a5c4"
+  },
+  "reference": {
+    "files": [
+      {
+        "path": "A22373x/CertificateChecks.lean",
+        "size": 2417,
+        "sha256": "bb29dbf65ade916c511197be351112c2ef1d0674757d8910494477a3104cfab1"
+      },
+      {
+        "path": "A22373x/ClassicalInputs.lean",
+        "size": 3650,
+        "sha256": "a38e49520db47ae550b6e8dc1db19d9e8aa71d69aaa437e049d6ae662be4226d"
+      },
+      {
+        "path": "A22373x/Classification.lean",
+        "size": 6049,
+        "sha256": "d5b6f0e001393d479c99ab011323d679255c66382a62a35c73ea4e21b5e2fcee"
+      },
+      {
+        "path": "A22373x/ConductorData.lean",
+        "size": 7056,
+        "sha256": "814bc718191823d076e22d80d9d59435796bde433b7f9d843e8bf34edff7bb97"
+      },
+      {
+        "path": "A22373x/FieldData.lean",
+        "size": 35193,
+        "sha256": "90c6b4263d8746f8bbbd2a9c10cdf8894a6db30dcfe13888d53477e5d425b111"
+      },
+      {
+        "path": "A22373x/FiniteCounts.lean",
+        "size": 11489,
+        "sha256": "89ff741652ea509af6e68ded615073a876e08361891c7caf0633161301972316"
+      },
+      {
+        "path": "A22373x/Reduction.lean",
+        "size": 7490,
+        "sha256": "9bef190bd495f6c79406f6113e8631a87762161a14c838cfb4fd641eef0621a5"
+      },
+      {
+        "path": "A22373x/Reference.lean",
+        "size": 1922,
+        "sha256": "d0f8337be1e177050c41dab149c613fbc91b74de5f12b6febb2966a6092fccca"
+      },
+      {
+        "path": "A22373x/Representations.lean",
+        "size": 6754,
+        "sha256": "b9b07ff9cb79e6f5af3f5575fb0a550d72da4fccf0d53ea92eab26e442f2a7f0"
+      },
+      {
+        "path": "A22373x.lean",
+        "size": 25,
+        "sha256": "fc4d1cd7d0d8167e94bf36dc382c290df73c37ff6478d4aa059ea089c2b73f44"
+      },
+      {
+        "path": "lake-manifest.json",
+        "size": 3537,
+        "sha256": "8e4e1e3ec73d5d77007aaa21c73eedc66457128b9f000b5ccac643042f6b9a2f"
+      },
+      {
+        "path": "lakefile.toml",
+        "size": 213,
+        "sha256": "d42e96a5add239cf559e40e6160333b31b004764e675b35d692df7b16dce56cf"
+      },
+      {
+        "path": "lean-toolchain",
+        "size": 25,
+        "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+      }
+    ],
+    "inventory_sha256": "198677869f0a9459430cf2bc44b3853e5d392c4abc87173733dfd1fd2018094f"
+  }
+}

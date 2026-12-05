@@ -1,0 +1,67 @@
+{"stage": "fields", "count": 1225, "bound": 34483}
+{"stage": "orders", "count": 1933, "max_abs_D": 35275}
+{
+  "target": "P(n)=# positive unordered primitive representations as three squares; repetition allowed",
+  "K": 3,
+  "H": 16,
+  "field_bound": 34483,
+  "fundamental_fields": 1225,
+  "quadratic_orders": 1933,
+  "max_abs_order_discriminant": 35275,
+  "max_actual_conductor": 49,
+  "conductor_search_cap": 4608,
+  "candidate_count": 598,
+  "max_candidate_n": 4075,
+  "counts": {
+    "1": 60,
+    "2": 147,
+    "3": 185
+  },
+  "maxima": {
+    "1": 793,
+    "2": 1885,
+    "3": 4075
+  },
+  "maxima_witnesses": {
+    "1": [
+      [
+        6,
+        9,
+        26
+      ]
+    ],
+    "2": [
+      [
+        12,
+        29,
+        30
+      ],
+      [
+        16,
+        27,
+        30
+      ]
+    ],
+    "3": [
+      [
+        5,
+        9,
+        63
+      ],
+      [
+        23,
+        39,
+        45
+      ],
+      [
+        31,
+        33,
+        45
+      ]
+    ]
+  },
+  "source_table_sha256": "da27429c7d03a86584fa1f55708544e1136663d23374c84dc35d0a4136cc21db",
+  "source_code_sha256": "b58711d06b0b69c311488450da7581bea0576f73720dcb91471addfb423f0c92",
+  "elapsed_seconds": 0.221,
+  "scope": "Global completeness uses Gauss, genus theory, ring class formula and Watkins completeness; finite computation is exact integer arithmetic, not Lean verification."
+}

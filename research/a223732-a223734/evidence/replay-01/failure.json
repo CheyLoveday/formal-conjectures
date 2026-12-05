@@ -1,0 +1,8 @@
+{
+  "exit_code": 1,
+  "stage": "comparison of regenerated files",
+  "error": "TypeError: pop expected at most 1 argument, got 2",
+  "cause": "The replay driver tried to remove timing fields from an array-valued JSON certificate.",
+  "resolution": "Compare certificate JSON byte-for-byte and allow volatile fields only in named run reports.",
+  "replacement_attempt": "../replay-02"
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Users/chey/.pyenv/versions/3.12.3/bin/python3",
+    "-B",
+    "-I",
+    "agent_compute/census.py",
+    "--limit",
+    "1000000",
+    "--output",
+    "agent_compute/result_1000000"
+  ],
+  "exit_code": 0
+}

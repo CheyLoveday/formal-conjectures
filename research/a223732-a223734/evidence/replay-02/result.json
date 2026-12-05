@@ -1,0 +1,103 @@
+{
+  "python": "3.12.3",
+  "matched_outputs": [
+    "agent_compute/global_audit/report.json",
+    "agent_compute/result_1000000/P1.txt",
+    "agent_compute/result_1000000/P2.txt",
+    "agent_compute/result_1000000/P3.txt",
+    "agent_compute/result_1000000/class_number_checks.csv",
+    "agent_compute/result_1000000/report.json",
+    "agent_compute/result_1000000/witnesses.json",
+    "root/results/candidate_ledger.csv",
+    "root/results/fundamental_fields.csv",
+    "root/results/quadratic_orders.csv",
+    "root/results/solution_lists.json",
+    "root/results/solution_witnesses.json",
+    "root/results/summary.json",
+    "root/results/watkins_recomputed.json",
+    "agent_reduction/catalogue_crosscheck.json",
+    "agent_reduction/reduction_audit.json"
+  ],
+  "comparison_exclusions": [
+    "census_seconds",
+    "total_seconds",
+    "elapsed_seconds",
+    "python"
+  ],
+  "classifications": {
+    "target": "P(n)=# positive unordered primitive representations as three squares; repetition allowed",
+    "K": 3,
+    "H": 16,
+    "field_bound": 34483,
+    "fundamental_fields": 1225,
+    "quadratic_orders": 1933,
+    "max_abs_order_discriminant": 35275,
+    "max_actual_conductor": 49,
+    "conductor_search_cap": 4608,
+    "candidate_count": 598,
+    "max_candidate_n": 4075,
+    "counts": {
+      "1": 60,
+      "2": 147,
+      "3": 185
+    },
+    "maxima": {
+      "1": 793,
+      "2": 1885,
+      "3": 4075
+    },
+    "maxima_witnesses": {
+      "1": [
+        [
+          6,
+          9,
+          26
+        ]
+      ],
+      "2": [
+        [
+          12,
+          29,
+          30
+        ],
+        [
+          16,
+          27,
+          30
+        ]
+      ],
+      "3": [
+        [
+          5,
+          9,
+          63
+        ],
+        [
+          23,
+          39,
+          45
+        ],
+        [
+          31,
+          33,
+          45
+        ]
+      ]
+    },
+    "source_table_sha256": "da27429c7d03a86584fa1f55708544e1136663d23374c84dc35d0a4136cc21db",
+    "source_code_sha256": "b58711d06b0b69c311488450da7581bea0576f73720dcb91471addfb423f0c92",
+    "elapsed_seconds": 0.221,
+    "scope": "Global completeness uses Gauss, genus theory, ring class formula and Watkins completeness; finite computation is exact integer arithmetic, not Lean verification."
+  },
+  "verified_witnesses": {
+    "verified_n": 392,
+    "rejected_corruptions": 4,
+    "accepted_reordering": true,
+    "scope": "per-n complete witness certificates; global cutoff requires separate proof"
+  },
+  "pari_control": {
+    "status": "matched",
+    "orders": 1933,
+    "version": "GP/PARI CALCULATOR Version 2.17.3 (released)\n         arm64 running darwin (aarch64/GMP-6.3.0 kernel) 64-bit version\n      compiled: Nov 11 2025, Apple clang version 17.0.0 (clang-1700.4.4.1)\n                           threading engine: pthread\n                (readline v8.3 disabled, extended help enabled)"
+  }
+}

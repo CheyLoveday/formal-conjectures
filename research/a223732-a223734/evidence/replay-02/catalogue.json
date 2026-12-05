@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/Users/chey/.pyenv/versions/3.12.3/bin/python3",
+    "-B",
+    "-I",
+    "agent_compute/audit_global.py"
+  ],
+  "exit_code": 0
+}

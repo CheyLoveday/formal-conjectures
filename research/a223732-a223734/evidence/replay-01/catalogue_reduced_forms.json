@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/Users/chey/.pyenv/versions/3.12.3/bin/python3",
+    "-B",
+    "-E",
+    "-s",
+    "agent_reduction/compare_catalogue.py"
+  ],
+  "exit_code": 0
+}
