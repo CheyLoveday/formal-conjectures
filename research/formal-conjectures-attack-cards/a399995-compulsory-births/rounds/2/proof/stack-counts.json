@@ -1,0 +1,268 @@
+{
+  "checked_small_rows": 4167,
+  "complete_word_checkpoint_controls": 2187,
+  "empty_core_controls": {
+    "first109": {
+      "all_rows": 22,
+      "basic_core": [],
+      "checkpoint": 64,
+      "first_child": 5,
+      "hazard": 109,
+      "maximum_smaller_cardinality": 1,
+      "p": 47,
+      "positions": 103,
+      "rank": 1,
+      "rows": {
+        "45": [
+          39,
+          47
+        ],
+        "47": [
+          37,
+          43,
+          47,
+          49,
+          53
+        ]
+      },
+      "subsets_checked": 22,
+      "witness": {
+        "compulsory_deficit": 3,
+        "departures": {
+          "45": 2,
+          "47": 4
+        },
+        "iterations": 0,
+        "lower_child": 56,
+        "mandatory_ancestors": [
+          45,
+          47
+        ]
+      }
+    },
+    "return78": {
+      "all_rows": 28,
+      "basic_core": [],
+      "checkpoint": 24,
+      "first_child": 2,
+      "hazard": 78,
+      "maximum_smaller_cardinality": 4,
+      "p": 12,
+      "positions": 79,
+      "rank": 2,
+      "rows": {
+        "12": [
+          19,
+          23
+        ],
+        "15": [
+          10,
+          12,
+          21,
+          32
+        ],
+        "19": [
+          13,
+          15,
+          19,
+          21,
+          41,
+          45
+        ],
+        "41": [
+          11
+        ],
+        "45": [
+          12
+        ]
+      },
+      "subsets_checked": 20475,
+      "witness": {
+        "compulsory_deficit": 1,
+        "departures": {
+          "12": 1,
+          "15": 1,
+          "19": 6,
+          "41": 1,
+          "45": 1
+        },
+        "iterations": 1,
+        "lower_child": 24,
+        "mandatory_ancestors": [
+          12,
+          19,
+          45
+        ]
+      }
+    },
+    "return85": {
+      "all_rows": 31,
+      "basic_core": [],
+      "checkpoint": 24,
+      "first_child": 3,
+      "hazard": 85,
+      "maximum_smaller_cardinality": 1,
+      "p": 15,
+      "positions": 80,
+      "rank": 2,
+      "rows": {
+        "11": [
+          10,
+          13,
+          15
+        ],
+        "15": [
+          12,
+          15,
+          17,
+          19,
+          21,
+          28,
+          30,
+          33
+        ]
+      },
+      "subsets_checked": 31,
+      "witness": {
+        "compulsory_deficit": 3,
+        "departures": {
+          "11": 3,
+          "15": 7
+        },
+        "iterations": 0,
+        "lower_child": 36,
+        "mandatory_ancestors": [
+          11,
+          15
+        ]
+      }
+    }
+  },
+  "larger_histogram_checks": 201,
+  "matched_105": {
+    "actual_deficit": 12,
+    "compulsory_deficit": 6,
+    "departures": {
+      "45": 4,
+      "47": 4
+    },
+    "exact_positive": 51,
+    "forced_ancestors": [
+      45,
+      47
+    ],
+    "frozen_positive": 34,
+    "guaranteed_new_counts": {
+      "38": 1,
+      "40": 1,
+      "42": 1,
+      "43": 1,
+      "45": 4,
+      "47": 5,
+      "49": 1
+    },
+    "individual_margins": {
+      "45": -4,
+      "47": -2
+    },
+    "iterations": 0,
+    "latest_row_margins": {
+      "45": -2,
+      "47": 0
+    },
+    "p": 47,
+    "parent_position": 91,
+    "positive_selected_children": 39,
+    "positive_with_parents": 45,
+    "proposed": 51,
+    "rank": 6,
+    "row_only_schedule": [
+      47,
+      45
+    ],
+    "rows": {
+      "45": [
+        38,
+        42,
+        45,
+        47
+      ],
+      "47": [
+        40,
+        43,
+        47,
+        49,
+        51
+      ]
+    },
+    "visible_children": {
+      "38": 1,
+      "40": 1,
+      "42": 1,
+      "43": 1,
+      "45": 1,
+      "47": 2,
+      "49": 1
+    }
+  },
+  "matched_109": {
+    "actual_deficit": 37,
+    "compulsory_deficit": 4,
+    "departures": {
+      "43": 1,
+      "51": 5
+    },
+    "exact_positive": 82,
+    "forced_ancestors": [
+      51
+    ],
+    "frozen_positive": 37,
+    "guaranteed_new_counts": {
+      "43": 1,
+      "45": 2,
+      "47": 1,
+      "51": 6,
+      "53": 1
+    },
+    "individual_margins": {
+      "43": 0,
+      "51": 0
+    },
+    "iterations": 1,
+    "latest_row_margins": {
+      "43": 0,
+      "51": 6
+    },
+    "p": 51,
+    "parent_position": 104,
+    "positive_selected_children": 49,
+    "positive_with_parents": 49,
+    "proposed": 57,
+    "rank": 6,
+    "row_only_schedule": [
+      51,
+      43
+    ],
+    "rows": {
+      "43": [
+        45,
+        47
+      ],
+      "51": [
+        43,
+        45,
+        47,
+        51,
+        53,
+        57
+      ]
+    },
+    "visible_children": {
+      "43": 1,
+      "45": 2,
+      "47": 1,
+      "51": 1,
+      "53": 1
+    }
+  }
+}

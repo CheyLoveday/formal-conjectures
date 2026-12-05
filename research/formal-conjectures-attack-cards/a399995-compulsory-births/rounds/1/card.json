@@ -1,0 +1,30 @@
+{
+  "adverse": "Use the matched 109 and 171 words and genuine seam controls. Check possible single omissions and both visit ranks.",
+  "card_sha256": "5b8a6abf4364677ecaea1996915bef592e349d6fae150b3a8b5109d6ccf3eb6e",
+  "claim_revision": "68234a34ec48782b23b663f2ff70e3775a2875189fd370f8a57cb55853b00eb0",
+  "conclusions": [
+    "births"
+  ],
+  "gap": "open_premise",
+  "id": "compulsory-birth",
+  "inputs": [
+    "ed0a08c86de286482d7c33084f12b26b8b89ec470947bc40d59156d8ed59473e",
+    "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+    "07616f4a63ccb575d5c659647e93335c6899d79c60df9f28973b750825b155ad",
+    "2a7d6f29d8e619db4a5b7daec9a091e2c38603447e4e020cde1abed34967720e",
+    "45a9460485950a242328af4926da30dfbff6e746f8cd8e994637d4a0edf1b20b",
+    "b054c4687518b7bd9a6edccbfdc58231c767d909fa7c2ad7ace064ec696f414b"
+  ],
+  "method": "Derive a deficit lower bound and identify a structurally forced row or pair at a hazardous visit; test the localization adversarially.",
+  "obligation": "births",
+  "parent": null,
+  "preservation": "Every new pair has two distinct positions, both present when required. A true history survives every necessary restriction.",
+  "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+  "representation": "One ordered word, its positive pairs at actual deadlines, and final departures by parent.",
+  "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+  "round": "last-departures",
+  "route": "compulsory pair births",
+  "seconds": 3600,
+  "stop": "Return a proof, an independently checked adverse history or a precise residual at this scope.",
+  "stop_reason": null
+}

@@ -1,0 +1,151 @@
+{
+  "small_widths_checked": 36,
+  "panels": [
+    {
+      "width": 512,
+      "budget": 0,
+      "maximum": 7,
+      "optimal_offsets": [
+        0,
+        157,
+        229,
+        238,
+        263,
+        344,
+        501
+      ],
+      "costs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "anchored_rosters": 5569,
+      "first_width_for_each_size": [
+        1,
+        6,
+        33,
+        42,
+        116,
+        306,
+        502
+      ]
+    },
+    {
+      "width": 512,
+      "budget": 1,
+      "maximum": 9,
+      "optimal_offsets": [
+        0,
+        41,
+        193,
+        216,
+        285,
+        381,
+        441,
+        460,
+        501
+      ],
+      "costs": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "anchored_rosters": 689448,
+      "first_width_for_each_size": [
+        1,
+        4,
+        13,
+        33,
+        40,
+        82,
+        137,
+        281,
+        454
+      ]
+    },
+    {
+      "width": 64,
+      "budget": 3,
+      "maximum": 8,
+      "optimal_offsets": [
+        0,
+        5,
+        12,
+        21,
+        28,
+        37,
+        53,
+        62
+      ],
+      "costs": [
+        0,
+        0,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "anchored_rosters": 17564,
+      "first_width_for_each_size": [
+        1,
+        3,
+        6,
+        8,
+        15,
+        33,
+        35,
+        49
+      ]
+    }
+  ],
+  "position_bounds": [
+    {
+      "route": "first_visit",
+      "parity": "odd",
+      "lower_s": 2667885,
+      "lower_m": 802615,
+      "n_at_lower_corner": 932635,
+      "overlap_at_lower_corner": 9567,
+      "earliest_possible_index_of_five": 6696175
+    },
+    {
+      "route": "first_visit",
+      "parity": "even",
+      "lower_s": 3210452,
+      "lower_m": 802616,
+      "n_at_lower_corner": 1203918,
+      "overlap_at_lower_corner": 19106,
+      "earliest_possible_index_of_five": 7500488
+    },
+    {
+      "route": "second_visit",
+      "parity": "odd",
+      "lower_s": 2668157,
+      "lower_m": 802641,
+      "n_at_lower_corner": 932758,
+      "overlap_at_lower_corner": 9574,
+      "earliest_possible_index_of_five": 6696615
+    },
+    {
+      "route": "second_visit",
+      "parity": "even",
+      "lower_s": 3210564,
+      "lower_m": 802642,
+      "n_at_lower_corner": 1203961,
+      "overlap_at_lower_corner": 19106,
+      "earliest_possible_index_of_five": 7500695
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "checkpoint": 1500000,
+  "maximum": 1063287,
+  "K": 1063288,
+  "least_odd_s": 2126587,
+  "controls": [
+    {
+      "kind": "first5",
+      "delta": 1,
+      "eligible_positive_gain_donors": [
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          1063288,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "return2",
+      "delta": 1,
+      "eligible_positive_gain_donors": [
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          1063288,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "return3",
+      "delta": 5,
+      "eligible_positive_gain_donors": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1063284,
+          2
+        ],
+        [
+          1063285,
+          2
+        ],
+        [
+          1063286,
+          2
+        ],
+        [
+          1063287,
+          2
+        ],
+        [
+          1063288,
+          2
+        ]
+      ]
+    },
+    {
+      "kind": "first9",
+      "delta": 1,
+      "eligible_positive_gain_donors": [
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          1063288,
+          2
+        ]
+      ]
+    }
+  ]
+}

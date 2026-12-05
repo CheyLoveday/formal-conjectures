@@ -1,5 +1,7 @@
 # Formal Conjectures attack cards
 
+**A399995 compulsory pair births.** Through position 256, an exact final 5 in the altered-history model needs at least three earlier omitted pairs on a first visit and five on a return. On the genuine sequence, any 5 reached through a value supplied by 3 has index at least 6,696,175. The full exclusion remains open. [Proofs, countermodels and verified rounds](a399995-compulsory-births/README.md)
+
 **A399995 cross-parent witnesses.** Competing parents force a fourth pair at the first 55, and the two suppliers of 3,514 certify a second pair born by its return. An altered history ending in 109, 5 isolates the missing requirement on pair births. The all-index exclusion remains open. [Three rounds, Lean lemmas and replayable evidence](a399995-cross-parent/README.md)
 
 **A399995 governed rounds.** A large child supplied by 2 can never emit 5 from that arrival onward. A dangerous child supplied by 3 requires at least 802,615 prior visits to 2. Three reviewed rounds narrowed both possible visit types. The all-index exclusions remain open. [Proofs, controls and governed packet](a399995-governed-rounds/README.md)

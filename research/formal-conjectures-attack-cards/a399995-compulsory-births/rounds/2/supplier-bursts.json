@@ -1,0 +1,87 @@
+{
+  "allowance": 8,
+  "small_controls": 45927,
+  "results": [
+    {
+      "visit": 1,
+      "offset_ceiling": 1061666,
+      "longest_gaps": [
+        [
+          46,
+          835242,
+          835288
+        ],
+        [
+          45,
+          913284,
+          913329
+        ],
+        [
+          44,
+          911434,
+          911478
+        ],
+        [
+          44,
+          641420,
+          641464
+        ],
+        [
+          44,
+          448203,
+          448247
+        ]
+      ],
+      "rows": [
+        {
+          "budget": 3,
+          "largest_mandatory_birth_batch": 42,
+          "minimum_total_births_beyond_allowance": 64860
+        }
+      ]
+    },
+    {
+      "visit": 2,
+      "offset_ceiling": 1061836,
+      "longest_gaps": [
+        [
+          46,
+          835242,
+          835288
+        ],
+        [
+          45,
+          913284,
+          913329
+        ],
+        [
+          44,
+          911434,
+          911478
+        ],
+        [
+          44,
+          641420,
+          641464
+        ],
+        [
+          44,
+          448203,
+          448247
+        ]
+      ],
+      "rows": [
+        {
+          "budget": 0,
+          "largest_mandatory_birth_batch": 44,
+          "minimum_total_births_beyond_allowance": 64890
+        },
+        {
+          "budget": 1,
+          "largest_mandatory_birth_batch": 43,
+          "minimum_total_births_beyond_allowance": 64880
+        }
+      ]
+    }
+  ]
+}

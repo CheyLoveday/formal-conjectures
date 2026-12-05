@@ -1,0 +1,12 @@
+{
+  "schema": "snakemath/attempt-event-v2",
+  "campaign_sha256": "b57bf26587dc42d7f83632aeaa06e09dce50e2dd3d9ceb72ad8e0cdc68b07c74",
+  "event": {
+    "event_id": "controller.reserve.1",
+    "attempt": "round-1",
+    "lane": "compulsory-birth",
+    "revision": "68234a34ec48782b23b663f2ff70e3775a2875189fd370f8a57cb55853b00eb0",
+    "action": "reserve",
+    "seconds": 3600
+  }
+}

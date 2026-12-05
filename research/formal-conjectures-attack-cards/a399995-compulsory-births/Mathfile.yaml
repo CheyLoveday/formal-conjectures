@@ -1,0 +1,120 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "A399995-compulsory-births-666f12c",
+  "claims": [
+    {
+      "lane": "five",
+      "claim": "FormalConjectures/A399995/five",
+      "revision": "9b947257cad6c780a7239aa22d30dbe37d396c7cb284dc78d5f4c21d425aff94",
+      "scope": "universal"
+    },
+    {
+      "lane": "nine",
+      "claim": "FormalConjectures/A399995/nine",
+      "revision": "67f5259a95f6bd3753541f96cbff3947fcc71cbc1b3bc8d3ccb08041ff2283ae",
+      "scope": "universal"
+    },
+    {
+      "lane": "official",
+      "claim": "FormalConjectures/A399995/official",
+      "revision": "906863ca7c4d55acf6f0ad17a97bf433a0b02c38848c31189ba370999da3d77a",
+      "scope": "universal"
+    },
+    {
+      "lane": "births",
+      "claim": "FormalConjectures/A399995/births",
+      "revision": "68234a34ec48782b23b663f2ff70e3775a2875189fd370f8a57cb55853b00eb0",
+      "scope": "universal"
+    },
+    {
+      "lane": "localization",
+      "claim": "FormalConjectures/A399995/localization",
+      "revision": "b331853c133374e09e128bff8a5974fb1692d1a0406377c731d6b6bf775aed2d",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 2463,
+      "sha256": "ed0a08c86de286482d7c33084f12b26b8b89ec470947bc40d59156d8ed59473e"
+    },
+    "inputs/399995.lean": {
+      "bytes": 3929,
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "inputs/control-five.json": {
+      "bytes": 7500,
+      "sha256": "07616f4a63ccb575d5c659647e93335c6899d79c60df9f28973b750825b155ad"
+    },
+    "inputs/control-nine.json": {
+      "bytes": 1303,
+      "sha256": "2a7d6f29d8e619db4a5b7daec9a091e2c38603447e4e020cde1abed34967720e"
+    },
+    "inputs/parent-receipt.json": {
+      "bytes": 2746,
+      "sha256": "45a9460485950a242328af4926da30dfbff6e746f8cd8e994637d4a0edf1b20b"
+    },
+    "inputs/statements.json": {
+      "bytes": 772,
+      "sha256": "b054c4687518b7bd9a6edccbfdc58231c767d909fa7c2ad7ace064ec696f414b"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "9eff2f0c9a99a20a3509096edee655025c1c44f1",
+      "path": "FormalConjectures/OEIS/399995.lean",
+      "member": "inputs/399995.lean",
+      "sha256": "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea"
+    },
+    "allocation": {
+      "id": "a399995-compulsory-births-666f12c",
+      "authority_sha256": "9c88b8c6751edf16d08e4d2b1829801a58cf6e9f5af5fced19201acb9a249eb9"
+    },
+    "cards": [
+      {
+        "id": "compulsory-birth",
+        "round": "last-departures",
+        "obligation": "births",
+        "gap": "open_premise",
+        "route": "compulsory pair births",
+        "representation": "One ordered word, its positive pairs at actual deadlines, and final departures by parent.",
+        "preservation": "Every new pair has two distinct positions, both present when required. A true history survives every necessary restriction.",
+        "method": "Derive a deficit lower bound and identify a structurally forced row or pair at a hazardous visit; test the localization adversarially.",
+        "inputs": [
+          "ed0a08c86de286482d7c33084f12b26b8b89ec470947bc40d59156d8ed59473e",
+          "02d69e0e54e379a4bada4ee20caf5f24d11faff33765fe3a5c9b66a3b52445ea",
+          "07616f4a63ccb575d5c659647e93335c6899d79c60df9f28973b750825b155ad",
+          "2a7d6f29d8e619db4a5b7daec9a091e2c38603447e4e020cde1abed34967720e",
+          "45a9460485950a242328af4926da30dfbff6e746f8cd8e994637d4a0edf1b20b",
+          "b054c4687518b7bd9a6edccbfdc58231c767d909fa7c2ad7ace064ec696f414b"
+        ],
+        "conclusions": [
+          "births"
+        ],
+        "adverse": "Use the matched 109 and 171 words and genuine seam controls. Check possible single omissions and both visit ranks.",
+        "stop": "Return a proof, an independently checked adverse history or a precise residual at this scope.",
+        "reentry": "A reviewed missing source lemma or representation collision changes the direction of the next round.",
+        "return_contract": "Mathematical argument, adversarial controls, controller finding and independent review.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "representation_collision",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}
