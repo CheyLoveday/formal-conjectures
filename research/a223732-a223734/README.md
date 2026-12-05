@@ -5,8 +5,8 @@ The reviewed classical argument and fresh replay give maxima **793, 1885 and 407
 | Start here | Contents |
 | --- | --- |
 | [Explainability companion](COMPANION.md) | How A343099 led to the new proofs, from the lift of 163 to global finite coverage |
-| [Received proof source (Markdown)](intake/A223732_A223733_A223734_first_attack_2026-12-04.md) | Frozen source with LaTeX delimiters |
-| [Received archive](intake/A223732_A223733_A223734_first_attack_2026-12-04.zip) | Original proof, programs, ledgers, witnesses and source records |
+| [Received proof](../../A223732_A223733_A223734_first_attack_2026-12-04.md) | Classical reduction and finite classification |
+| [Received archive](../../A223732_A223733_A223734_first_attack_2026-12-04.zip) | Original proof, programs, ledgers, witnesses and source records |
 | [Mathematical review](REVIEW.md) | Reconstructed proof, source correspondence and scope |
 | [Fresh replay](evidence/replay-02/result.json) | All comparisons and the additional PARI/GP control |
 | [Lean and odProof handoff](odproof/README.md) | Candidate, literal reference, precise hypotheses and Modal preview |
@@ -24,7 +24,5 @@ python3 -B research/a223732-a223734/check_lean_data.py
 ~~~
 
 The replay verifies the archive before extracting a work copy and records the commands and exit statuses. Deterministic outputs match byte-for-byte. Run reports match after excluding the Python version and elapsed-time fields. [First comparison attempt](evidence/replay-01/failure.json) · [Successful comparison](evidence/replay-02/result.json)
-
-The clean-checkout replay on 5 December matched 16 retained outputs and all 392 complete witness sets. The portable preview also reproduced the original preview bytes. [Clean-checkout checks](evidence/checkout-check.json)
 
 The Lean source passed the installed odProof offline packaging preview. Kernel verification is pending. [Reviewed preview](evidence/odproof-preview-01/reviewed-preview.json)

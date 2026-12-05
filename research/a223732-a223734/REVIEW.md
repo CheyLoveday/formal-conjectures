@@ -30,15 +30,3 @@ The ring formula and discriminant branches produced 1,933 orders and 598 candida
 | Lean data model in Python | All positive conductors with $\varphi(f)\le48$ found through 4608. Every bounded triple count through 4075 matched direct enumeration |
 
 I found no gap in the reduction or finite coverage for the three positive multiplicities under review. The conclusion follows from the cited results and exact computation. The prepared Lean statement takes the published results in their numerical formulations as explicit hypotheses. [Replay evidence](evidence/replay-02/result.json) · [Lean data model](evidence/lean-data-check.json) · [Lean hypotheses](odproof/candidate/A22373x/ClassicalInputs.lean)
-
-## Endpoint certificates
-
-The replay verifies the complete positive primitive triple set at each maximum.
-
-| Sequence | Maximum | Complete set of sorted triples |
-| --- | ---: | --- |
-| A223732 | 793 | $(6,9,26)$ |
-| A223733 | 1885 | $(12,29,30)$, $(16,27,30)$ |
-| A223734 | 4075 | $(5,9,63)$, $(23,39,45)$, $(31,33,45)$ |
-
-The triple at 793 has common gcd one even though the first two coordinates share a factor of three. At 4075 the conductor-five order provides the class number for the endpoint. The candidate ledger and complete witness sets for all 392 qualifying inputs are in the [received archive](intake/A223732_A223733_A223734_first_attack_2026-12-04.zip). The [replay](README.md#intake-and-replay) extracts a work copy and verifies those witness sets again.

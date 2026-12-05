@@ -52,18 +52,11 @@ The preview exited zero and repeated byte-for-byte. The selection SHA-256 is `bd
 
 ## Repeating the preview and inspecting a run
 
-The original preview script and arguments are historical receipts for the original workstation. In a fresh checkout, use the portable wrapper with an installed `formal-code` and an operator-selected Modal app, image, evidence volume, dependency archive and Nanoda binary. The wrapper supplies the retained theorem and protected-definition selection and runs only `--check-only`.
+Run the retained script from the repository root to repeat source preparation.
 
 ~~~sh
-sh research/a223732-a223734/odproof/preview.sh "$a22373x_result" \
-  --modal-app "$a22373x_app" --modal-image "$a22373x_image" \
-  --modal-volume "$a22373x_volume" --modal-environment "$a22373x_environment" \
-  --allocation-profile research/a223732-a223734/odproof/allocation.json \
-  --nanoda-binary "$a22373x_nanoda" \
-  > "$a22373x_preview"
+sh research/a223732-a223734/evidence/odproof-preview-01/preview.sh
 ~~~
-
-Set `A22373X_FORMAL_CODE` to the installed executable path if it is outside `PATH`. The [allocation profile](allocation.json) reproduces the retained preview's resource shape. Select an approved allocation for the intended run. The result path must be new, and the dependency environment and Nanoda arguments include their SHA-256 pins.
 
 Once a campaign is approved, retain the updated preview with `--campaign-budget`. Submit the matching selected command with `--reviewed-preview` and `--progress-json` in place of `--check-only`. The selection is full verification with protected comparison. Require `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche` and `con-ron`, together with strict all-exported auditing against `propext`, `Classical.choice` and `Quot.sound`. Claim Closure is outside this selection. [odProof](https://github.com/CheyLoveday/odproof)
 

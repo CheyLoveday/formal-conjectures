@@ -5,9 +5,10 @@ import io
 import json
 from collections import defaultdict
 from math import gcd, isqrt, prod
+from pathlib import Path
 
 from generate_lean_data import totients
-from replay import read_received_packet
+from replay import PACKET, read_packet
 
 
 def csv_rows(data):
@@ -97,7 +98,8 @@ def lean_count_model(n):
 
 
 def main():
-    packet = read_received_packet()
+    root = Path(__file__).resolve().parents[2]
+    packet = read_packet(root / (PACKET + ".zip"), root / (PACKET + ".md"))
     fields = [(abs(row["d"]), row["h_field"])
               for row in csv_rows(packet["root/results/fundamental_fields.csv"])]
     assert len({d for d, _ in fields}) == len(fields) == 1225
