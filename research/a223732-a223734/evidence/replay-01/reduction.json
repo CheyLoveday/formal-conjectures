@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/Users/chey/.pyenv/versions/3.12.3/bin/python3",
+    "-B",
+    "-I",
+    "agent_reduction/audit_reduction.py",
+    "--limit",
+    "20000"
+  ],
+  "exit_code": 0
+}

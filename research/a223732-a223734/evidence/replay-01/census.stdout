@@ -1,0 +1,111 @@
+{
+  "census_seconds": 25.739,
+  "census_sha256": "4fbacb769e92e9503b9b16d2af04b1cc62c8c75415687e8f6db70b9987ba41a8",
+  "class_number_check_selection": "all admissible n from 4 through 4096, all low-multiplicity n>3, 128 deterministic spread points",
+  "controls": {
+    "gcd_adverse_control": {
+      "common_primitive": [
+        2,
+        3,
+        6
+      ],
+      "n": 49,
+      "pairwise_coprime": false
+    },
+    "independent_isqrt_control_through": 2048,
+    "known_class_numbers": {
+      "-15": 2,
+      "-163": 1,
+      "-23": 3,
+      "-3": 1,
+      "-4": 1,
+      "-84": 4
+    },
+    "nonprimitive_control": {
+      "excluded": [
+        3,
+        3,
+        3
+      ],
+      "included": [
+        1,
+        1,
+        5
+      ],
+      "n": 27
+    },
+    "signed_cartesian_control_through": 128,
+    "special_orbit_sizes": {
+      "1": 6,
+      "2": 12,
+      "3": 8
+    }
+  },
+  "definition": "P(n)=#(a,b,c): 0<a<=b<=c, a^2+b^2+c^2=n, gcd(a,b,c)=1",
+  "largest_checked_h_over_P": {
+    "P": 1,
+    "h": 8,
+    "n": 65
+  },
+  "limit_inclusive": 1000000,
+  "notes": [
+    "Array counters are uint32; the total sorted positive triples below limit bounds each count and is below 2^32 for the specified default limit.",
+    "Class-number formula checks use quadratic orders, not only maximal orders.",
+    "n=1,2,3 are separately controlled and excluded from regular orbit/class-number identities."
+  ],
+  "primitive_Gauss_order_checks": 2636,
+  "python": "3.12.3",
+  "results": {
+    "1": {
+      "count": 60,
+      "last_witnesses": [
+        [
+          6,
+          9,
+          26
+        ]
+      ],
+      "maximum": 793
+    },
+    "2": {
+      "count": 147,
+      "last_witnesses": [
+        [
+          12,
+          29,
+          30
+        ],
+        [
+          16,
+          27,
+          30
+        ]
+      ],
+      "maximum": 1885
+    },
+    "3": {
+      "count": 185,
+      "last_witnesses": [
+        [
+          5,
+          9,
+          63
+        ],
+        [
+          23,
+          39,
+          45
+        ],
+        [
+          31,
+          33,
+          45
+        ]
+      ],
+      "maximum": 4075
+    }
+  },
+  "scope": "exact finite census; no global completeness claim",
+  "source_sha256": "12723948d3aaf7689bc686eb16eb41315ae4323e1cc6043272963d4c4eb74546",
+  "total_seconds": 32.66
+}

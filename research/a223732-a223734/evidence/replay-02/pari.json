@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/opt/homebrew/bin/gp",
+    "-q",
+    "-f"
+  ],
+  "exit_code": 0
+}

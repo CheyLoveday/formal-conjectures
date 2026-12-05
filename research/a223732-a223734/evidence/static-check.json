@@ -1,0 +1,18 @@
+{
+  "roles": {
+    "candidate": {
+      "files": 13,
+      "Lean_modules": 10,
+      "resolved_imports": 22,
+      "inventory_sha256": "8f7c8f33d1833c6bed8fbf8b5a0d73b6de2605b2151b2661242ab756ba16a5c4"
+    },
+    "reference": {
+      "files": 13,
+      "Lean_modules": 10,
+      "resolved_imports": 22,
+      "inventory_sha256": "198677869f0a9459430cf2bc44b3853e5d392c4abc87173733dfd1fd2018094f"
+    }
+  },
+  "local_document_links_checked": 27,
+  "lean_execution": false
+}

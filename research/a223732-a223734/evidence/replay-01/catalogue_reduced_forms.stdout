@@ -1,0 +1,9 @@
+{
+  "status": "Exact match",
+  "direct_discriminant_bound": 80000,
+  "class_number_cap": 16,
+  "order_count": 1933,
+  "largest_discriminant_abs": 35275,
+  "root_catalogue_sha256": "b586199aeaa499add3ce4a746947026abeeacdf934fa63d02a7f20d90bc79094",
+  "limitation": "This is a bounded independent cross-check; global coverage uses the proof."
+}

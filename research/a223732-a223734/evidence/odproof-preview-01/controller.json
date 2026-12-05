@@ -1,0 +1,22 @@
+{
+  "cli": "/Users/chey/Coding_Projects/formal-conjectures/.scratch/prime-mass-odproof/full-six-20261201/controller/bin/formal-code",
+  "cli_sha256": "3e24037271b2df64819b4c70ef982efca67d91f022da1589ad51cdac8d772761",
+  "controller_package_inventory_sha256": "ef874f77827cb62085ea0df2606981394376c52f91db98f82c08402b049d6a1b",
+  "installed_package_matches_retained_source": true,
+  "odproof_git_revision_recorded_in_prior_selection": "cecb980fe7c3c7573418027e3a7b05002fdda442",
+  "python": "3.12.16",
+  "odproof": "0.1.0.dev0",
+  "modal_sdk": "1.6.4",
+  "lean": "4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "allocation_profile_sha256": "ca2cae8f174a2e3311746c9c3f46b925ac0e12c9ed71a8bf0c5d692aac6f1176",
+  "run_id": "fe2bf0a32d95d88196cc53e3b85f47c5",
+  "mode": "offline preview for full six-checker verification and protected comparison",
+  "campaign_budget": null,
+  "provider_submission": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

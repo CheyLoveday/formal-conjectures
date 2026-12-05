@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/Users/chey/.pyenv/versions/3.12.3/bin/python3",
+    "-B",
+    "-I",
+    "agent_compute/verify_witnesses.py",
+    "agent_compute/result_1000000"
+  ],
+  "exit_code": 0
+}
