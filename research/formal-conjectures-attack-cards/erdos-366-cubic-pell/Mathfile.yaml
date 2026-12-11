@@ -1,0 +1,108 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-triadic-cubic-Pell-20261211",
+  "claims": [
+    {
+      "lane": "target",
+      "claim": "Erdos366/target",
+      "revision": "5a5d7170610dd0e4e27f70c4bd5ee61aa61cfd7521538fec83b798c6bb9cbde2",
+      "scope": "universal"
+    },
+    {
+      "lane": "baseline",
+      "claim": "Erdos366/baseline",
+      "revision": "5bb3d50032981cbe97dc5b2a704903a5e5836049242bfea7deb7f17564669674",
+      "scope": "universal"
+    },
+    {
+      "lane": "large",
+      "claim": "Erdos366/large",
+      "revision": "e602727347d066dd4138803d48cd850e053c4f9d348a5495b269ab9f9994563a",
+      "scope": "universal"
+    },
+    {
+      "lane": "descent",
+      "claim": "Erdos366/descent",
+      "revision": "ccfe6dee7bca163c6c9cdf80f00730eef82c63eff45a73c5053df2517c93e1fd",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 3148,
+      "sha256": "5526ee75a7d9b6d9955d10b2269917a97235c40b00897d4fe68e6ca086a1337c"
+    },
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "inputs/baseline.json": {
+      "bytes": 3021,
+      "sha256": "c6dd7df730d6fce135725e3e683c9843aedc31f12ffa5936b4ca598de5b71363"
+    },
+    "inputs/baseline.py": {
+      "bytes": 4777,
+      "sha256": "8893b817606869f53878be87663666b607eb9d60c9ef0f69c7f643e762bef297"
+    },
+    "inputs/statements.json": {
+      "bytes": 547,
+      "sha256": "73e8102e32178562729e455f4c8fbb57d5e823f573d48a1578f7671de9023e5c"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-three-rounds-2026-12-11",
+      "authority_sha256": "282484a5d5bfda8fb146466e6f6af34ed11630713df33fdeefef1ac3752a9336"
+    },
+    "cards": [
+      {
+        "id": "reconstruct",
+        "round": "round-one",
+        "obligation": "baseline",
+        "gap": "open_premise",
+        "route": "guarded cube-free coefficients",
+        "representation": "Write N=a u^3 and N+1=b v^3 with coprime cube-free coefficients.",
+        "preservation": "Keep prime owner, exponent, positivity and ordered endpoint marks.",
+        "method": "Independently reconstruct both reductions, then test cross-prime constraints and the smaller Pell pair.",
+        "inputs": [
+          "5526ee75a7d9b6d9955d10b2269917a97235c40b00897d4fe68e6ca086a1337c",
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+          "c6dd7df730d6fce135725e3e683c9843aedc31f12ffa5936b4ca598de5b71363",
+          "8893b817606869f53878be87663666b607eb9d60c9ef0f69c7f643e762bef297",
+          "73e8102e32178562729e455f4c8fbb57d5e823f573d48a1578f7671de9023e5c"
+        ],
+        "conclusions": [
+          "baseline"
+        ],
+        "adverse": "Handle (4,5), (8,9), the pair of unit coefficients and nonpositive roots.",
+        "stop": "Return checked evidence, a counterexample or the first exact gap for the selected claim.",
+        "reentry": "A reviewed finding about larger primes or a least-source descent supplies the next round.",
+        "return_contract": "Derivation, controls, exact coverage and universal residual.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}

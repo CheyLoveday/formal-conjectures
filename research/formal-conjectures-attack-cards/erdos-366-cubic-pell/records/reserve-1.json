@@ -1,0 +1,12 @@
+{
+  "schema": "snakemath/attempt-event-v2",
+  "campaign_sha256": "6aef814c056e867c33e2a0975ea2433db845522515a05ef247acb013a19f0b2f",
+  "event": {
+    "event_id": "reserve.1",
+    "lane": "reconstruct",
+    "revision": "5bb3d50032981cbe97dc5b2a704903a5e5836049242bfea7deb7f17564669674",
+    "attempt": "round1",
+    "action": "reserve",
+    "seconds": 3600
+  }
+}

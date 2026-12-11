@@ -1,0 +1,6 @@
+{
+  "target": "There exists N>0 which is 2-full with N+1 3-full.",
+  "baseline": "Every ordered 2-full, 3-full witness has a prime above 11 whose exponent in an endpoint is nonzero modulo three.",
+  "large": "Every ordered 2-full, 3-full witness has a prime above 13 whose exponent in an endpoint is nonzero modulo three.",
+  "descent": "At the globally least ordered 2-full, 3-full witness, the odd part of the fundamental Pell index is squarefree. Each index prime p at least 5 has total endpoint depth 3 on the left, or 3 or 4 on the right."
+}
