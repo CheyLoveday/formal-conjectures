@@ -1,0 +1,6 @@
+{
+  "target": "No globally least ordered Erdos 366 witness with odd fundamental index terminating at 19 has the matching left defect and Q19(S) a square with squarefree positive root supported on residues plus or minus one modulo 38.",
+  "normal": "For any odd S>1 with v19((S-1)/2)=1, every prime divisor of Q19(S) is coprime to 38(S^2-1) and is 1 or -1 modulo 38.",
+  "global": "Decide the global square condition on the polynomial Q19 over the integers with all hypotheses and the domain of any resulting exclusion explicit.",
+  "join": "Determine what the reviewed global and source restrictions imply for the exact terminal escape, retaining its positive domain and the full residual."
+}

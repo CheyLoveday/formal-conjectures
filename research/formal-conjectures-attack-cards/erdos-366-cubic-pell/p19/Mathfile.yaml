@@ -1,0 +1,103 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-p19-left-defect-three-rounds",
+  "claims": [
+    {
+      "lane": "target",
+      "claim": "Erdos366-p19/target",
+      "revision": "441751c4bb6b5b9b463fec9ecb651a706c43b050272104aaecbb8a22ff78a896",
+      "scope": "universal"
+    },
+    {
+      "lane": "normal",
+      "claim": "Erdos366-p19/normal",
+      "revision": "92027badf11f6201052598fe8a5263d93330be1b9ffcee2187fc6035342590c2",
+      "scope": "universal"
+    },
+    {
+      "lane": "global",
+      "claim": "Erdos366-p19/global",
+      "revision": "27c3374abb94c50dab67b7ae9aa4b42c36e5fc345bb5d2c6dd246bdcc58f8eda",
+      "scope": "universal"
+    },
+    {
+      "lane": "join",
+      "claim": "Erdos366-p19/join",
+      "revision": "9526051b72a0c3946a6577b835160246d5f659b755250c8b9f52e2d6a2cce176",
+      "scope": "universal"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 2823,
+      "sha256": "f94c78548933da26f92d4dfdd8fd18394ceb96fb14145c2fba4e5134172cb305"
+    },
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "inputs/prior-square-class.md": {
+      "bytes": 4417,
+      "sha256": "043ba4dcc16583a6afc81b5927c335f06a1fbee1714915f9f82cd64b5c5222b7"
+    },
+    "inputs/statements.json": {
+      "bytes": 693,
+      "sha256": "bab92d64aaaa8fa97985d12a9e982904cb54f56b383316bca49df0463bc9cbd3"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-p19-left-defect-three-rounds",
+      "authority_sha256": "515552c80b6d2a61771f0f6d4944880e8367ceea794cbad9fc185a4e1af2f91b"
+    },
+    "cards": [
+      {
+        "id": "prime19",
+        "round": "first",
+        "obligation": "normal",
+        "gap": "open_premise",
+        "route": "exact private prime degree at 19",
+        "representation": "Unroll the Chebyshev connector and identify its integral genus-four curve and the private primes of the same source.",
+        "preservation": "Retain S, both half endpoints, the exact depth at 19, odd fundamental index, squarefree root and all prime labels.",
+        "method": "Prove the branch conditions, test adverse controls and send the first global obstruction to the next round.",
+        "inputs": [
+          "f94c78548933da26f92d4dfdd8fd18394ceb96fb14145c2fba4e5134172cb305",
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+          "043ba4dcc16583a6afc81b5927c335f06a1fbee1714915f9f82cd64b5c5222b7",
+          "bab92d64aaaa8fa97985d12a9e982904cb54f56b383316bca49df0463bc9cbd3"
+        ],
+        "conclusions": [
+          "normal"
+        ],
+        "adverse": "S=1 gives Q19=1 at a zero predecessor. Degree seven at S=3 gives a true nontrivial square.",
+        "stop": "Deliver a proved restriction, exhibited countercontrol, or explicit remaining obligation in the frozen domain.",
+        "reentry": "A checked finding selects the global or joined arithmetic case.",
+        "return_contract": "Derivation, controls, exact coverage and universal residual.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}
