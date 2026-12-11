@@ -1,0 +1,56 @@
+{
+  "arithmetic_output_sha256": {
+    "round1/controls.json": "4100df3cbefc082c20b79652a2d98aee14cfd47b93cb53f375099c92f1199775",
+    "round2/rank-bound.txt": "fc36dece1ab3fbbed086a3b9d9af08c4cfa09c2fdeea23f7a425fbc5801f0a19",
+    "round2/logs.txt": "2cb46f8de341a9d86a9c30a75acb53305d7fa76b30e0d9f0cda17addbea00e91",
+    "round3/identities.txt": "74ac21a01e73168cc46d19f77fde42cc3de7511443fbbb530a24523736cf91e6",
+    "round3/independent_rank.json": "a83e9d121b9811b5047da662dea005ab7919439a5adeac83523e3f1703a5fb2f",
+    "round3/independent_directions.json": "fc29270c796a0c5384e7b0c76f3aa76c0872171f7e299b1a439fddb4474e6791",
+    "round3/local_chords.json": "6a3d6fafb096505d8ecc2230c0200e1c8a3d7b3625077f0f5b14505ab13d578c",
+    "round3/source-correspondence.json": "fcd5d937faba32b1e7d2b5cd9d9691752230f2b3a0068313e6e674faedd3d336",
+    "checks/local_barrier.json": "ba765be1f5288a89977a3f724db7637db76d4f9d242a5077cd58c92fbe690e93",
+    "checks/height.json": "33542ca232d0fc385ff706ea705126d65e419f24f9c6d2de98a3e4c7f3bedc7a",
+    "checks/inverse.json": "04116f96fe1c9aa855f84c796aaccad1ae8168d1f3125889e209256600863e1e",
+    "checks/mordell-wedge.json": "1f48fac6911c80b437c4a1c2d4a067efa4b55ba874d3b745cb3b5adef9bce22f",
+    "checks/simon.txt": "92c458cdd4de38e5253672a796466bc176373a93708d614289bb041bb80112c9"
+  },
+  "packets": [
+    {
+      "round": 1,
+      "lane": "normal",
+      "name": "round-1.zip",
+      "bytes": 30177,
+      "sha256": "471d6686716667b0cdda9792e7429107d618af677ad0d87ea1a72a8980a69e81",
+      "frozen_artifacts": 3
+    },
+    {
+      "round": 2,
+      "lane": "global",
+      "name": "round-2.zip",
+      "bytes": 51092,
+      "sha256": "4b7b8b9cc23813741acda83edb2596144239e3e8712c789074ce7e4ef5b7791b",
+      "frozen_artifacts": 7
+    },
+    {
+      "round": 3,
+      "lane": "target",
+      "name": "research.zip",
+      "bytes": 126539,
+      "sha256": "63b4e3ca15a20ea890c5a7e39a6c1b8227c4cef43691af31336ee076e97fe227",
+      "frozen_artifacts": 25
+    }
+  ],
+  "journal_events": 9,
+  "claim_dispositions": {
+    "target": "GROUNDED",
+    "normal": "GROUNDED",
+    "global": "GROUNDED",
+    "join": "OPEN"
+  },
+  "negative_controls_exit_codes": {
+    "changed_member": 1,
+    "stale_checkpoint": 1
+  },
+  "snakemath": "snakemath 0.1.0a5",
+  "pari_gp": "2.17.3"
+}

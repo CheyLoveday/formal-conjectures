@@ -1,0 +1,96 @@
+{
+  "class_group_minkowski_bound_floor": 122,
+  "principal_norms": [
+    19,
+    37,
+    -113
+  ],
+  "power_basis_discriminants_B_K": [
+    16983563041,
+    361
+  ],
+  "ramified_prime": 19,
+  "split_primes_in_bound": [
+    37,
+    113
+  ],
+  "real_root_labels_in_increasing_order": [
+    17,
+    15,
+    13,
+    11,
+    9,
+    7,
+    5,
+    3,
+    1
+  ],
+  "cubic_fibers_in_root_order": [
+    [
+      11,
+      7,
+      1
+    ],
+    [
+      17,
+      5,
+      3
+    ],
+    [
+      15,
+      13,
+      9
+    ]
+  ],
+  "signature_generators_by_label": [
+    -1,
+    17,
+    15,
+    13,
+    11,
+    9,
+    7,
+    5,
+    3
+  ],
+  "negative_sign_bitmasks": [
+    511,
+    387,
+    281,
+    356,
+    338,
+    170,
+    180,
+    204,
+    113
+  ],
+  "real_signature_count": 512,
+  "integral_residue_abscissae_mod_8": 60,
+  "local_fingerprints": [
+    0,
+    32,
+    84,
+    116,
+    386,
+    418,
+    470,
+    502
+  ],
+  "real_unit_class_masks": [
+    0,
+    110,
+    176,
+    222,
+    316,
+    338,
+    396,
+    482
+  ],
+  "real_and_local_unit_class_masks": [
+    0,
+    176,
+    338,
+    482
+  ],
+  "upper_bound_on_rank": 2
+}

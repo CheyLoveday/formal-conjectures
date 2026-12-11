@@ -1,0 +1,21 @@
+{
+  "coefficients_ascending_in_2S": [
+    -1,
+    5,
+    10,
+    -20,
+    -15,
+    21,
+    7,
+    -8,
+    -1,
+    1
+  ],
+  "trace_controls": 500,
+  "Q7_at_3": 169,
+  "depth_one_control_mod_361": {
+    "seed": 39,
+    "root": 267
+  },
+  "least_seed_progression_modulus": 1368
+}

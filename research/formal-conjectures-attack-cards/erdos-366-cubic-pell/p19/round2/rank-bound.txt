@@ -1,0 +1,7 @@
+class_number = 1; certified = 1; unit signature rank = 9
+t(theta) = x^8 - x^7 - 8*x^6 + 7*x^5 + 20*x^4 - 14*x^3 - 16*x^2 + 6*x + 2
+real fibers (ascending real roots, indexed from one) = [[4, 6, 9], [1, 7, 8], [2, 3, 5]]
+local fingerprints = [0, 32, 84, 116, 386, 418, 470, 502]
+real admissible masks = [0, 121, 166, 223, 312, 321, 414, 487]
+joint admissible masks = [0, 121, 312, 321]
+E(K)/2E(K) has at most four elements, hence rank <= 2.

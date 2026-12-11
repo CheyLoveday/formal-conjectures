@@ -1,0 +1,14 @@
+The exact cubic and degree-nine BNF structures are unconditional; h=[1, 1]
+  DEBUGLEVEL_ell = 1
+  LIM1 = 2
+  LIM3 = 4
+  LIMTRIV = 2
+  MAXPROB = 20
+  LIMBIGPRIME = 0
+ Trivial points on the curve = [[2, Mod(y + 2, y^3 + y^2 - 6*y - 7)], [Mod(-y + 1, y^3 + y^2 - 6*y - 7), Mod(-y^2 + y + 4, y^3 + y^2 - 6*y - 7)], [Mod(-4*y^2 + y + 23, y^3 + y^2 - 6*y - 7), Mod(-15*y^2 + 3*y + 86, y^3 + y^2 - 6*y - 7)], [1, 1, 0], [Mod(-y^2 + 5, y^3 + y^2 - 6*y - 7), Mod(-y^2 + 6, y^3 + y^2 - 6*y - 7), 1], [Mod(-2*y^2 + 11, y^3 + y^2 - 6*y - 7), Mod(-5*y^2 + y + 29, y^3 + y^2 - 6*y - 7), 1], [Mod(-y + 1, y^3 + y^2 - 6*y - 7), Mod(-y^2 + y + 4, y^3 + y^2 - 6*y - 7), 1], [Mod(2, y^3 + y^2 - 6*y - 7), Mod(-y - 2, y^3 + y^2 - 6*y - 7), 1]]
+#S(E/K)[2]    = 4
+#E(K)/2E(K)   = 4
+#III(E/K)[2]  = 1
+rank(E/K)     = 2
+ listpoints = [[Mod(-y + 1, y^3 + y^2 - 6*y - 7), Mod(-y^2 + y + 4, y^3 + y^2 - 6*y - 7)], [Mod(-4*y^2 + y + 23, y^3 + y^2 - 6*y - 7), Mod(-15*y^2 + 3*y + 86, y^3 + y^2 - 6*y - 7)]]
+Certified rank [2, 2]

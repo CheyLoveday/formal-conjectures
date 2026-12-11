@@ -1,0 +1,23 @@
+\\ Exact polynomial identities anchoring the descent to the Pell recurrence.
+require(c,s)=if(!c,error(s));
+D=y^3+y^2-6*y-7;
+t=Mod(y,D);
+G=x^3+t*x^2+(t^2-5)*x+6-t^2;
+f=x^9-x^8-8*x^7+7*x^6+21*x^5-15*x^4-20*x^3+10*x^2+5*x-1;
+a=1;b=x-1;
+for(i=2,9, c=x*b-a; a=b; b=c);
+require(b==f && polresultant(D,lift(G),y)==f,"index, trace argument or norm");
+require(subst(f,x,2)==1 && subst(f,x,-2)==-19 && subst(f,x,-1)==1,"boundary or sign");
+require(subst(G,x,2)==(t+2)^2 && abs(norm(t+2))==1,"smooth boundary lift");
+require(poldisc(f)==19^8 && poldisc(D)==19^2,"discriminants");
+require(polisirreducible(f) && polisirreducible(D),"field degrees");
+require(nfinit(f).index==1 && nfinit(D).index==1,"integral power bases");
+require(polisirreducible(Mod(1,3)*D) && polisirreducible(Mod(1,2)*D),"cubic class number control");
+require((Mod(1,19)*D)==Mod(1,19)*(y-6)^3,"ramified local chart");
+z=Mod(x,f);
+require(norm(z+2)==19 && norm(-2*z-1)==37 && norm(z^2-2*z-1)==-113,"principal primes");
+require(subst(x^3-x^2-2*x+1,x,6)==169,"different index square");
+print("Q19(X/2) = Norm(g(X)); Q19(1) = 1; Q19(-1) = -19; Q7(3) = 169.");
+print("Power basis indices = [1, 1]; discriminants = [361, 19^8]; t modulo the maximal ideal = 6.");
+print("Principal norms over the Minkowski bound = [19, 37, -113].");
+quit;

@@ -1,0 +1,23 @@
+\\ Require PARI/GP and the five Simon files distributed in SageMath 10.9.
+sd=getenv("SIMON_DIR");
+read(Str(sd,"/ellQ.gp"));
+read(Str(sd,"/ell.gp"));
+read(Str(sd,"/ellcommon.gp"));
+read(Str(sd,"/qfsolve.gp"));
+read(Str(sd,"/resultant3.gp"));
+default(realprecision,100);
+setrand(19);
+K=bnfinit(y^3+y^2-6*y-7,1);
+t=Mod(y,K.pol);
+c=[0,t,0,t^2-5,6-t^2];
+g=x^3+t*x^2+(t^2-5)*x+6-t^2;
+r=rnfequation(K,g,1);
+B=bnfinit(r[1],1);
+if(r[3]!=0,error("unexpected primitive element"));
+if(!bnfcertify(K)||!bnfcertify(B),error("uncertified BNF"));
+print("The exact cubic and degree-nine BNF structures are unconditional; h=", [K.no,B.no]);
+default_ell(1,2,4,2,20,0);
+known=[[2,t+2],[1-t,-t^2+t+4],[-4*t^2+t+23,-15*t^2+3*t+86]];
+answer=bnfell2descent_gen(K,c,[g,r,B],known,1,0);
+print("Certified rank ",answer[1..2]);
+if(answer[1..2]!=[2,2],error("unexpected rank bounds"));

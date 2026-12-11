@@ -1,0 +1,29 @@
+{
+  "basis": [
+    "1",
+    "t",
+    "t^2"
+  ],
+  "depth_19_of_inverse_x_19R_and_19T": [
+    2,
+    2
+  ],
+  "columns_19R_19T_tangent_at_P": [
+    [
+      7,
+      4,
+      14
+    ],
+    [
+      7,
+      17,
+      13
+    ],
+    [
+      2,
+      10,
+      9
+    ]
+  ],
+  "determinant_mod_19": 4
+}

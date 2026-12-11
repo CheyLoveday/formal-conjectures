@@ -1,0 +1,34 @@
+{
+  "modulus": 361,
+  "basis": [
+    "1",
+    "t",
+    "t^2"
+  ],
+  "scaled_formal_columns": [
+    [
+      7,
+      4,
+      14
+    ],
+    [
+      7,
+      17,
+      13
+    ]
+  ],
+  "rational_abscissa_tangent": [
+    2,
+    10,
+    9
+  ],
+  "determinant_mod_19": 4,
+  "checks": {
+    "boundary_on_curve": true,
+    "chord_denominators_are_units_through_18": true,
+    "final_sum_reduces_to_infinity": true,
+    "sign_control": true,
+    "corrupt_point_rejected": true,
+    "duplicate_direction_determinant": 0
+  }
+}

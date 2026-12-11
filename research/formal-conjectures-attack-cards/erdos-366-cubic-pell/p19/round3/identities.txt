@@ -1,0 +1,3 @@
+Q19(X/2) = Norm(g(X)); Q19(1) = 1; Q19(-1) = -19; Q7(3) = 169.
+Power basis indices = [1, 1]; discriminants = [361, 19^8]; t modulo the maximal ideal = 6.
+Principal norms over the Minkowski bound = [19, 37, -113].

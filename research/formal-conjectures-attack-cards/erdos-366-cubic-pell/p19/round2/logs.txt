@@ -1,0 +1,2 @@
+scaled formal vectors and tangent (columns) = [7, 7, 2; 4, 17, 10; 14, 13, 9]
+determinant modulo 19 = 4

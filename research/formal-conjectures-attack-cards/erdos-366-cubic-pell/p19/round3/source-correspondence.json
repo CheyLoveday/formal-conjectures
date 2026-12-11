@@ -1,0 +1,64 @@
+{
+  "half_trace_identity_nodes": [
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "norm_identity_nodes": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "F_at_minus2_0_2": [
+    -19,
+    -1,
+    1
+  ],
+  "degree7_control_Q7_at_S3": 169,
+  "degree19_fundamental_controls": [
+    {
+      "S": 39,
+      "L": 19,
+      "H": 20,
+      "D": 95,
+      "fundamental_y": 4,
+      "Q": 105359918454973181,
+      "floor_sqrt": 324591926,
+      "local_square_root_mod_361": 94
+    },
+    {
+      "S": 685,
+      "L": 342,
+      "H": 343,
+      "D": 266,
+      "fundamental_y": 42,
+      "Q": 16988934193015219753170265849,
+      "floor_sqrt": 130341605763529,
+      "local_square_root_mod_361": 96
+    }
+  ]
+}

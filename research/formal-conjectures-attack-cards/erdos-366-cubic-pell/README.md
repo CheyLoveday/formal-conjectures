@@ -2,6 +2,8 @@
 
 **Erdős #366 remains open.** It asks whether any positive $N$ has every prime in $N$ to exponent at least two and every prime in $N+1$ to exponent at least three. Two exhaustive integer calculations show that any witness needs a prime at least 17 whose exponent in one endpoint is nonzero modulo three. The Pell descent also rules out every odd square divisor of the fundamental index of a smallest witness. These conclusions have no bound on $N$. [Problem record](https://www.erdosproblems.com/366) · [Pinned Lean question](inputs/366.lean) · [Prospective three-round plan](PLAN.md)
 
+The square case at last prime **19** on the odd-index left-defect branch is closed. The all-height theorem excludes every $Q_{19}(S)=z^2$ for integer $S>1$ with $S\equiv1\pmod{19}$. Any successful last step on this branch must introduce a private prime of odd exponent at least three in the connector. The next prime allowed for the same square question is 23. [Proof, independent checks and verified packet](p19/README.md)
+
 ## What the three rounds established
 
 Write $N=a u^3$ and $N+1=b v^3$ with $a,b$ cube-free. These coefficients retain precisely the prime exponents modulo three. The left mark requires every prime of exponent one in $a$ to divide $u$. The right mark requires every prime of $b$ to divide $v$. Absorbing these divisibilities into coefficients $A,B$ gives an exact correspondence with **positive integral** solutions to $BV^3-AU^3=1$.
