@@ -1,0 +1,84 @@
+{
+  "bad_good_reduction_classes": [
+    {
+      "p": 7,
+      "representatives": [
+        1,
+        2,
+        3
+      ],
+      "missing": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "p": 13,
+      "representatives": [
+        1,
+        2,
+        4
+      ],
+      "missing": [
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "representatives": [
+        1,
+        2,
+        4
+      ],
+      "missing": [
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "direct_integer_trace_unit_pairs_checked": 63696,
+  "diagonal_only_controls": {
+    "13": {
+      "left_prime": 17,
+      "right_prime": 23,
+      "A": 83521,
+      "B": 279841,
+      "diagonal_solution_mod_bad_prime": [
+        1,
+        4
+      ]
+    },
+    "19": {
+      "left_prime": 17,
+      "right_prime": 59,
+      "A": 83521,
+      "B": 12117361,
+      "diagonal_solution_mod_bad_prime": [
+        1,
+        4
+      ]
+    }
+  },
+  "three_adic": {
+    "coprime_mod_3_coefficient_pairs_mod_9": 72,
+    "H2_unit_classes": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "prime": 13,
+    "large_range_from": 2,
+    "finite_inputs": 0,
+    "finite_exact_checks_after_independent_sieve": 0
+  },
+  {
+    "prime": 17,
+    "large_range_from": 3,
+    "finite_inputs": 1,
+    "finite_exact_checks_after_independent_sieve": 0
+  },
+  {
+    "prime": 29,
+    "large_range_from": 29,
+    "finite_inputs": 27,
+    "finite_exact_checks_after_independent_sieve": 0
+  },
+  {
+    "prime": 37,
+    "large_range_from": 661,
+    "finite_inputs": 659,
+    "finite_exact_checks_after_independent_sieve": 9
+  },
+  {
+    "prime": 41,
+    "large_range_from": 2265,
+    "finite_inputs": 2263,
+    "finite_exact_checks_after_independent_sieve": 178
+  },
+  {
+    "prime": 53,
+    "large_range_from": 49217,
+    "finite_inputs": 49215,
+    "finite_exact_checks_after_independent_sieve": 123
+  },
+  {
+    "prime": 61,
+    "large_range_from": 318634,
+    "finite_inputs": 318632,
+    "finite_exact_checks_after_independent_sieve": 3304
+  }
+]

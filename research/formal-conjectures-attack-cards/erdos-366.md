@@ -1,5 +1,9 @@
 # Erdős #366 · A powerful number followed by a cube-full number
 
+## Completed cubic and Pell campaign
+
+The three-round calculation excluded every witness whose cube-free coefficients use only primes through 13. If the fundamental index is divisible by three, both cube-free coefficients must exceed 1,000. The least-index descent and complete local tripling test locate the remaining positive integral cases. [Results and next global obligation](erdos-366-cubic-pell/README.md) · [All terminal primes congruent to 1 modulo 4 above 11](erdos-366-cubic-pell/supplement/published-square-class.md) · [Verified SnakeMath packet](erdos-366-cubic-pell/evidence/research.zip)
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos366.erdos_366` at `339eb89`.

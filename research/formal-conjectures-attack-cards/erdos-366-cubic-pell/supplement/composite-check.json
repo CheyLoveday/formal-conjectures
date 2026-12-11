@@ -1,0 +1,25 @@
+{
+  "odd_seeds": [
+    3,
+    201
+  ],
+  "odd_composite_degrees": [
+    9,
+    149
+  ],
+  "pairs_checked": 4000,
+  "observed_gcd_values": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    27
+  ],
+  "prime_square_control": {
+    "seed": 41,
+    "index": 3,
+    "connector": 81
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "tested_allocations": 15625,
+  "locally_excluded_by_places": {
+    "13": 1162,
+    "3": 1622,
+    "3,13": 2262,
+    "3,7": 2478,
+    "3,7,13": 2906,
+    "7": 1276,
+    "7,13": 1790
+  },
+  "elementary_consecutive_cubes": 1,
+  "certified_thue_equations": 2128,
+  "integer_solutions": 1458,
+  "positive_solutions": [],
+  "complete_sorted_rows_sha256": "27c03eb8c9ed82d0a72cfbd77735366920c931e266c4b4d4137ccbc6a1ccdebb",
+  "sorted_guarded_integer_rows_sha256": "5b88257a0f0a8c89795bcc3eef9c7da80ed6e9005c3701f5d854a1f24bb5d68f",
+  "gp_version": "2.17.3"
+}

@@ -1,0 +1,15 @@
+{
+  "seven_only_mod_7_9": [
+    16,
+    62742241
+  ],
+  "nine_only_mod_7_9": [
+    16,
+    14641
+  ],
+  "all_residue_lifts": {
+    "49": 2352,
+    "27": 648
+  },
+  "square_index_half_traces_at_exceptional_prime": 63
+}

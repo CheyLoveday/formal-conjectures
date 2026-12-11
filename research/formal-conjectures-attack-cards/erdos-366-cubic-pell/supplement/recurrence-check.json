@@ -1,0 +1,23 @@
+{
+  "matched_source_coordinates": 7400,
+  "odd_seeds": [
+    3,
+    201
+  ],
+  "published_subscripts": [
+    2,
+    75
+  ],
+  "squares_seed_subscript_degree_value": [
+    [
+      3,
+      3,
+      7,
+      169
+    ]
+  ],
+  "degree_three_boundary": {
+    "seed": 41,
+    "square": 81
+  }
+}

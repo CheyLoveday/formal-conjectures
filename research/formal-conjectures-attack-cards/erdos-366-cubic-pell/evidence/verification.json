@@ -1,0 +1,74 @@
+{
+  "engine": "snakemath 0.1.0a4",
+  "agreed_integer_rows_sha256": "5b88257a0f0a8c89795bcc3eef9c7da80ed6e9005c3701f5d854a1f24bb5d68f",
+  "source_lean_sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+  "campaign_sha256": "6aef814c056e867c33e2a0975ea2433db845522515a05ef247acb013a19f0b2f",
+  "source_artifacts_by_round": [
+    7,
+    10,
+    31
+  ],
+  "checkpoint_events": 9,
+  "qualified_reviews": 3,
+  "claims": {
+    "target": "OPEN",
+    "baseline": "GROUNDED",
+    "large": "GROUNDED",
+    "descent": "GROUNDED"
+  },
+  "independently_reexported_packets": [
+    {
+      "name": "round-1.zip",
+      "bytes": 45151,
+      "sha256": "1b17424d9b8f7f3dfc900a6aad80717b7cdfc405c1ff9873a37a7a7437edb260",
+      "checkpoint_sha256": "93762bd1c6108e3a8f2dba64e55ddf1ea3231365e4ad3c0e518878881e4d27bb"
+    },
+    {
+      "name": "round-2.zip",
+      "bytes": 140530,
+      "sha256": "a88971b46569c6a0f7dee0918de2bdcbfc816cadcc998dbdda7c8db2fac5f317",
+      "checkpoint_sha256": "dbf561cb4bc5dcd33943a067a85bfd08abd3963d85de4c47c1aba687c56f5cd3"
+    },
+    {
+      "name": "research.zip",
+      "bytes": 268085,
+      "sha256": "1cdef99922c8ac022084bcb75ddb2d1d715b8096de3ea68cb69a89b47882adb4",
+      "checkpoint_sha256": "0ca953fb23ae1a2caabc3fbd135ac27acc13f0761e647a82cbaa962f32375ad9"
+    }
+  ],
+  "negative_control_exit_codes": {
+    "modified_Lean_member": 1,
+    "earlier_checkpoint": 1
+  },
+  "published_recurrence_control": {
+    "matched_source_coordinates": 7400,
+    "odd_seeds": [
+      3,
+      201
+    ],
+    "published_subscripts": [
+      2,
+      75
+    ],
+    "squares_seed_subscript_degree_value": [
+      [
+        3,
+        3,
+        7,
+        169
+      ]
+    ],
+    "degree_three_boundary": {
+      "seed": 41,
+      "square": 81
+    }
+  },
+  "post_checkpoint_supplement_sha256": {
+    "check_composite.py": "2ef8f37a521f7f36385f9b365b1cb13fb4f8300f4dd18d313fe7783851991fa3",
+    "check_recurrence.py": "7edd982d10314ec17b4a8f315bca8683c9c7e0ee9ba87219c266714142170723",
+    "composite-check.json": "4aaf7fee89a92f2473be51808aa3253321a8f5ca239ae8fca90100204f85876c",
+    "composite-connector.md": "0349bce35acf1b8aad8000a5167776f7b79c526e962c8acebef82a050ed8f49f",
+    "published-square-class.md": "043ba4dcc16583a6afc81b5927c335f06a1fbee1714915f9f82cd64b5c5222b7",
+    "recurrence-check.json": "8dd1847ac07b9dcbe596ad55946a4a30b754bcdb27d17501dd98b43db12383df"
+  }
+}

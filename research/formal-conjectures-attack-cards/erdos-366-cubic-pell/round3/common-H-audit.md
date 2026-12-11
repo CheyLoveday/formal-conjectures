@@ -1,0 +1,16 @@
+# A simultaneous local obstruction to an integral Pell lift
+
+Set $F(H)=(H-1)(4H-1)^2$ and $G(H)=H(4H-3)^2=F(H)+1$. Simultaneous positive integral solutions of $F(H)=A U^3,\ G(H)=B V^3$ give a positive integral solution of $BV^3-AU^3=1$.
+
+## Large good primes
+
+For $p\nmid6AB$, the geometric cubic covers adjoining $(F/A)^{1/3}$ and $(G/B)^{1/3}$ to the $H$-line are independent. Their divisors have disjoint simple zeros at $1$ and $0$ respectively. Over the algebraic closure, their compositum has degree 9 with Galois group $C_3^2$. Its smooth projective model has four tame branch values $0,1/4,3/4,1$, each with inertia 3, and is unramified at infinity. The Riemann–Hurwitz formula gives $2g-2=-18+4\cdot6=6$. At most twelve geometric points lie over the branch values and at most nine lie over infinity. Consequently every prime $p>100$ with $p\nmid AB$ admits a non-branch affine point with both root coordinates units by the Hasse–Weil lower bound $p+1-8\sqrt p>21$. Fix the resulting $H$ modulo $p$. The two unit roots lift separately to $\mathbb Z_p$ by Hensel.
+
+## Explicit coefficients
+
+For the canonical cube-free pair $(a,b)=(4,5)$, the guarded coefficients are $(A,B)=(4,625)$. At 3 take $H=2$. The residues $F(2)/4\equiv1$ and $G(2)/625\equiv-1\pmod9$ are unit cubes in $\mathbb Z_3$. At 2 choose nonzero $U$ sufficiently close to zero and solve $F(H)=4U^3$ near $H=1$ since $F'(1)=9$. The upper target ratio is a 2-adic unit and has a cube root. At 5 choose nonzero $V$ close to zero, solve $G(H)=625V^3$ near zero and lift a cube root of the remaining unit $F(H)/4$. For every good prime from 7 to 97, the independent checker retains a common $H$ and both nonzero roots modulo $p$. For all larger primes the genus-four argument applies. Over $\mathbb R$ every $H>1$ gives positive real roots. On the other hand the unique positive solution of $|5v^3-4u^3|=1$ is $(u,v)=(1,1)$ by Bennett. Its original upper endpoint 5 fails the guard. Thus the simultaneous curve has no positive integral lift. [Bennett's Theorem 1.1, printed p. 3](https://personal.math.ubc.ca/~bennett/B-Crelle2.pdf#page=3)
+
+## Infinitely many prescribed exclusions
+
+Use the index-one family $a=n,\ b=M^2n+1$ from the Pell descent note, with $M=m^3$ divisible by every prime at most 97. Here $A=n^4$, $B=b^4$, and $n,b$ are both squarefree. The guarded cubic excludes every positive integral point by Bennett uniqueness. At every prime at most 97, $B$ is a unit cube in $\mathbb Z_p$, using $B\equiv1\bmod9$ at 3. Work in a small neighbourhood of $H=1,U=0$ as above. Over $\mathbb Q_3$, $F'(1)=9$ is nonzero: for $U$ sufficiently divisible by 3 the strong Hensel criterion gives a 3-integral lift, after which $G(H)/B\equiv1\bmod9$ has a unit cube root. At $p\mid n$ we again use $H=1$ with $B$ a cube modulo $p$, since $b\equiv1\bmod p$. At $p\mid b$, we have $n\equiv-M^{-2}\pmod p$, a unit cube since $M=m^3$, so $-1/A$ is a unit cube. Work near $H=0,V=0$, where $G'(0)=9$ is a $p$-unit for these primes. These local solutions permit nonzero $U,V$. The large good primes use the same smooth curve argument. Every finite collection of the local congruences permits joint integer residues by the Chinese remainder theorem. The proof makes no assertion about rational points on this genus-four curve.
+
