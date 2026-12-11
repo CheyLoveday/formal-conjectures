@@ -44,7 +44,7 @@ python3 verify.py
 python3 replay.py
 ```
 
-The first command checks all three frozen round packets in a fresh directory, compares each independently exported ZIP byte for byte and checks that changed source bytes and a stale checkpoint are rejected. The second recomputes the integer classifications and local controls and uses the retained Mordell receipt for the intersection. To reproduce the Mordell lookup as well, put the authors' ten **negative** tables in increasing bands of $|k|$ in a directory as `t0.pdf` through `t9.pdf`, provide `pdftotext` on PATH and run the command below. The actual full replay used PARI/GP 2.17.3. [Author's source tables](https://personal.math.ubc.ca/~bennett/BeGa-data.html)
+The first command checks all three frozen round packets in a fresh directory, compares each independently exported ZIP byte for byte and checks that changed source bytes and a stale checkpoint are rejected. The second recomputes the integer classifications and local controls and uses the retained Mordell receipt for the intersection. To reproduce the Mordell lookup as well, put the authors' ten **negative** tables in increasing bands of $|k|$ in a directory as `t0.pdf` through `t9.pdf`, provide `pdftotext` on PATH and run the command below. A clean copy with PARI/GP 2.17.3 reproduced all 17 arithmetic outputs byte for byte, including the lookup against the ten source tables. [Arithmetic replay receipt](evidence/arithmetic-replay.json) · [Author's source tables](https://personal.math.ubc.ca/~bennett/BeGa-data.html)
 
 ```sh
 python3 replay.py --mordell-dir /path/to/negative-tables

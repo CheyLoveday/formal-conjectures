@@ -1,0 +1,22 @@
+{
+  "recomputed_outputs": {
+    "inputs/baseline.json": "c6dd7df730d6fce135725e3e683c9843aedc31f12ffa5936b4ca598de5b71363",
+    "round1/local-controls.json": "66617b95423beffd7aa539c81a122c49160a24b708ffb77fddc768b4db23d717",
+    "round1/places.json": "41ce889d9f0c24b6f534fa6aa0aa361bf9258bdc4df66c3ee00b7567b1ad85cd",
+    "round2/guarded_thue.json": "0d6454231cd6d7f5210ec11a84f642c83422f9d055e70babb63ee283c499c39f",
+    "round2/independent.json": "bc8c70caaedc9d662962826ee6bd07e3d5ba69171d26193c8aa70d97c4a297b7",
+    "round2/phase-1000.json": "c64ce2b90efb28f3ae1e583015857af2ea3ac167b3b3a99510aa26b375154937",
+    "round2/phase-1000-check.json": "5adfa30815884a6ec30c5c31e107bbc4ad770655fec9ee85ee6e068d7a537bdc",
+    "round2/cube_endpoint.json": "0064c58161a0305498da883b6adb2496942aeeae1d6c1d0a696ae16c65e9e889",
+    "round3/common_h_checks.json": "01f04c20d7f9a147d304a3965fc8acc2101184957f0cc5dd5794efb83b91ce64",
+    "round3/mixed-control.json": "d341266102e08cbc8d23f24dc3d1f168e1739d37da5e3cb4ded714af84b446d6",
+    "round3/pell-output.json": "13e3f6a47d4fe3dbfca0f62b34f8057b33de28468e3cd783d1178923de669c2f",
+    "round3/large-connectors.json": "d06401a9710611626211d443ad721ef9f94c8c58dc83ce373298f2be4094026d",
+    "round3/large-connectors-check.json": "80d9a43e755db72d1ef92a8b95ff76f5ba58e3e9363ecb55fc358d861b191724",
+    "supplement/composite-check.json": "4aaf7fee89a92f2473be51808aa3253321a8f5ca239ae8fca90100204f85876c",
+    "round3/round3-output.json": "a2422f0ffbb8227ee80add19fd2cfb07e8af49f1853a589f20e923fb32f722f9",
+    "round2/cube_mordell_control.json": "d0cc637387d1322637366584b00bf7d2ae4703d5b20357f27d8754b314f84e5c",
+    "round2/cube_comparison.json": "eb75dd45e4d2ec6646da621f751ef4f4ab060ad292a632b2d737f5c7ca24b154"
+  },
+  "mordell_source_tables": "replayed"
+}
