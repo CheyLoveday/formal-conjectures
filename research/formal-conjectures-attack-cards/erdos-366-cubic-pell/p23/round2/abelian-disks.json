@@ -1,0 +1,245 @@
+{
+  "F_ascending": [
+    1,
+    -6,
+    -15,
+    35,
+    35,
+    -56,
+    -28,
+    36,
+    9,
+    -10,
+    -1,
+    1
+  ],
+  "integrand_shift_ascending_in_t_squared": [
+    1,
+    -23,
+    230,
+    -1311,
+    4692,
+    -10948,
+    16744,
+    -16445,
+    9867,
+    -3289,
+    506,
+    -23
+  ],
+  "all_height_rank_upper_source": "Daniels, Lozano-Robledo and Wallace, published genus-five example",
+  "exceptional_t23_coefficients_in_five_primitives": [
+    12,
+    12,
+    14,
+    4,
+    1
+  ],
+  "three_checked_precisions": [
+    {
+      "digits": 1,
+      "parameters_for_positive_unit_ordinates": [
+        1,
+        9,
+        13,
+        12
+      ],
+      "logarithms": [
+        [
+          13,
+          20,
+          5,
+          14,
+          19
+        ],
+        [
+          2,
+          6,
+          8,
+          7,
+          22
+        ],
+        [
+          8,
+          22,
+          8,
+          4,
+          21
+        ],
+        [
+          18,
+          7,
+          6,
+          1,
+          15
+        ]
+      ],
+      "cofactor_kernel": [
+        21,
+        6,
+        11,
+        1,
+        12
+      ],
+      "zero_residues": [
+        0,
+        1,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        22
+      ],
+      "derivatives_mod_23_in_zero_order": [
+        21,
+        5,
+        19,
+        21,
+        6,
+        6,
+        21,
+        19,
+        5
+      ]
+    },
+    {
+      "digits": 2,
+      "parameters_for_positive_unit_ordinates": [
+        1,
+        78,
+        427,
+        265
+      ],
+      "logarithms": [
+        [
+          496,
+          112,
+          28,
+          290,
+          433
+        ],
+        [
+          439,
+          144,
+          146,
+          306,
+          367
+        ],
+        [
+          353,
+          367,
+          238,
+          73,
+          251
+        ],
+        [
+          271,
+          214,
+          6,
+          70,
+          245
+        ]
+      ],
+      "cofactor_kernel": [
+        343,
+        512,
+        379,
+        392,
+        380
+      ],
+      "zero_residues": [
+        0,
+        1,
+        78,
+        102,
+        264,
+        265,
+        427,
+        451,
+        528
+      ],
+      "derivatives_mod_23_in_zero_order": [
+        21,
+        5,
+        19,
+        21,
+        6,
+        6,
+        21,
+        19,
+        5
+      ]
+    },
+    {
+      "digits": 3,
+      "parameters_for_positive_unit_ordinates": [
+        1,
+        78,
+        9949,
+        6084
+      ],
+      "logarithms": [
+        [
+          4728,
+          2757,
+          9550,
+          8754,
+          8897
+        ],
+        [
+          3613,
+          5963,
+          3849,
+          5596,
+          11476
+        ],
+        [
+          9875,
+          4070,
+          9760,
+          9066,
+          4483
+        ],
+        [
+          3445,
+          4975,
+          6,
+          4831,
+          3948
+        ]
+      ],
+      "cofactor_kernel": [
+        4046,
+        5802,
+        3553,
+        4624,
+        1967
+      ],
+      "zero_residues": [
+        0,
+        1,
+        78,
+        2218,
+        6083,
+        6084,
+        9949,
+        12089,
+        12166
+      ],
+      "derivatives_mod_23_in_zero_order": [
+        21,
+        5,
+        19,
+        21,
+        6,
+        6,
+        21,
+        19,
+        5
+      ]
+    }
+  ],
+  "rational_point_count_including_infinity": 9
+}

@@ -1,0 +1,57 @@
+{
+  "degree": 11,
+  "genus": 5,
+  "minkowski_bound_floor": 900,
+  "principal_element_signed_norms": {
+    "23": 23,
+    "47": -47,
+    "137": 137,
+    "139": -139,
+    "229": -229,
+    "277": 277,
+    "367": -367,
+    "461": -461,
+    "599": 599,
+    "643": -643,
+    "691": 691,
+    "827": 827,
+    "829": -829
+  },
+  "unit_signature_count": 2048,
+  "real_squareclasses": 32,
+  "local_fingerprints": [
+    1678,
+    749,
+    1561,
+    798,
+    712
+  ],
+  "local_image_size": 32,
+  "surviving_global_masks": [
+    0,
+    20,
+    36,
+    48,
+    975,
+    987,
+    1003,
+    1023,
+    1487,
+    1499,
+    1515,
+    1535,
+    1536,
+    1556,
+    1572,
+    1584
+  ],
+  "global_divisor_fingerprints": [
+    1561,
+    1678,
+    749,
+    1880
+  ],
+  "rank_lower": 4,
+  "rank_upper": 4,
+  "boundary_x2_unit_fingerprint": 0
+}

@@ -1,0 +1,11 @@
+# The four global directions and the endpoint tangent
+
+Set $X=2S$ and $u=X+2$. The recurrence $f_0=1$, $f_1=X-1$, $f_j=Xf_{j-1}-f_{j-2}$ gives $F=f_{11}=Q_{23}(X/2)$. Its coefficients are the ones in the published genus-five example of Daniels, Lozano-Robledo and Wallace. They report rank four after a full two-descent. Their general bound alone gives five. [Example 5.6, printed p. 255](https://www.numdam.org/item/10.5802/jtnb.1120.pdf#page=26)
+
+Write $G(t)=t^{22}F(t^{-2}-2)=1+\sum_{i=1}^{11}a_it^{2i}$. Every $a_i$ is divisible by 23 and $a_{11}=-23$. For a 23-adic point with $v_{23}(u)\le0$, $u$ must be a square since $F(X)/u^{11}\in1+23\mathbb Z_{23}$. Choose the sign of $t=u^{-1/2}$ with $Yt^{11}\equiv1\pmod{23}$. If $u$ is divisible by 23, $F(X)$ has exact valuation one. Take $t=0$ at infinity.
+
+The coordinates $U=u/\pi^2,V=Y/\pi^{11}$ for $\pi^{22}=23$ give a good model, with separable reduction $V^2=U^{11}-1$. Every rational local point reduces to infinity there, with disk parameter $\pi t$. Thus the Abel–Jacobi logarithms against the regular basis $-u^{4-j}dX/(2Y)$ are the zero-constant integrals $I_j=\int_0^t s^{2j}G(s)^{-1/2}ds$, for $0\le j\le4$. This identifies the primitive on the full disk by pullback of the formal-group invariant differentials. [Abelian integration on hyperelliptic curves](https://academic.oup.com/imrn/article/2022/8/6038/5944147)
+
+Modulo 23 the integral satisfies $I_j(t)=t^{2j+1}/(2j+1)-a_{11-j}t^{23}/46$. In binomial order $n$ the coefficients before integration are divisible by $23^n$ and the largest integration denominator is $22n+9$. For $n\ge2$ one has $22n+9<23^n$, and the minimum post-integration valuation tends to infinity. At $n=1$ the denominator 23 survives. The derivatives reduce to $t^{2j}$.
+
+The four points $(X,1)$ with $X=-1,0,1,2$ have parameter residues $1,9,13,12$. The signed maximal minors of their matrix of actual integrals reduce to $(21,6,11,1,12)$, giving four independent global logarithms. In this basis the resulting annihilating differential at $X=2$, $t=12$, has derivative $6\bmod23$ in the $t$ parameter. The independent root list and each of its derivatives are recorded for the next round. [Recurrence and reduction check](first_reduction.py) · [Exact residues](residues.json)
