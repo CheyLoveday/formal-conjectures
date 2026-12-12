@@ -1,0 +1,28 @@
+[
+  {
+    "bound": 17,
+    "rows": 1712,
+    "input_forms": 8383,
+    "after_marked_screen": 1134,
+    "different_starts": 93,
+    "marks": {
+      "0,0": 65,
+      "0,1": 16,
+      "1,0": 12
+    },
+    "max_recovered": 113389811300
+  },
+  {
+    "bound": 19,
+    "rows": 5280,
+    "input_forms": 33855,
+    "after_marked_screen": 2354,
+    "different_starts": 127,
+    "marks": {
+      "0,0": 95,
+      "0,1": 14,
+      "1,0": 18
+    },
+    "max_recovered": 36597007114970
+  }
+]

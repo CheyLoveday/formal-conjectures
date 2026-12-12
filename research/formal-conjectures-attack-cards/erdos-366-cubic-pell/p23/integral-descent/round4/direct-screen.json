@@ -1,0 +1,17 @@
+{
+  "bound": 19,
+  "forms_hash": "e036c7d8edf203ce3769fe4ec4bbb1b75046a6c3b8da14826047770c83c76c90",
+  "selected_hash": "057fe752803afdd10e57d7abf93df132eb5d52872a5ad13c7bcd3bdc8f1149d0",
+  "labels_hash": "0f289f8c78cba4daf8268bec71f525c45d064e282ef189de39c9f7bb76d65021",
+  "counts": {
+    "keep": 2354,
+    "source_mod_13": 5998,
+    "source_mod_19": 3808,
+    "source_mod_3": 6720,
+    "source_mod_7": 4696,
+    "trace_mod_13": 1568,
+    "trace_mod_19": 992,
+    "trace_mod_3": 4763,
+    "trace_mod_7": 2956
+  }
+}

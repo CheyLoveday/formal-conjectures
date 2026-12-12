@@ -1,0 +1,32 @@
+[
+  {
+    "bound": 17,
+    "forms": 8383,
+    "rejected": {
+      "source_mod_13": 1046,
+      "source_mod_3": 1708,
+      "source_mod_7": 1258,
+      "trace_mod_13": 650,
+      "trace_mod_3": 1605,
+      "trace_mod_7": 982
+    },
+    "passed": 1134,
+    "row_counts_hash": "47bc67785a88c189d4f8c2e7aed1bb5f4d320531dea8969db2dd2501bf00d188"
+  },
+  {
+    "bound": 19,
+    "forms": 33855,
+    "rejected": {
+      "source_mod_13": 5998,
+      "source_mod_19": 3808,
+      "source_mod_3": 6720,
+      "source_mod_7": 4696,
+      "trace_mod_13": 1568,
+      "trace_mod_19": 992,
+      "trace_mod_3": 4763,
+      "trace_mod_7": 2956
+    },
+    "passed": 2354,
+    "row_counts_hash": "ab5539cfef4e961cc969785c2e2a39ca580d9055edda36662c5eb254b9e67b60"
+  }
+]
