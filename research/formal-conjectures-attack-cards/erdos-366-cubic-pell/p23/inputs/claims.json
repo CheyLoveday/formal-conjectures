@@ -1,0 +1,6 @@
+{
+  "local": "For the genus-five connector at 23, determine the independent global logarithm directions and the local differential at X=2, with the exact reduction and rank hypotheses.",
+  "square": "For each integer S>1 with S congruent to 1 modulo 23 the integer Q23(S) is not a square.",
+  "scope": "Determine the implications of the degree-23 calculation for rational points, for the original marked Pell halves and for the remaining Erdos 366 existence question, with exact residual scope.",
+  "catalogue": "Decide whether there exists a positive 2-full integer N for which N+1 is 3-full."
+}

@@ -1,0 +1,98 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-degree23-genus-five",
+  "claims": [
+    {
+      "lane": "local",
+      "claim": "E366-p23/local",
+      "scope": "universal",
+      "revision": "a7be8232ef8817b6921b88fcf5773273796979f066e756bfa3608640fd6cbe9c"
+    },
+    {
+      "lane": "square",
+      "claim": "E366-p23/square",
+      "scope": "universal",
+      "revision": "3dcd167916e83debbaff208b8e19377f3e29873c89f241561e00ffa9b7646762"
+    },
+    {
+      "lane": "scope",
+      "claim": "E366-p23/scope",
+      "scope": "universal",
+      "revision": "c468693c652769ae562f4d14f4db431819bb6966ea002e0474eddc3f9822f2e2"
+    },
+    {
+      "lane": "catalogue",
+      "claim": "E366-p23/catalogue",
+      "scope": "universal",
+      "revision": "b136c9b1eeb5822fc69609b98dbd51c6f244cbcbebcbed63c3299c4d9154c506"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 2084,
+      "sha256": "922aa4e1ebbedd1b5041e1a231180bfeea763f7a02aef103d6f7d88ef0009f97"
+    },
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "inputs/claims.json": {
+      "bytes": 597,
+      "sha256": "9d0d801c06a506eb278aa6a7eb1dc50856aec8b6c26b6a9eec295343ee45c1eb"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 3600,
+    "total_seconds": 10800
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-degree23-genus-five",
+      "authority_sha256": "f672e09968625f8c54af2e1d8f815d6ca83cff32fc4ae0474e7b3c60106f8748"
+    },
+    "cards": [
+      {
+        "id": "degree23",
+        "round": "first",
+        "obligation": "local",
+        "gap": "open_premise",
+        "route": "Genus-five abelian logarithms",
+        "representation": "Rational points on the exact signed real cyclotomic curve y^2=F(X).",
+        "preservation": "Retain X=2S, both oriented predecessor halves, the field of definition and point at infinity.",
+        "method": "Test published rank and independent logarithm directions over the local field at 23.",
+        "inputs": [
+          "922aa4e1ebbedd1b5041e1a231180bfeea763f7a02aef103d6f7d88ef0009f97",
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+          "9d0d801c06a506eb278aa6a7eb1dc50856aec8b6c26b6a9eec295343ee45c1eb"
+        ],
+        "conclusions": [
+          "local"
+        ],
+        "adverse": "X=2 is a square boundary. Rank at most genus is insufficient. Integration can lose one factor of 23.",
+        "stop": "Check the local quantities and their hypotheses or identify the precise missing input.",
+        "reentry": "A reviewed finding selects the square or the residual domain.",
+        "return_contract": "Derivation, controls, exact coverage and universal residual.",
+        "seconds": 3600,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 3600,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage"
+      ]
+    }
+  }
+}
