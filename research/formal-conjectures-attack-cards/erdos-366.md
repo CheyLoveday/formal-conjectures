@@ -2,7 +2,7 @@
 
 ## Completed cubic and Pell campaign
 
-The odd-index, left-defect square case at degree **19** is now excluded at every height. For every integer $S>1$ with $S\equiv1\pmod{19}$, the connector $Q_{19}(S)$ is a nonsquare. A successful last step on this branch must therefore supply a private prime at odd valuation at least three in that connector. The first remaining prime for the square question is 23. [Proof and replay](erdos-366-cubic-pell/p19/README.md)
+The odd-index, left-defect square cases at **19 and 23** are excluded at every height. At 23 the result holds for every integer $S>1$, and for odd $S$ the private squarefree part of $Q_{23}(S)$ exceeds $10^7$. Any successful trace with $23\mid k$ has $N+1>10^{42v_{23}(k)}$. Nonsquare connectors remain the missing case at 23. The next eligible prime for the square question is 31. [Degree-19 proof](erdos-366-cubic-pell/p19/README.md) · [Degree-23 proof, controls and packets](erdos-366-cubic-pell/p23/README.md)
 
 The three-round calculation excluded every witness whose cube-free coefficients use only primes through 13. If the fundamental index is divisible by three, both cube-free coefficients must exceed 1,000. The least-index descent and complete local tripling test locate the remaining positive integral cases. [Results and next global obligation](erdos-366-cubic-pell/README.md) · [All terminal primes congruent to 1 modulo 4 above 11](erdos-366-cubic-pell/supplement/published-square-class.md) · [Verified SnakeMath packet](erdos-366-cubic-pell/evidence/research.zip)
 

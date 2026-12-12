@@ -1,0 +1,216 @@
+{
+  "remaining_kernels": [
+    {
+      "kernel": 980857,
+      "primes": [
+        277,
+        3541
+      ],
+      "ramified_at_23": false,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 1165271,
+      "primes": [
+        47,
+        24793
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 137,
+          "surviving_orientations": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "prime": 139,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 1208327,
+      "primes": [
+        139,
+        8693
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 3308687,
+      "primes": [
+        137,
+        24151
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": [
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ]
+        },
+        {
+          "prime": 139,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 3845783,
+      "primes": [
+        643,
+        5981
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 5124767,
+      "primes": [
+        1013,
+        5059
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": [
+            [
+              0,
+              9
+            ],
+            [
+              9,
+              7
+            ]
+          ]
+        },
+        {
+          "prime": 137,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 5385817,
+      "primes": [
+        5385817
+      ],
+      "ramified_at_23": false,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 6234289,
+      "primes": [
+        139,
+        44851
+      ],
+      "ramified_at_23": false,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": [
+            [
+              1,
+              10
+            ]
+          ]
+        },
+        {
+          "prime": 137,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 8749751,
+      "primes": [
+        8749751
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 8922527,
+      "primes": [
+        47,
+        229,
+        829
+      ],
+      "ramified_at_23": true,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 137,
+          "surviving_orientations": []
+        }
+      ]
+    },
+    {
+      "kernel": 9373513,
+      "primes": [
+        461,
+        20333
+      ],
+      "ramified_at_23": false,
+      "dyadic_orientations": 11,
+      "split_prime_checks": [
+        {
+          "prime": 47,
+          "surviving_orientations": []
+        }
+      ]
+    }
+  ],
+  "known_integral_controls_X": [
+    6,
+    646
+  ]
+}

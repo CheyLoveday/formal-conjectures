@@ -1,0 +1,62 @@
+{
+  "arithmetic_output_sha256": {
+    "round1/residues.json": "c29a107ffaffe01fcb9714568433024a1b3822cf9291198f54d9f88bf9c942b4",
+    "round2/rank-certificate.json": "7b4345f423891678df0eb672736baff6d310543abf8293d52e943664566b5ea9",
+    "round2/abelian-disks.json": "ec56be6d3786e136cff7359d660e4a1c7e2775b136fa8ff4221db4be0534fe8a",
+    "round3/kernel-sieve.json": "80e3f102ffe2176cf4c5d000e01c3d5ea6d3ed46aba09bd4b5a8b3a50806e33b",
+    "round3/least-prime.json": "c6c2ed0d2a6b512591d82208b89c08f75659c6a09ff28e34da46643fe75d8ee2",
+    "round3/split-place-results.json": "aa99b7ea8f578db77a80bb1c661574d8928f301936f5d4ce024c0f6106c539aa",
+    "round3/transfer-controls.json": "b4632e9f58ee839f66aac50583fae43f1586a8776aa936f212f0fc3ef232400e",
+    "round3/tower-controls.json": "e09a8bbc60ccc0134873acce87301a4a8d22975d1d24a16908c50054e3bb2f94",
+    "round3/ray-classes.json": "960eeb4c101712ca034749dda377779379827f460ad98fbaa8ab78cd416e96dd",
+    "round3/ray-audit.json": "fc92786bdb7881d507e11bb33d27167857f51bf2f91937b5fd0d77e10789feda",
+    "round3/hard-twist.json": "6b23f5ae17e1702dcbf12c52c2f51bdb74643e88b4e6f898961ee206d06cced8",
+    "round3/marked-ray-control.json": "d631b92cde8cde8a55d5d070e1ae468ca02d8d792557b1138b7550443537c194",
+    "round3/marked-source-count.json": "0853ab330eb8abf8e621d0b10a9aea6ba25feaf17bb2edb6c86a55c41e4a4e8f",
+    "round3/hard-cube-class.json": "d3de2eda922811d6fec09c7ca395c08403988fa67f73c4a4fd4fc9ee36710631",
+    "round3/hard-height.json": "53e67f3de0cd36f7b249a6720af808c551f54a011167454496e6ebab256a4567",
+    "round3/hard-height-audit.json": "28e06de520f0688959da846eca49e4cfc1ff52840aa7470e87b0f7c716be3f1c",
+    "round3/hard-height-binary.json": "093a47e11d43f5fcf3c6e4e9a3ef5df9e893b779c0cc4da502edba870ac6b656",
+    "round3/fixed-kernel-shapes.json": "25361badacb5ab02d027e0f3790b161c94be3addb2ef785e2838386a237c06a2",
+    "round3/kernel-generators.tsv": "a62f153fb2307d86e72ca572850f0be73b19db3664038030c4084a0e9183dfc9"
+  },
+  "packets": [
+    {
+      "round": 1,
+      "lane": "local",
+      "archive": "round-1.zip",
+      "sha256": "3723ad1277d9674b4c5eb088ab7582c1c3361752f5c5212716246353b9325585",
+      "bytes": 25999,
+      "artifacts": 3
+    },
+    {
+      "round": 2,
+      "lane": "square",
+      "archive": "round-2.zip",
+      "sha256": "1657d9208354778caf2a346d9a69900f8e70d12ed80f7b97663bee45a28ff3a9",
+      "bytes": 64416,
+      "artifacts": 7
+    },
+    {
+      "round": 3,
+      "lane": "scope",
+      "archive": "research.zip",
+      "sha256": "c966c49093a4526231bfce6dff4412016acef697348e11f9e52d30de2bf6b2d3",
+      "bytes": 770785,
+      "artifacts": 42
+    }
+  ],
+  "journal_events": 9,
+  "assessed_claims": {
+    "local": "GROUNDED",
+    "square": "GROUNDED",
+    "scope": "GROUNDED",
+    "catalogue": "OPEN"
+  },
+  "negative_controls_exit_codes": {
+    "changed_member": 1,
+    "stale_checkpoint": 1
+  },
+  "snakemath": "snakemath 0.1.0a5",
+  "pari_gp": "2.17.3"
+}

@@ -1,0 +1,87 @@
+{
+  "q": 8163464078754032316632794368121,
+  "unit_masks_before_q": [
+    0,
+    20,
+    36,
+    48,
+    975,
+    987,
+    1003,
+    1023,
+    1487,
+    1499,
+    1515,
+    1535,
+    1536,
+    1556,
+    1572,
+    1584
+  ],
+  "local_branch_unit_masks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "private_unit_masks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "conjugate_unit_masks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "small_nonsquare_control": 11,
+  "local_classes_after_q": 16384,
+  "selmer_dimension": 14,
+  "rank_upper": 14,
+  "marked_cover": {
+    "rational_test_X": 646,
+    "repair_X_at_2": 30,
+    "repair_X_at_7": 198,
+    "X_mod_q_to_four_at_q": 4015548786487182041593535517510310276723682550826602460748651290182458488687708986484205089916447831758696814468900759882791,
+    "connector_depth_at_q": 3,
+    "final_upper_depth_at_q": 6,
+    "final_upper_depth_at_2": 3,
+    "initial_lower_depth_at_7": 2
+  },
+  "global_point": {
+    "X": 646,
+    "z": 1,
+    "t_mod_23": 12,
+    "logarithm_mod_23": [
+      18,
+      7,
+      6,
+      1,
+      15
+    ],
+    "rank_lower": 1
+  }
+}

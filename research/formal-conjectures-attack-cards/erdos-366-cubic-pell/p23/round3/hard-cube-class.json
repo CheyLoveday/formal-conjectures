@@ -1,0 +1,119 @@
+{
+  "fixed_prime": 8163464078754032316632794368121,
+  "forcing_the_orientation": [
+    {
+      "prime": 47,
+      "surviving_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "prime": 137,
+      "surviving_indices": [
+        0
+      ]
+    }
+  ],
+  "upper_half_class_tests": [
+    {
+      "prime": 47,
+      "allowed_X_for_index_zero": [
+        35
+      ],
+      "remaining_coefficients_through_23": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "prime": 137,
+      "allowed_X_for_index_zero": [
+        98
+      ],
+      "remaining_coefficients_through_23": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "prime": 139,
+      "allowed_X_for_index_zero": [
+        90
+      ],
+      "remaining_coefficients_through_23": [
+        1,
+        6,
+        10,
+        14,
+        23
+      ]
+    },
+    {
+      "prime": 229,
+      "allowed_X_for_index_zero": [
+        188
+      ],
+      "remaining_coefficients_through_23": [
+        6,
+        23
+      ]
+    },
+    {
+      "prime": 277,
+      "allowed_X_for_index_zero": [
+        92
+      ],
+      "remaining_coefficients_through_23": [
+        6
+      ]
+    }
+  ],
+  "surviving_cube_free_coefficients_through_23": [
+    6
+  ],
+  "control": {
+    "X": 646,
+    "H": 162,
+    "c": 6,
+    "h": 3
+  }
+}

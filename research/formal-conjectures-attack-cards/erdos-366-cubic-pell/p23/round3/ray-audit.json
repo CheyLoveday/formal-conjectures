@@ -1,0 +1,7 @@
+{
+  "method": "intersection of feasible orientations with cyclically symmetric multiplicities",
+  "alternative_galois_generator": "alpha -> alpha^5 - 5 alpha^3 + 5 alpha",
+  "primes": 27,
+  "same_orientation_explicit_prime": "verified for every auxiliary",
+  "dyadic_and_all": "65400271144457400028429749227066405313665959476555477237415911731904087327/1018517988167243043134222844204689080525734196832968125318070224677190649881668353091698688"
+}

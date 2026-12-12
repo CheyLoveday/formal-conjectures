@@ -1,0 +1,73 @@
+{
+  "method": "separate single-stage trace for every checked source-depth defect",
+  "panels": [
+    {
+      "p": 5,
+      "d": 6,
+      "a": 1,
+      "root_counts_lower_then_connectors": [
+        1,
+        0
+      ],
+      "forbidden_classes_mod_p_squared": 4,
+      "direct_complete_classes_through_p_squared": true
+    },
+    {
+      "p": 11,
+      "d": 529,
+      "a": 1,
+      "root_counts_lower_then_connectors": [
+        1,
+        0
+      ],
+      "forbidden_classes_mod_p_squared": 10,
+      "direct_complete_classes_through_p_squared": true
+    },
+    {
+      "p": 47,
+      "d": 6,
+      "a": 1,
+      "root_counts_lower_then_connectors": [
+        1,
+        11
+      ],
+      "forbidden_classes_mod_p_squared": 552,
+      "direct_complete_classes_through_p_squared": true
+    },
+    {
+      "p": 137,
+      "d": 23,
+      "a": 1,
+      "root_counts_lower_then_connectors": [
+        1,
+        11
+      ],
+      "forbidden_classes_mod_p_squared": 1632,
+      "direct_complete_classes_through_p_squared": true
+    },
+    {
+      "p": 47,
+      "d": 6,
+      "a": 2,
+      "root_counts_lower_then_connectors": [
+        1,
+        11,
+        0
+      ],
+      "forbidden_classes_mod_p_squared": 552,
+      "direct_complete_classes_through_p_squared": true
+    },
+    {
+      "p": 9521,
+      "d": 6,
+      "a": 2,
+      "root_counts_lower_then_connectors": [
+        1,
+        11,
+        253
+      ],
+      "forbidden_classes_mod_p_squared": 2522800,
+      "direct_complete_classes_through_p_squared": false
+    }
+  ]
+}

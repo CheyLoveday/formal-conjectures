@@ -1,0 +1,65 @@
+{
+  "fingerprints": {
+    "-1": 1,
+    "2+alpha": 1,
+    "2-alpha": 0
+  },
+  "kernel_counts_through_ten_million": {
+    "1": {
+      "by_number_of_primes": {
+        "1": 3743,
+        "2": 375,
+        "3": 6
+      },
+      "total": 4124
+    },
+    "505": {
+      "by_number_of_primes": {
+        "1": 3773,
+        "2": 388,
+        "3": 1
+      },
+      "total": 4162
+    },
+    "551": {
+      "by_number_of_primes": {
+        "1": 3785,
+        "2": 377,
+        "3": 5
+      },
+      "total": 4167
+    }
+  },
+  "odd_S_residues_mod_1058": {
+    "ramified negative": 23,
+    "unramified negative": 253,
+    "unramified positive": 253
+  },
+  "two_step_crt_control": {
+    "base": 42119603632602931575157,
+    "steps": [
+      {
+        "base_residue": 997916,
+        "connector_depths": [
+          3,
+          0
+        ],
+        "order_at_base": 46,
+        "private_prime": 47,
+        "stage": 1,
+        "top_depth": 6
+      },
+      {
+        "base_residue": 20454877247227823,
+        "connector_depths": [
+          0,
+          3
+        ],
+        "order_at_base": 1058,
+        "private_prime": 12697,
+        "stage": 2,
+        "top_depth": 6
+      }
+    ]
+  }
+}
