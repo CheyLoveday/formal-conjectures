@@ -1,0 +1,116 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-integral-descent",
+  "claims": [
+    {
+      "lane": "reduce",
+      "claim": "E366-int/reduce",
+      "scope": "universal",
+      "revision": "a7f62b1c81c9e0e9fffcce938d37c51ed4870ac098dcbc25b98174e322325d8a"
+    },
+    {
+      "lane": "matched",
+      "claim": "E366-int/matched",
+      "scope": "universal",
+      "revision": "59bce4cc8e717d3a17bee8729b84bf6834caeed48272d5def80006a0ee75aa44"
+    },
+    {
+      "lane": "family",
+      "claim": "E366-int/family",
+      "scope": "universal",
+      "revision": "a81bf23954e3de3ed6db3446071ff034e60be4f32563c9fe348f507d9f1b4c07"
+    },
+    {
+      "lane": "extension",
+      "claim": "E366-int/extension",
+      "scope": "universal",
+      "revision": "408e46038428da0f62dcc974ce29533b3227994d6f8e7712278a74706618a15c"
+    },
+    {
+      "lane": "transfer",
+      "claim": "E366-int/transfer",
+      "scope": "universal",
+      "revision": "71a4f0d5336b281ee74bc3de4d4a55280135e1b980fb0c9ada93e416b1b6ff65"
+    },
+    {
+      "lane": "catalogue",
+      "claim": "E366-int/catalogue",
+      "scope": "universal",
+      "revision": "c70812d0dbdbb4f82fff2746b30e4403afc0b853ee5029b06e1521a5dafdf766"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 2670,
+      "sha256": "b7886a71aa4481448bb53e404a079989f5cdeb55dcf1b89e6048d35f11a76dc5"
+    },
+    "inputs/claims.json": {
+      "bytes": 915,
+      "sha256": "1c71a1e4691f41561181e283cb5cd08919e595a854781e7606e3326a582a7a03"
+    },
+    "inputs/sources.json": {
+      "bytes": 1217,
+      "sha256": "36773679ada2fb66abf10bd7928e33db82a3b2f18dd4d561ab00c448f96a6293"
+    },
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 5,
+    "seconds_per_attempt": 5400,
+    "total_seconds": 27000
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-integral-descent",
+      "authority_sha256": "fc7d57dd576356ae36677770f3785570c8087d179a9b496df7482157936f90b5"
+    },
+    "cards": [
+      {
+        "id": "lower-cover",
+        "round": "first",
+        "obligation": "reduce",
+        "gap": "open_premise",
+        "route": "Exact descent of the lower integral equation",
+        "representation": "The common lower equation at H=6h^3 with squarefree part 23 times 7 times 526858831.",
+        "preservation": "Retain both signs of u, all ideal classes, all divisibility marks and integrality.",
+        "method": "Factor 1+B*u^2 in the imaginary quadratic ring and test exhaustive recovery with the actual shallow solution.",
+        "inputs": [
+          "b7886a71aa4481448bb53e404a079989f5cdeb55dcf1b89e6048d35f11a76dc5",
+          "1c71a1e4691f41561181e283cb5cd08919e595a854781e7606e3326a582a7a03",
+          "36773679ada2fb66abf10bd7928e33db82a3b2f18dd4d561ab00c448f96a6293",
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+        ],
+        "conclusions": [
+          "reduce"
+        ],
+        "adverse": "The exact h=2418 has bad marks, and the fixed squareclass still has marked points at each place.",
+        "stop": "Qualify the exact correspondence and identify a concrete remaining global obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 4,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}

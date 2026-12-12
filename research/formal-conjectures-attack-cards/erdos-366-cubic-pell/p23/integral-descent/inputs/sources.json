@@ -1,0 +1,21 @@
+{
+  "catalogue": {
+    "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+    "path": "FormalConjectures/ErdosProblems/366.lean",
+    "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+  },
+  "prior_campaign": {
+    "owner": "CheyLoveday/formal-conjectures",
+    "commit": "fa0e8e2054e8346b7ebee2ada9ca211a124daa11",
+    "path": "research/formal-conjectures-attack-cards/erdos-366-cubic-pell/p23",
+    "members": {
+      "inputs/366.lean": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+      "README.md": "6d7eb3233bba9e1a56817582c73d8ef440f4abb31ff54eb7629738badcc4a12e",
+      "coefficient-six/round3/matched-adele.md": "39bc2e498f7c1d76b6dec3eac482545dc919606e6984a3e43bbb848106ac5ae2",
+      "coefficient-six/round3/lower_unit_sign.md": "a33b54cffa238855f902a91cdd024fda3de07489374f3a7b1a4e2cbe49ef7c7c",
+      "coefficient-six/round3/argument.md": "09eea95a77948fbe77205c68da53ce0d9592aae0208b7eb355f0025a4f2146ad",
+      "coefficient-six/evidence/round-3.zip": "14cc43e013a864345f2838ba0b65fa1df417a578e5b521d2ceabba6e5853ccd9",
+      "coefficient-six/evidence/verification.json": "b9e270e95e75db3be5d0969ef4c817465abb11cd0d1d7197ccf21c4e914d27f0"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reduce": "For positive h and integral u with 1+(6*2418^3-1)*u^2=6*h^3, give a complete global descent with exact recovery and the original divisibility controls.",
+  "matched": "No positive integer h satisfies 6*h^3-1=23*(7*526858831)^3*t^2 with integral t, regardless of the upper kernel.",
+  "family": "Establish an all-height descent criterion for a stated family of lower squareclasses, with exact scope and controls, and transfer the result to the marked endpoints.",
+  "extension": "Exclude a further explicitly defined family of firm source branches by a global argument, with all hypotheses, controls and exceptional classes accounted for.",
+  "transfer": "Determine the consequences of the proved restrictions for arbitrary eligible trace indices and identify any unresolved cases on the original source.",
+  "catalogue": "Determine whether a positive powerful N exists for which N+1 is cube-full."
+}

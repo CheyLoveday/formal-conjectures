@@ -1,0 +1,1 @@
+{"campaign_sha256":"e74f7bcf1954f53ea6c068b031b1fce4f7ee48e09512d35b1a8d0a56f6c80174","event":{"action":"reserve","attempt":"round1","event_id":"reserve.1","lane":"lower-cover","revision":"a7f62b1c81c9e0e9fffcce938d37c51ed4870ac098dcbc25b98174e322325d8a","seconds":5400},"schema":"snakemath/attempt-event-v2"}
