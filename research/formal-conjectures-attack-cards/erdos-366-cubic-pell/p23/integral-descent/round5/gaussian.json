@@ -1,0 +1,114 @@
+[
+  {
+    "u": 462,
+    "H": 213445,
+    "cutoff": 11,
+    "selected": [
+      5
+    ],
+    "initial_depth": 1,
+    "odd_degree": 5,
+    "samples_q_firstIndex_upperDepth_a_b": [
+      [
+        42689,
+        1,
+        1,
+        92,
+        -185
+      ],
+      [
+        41,
+        5,
+        2,
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "u": 2772,
+    "H": 7683985,
+    "cutoff": 11,
+    "selected": [
+      5
+    ],
+    "initial_depth": 1,
+    "odd_degree": 25,
+    "samples_q_firstIndex_upperDepth_a_b": [
+      [
+        29,
+        1,
+        1,
+        2,
+        5
+      ],
+      [
+        349,
+        5,
+        2,
+        5,
+        -18
+      ],
+      [
+        1049,
+        25,
+        2,
+        5,
+        32
+      ]
+    ]
+  },
+  {
+    "u": 43428,
+    "H": 1885991185,
+    "cutoff": 13,
+    "selected": [
+      5,
+      13
+    ],
+    "initial_depth": 1,
+    "odd_degree": 65,
+    "samples_q_firstIndex_upperDepth_a_b": [
+      [
+        41,
+        1,
+        1,
+        4,
+        -5
+      ],
+      [
+        24281,
+        5,
+        2,
+        16,
+        -155
+      ],
+      [
+        389,
+        13,
+        2,
+        10,
+        -17
+      ]
+    ]
+  },
+  {
+    "u": 1356432,
+    "H": 1839907770625,
+    "cutoff": 11,
+    "selected": [
+      5
+    ],
+    "initial_depth": 4,
+    "odd_degree": 1,
+    "samples_q_firstIndex_upperDepth_a_b": [
+      [
+        3413,
+        1,
+        1,
+        7,
+        58
+      ]
+    ]
+  }
+]
