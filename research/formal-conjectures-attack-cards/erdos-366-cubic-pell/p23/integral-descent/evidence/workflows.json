@@ -1,0 +1,57 @@
+[
+  {
+    "round": 1,
+    "outputs": {
+      "assessment.json": "50f401bf80951f52ca3b88550cd4ccf780c91bb800951e30fbf7805033ed0fed",
+      "plan.json": "8d75cae67cfe60c338768dd0a3304d1f6ae41adc2c70f1a0a45869c94d2c317a",
+      "research.zip": "9bdc151306fd5d0cf6c88123bd49076123d91fb591d288c944bc1a4fc7b1922e"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  },
+  {
+    "round": 2,
+    "outputs": {
+      "assessment.json": "49ce5ac590f586e11d912c2f9b5bc1bbec9a4b4cb063eaa613c6e4cd5bcd749f",
+      "plan.json": "e14d2b047ffb2ad3be6e5b301c2accc7b3369a4ccf516a21368043fd4e00f1bf",
+      "research.zip": "462f168687d0d5d2663dfdf0db0897075ffbdc59e1232575c6cc8a1e299a7fa6"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  },
+  {
+    "round": 3,
+    "outputs": {
+      "assessment.json": "e409abe83f9df4453246fc3e55032395e07f01cb02531a2c2f2a2cfb27f47012",
+      "plan.json": "7ddcb82fabe5e598e4239f334ad68e9ef35539cffc897a8d9956be4dde61a109",
+      "research.zip": "c035b49819abd5d53e5ebec414242cd6790d8f8b385c544cc759040e4125b2c2"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  },
+  {
+    "round": 4,
+    "outputs": {
+      "assessment.json": "a65196e45c14d4fd50e8fa18e652ec20e0246a13a9fe57cd8343a7afacc75622",
+      "plan.json": "43be1f8e3f1b81f5d879ab643d87bda63f23033011ce243c9f6ac94717aded74",
+      "research.zip": "268c4537ffb6e83e82168888757836727bac6dd6f9316848fa6476dd81d0b14b"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  },
+  {
+    "round": 5,
+    "outputs": {
+      "assessment.json": "f2b0c06276c82c6cd83d3c16ab9c73097d61c122556ed8a3cf6fa1c68f831842",
+      "plan.json": "e634f3fe2f1df041706da16d087d2254af589b6500e3ad2b8f9b2736c74c4243",
+      "research.zip": "ca906f598373789b3b571a8240acc1a04613f7755718d07ba75575c9b0c18099"
+    },
+    "schema": "snakemath/workflow-run-v1",
+    "state": "VERIFIED",
+    "workflow": "campaign"
+  }
+]

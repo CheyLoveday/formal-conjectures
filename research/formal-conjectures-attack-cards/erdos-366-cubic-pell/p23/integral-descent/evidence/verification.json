@@ -1,0 +1,82 @@
+{
+  "parent_source_commit": "fa0e8e2054e8346b7ebee2ada9ca211a124daa11",
+  "arithmetic_sha256": {
+    "round1/descent-check.json": "abf07600d10cc452afe7ceb7cdcca0eb759bc1391ab64cc3288fedc5aacb79a6",
+    "round1/reduced-classes.json": "58b2bf12f27cdcddccab5d54662384ccf14f84690ff19fd06527b949b7475ad4",
+    "round1/orientation-review.json": "c9ff0b16de6ff7c8f8af9379d2f3f4145f835fc306064239037644d2177620bc",
+    "round2/solve.jsonl": "28416ad57d8352b5da62a47586de7dc75531abb716257c5af14bba154413ae13",
+    "round2/review.jsonl": "703fe0efcce41a3ad3d7d55d3509101b7f1a187a5639dabfdf2d4670de429f86",
+    "round3/frobenius.json": "f5a591b4403d7dba4a80dbe47e5ad88e6e895230132aad68c0ab71440765bccb",
+    "round3/transport.txt": "bf2847466367ba9525e068f85f0d5d881df16425befe95938aff93064e408753",
+    "round4/classes.json": "775a60b79aee2683005cb60eb7734c38ea372edae4d8d14da195d08253e47f55",
+    "round4/classes19.json": "feed34f0d4aee937cd9328f7a2ad83802b95a60534527c97c105c4fe129415c4",
+    "round4/mixed-panel.json": "2491bc90c161266ccd5fb3558f5f3e77fc6d6e726888417e12b0d584b84588cc",
+    "round4/through17.json": "081402e70db64e982cf8b1cabdffe4a9de6a42258dab1ab9223826c263058ad6",
+    "round4/through19.json": "6f9c212c0423f26349bb84cc98b3c4173804f1e2b1ea41b5aaed1d83df2b9b5a",
+    "round4/direct-screen.json": "73dd9e6cc5353961820fabfde71b44ae67ae484235d1a14647be819ee8c907fc",
+    "round4/reconstructed.json": "43a2564dec19cac7985049d62bbac9f0c2e9aa33dd49ecbb598068105118649e",
+    "round4/crosscheck.json": "b0629d998b4be3e00cbea4d3110eaec86e2efa4f757bbc5fc4989e72600d92e8",
+    "round5/gaussian.json": "d34d328563c7279d20670abfdc7aa81c9eabcf99d740a6debcafbb444de73867",
+    "round5/propagation-review.json": "6162c381d41c325ac5d9a745c87e3bf7af673c97a3d2b792fc3b448874654623",
+    "round5/orders.json": "7aba8e8b49ac76f1a71718f91b3b6d117081f268611322133b757a76b1908a97",
+    "round5/cube-orders.json": "d0b0ab4d6bef709c676942e4ecd3c77ca7a203d07bec776b62d6beefd18be095",
+    "round5/subsets.json": "f2c33e7a33170e0f87db5f2d56438b4ac066cf7f204a8ce575c9274111d0f96c"
+  },
+  "packets": [
+    {
+      "round": 1,
+      "lane": "reduce",
+      "card": "lower-cover",
+      "sha256": "9bdc151306fd5d0cf6c88123bd49076123d91fb591d288c944bc1a4fc7b1922e",
+      "bytes": 40734,
+      "retained_files": 7
+    },
+    {
+      "round": 2,
+      "lane": "matched",
+      "card": "child-1dce0483d268d17dc9745397ecf80af756cbca064dfce78e30958438644c6ffa",
+      "sha256": "462f168687d0d5d2663dfdf0db0897075ffbdc59e1232575c6cc8a1e299a7fa6",
+      "bytes": 54653,
+      "retained_files": 6
+    },
+    {
+      "round": 3,
+      "lane": "family",
+      "card": "child-1042d2a252891e5a5064f859470b3968f68a3dee471575a6bc0741300a887f9f",
+      "sha256": "c035b49819abd5d53e5ebec414242cd6790d8f8b385c544cc759040e4125b2c2",
+      "bytes": 102263,
+      "retained_files": 8
+    },
+    {
+      "round": 4,
+      "lane": "extension",
+      "card": "child-3d62cd1253fc5b1816194a1ce2fd80ad911d788c1a9f8a0e7641a7cafda98206",
+      "sha256": "268c4537ffb6e83e82168888757836727bac6dd6f9316848fa6476dd81d0b14b",
+      "bytes": 491741,
+      "retained_files": 20
+    },
+    {
+      "round": 5,
+      "lane": "transfer",
+      "card": "child-52673f76f9864c25ee0a1294fa991b56243da27793d529310d33af0d45435830",
+      "sha256": "ca906f598373789b3b571a8240acc1a04613f7755718d07ba75575c9b0c18099",
+      "bytes": 592493,
+      "retained_files": 19
+    }
+  ],
+  "recorded_events": 15,
+  "claim_dispositions": {
+    "reduce": "GROUNDED",
+    "matched": "GROUNDED",
+    "family": "GROUNDED",
+    "extension": "GROUNDED",
+    "transfer": "GROUNDED",
+    "catalogue": "OPEN"
+  },
+  "adverse_exit_codes": {
+    "changed_member": 1,
+    "stale_checkpoint": 1
+  },
+  "snakemath": "snakemath 0.1.0a5",
+  "pari_gp": "2.17.3"
+}
