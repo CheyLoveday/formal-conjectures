@@ -1,0 +1,19 @@
+{
+  "catalogue": {
+    "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+    "path": "FormalConjectures/ErdosProblems/366.lean",
+    "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+  },
+  "prior_campaign": {
+    "owner": "CheyLoveday/formal-conjectures",
+    "commit": "043821a61b6d48ec04204cce4af55ac36cfdbc0b",
+    "path": "research/formal-conjectures-attack-cards/erdos-366-cubic-pell/p23",
+    "members": {
+      "inputs/366.lean": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+      "round3/marked-ray-control.md": "f63c7ba0a5a24edf99616006e8b6e811a455852ccd7952bd49c42234023e93b5",
+      "round3/fixed-kernel-shapes.md": "e5c370ce3b1e819f448588a80918d6574f8376781d9518b713aa912c1584570a",
+      "round3/hard-twist.md": "61f0b8ae6686fa7fdf91974b80c656e6b1089100475f05984a47a5797ef9341b",
+      "evidence/verification.json": "14390cd6db044efebdfdec8205d18a95c92eb56451cc762b7800c3efa0635ffa"
+    }
+  }
+}

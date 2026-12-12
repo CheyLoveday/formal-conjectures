@@ -1,0 +1,110 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-coefficient-six",
+  "claims": [
+    {
+      "lane": "curve",
+      "claim": "E366-six/curve",
+      "scope": "universal",
+      "revision": "f2c058862c826cb16d09b1d0b808e023fbe0159c0d6ffedd8696a145920e31c3"
+    },
+    {
+      "lane": "descent",
+      "claim": "E366-six/descent",
+      "scope": "universal",
+      "revision": "db29127aa80d7ccdac2dbfbd58e97c0a71dd5c9b7113b044ec58086257be12fd"
+    },
+    {
+      "lane": "marks",
+      "claim": "E366-six/marks",
+      "scope": "universal",
+      "revision": "94f80e49b5e760df457d02556c8c016fcd02660fcce206a9b394e575a622ed00"
+    },
+    {
+      "lane": "branch",
+      "claim": "E366-six/branch",
+      "scope": "universal",
+      "revision": "ba553b52bac0adb951462721e4692d396c46a3fc55531d922bd51c57dcc935d6"
+    },
+    {
+      "lane": "catalogue",
+      "claim": "E366-six/catalogue",
+      "scope": "universal",
+      "revision": "c70812d0dbdbb4f82fff2746b30e4403afc0b853ee5029b06e1521a5dafdf766"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "PLAN.md": {
+      "bytes": 2226,
+      "sha256": "53fb319e27555457ed77e055d60d246bdf6d1d8efce629074198471f03725381"
+    },
+    "inputs/claims.json": {
+      "bytes": 885,
+      "sha256": "44bd48fb1310bc65397207bdf3e9e8e42034fc72986183f669084b85b7c0a032"
+    },
+    "inputs/sources.json": {
+      "bytes": 963,
+      "sha256": "eb9c4721920e01359d8b867a8d994e0821cb79baa850414d852bfa4d5388b97f"
+    },
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 3,
+    "seconds_per_attempt": 5400,
+    "total_seconds": 16200
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-coefficient-six",
+      "authority_sha256": "236ac3013dbfec8b477ed64584826b9231f61075147ea14599c95516aeb84140"
+    },
+    "cards": [
+      {
+        "id": "six-cover",
+        "round": "first",
+        "obligation": "curve",
+        "gap": "open_premise",
+        "route": "Exact elliptic correspondence and descent preflight",
+        "representation": "The degree-eleven cyclotomic cover with H=6h^3 and its Mordell curve.",
+        "preservation": "Retain h, the fixed prime above q, integrality, source marks and the rational-coordinate subspace.",
+        "method": "Derive the maps and inspect how the elliptic 2-descent and the known rational point restrict the open branch.",
+        "inputs": [
+          "53fb319e27555457ed77e055d60d246bdf6d1d8efce629074198471f03725381",
+          "44bd48fb1310bc65397207bdf3e9e8e42034fc72986183f669084b85b7c0a032",
+          "eb9c4721920e01359d8b867a8d994e0821cb79baa850414d852bfa4d5388b97f",
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+        ],
+        "conclusions": [
+          "curve"
+        ],
+        "adverse": "The exact h=3 has bad marks, and the fixed squareclass still has marked points at each place.",
+        "stop": "Qualify the exact correspondence and identify a concrete remaining global obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 2,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}

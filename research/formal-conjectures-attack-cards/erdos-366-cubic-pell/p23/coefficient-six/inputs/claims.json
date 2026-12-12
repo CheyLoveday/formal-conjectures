@@ -1,0 +1,7 @@
+{
+  "curve": "For the fixed degree-23 prime q=F(646) and upper half H=6h^3, identify the exact elliptic curve over Q(2 cos(pi/23)) and correspondence, and account for all marks and their local controls.",
+  "descent": "For the coefficient-six elliptic curve, determine a rigorous global descent restriction and its effect on the rational-coordinate problem, with exact scope and residual.",
+  "marks": "For the coefficient-six elliptic curve, combine the reviewed global descent restrictions with the original marked-source conditions, and certify the resulting exclusion or exact surviving classes.",
+  "branch": "There is no positive integer h with the coefficient-six cover and all original degree-23 source marks, including v_23(L)=1 and q dividing the square root of the fixed twist.",
+  "catalogue": "Determine whether a positive powerful N exists for which N+1 is cube-full."
+}
