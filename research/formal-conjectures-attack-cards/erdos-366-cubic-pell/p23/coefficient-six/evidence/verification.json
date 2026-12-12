@@ -1,0 +1,57 @@
+{
+  "parent_source_commit": "043821a61b6d48ec04204cce4af55ac36cfdbc0b",
+  "arithmetic_sha256": {
+    "round1/elliptic-review.json": "4386a18833b9f2e1792faadae234520687bda27a0351fdc83df90747a67e8ab3",
+    "round2/hilbert-units.json": "90237493a6c0f7d78e0c620c806c28b14e8f268bc54d4712f20e26d734a54c90",
+    "round2/hilbert-review.json": "dae84967f0de9ae53920b4881cd0496ad076b08cd42597dd105130d96633d91b",
+    "round3/cubic-support.json": "e64099636b1b4b859ee449ae6e5c262857706f751fd9b6debc4b1063ad2344a8",
+    "round3/support-audit-388.json": "73b44c22e87af31cb8e97db15ae312ea1df7b94df9df647c382c3e4b38d60903",
+    "round3/support-audit-389.json": "de69bb79c6c13e214152ad69d5bdb581b39e1f1e5bfeca76943ae3b1f9030ed5",
+    "round3/uniform-unit-signs.json": "6c13b16b0b701a7105d1383261e36edc0b7a7ed9fc77fab06c3271641d4567cf",
+    "round3/lower-unit-sign.json": "64212c2c5dd9bb8b07911ab5671a82c9286ed4b4739a09f7d8508671c6d04c52",
+    "round3/matched-adele.json": "5f16b014c8f475b2908e769838b80789bd8e54939bd03b96abb5ad08bbbbbf8c",
+    "round3/realized-primes.tsv": "a6668cf2bfe7c50729126db9d1faeb7d74ca033992dd56fcc09d233d197bc447",
+    "round3/realized-twists.json": "ccf937ed7d170884fba3c2145b6057d691f38c59a39af98f913264e582036b2c",
+    "round3/companion-review.json": "b84ec017f0a428b0ea3f5ef5115d3300299767f2a048a751a99d9b8cd0de80a0"
+  },
+  "packets": [
+    {
+      "round": 1,
+      "lane": "curve",
+      "card": "six-cover",
+      "sha256": "3172136105d4521bd7acf1a296f13e15e823c7cd37a7c11c86ac577836d11c9b",
+      "bytes": 35571,
+      "retained_files": 3
+    },
+    {
+      "round": 2,
+      "lane": "descent",
+      "card": "child-9ea96490a1acf0ef5a8cbe12c6d15f4e7e42dd762778acab90af2448d1a0644e",
+      "sha256": "d5565d95184898d3f1a32f098ef61a940da5aa5091356fdcb8c4874ccb04db1e",
+      "bytes": 62345,
+      "retained_files": 5
+    },
+    {
+      "round": 3,
+      "lane": "branch",
+      "card": "child-5683d20524084b98e5dafb5941bd8ef29fc4446bd79b57d34f0bab0b05b8c345",
+      "sha256": "14cc43e013a864345f2838ba0b65fa1df417a578e5b521d2ceabba6e5853ccd9",
+      "bytes": 227433,
+      "retained_files": 27
+    }
+  ],
+  "recorded_events": 9,
+  "claim_dispositions": {
+    "curve": "GROUNDED",
+    "descent": "GROUNDED",
+    "marks": "OPEN",
+    "branch": "GROUNDED",
+    "catalogue": "OPEN"
+  },
+  "adverse_exit_codes": {
+    "changed_member": 1,
+    "stale_checkpoint": 1
+  },
+  "snakemath": "snakemath 0.1.0a5",
+  "pari_gp": "2.17.3"
+}

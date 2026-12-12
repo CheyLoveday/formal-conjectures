@@ -4,6 +4,8 @@
 
 The square-connector cases at **19 and 23** are closed on the odd-index left-defect progression. At 19 the proof applies to every $S>1$ with $S\equiv1\pmod{19}$. At 23 the genus-five curve has exactly nine rational points, and $Q_{23}(S)$ is a nonsquare for every integer $S>1$. For every odd $S>1$, the private squarefree part also exceeds $10^7$. Any witness whose trace index $k$ is divisible by 23 has $N+1>10^{42v_{23}(k)}$. The next eligible prime for the same square question is 31. [Degree 19](p19/README.md) · [Degree 23 proofs and replay](p23/README.md)
 
+The subsequent descent closes the fixed-prime branch $q=Q_{23}(323)$ with $H=6h^3$, and every upper cube-free coefficient supported on primes below 389 on that twist. It also excludes $H-1=23t^2$ when $H=6h^3$ is cube-full, for any upper kernel. [Global reciprocity campaign](p23/coefficient-six/README.md)
+
 ## What the three rounds established
 
 Write $N=a u^3$ and $N+1=b v^3$ with $a,b$ cube-free. These coefficients retain precisely the prime exponents modulo three. The left mark requires every prime of exponent one in $a$ to divide $u$. The right mark requires every prime of $b$ to divide $v$. Absorbing these divisibilities into coefficients $A,B$ gives an exact correspondence with **positive integral** solutions to $BV^3-AU^3=1$.

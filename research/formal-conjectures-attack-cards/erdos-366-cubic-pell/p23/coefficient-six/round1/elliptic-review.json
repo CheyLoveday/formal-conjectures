@@ -1,0 +1,50 @@
+{
+  "source": {
+    "left_defect_residue_mod_23": 3,
+    "excluded_lift_mod_529": 371,
+    "upper_half_mod_139": 23,
+    "upper_half_is_nonsquare_mod_139": true,
+    "exact_unmarked_control": {
+      "h": 3,
+      "L": 161,
+      "H": 162,
+      "norm_v": 1,
+      "q": 8163464078754032316632794368121
+    }
+  },
+  "good_odd_reductions": {
+    "roots_mod_47": [
+      13,
+      17,
+      21,
+      24,
+      28,
+      31,
+      33,
+      37,
+      41,
+      42,
+      43
+    ],
+    "allowed_abscissas_mod_47": [
+      35
+    ],
+    "upper_cube_root_mod_47": 3,
+    "chosen_root_mod_47": 13,
+    "curve_constant": 15,
+    "known_point": [
+      20,
+      42
+    ],
+    "group_order_mod_47": 48,
+    "double_subgroup_size_mod_47": 24,
+    "known_point_in_double_subgroup": false,
+    "group_order_mod_137": 138
+  },
+  "dyadic_reduction": {
+    "gamma_mod_2": 754,
+    "inverse_gamma_mod_2": 1416,
+    "trace_inverse_gamma": 1,
+    "trace_for_double_point_mod_8": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "unit_absolute_norm": 1,
+  "dyadic_reference_prime": 47,
+  "dyadic_reference_unit_residue": 34,
+  "unit_residue_at_23": 7,
+  "quadratic_sign_at_23": -1,
+  "matched_h": 2418,
+  "L": 84824271791,
+  "lower_signs": [
+    {
+      "prime": 7,
+      "root": 5,
+      "unit_residue": 4,
+      "quadratic_sign": 1
+    },
+    {
+      "prime": 23,
+      "root": 8,
+      "unit_residue": 7,
+      "quadratic_sign": -1
+    },
+    {
+      "prime": 526858831,
+      "root": 35080344,
+      "unit_residue": 316420292,
+      "quadratic_sign": -1
+    }
+  ],
+  "elementary_jacobi_checks": {
+    "even_h_controls": {
+      "2": 1,
+      "4": 1,
+      "6": 1,
+      "2418": 1
+    },
+    "odd_adverse_h_3": -1
+  }
+}
