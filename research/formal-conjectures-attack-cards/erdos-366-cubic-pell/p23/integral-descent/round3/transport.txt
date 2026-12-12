@@ -1,0 +1,1 @@
+B=31, H=1520, p=5, q=7387201, induced depths 3 and 2
