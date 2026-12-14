@@ -1,0 +1,28 @@
+{
+  "h": 7983627804498836910420,
+  "progression_period": 8408997637844835701670,
+  "H": 3053177803476493473598415558604402034231048028634899244593076528000,
+  "S": 6106355606952986947196831117208804068462096057269798489186153055999,
+  "lifts_47": [
+    5,
+    146
+  ],
+  "lifts_137": [
+    4
+  ],
+  "first_defect": 23,
+  "other_inherited_defect": 29,
+  "mod_9": 4,
+  "rank23_valuations": {
+    "47": {
+      "connector_depth": 2,
+      "connector_mod_next": 30926,
+      "upper_half_mod_next": 151270111
+    },
+    "137": {
+      "connector_depth": 1,
+      "connector_mod_next": 5617,
+      "upper_half_mod_next": 1820593
+    }
+  }
+}

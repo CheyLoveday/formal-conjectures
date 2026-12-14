@@ -1,0 +1,9 @@
+# Cubic labels and exact depth on the coefficient-six source
+
+Fix $H=6h^3$ and $S=2H-1$. Given finitely many primes $q\equiv\pm1\bmod46$, $q\equiv2\bmod3$, prescribe any positive depth $e_q$ at each. There is a progression of $h$ with $6\mid h$, $23\parallel H-1$, and $v_q(Q_{23}(S))=e_q$. All other specified lower primes except 23 can be made absent.
+
+Take $w$ of order 46 in the split multiplicative group or the norm-one group. The trace $S=(w+w^{-1})/2$ differs from $\pm1$ and $Q_{23}(S)=(w^{23}+1)/(w^{11}(w+1))$ has a simple root in $S$, by differentiation. Cubing is bijective modulo $q$, so $h^3=(S+1)/12$ gives a nonzero root, and $36h^2$ is nonzero. Lift to depth $e_q$ and choose a residue that fails at the next power. At 23, $h=3$ is a simple root of $6h^3-1$ modulo 23. Choose a lift that fails at 529. At every other specified odd prime impose $h\equiv0$, including $3\mid h$. Use $h\equiv4\bmod8$ at 2. These requirements combine by CRT. The upper seed is cube-full. At the other tested primes outside 23, $Q_{23}(-1)=-23$ is a unit. At panel primes the new upper depth is $2e_q$.
+
+Here $v_2(H)=7$ rules out a proper even index. The [proper-trace bound](../../p23/integral-descent/round3/argument.md#why-finite-tests-can-still-hit-fundamental-traces) gives only $O(Y^{1/3})$ proper odd traces for $h\le Y$, leaving almost all progression members fundamental.
+
+The [exact controls](control.json) realise exponent one, two and three at the noncube residue 47 modulo 9. At $h=6543204$ the lower factorisation is $7^2\cdot23\cdot388234843\cdot3841529803$. The prime 23 is the least deficient prime, while two larger primes fail. A designated noncube label does not certify exponent one with these premises. A result using the global lower mark or selecting another private prime remains possible.
