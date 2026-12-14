@@ -1,0 +1,14 @@
+{
+  "image": 243,
+  "split": 81,
+  "success": 25,
+  "direction_counts": [
+    18,
+    18,
+    18,
+    18
+  ],
+  "eligible": "2/9",
+  "survive": "26/729",
+  "relative_rejected": "68/81"
+}
