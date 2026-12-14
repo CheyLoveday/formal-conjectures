@@ -1,0 +1,122 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-closure-followup",
+  "claims": [
+    {
+      "lane": "audit",
+      "claim": "E366-next/audit",
+      "scope": "universal",
+      "revision": "fd7b381a17acd8efdd78295b047d58cfcb55294efaae60d3fd97897b56bd4512"
+    },
+    {
+      "lane": "arrival",
+      "claim": "E366-next/arrival",
+      "scope": "universal",
+      "revision": "97ade7dcdd454872c17ea42377a60f25e2a8aaa263b835669e512f8088d092d4"
+    },
+    {
+      "lane": "degree23",
+      "claim": "E366-next/degree23",
+      "scope": "universal",
+      "revision": "72ab66f7252d48fc6d668e4a14115f2e2bdf22681eb11ac27484aaa849d5980d"
+    },
+    {
+      "lane": "terminal",
+      "claim": "E366-next/terminal",
+      "scope": "universal",
+      "revision": "78f53a5801cbcf093f79580bbf646aef46519fcba6d08b6eff2562aac0fd4bb6"
+    },
+    {
+      "lane": "indexone",
+      "claim": "E366-next/indexone",
+      "scope": "universal",
+      "revision": "dba6e97b6db59be7fdc99f82b7f453252030562746b14a8f224c6cdac3a4fd89"
+    },
+    {
+      "lane": "synthesis",
+      "claim": "E366-next/synthesis",
+      "scope": "universal",
+      "revision": "398ff17a9599ce650e820a342349b26887bec639f7d1ae195f0744bdc87ffe7d"
+    },
+    {
+      "lane": "catalogue",
+      "claim": "E366-next/catalogue",
+      "scope": "universal",
+      "revision": "a8e20bcf56675f12bd2b96503a9b131516255e33e21631ee83ddb70d66d69d8f"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "inputs/claims.json": {
+      "bytes": 673,
+      "sha256": "e1222bb89737efd605b8b469b148cbeb6ea1843574f674ba4c96d0f2ff6071ba"
+    },
+    "inputs/parent.json": {
+      "bytes": 597,
+      "sha256": "20a8257d1c2d43cc2943bebacf30c3539e7c713afa0679ff55c3a2dc828563f7"
+    },
+    "PLAN.md": {
+      "bytes": 941,
+      "sha256": "ecd1cdc39395d2f9cdd81631b3a7f2908bb0499069beb3883814fdd1d2dc4ef6"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 6,
+    "seconds_per_attempt": 5400,
+    "total_seconds": 32400
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-closure-followup",
+      "authority_sha256": "c9656896fd62b4fbbeb159355f7628eddd4bfc3c0cace4417d41959f1b108145"
+    },
+    "cards": [
+      {
+        "id": "audit-source",
+        "round": "first",
+        "obligation": "audit",
+        "gap": "open_premise",
+        "route": "Audit first indices and distinctness of final primes.",
+        "representation": "The pinned odd degree factorisations and packet evidence.",
+        "preservation": "Retain the dyadic defect, prime three, repeat powers and empty set.",
+        "method": "Replay the parent arithmetic and have separate reviewers test both directions of the fixed-base criterion.",
+        "inputs": [
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+          "e1222bb89737efd605b8b469b148cbeb6ea1843574f674ba4c96d0f2ff6071ba",
+          "20a8257d1c2d43cc2943bebacf30c3539e7c713afa0679ff55c3a2dc828563f7",
+          "ecd1cdc39395d2f9cdd81631b3a7f2908bb0499069beb3883814fdd1d2dc4ef6"
+        ],
+        "conclusions": [
+          "audit"
+        ],
+        "adverse": "Inherited dyadic defect and a private prime of depth four.",
+        "stop": "Return the exact reviewed scope and an eligible valuation attack.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 5,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}
