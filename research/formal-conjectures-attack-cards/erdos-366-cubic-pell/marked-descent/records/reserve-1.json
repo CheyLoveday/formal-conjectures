@@ -1,0 +1,1 @@
+{"campaign_sha256":"aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1","event":{"action":"reserve","attempt":"round1","event_id":"reserve.1","lane":"terminal-guard","revision":"71905bde97aab7bf0b3a17c6f6294433bcb2d33a0b7d68365d5c380aa4c2db9c","seconds":5400},"schema":"snakemath/attempt-event-v2"}

@@ -1,0 +1,116 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "E366-marked-descent",
+  "claims": [
+    {
+      "lane": "transfer",
+      "claim": "E366-marked/transfer",
+      "scope": "universal",
+      "revision": "71905bde97aab7bf0b3a17c6f6294433bcb2d33a0b7d68365d5c380aa4c2db9c"
+    },
+    {
+      "lane": "complement",
+      "claim": "E366-marked/complement",
+      "scope": "universal",
+      "revision": "a77dd3f436f14536f1db8b28a1480dfd13d1ffdf40a1e74f68228f177d043ac9"
+    },
+    {
+      "lane": "connector",
+      "claim": "E366-marked/connector",
+      "scope": "universal",
+      "revision": "8a375fecb4f904a49d4cb10b14586181bab0116b85cb663679e5f5619b46b156"
+    },
+    {
+      "lane": "uniform",
+      "claim": "E366-marked/uniform",
+      "scope": "universal",
+      "revision": "86e8bd5c1c4157e7db1b7b2515a46dc724cb1a5426f9ef40666df054854afab3"
+    },
+    {
+      "lane": "indices",
+      "claim": "E366-marked/indices",
+      "scope": "universal",
+      "revision": "63eac90cd676351a6e1b016233c82a23389d62908437a6dc90d8669088087c80"
+    },
+    {
+      "lane": "catalogue",
+      "claim": "E366-marked/catalogue",
+      "scope": "universal",
+      "revision": "a8e20bcf56675f12bd2b96503a9b131516255e33e21631ee83ddb70d66d69d8f"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/366.lean": {
+      "bytes": 1970,
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "inputs/claims.json": {
+      "bytes": 811,
+      "sha256": "02cff36727a8cadcb55a3c2607febeaf58f744619598f9aa98649662053b524e"
+    },
+    "inputs/parent.json": {
+      "bytes": 1479,
+      "sha256": "33e08e4a5e5e099b838022e223ab48e86a71028222788617df239689482c29ab"
+    },
+    "PLAN.md": {
+      "bytes": 2081,
+      "sha256": "ef42a1e663b23785c8a9a990c2b4079e49adfbd9d90ba2231242d96d034a992e"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 5,
+    "seconds_per_attempt": 5400,
+    "total_seconds": 27000
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "1fc9b81b17e2094db0bd497ac068e40677984739",
+      "path": "FormalConjectures/ErdosProblems/366.lean",
+      "member": "inputs/366.lean",
+      "sha256": "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6"
+    },
+    "allocation": {
+      "id": "E366-marked-descent",
+      "authority_sha256": "f7974c9fc69832d5b19e36e5f6cf441f8bbfa638dc90d0cb61d04ee35178ddb3"
+    },
+    "cards": [
+      {
+        "id": "terminal-guard",
+        "round": "first",
+        "obligation": "transfer",
+        "gap": "open_premise",
+        "route": "Check both directions of the exact degree-23 witness transfer.",
+        "representation": "The pinned odd degree factorisations and packet evidence.",
+        "preservation": "Retain the dyadic defect, prime three, repeat powers and empty set.",
+        "method": "Reproduce both predecessors and independently check all marks on the exact controls.",
+        "inputs": [
+          "4b53af54a6d8db8959a46324f48be133a1ae4a4c7d4101968990408bc524fac6",
+          "02cff36727a8cadcb55a3c2607febeaf58f744619598f9aa98649662053b524e",
+          "33e08e4a5e5e099b838022e223ab48e86a71028222788617df239689482c29ab",
+          "ef42a1e663b23785c8a9a990c2b4079e49adfbd9d90ba2231242d96d034a992e"
+        ],
+        "conclusions": [
+          "transfer"
+        ],
+        "adverse": "Deep prime at 47 with a simultaneous shallow arrival or a failed inherited mark.",
+        "stop": "Return the exact reviewed scope and an eligible valuation attack.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 4,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}
