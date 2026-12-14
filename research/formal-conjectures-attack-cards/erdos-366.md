@@ -8,6 +8,10 @@ The fixed-prime case $q=Q_{23}(323)$ and $H=6h^3$ is now excluded at every heigh
 
 The three-round calculation excluded every witness whose cube-free coefficients use only primes through 13. If the fundamental index is divisible by three, both cube-free coefficients must exceed 1,000. The least-index descent and complete local tripling test locate the remaining positive integral cases. [Results and next global obligation](erdos-366-cubic-pell/README.md) · [All terminal primes congruent to 1 modulo 4 above 11](erdos-366-cubic-pell/supplement/published-square-class.md) · [Verified SnakeMath packet](erdos-366-cubic-pell/evidence/research.zip)
 
+## Closure follow-up
+
+The six-round continuation excludes the degree-23 coefficient-six range $H-1=23bu^2$ with squarefree $b\le1000$, $23\nmid b$ and $6\mid h$ at $H=6h^3$. It certifies exact prefixes of necessary primes, strengthens counts at fixed degrees, and rules out every trace degree divisible by 3 or 5 for a perfect cube upper half. The general cube-full question remains open. The unresolved step is to force a connector prime at exact exponent one under all inherited marks, or certify a finite closed set at an actual seed. Fully marked initial pairs with larger coefficients remain open. [Results, controls and verified packets](erdos-366-cubic-pell/closure-followup/README.md)
+
 ## Run directive
 
 **Catalogue declaration** · `Erdos366.erdos_366` at `339eb89`.

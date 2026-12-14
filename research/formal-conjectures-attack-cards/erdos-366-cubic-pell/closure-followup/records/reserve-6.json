@@ -1,0 +1,1 @@
+{"campaign_sha256":"397696f744ce0d991b5de8dc083c0dfcba16c023bff1395b69eb951e436a65e1","event":{"action":"reserve","attempt":"round6","event_id":"reserve.6","lane":"child-5efd3e593d52121ca4e28b084acaafc463e7f3c7133610cd6112a9b57c50a155","revision":"398ff17a9599ce650e820a342349b26887bec639f7d1ae195f0744bdc87ffe7d","seconds":5400},"schema":"snakemath/attempt-event-v2"}

@@ -4,6 +4,8 @@
 
 **Every possible solution also needs a prime $p\ge23$ with $v_p(N)$ odd or $3\nmid v_p(N+1)$.** The [integral descent campaign](p23/integral-descent/README.md) proves this with no size or index restriction. It closes the locally admissible degree-23 example at $h=2418$, strengthens the bound when $23\mid N$, $3\mid N+1$ and the index contains 23, and gives a [density theorem for necessary primes](p23/integral-descent/round5/argument.md). The remaining problem is to force a deficient prime on every viable source or find a source where all deficiencies are repaired.
 
+The six-round follow-up excludes all squarefree lower coefficients $23b$ with $b\le1000$ and $23\nmid b$ at $H=6h^3$, $6\mid h$. It also gives exact required-prime prefixes, stronger fixed-degree counts and restrictions for perfect cube successors. [Closure follow-up](closure-followup/README.md)
+
 The square-connector cases at **19 and 23** are closed on the odd-index left-defect progression. At 19 the proof applies to every $S>1$ with $S\equiv1\pmod{19}$. At 23 the genus-five curve has exactly nine rational points, and $Q_{23}(S)$ is a nonsquare for every integer $S>1$. For every odd $S>1$, the private squarefree part also exceeds $10^7$. Any witness whose trace index $k$ is divisible by 23 has $N+1>10^{42v_{23}(k)}$. The next eligible prime for the same square question is 31. [Degree 19](p19/README.md) · [Degree 23 proofs and replay](p23/README.md)
 
 The subsequent descent closes the fixed-prime branch $q=Q_{23}(323)$ with $H=6h^3$, and every upper cube-free coefficient supported on primes below 389 on that twist. It also excludes $H-1=23t^2$ when $H=6h^3$ is cube-full, for any upper kernel. [Global reciprocity campaign](p23/coefficient-six/README.md)
