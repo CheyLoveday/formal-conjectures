@@ -1,0 +1,248 @@
+{
+  "deep_control": [
+    4,
+    5,
+    7,
+    4
+  ],
+  "simple": [
+    {
+      "k": 1,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 2,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 3,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 4,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 5,
+      "q": 7,
+      "A": 12601,
+      "lift": 1482377401,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 6,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 9,
+      "q": 5,
+      "A": 1081,
+      "lift": 16875001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 23,
+      "q": 5,
+      "A": 380881,
+      "lift": 5951250001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    },
+    {
+      "k": 46,
+      "q": 5,
+      "A": 380881,
+      "lift": 5951250001,
+      "side": 0,
+      "multiplicity": 1,
+      "depths": [
+        7,
+        0
+      ]
+    }
+  ],
+  "double": [
+    {
+      "k": 2,
+      "q": 5,
+      "A": 5,
+      "lift": 78125,
+      "side": 1,
+      "multiplicity": 2,
+      "depths": [
+        0,
+        14
+      ]
+    },
+    {
+      "k": 3,
+      "q": 5,
+      "A": 3,
+      "lift": 39063,
+      "side": 1,
+      "multiplicity": 2,
+      "depths": [
+        0,
+        14
+      ]
+    },
+    {
+      "k": 4,
+      "q": 7,
+      "A": 9,
+      "lift": 380026018953821,
+      "side": 1,
+      "multiplicity": 2,
+      "depths": [
+        0,
+        14
+      ]
+    }
+  ],
+  "sieve": [
+    {
+      "q": 5,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 80,
+      "lower": 0
+    },
+    {
+      "q": 5,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 80,
+      "lower": 0
+    },
+    {
+      "q": 7,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 252,
+      "lower": 4
+    },
+    {
+      "q": 7,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 252,
+      "lower": 4
+    },
+    {
+      "q": 11,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 1100,
+      "lower": 0
+    },
+    {
+      "q": 11,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 1100,
+      "lower": 0
+    },
+    {
+      "q": 13,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 1872,
+      "lower": 8
+    },
+    {
+      "q": 13,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 1872,
+      "lower": 8
+    },
+    {
+      "q": 17,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 4352,
+      "lower": 0
+    },
+    {
+      "q": 17,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 4352,
+      "lower": 0
+    },
+    {
+      "q": 19,
+      "ell": 1,
+      "g": 1,
+      "upper_per_factor": 6156,
+      "lower": 12
+    },
+    {
+      "q": 19,
+      "ell": 2,
+      "g": 3,
+      "upper_per_factor": 6156,
+      "lower": 12
+    }
+  ],
+  "dyadic_checks": 249,
+  "tripling_checks": 120,
+  "reversed": [
+    8,
+    9
+  ]
+}

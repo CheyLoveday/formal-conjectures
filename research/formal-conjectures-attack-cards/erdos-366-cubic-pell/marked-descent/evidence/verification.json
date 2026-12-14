@@ -1,0 +1,73 @@
+{
+  "parent": "297b27fabf5660cefca54c0d1e03cad79e1418a2",
+  "arithmetic": {
+    "ray": "5b61c4d8fb885313c0135958588a5d4ad67c325134648dae9240fe2ee44afa16",
+    "ray_generators": "3e53a7f3ad661e11fcda6f03de4be3d74eb5e074c2e81ee111f0c5d43bafa53a",
+    "ray_3_23": "f89fc8d5a52fae9c41d4f469c4548654fcf7fff05995156fab9b16b93c2ecd4d",
+    "common_unit": "9828114fe748b9ebbca84a51001e5088fbba00dc53d13d6df5b0b7fceabc11d3",
+    "distribution": "dcf3a467a8870d8fc57d2e28ed0c0fa8fb352e417950289a35b7bd8597655998",
+    "fast": "ff4c16b2edc8332ac908b5f31c54f4f93d660f8ccf6901678c5e037d53d054af",
+    "transfer": "9780a485b8268cfebea31e3da30d35d216f45f0c54cafc2ff7de0b2657c5117b",
+    "gp_transfer": "8f4050ba81bc350d1f4a472e294b9a9c673a83d078ed92e9e64231f695df7631",
+    "local": "93c45a0d800e2bb2ef99005c7d065f06f6df21eb6311d17c0348854bb282437e",
+    "gp_local": "6a9f39ab70d73268fe9c9c927f65d5f88aadf1929c375d947dd9ee87fab1f853",
+    "collisions": "2b7e23cd3657f0ab5205ea042e2bc9ab6550a3df6013e6f621a330ed4ff0d698",
+    "indices": "61fa763037b13df2bb78cd4952c78c5f8352fb5c95394dc49aa80792156e82cf",
+    "additional_panel_comparison_only": "df162331db5fde12c516bf7b2cbccb39222ec201d968f9430b023ef86be6222d"
+  },
+  "packets": [
+    {
+      "archive_sha256": "f0a795c4db81fb5f61884590500dbc2c8a39cb30571b2f2bdb31808c26359637",
+      "bytes": 34095,
+      "campaign_sha256": "aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1",
+      "operation": "verify",
+      "release": "NOT_REQUESTED",
+      "schema": "snakemath/packet-result-v1"
+    },
+    {
+      "archive_sha256": "c9c62019fd693737ae34bc79d221d8600179d2744691d0f1ec9f3f9139a2802b",
+      "bytes": 223967,
+      "campaign_sha256": "aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1",
+      "operation": "verify",
+      "release": "NOT_REQUESTED",
+      "schema": "snakemath/packet-result-v1"
+    },
+    {
+      "archive_sha256": "b1529892cc03db9bf10decf1cc3b6629ba8c460c89c89775d147edcd8b3b486c",
+      "bytes": 256035,
+      "campaign_sha256": "aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1",
+      "operation": "verify",
+      "release": "NOT_REQUESTED",
+      "schema": "snakemath/packet-result-v1"
+    },
+    {
+      "archive_sha256": "3d4003d10bc938464cbebca552a127436f04206cf02adfe98a334fdaf5801c58",
+      "bytes": 279324,
+      "campaign_sha256": "aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1",
+      "operation": "verify",
+      "release": "NOT_REQUESTED",
+      "schema": "snakemath/packet-result-v1"
+    },
+    {
+      "archive_sha256": "53bec1a8ae3da4cc2f5c72cff604c03f38ae10c0139d99aed2a79e5416c112c8",
+      "bytes": 309119,
+      "campaign_sha256": "aba91cbbf9835521e1ea7f7d4ad00b42438fc1ea59c15bbb901fe13de20dcbf1",
+      "operation": "verify",
+      "release": "NOT_REQUESTED",
+      "schema": "snakemath/packet-result-v1"
+    }
+  ],
+  "events": 15,
+  "claims": {
+    "transfer": "GROUNDED",
+    "complement": "GROUNDED",
+    "connector": "GROUNDED",
+    "uniform": "GROUNDED",
+    "indices": "GROUNDED",
+    "catalogue": "OPEN"
+  },
+  "adverse": {
+    "changed_source": 1,
+    "stale_checkpoint": 1
+  }
+}

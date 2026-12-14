@@ -1,5 +1,9 @@
 # Erdős #366 · A powerful number followed by a cube-full number
 
+## Latest attack
+
+**Open.** For the degree-23 step from $H=6h^3$ with $6\mid h$ and sole simple lower defect 23, write $H-1=23b^3t^2$, $b$ squarefree and $t=cw^3$ with $c$ cube-free. A successful step requires $b>1000$, $c>10000$ and $N+1>10^{435}$. The remaining task is to force a prime at exact depth one in $Q_{23}(12h^3-1)$ for every such input, or to reconstruct a genuine ordered pair. The [five-round report](erdos-366-cubic-pell/marked-descent/README.md) includes the [all-index coverage table](erdos-366-cubic-pell/marked-descent/round5/argument.md#exact-disposition-of-the-three-branches), [two complete cubic calculations](erdos-366-cubic-pell/marked-descent/full-check/README.md) and [replay receipt](erdos-366-cubic-pell/marked-descent/evidence/verification.json).
+
 ## Completed cubic and Pell campaign
 
 The odd-index, left-defect square cases at **19 and 23** are excluded at every height. At 23 the result holds for every integer $S>1$, and for odd $S$ the private squarefree part of $Q_{23}(S)$ exceeds $10^7$. Any successful trace with $23\mid k$ has $N+1>10^{42v_{23}(k)}$. Nonsquare connectors remain the missing case at 23. The next eligible prime for the square question is 31. [Degree-19 proof](erdos-366-cubic-pell/p19/README.md) · [Degree-23 proof, controls and packets](erdos-366-cubic-pell/p23/README.md)
