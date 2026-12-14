@@ -1,0 +1,14 @@
+{
+  "basic_cases": 565,
+  "signed_direct_roots": 0,
+  "signed_monic_roots": 1,
+  "marked_roots": 0,
+  "files": {
+    "check_monic.py": "9664ad0482d2c2351649d3af001a6fac7c44ab02730027ec695c420e3e35aa71",
+    "direct.json": "dce8c29df6547421c9e11022dbe02bb2036f676b1cb8892b7f595c64a114d619",
+    "monic-check.json": "c9a1c84b2f2549897cdbe3555b3af0cb1ebf653f96d210bfd6bc6446051cc1b4",
+    "monic.gp": "0c26da6266e92c06c8d86d738bb644a67cae6fc5e41d13854edef3e84495a606",
+    "monic.jsonl": "ce9b13687a7bbe95701c98c4d3989c24fa59467e8b65e0932993cb42a0527c17",
+    "verify.py": "e8736eea265507ad152dffb0b566f252e544a1c3ae12976abe3d92d0310f1269"
+  }
+}
