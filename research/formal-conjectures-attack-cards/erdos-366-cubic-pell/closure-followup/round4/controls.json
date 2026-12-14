@@ -1,0 +1,31 @@
+{
+  "late_obligation": {
+    "H": 125,
+    "d": 31,
+    "q": 3240904363,
+    "Q31": 28677591061530688546548911114147811619969,
+    "q_minus_one_factors": [
+      2,
+      3,
+      31,
+      101,
+      172517
+    ],
+    "primality_witness": 3,
+    "cofactor_mod_q": 1102090324
+  },
+  "retained_depth_two": {
+    "H": 1680825516380861721984,
+    "h": 6543204,
+    "d": 23,
+    "q": 47,
+    "residue_mod_q_cubed": 8836
+  },
+  "rejected_mutations": [
+    "added_depth_two_obligation",
+    "omitted_obligation",
+    "wrong_rank",
+    "wrong_degree_product",
+    "missing_dyadic_obstruction"
+  ]
+}

@@ -1,0 +1,558 @@
+[
+  {
+    "H": 8,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        26041,
+        "primitive",
+        7
+      ]
+    ],
+    "degree_divisor": 182287
+  },
+  {
+    "H": 17,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        17,
+        "upper",
+        1
+      ],
+      [
+        79153,
+        "primitive",
+        17
+      ]
+    ],
+    "degree_divisor": 1345601
+  },
+  {
+    "H": 21,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        3,
+        "upper",
+        1
+      ],
+      [
+        5,
+        "lower",
+        1
+      ],
+      [
+        7,
+        "upper",
+        1
+      ],
+      [
+        29,
+        "primitive",
+        5
+      ],
+      [
+        229,
+        "primitive",
+        5
+      ],
+      [
+        349,
+        "primitive",
+        35
+      ],
+      [
+        2029,
+        "primitive",
+        1015
+      ],
+      [
+        6229,
+        "primitive",
+        35
+      ],
+      [
+        6869,
+        "primitive",
+        3435
+      ],
+      [
+        17863,
+        "primitive",
+        687
+      ],
+      [
+        19489,
+        "primitive",
+        203
+      ],
+      [
+        22441,
+        "primitive",
+        1603
+      ],
+      [
+        39847,
+        "primitive",
+        19923
+      ],
+      [
+        40483,
+        "primitive",
+        10121
+      ],
+      [
+        53129,
+        "primitive",
+        6641
+      ],
+      [
+        60869,
+        "primitive",
+        30435
+      ],
+      [
+        77783,
+        "primitive",
+        7
+      ],
+      [
+        96167,
+        "primitive",
+        6869
+      ]
+    ],
+    "degree_divisor": 6440730754479301845928003860237120016056881779885360603135335
+  },
+  {
+    "H": 64,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        29,
+        "primitive",
+        7
+      ],
+      [
+        197,
+        "primitive",
+        7
+      ],
+      [
+        233,
+        "primitive",
+        29
+      ],
+      [
+        2437,
+        "primitive",
+        203
+      ],
+      [
+        2857,
+        "primitive",
+        7
+      ],
+      [
+        4729,
+        "primitive",
+        197
+      ],
+      [
+        7457,
+        "primitive",
+        233
+      ],
+      [
+        27581,
+        "primitive",
+        197
+      ],
+      [
+        32621,
+        "primitive",
+        233
+      ],
+      [
+        34483,
+        "primitive",
+        233
+      ],
+      [
+        41941,
+        "primitive",
+        233
+      ],
+      [
+        79997,
+        "primitive",
+        19999
+      ]
+    ],
+    "degree_divisor": 238145409381176578061466218712387580914434921
+  },
+  {
+    "H": 125,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        31,
+        "lower",
+        1
+      ]
+    ],
+    "degree_divisor": 31
+  },
+  {
+    "H": 343,
+    "cutoff": 100000,
+    "obstruction_at_2": [
+      "lower",
+      1
+    ],
+    "obligations": [],
+    "degree_divisor": null
+  },
+  {
+    "H": 529,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        3,
+        "lower",
+        1
+      ],
+      [
+        11,
+        "lower",
+        1
+      ],
+      [
+        23,
+        "upper",
+        2
+      ],
+      [
+        43,
+        "primitive",
+        11
+      ],
+      [
+        173,
+        "primitive",
+        43
+      ],
+      [
+        2113,
+        "primitive",
+        3
+      ],
+      [
+        5059,
+        "primitive",
+        253
+      ],
+      [
+        6073,
+        "primitive",
+        759
+      ],
+      [
+        7727,
+        "primitive",
+        69
+      ],
+      [
+        11353,
+        "primitive",
+        473
+      ]
+    ],
+    "degree_divisor": 32154765174395195318647221
+  },
+  {
+    "H": 729,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        13,
+        "lower",
+        1
+      ],
+      [
+        113,
+        "primitive",
+        7
+      ],
+      [
+        139,
+        "primitive",
+        7
+      ],
+      [
+        557,
+        "primitive",
+        139
+      ],
+      [
+        839,
+        "primitive",
+        7
+      ],
+      [
+        1091,
+        "primitive",
+        13
+      ],
+      [
+        1877,
+        "primitive",
+        7
+      ],
+      [
+        2713,
+        "primitive",
+        113
+      ],
+      [
+        3163,
+        "primitive",
+        791
+      ],
+      [
+        25303,
+        "primitive",
+        3163
+      ],
+      [
+        41131,
+        "primitive",
+        10283
+      ],
+      [
+        43627,
+        "primitive",
+        10907
+      ],
+      [
+        56731,
+        "primitive",
+        14183
+      ]
+    ],
+    "degree_divisor": 30234784236425050407439184643537125594927603
+  },
+  {
+    "H": 1000,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        37,
+        "lower",
+        1
+      ],
+      [
+        73,
+        "primitive",
+        37
+      ],
+      [
+        62233,
+        "primitive",
+        37
+      ]
+    ],
+    "degree_divisor": 168091333
+  },
+  {
+    "H": 4096,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        5,
+        "lower",
+        1
+      ],
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        13,
+        "lower",
+        1
+      ],
+      [
+        29,
+        "primitive",
+        7
+      ],
+      [
+        2437,
+        "primitive",
+        203
+      ],
+      [
+        2549,
+        "primitive",
+        7
+      ],
+      [
+        7541,
+        "primitive",
+        1885
+      ],
+      [
+        20021,
+        "primitive",
+        65
+      ],
+      [
+        50261,
+        "primitive",
+        35
+      ]
+    ],
+    "degree_divisor": 621985973210131031509735
+  },
+  {
+    "H": 15625,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        31,
+        "lower",
+        1
+      ],
+      [
+        1613,
+        "primitive",
+        31
+      ],
+      [
+        8681,
+        "primitive",
+        217
+      ]
+    ],
+    "degree_divisor": 3038532301
+  },
+  {
+    "H": 519231439531008,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        7,
+        "lower",
+        1
+      ],
+      [
+        23,
+        "lower",
+        1
+      ],
+      [
+        47,
+        "primitive",
+        23
+      ],
+      [
+        1021,
+        "lower",
+        1
+      ],
+      [
+        2161,
+        "primitive",
+        1081
+      ],
+      [
+        2269,
+        "primitive",
+        7
+      ],
+      [
+        10211,
+        "primitive",
+        1021
+      ],
+      [
+        30269,
+        "primitive",
+        7567
+      ],
+      [
+        48299,
+        "primitive",
+        161
+      ],
+      [
+        60509,
+        "primitive",
+        15127
+      ],
+      [
+        60539,
+        "primitive",
+        30269
+      ],
+      [
+        75553,
+        "primitive",
+        1021
+      ],
+      [
+        81689,
+        "primitive",
+        10211
+      ]
+    ],
+    "degree_divisor": 12785382909775669172155863275574428014450086061
+  },
+  {
+    "H": 1680825516380861721984,
+    "cutoff": 100000,
+    "obstruction_at_2": null,
+    "obligations": [
+      [
+        23,
+        "lower",
+        1
+      ]
+    ],
+    "degree_divisor": 23
+  }
+]

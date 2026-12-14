@@ -1,0 +1,71 @@
+# Sieve dimension for a fixed odd degree and upper coefficient
+
+Fix an odd positive integer $m$ and a positive integer $c$. Put $H=ch^3$ and $S=2H-1$ for integers $1\le h\le Y$ with $H>1$. Write $H_m=(T_m(S)+1)/2$. If $H_m-1$ is powerful and $H_m$ is cube-full, the number of possible $h$ is
+$$
+O_{m,c}\left(\frac{Y}{(\log(2Y))^{\kappa}}\right),
+\qquad
+\kappa=\tau(m)+\mathbf 1_{\{c\text{ is a cube}\}}+
+\mathbf 1_{\{3\mid m,\ c=6v^3\text{ for some }v\in\mathbb Z_{>0}\}},
+$$
+where $\tau(m)$ is the number of positive divisors of $m$. In particular, for $c=6$ and $m=23^a$, this gives the logarithmic exponent $a+1$ at fixed coefficient. This strengthens the dimension $(a+1)/2$ available by using only primes congruent to 2 modulo 3. It allows a sparse infinite exceptional set.
+
+## Each rank supplies an independent set of bad residues
+
+For $r>1$ odd define the monic integer polynomial $P_r(X)$ whose roots are $-\zeta_r-\zeta_r^{-1}$ for primitive $r$th roots, counted once up to inversion. Its degree is $\varphi(r)/2$. The factorization of $w^m+1$ for odd $m$ gives
+$$
+Q_m(S)=\prod_{\substack{r\mid m\\r>1}}P_r(2S).
+$$
+For a prime $q\nmid 6mc$ and $r\mid m$, the roots of $P_r$ reduce to the traces of elements $w$ of exact order $2r$, distinct up to inversion, because $q$ is prime to the orders. Thus at $q$ the polynomials
+$$
+ch^3-1,\qquad P_r(4ch^3-2)\quad(r\mid m,\ r>1)
+$$
+have disjoint simple roots. For the upper factors the traces omit $2$ and $-2$, so $h$ is nonzero at a root and the derivative $12ch^2$ is nonzero. For the lower factor the derivative $3ch^2$ is nonzero at a root as well.
+
+A lower root that occurs to exact depth one gives the same deficient depth in $(H-1)Q_m(-S)^2$, since $Q_m(-1)=\pm m$ is a unit at $q$. An upper root at depth one gives depth two in $H_m=HQ_m(S)^2$, since $q$ divides exactly one rank factor and is prime to $H$. If $\rho(q)$ is the total number of roots modulo $q$, the forbidden proportion modulo $q^2$ is therefore
+$$
+g(q)=\rho(q)(q-1)/q^2.
+$$
+
+## Counting the irreducible factors
+
+Write $z=\zeta_r$ and $H_0=(1-z)(1-z^{-1})/4$. Then $H_0$ generates the real cyclotomic subfield and is the value of $H$ at the corresponding root. It is enough for irreducibility of $P_r(4ch^3-2)$ to show $H_0/c$ is a noncube in $\mathbb Q(z)$. Indeed $h^3=H_0/c$ then has degree three over the real subfield. An $h$ solving this equation generates $H_0=ch^3$, so the tower law gives the full degree $3\varphi(r)/2$.
+
+For the automorphism $\sigma_2:z\mapsto z^2$, if $H_0/c$ were a cube, so would be
+$$
+\frac{H_0}{\sigma_2(H_0)}=\frac{z}{(1+z)^2}.
+$$
+We verify noncubeness by three cases.
+
+* **$3\nmid r$ and $r>1$.** Here $r\ge5$, and $z$ itself is a cube. The factor $1+z=(1-z^2)/(1-z)$ is a noncube. More generally, for $x,y$ roots of unity of orders prime to 3 in a cyclotomic field unramified at 3, put $U=(1-y)/(1-x)$. When $y\ne1$, $x\ne1$, $x\ne y$, $xy\ne1$ and $\sigma_3$ acts by cubing roots of unity, $U$ is a unit at 3 and cannot be a cube. Otherwise a cube root $\beta$ is integral at 3 and $\beta^3\equiv\sigma_3(\beta)\pmod3$, by the integer cyclotomic basis or localization away from 3. Cubing this congruence gives $U^3\equiv\sigma_3(U)\pmod9$. Clearing denominators would make
+$$
+(1-y)^3(1-x^3)-(1-y^3)(1-x)^3
+=3(1-y)(1-x)(x-y)(1-xy)
+$$
+divisible by 9. The four factors after 3 are units at 3 since reduction preserves their prime-to-three orders. This contradiction applies with $x=z,y=z^2$.
+* **$r=3^a s$, $a\ge1$, $s>1$, $3\nmid s$.** Write $z=xv$ with $x$ of order $s$ and $v$ of order $3^a$. Norm to $\mathbb Q(x)$ sends $z$ to a power of $x$, hence to a cube. The norm of $1+z$ is $(1+x^{3^a})/(1+x^{3^{a-1}})$ by the product over primitive $3^a$th roots. Apply the preceding identity with $x'=-x^{3^{a-1}}$ and $y'=(x')^3$, of order $2s\ge10$. The norm of the ratio is therefore a noncube.
+* **$r=3^a$, $a\ge2$.** Norm to $\mathbb Q(\zeta_9)$ sends $z/(1+z)^2$ to $\zeta_9/(1+\zeta_9)^2$, with $\zeta_9=z^{3^{a-2}}$. This follows by taking the product over the odd-degree fibre of exponents congruent to 1 modulo 9. Modulo 19 choose $\zeta_9=6$, of exact order nine. The sixth power of the reduced ratio is 11, so it is a noncube. This would be impossible for a cube in the field, since the ratio and its cube root would both be units at the chosen prime.
+
+For rank $3$ the composed polynomial is $4ch^3-3$. It is reducible exactly when $3/(4c)$ is a rational cube, equivalently $c=6v^3$ for an integer $v>0$. The lower polynomial $ch^3-1$ is reducible exactly when $c=v^3$. In each reducible case there is one rational root and one irreducible quadratic factor, since the other two roots are obtained by the nonreal cube roots of unity. Thus the number of distinct irreducible factors across the panel is exactly $\kappa$.
+
+## Harmonic root count and Selberg sieve
+
+For each irreducible factor the number of roots modulo $q$, away from finitely many primes, equals the number of prime ideals of norm $q$ in the field generated by a root. This is Dedekind factorization, applied after scaling the root to be integral and omitting primes dividing the index or scale factor. Prime ideals of higher residue degree contribute a bounded amount to the harmonic sum, because the field degree is fixed and their norms are at least $q^2$. The unconditional [number-field Mertens theorem, Garcia–Lee, Theorem 1](https://arxiv.org/pdf/2007.10313#page=2) gives
+$$
+\sum_{q\le w}\frac{\rho(q)}q
+=\kappa\log\log w+O_{m,c}(1).
+$$
+Degree-one fields use the ordinary Mertens theorem. The root counts are bounded by a constant $D$ depending on $m$, so $\sum_{q\le w}g(q)=\kappa\log\log w+O_{m,c}(1)$ and $\sum_q g(q)^2=O_m(1)$. We omit $q\le D+1$ and the finitely many bad primes.
+
+For a squarefree sieve index $n$, the forbidden events at its primes have simultaneous proportion $g(n)=\prod_{q\mid n}g(q)$ by CRT modulo $n^2$. There are at most $D^{\omega(n)}n$ admissible classes for this simultaneous event, so its counting error is at most this quantity on $[1,Y]$. Take the Selberg level $z=Y^{1/8}$. The usual upper-bound sieve with $|\lambda_d|\le1$, supported on squarefree $d\le z$, gives main term $Y/G(z)$, where
+$$
+G(z)=\sum_{n\le z}\prod_{q\mid n}\frac{g(q)}{1-g(q)}
+$$
+over squarefree products of allowed primes. The remainder can be bounded by summing over pairs $(d,e)$ of weights. For $n=\operatorname{lcm}(d,e)$, use $D^{\omega(n)}n\ll_m n^2\le z^4$, giving total $O_m(z^6)$. [Selberg's upper sieve](https://people.math.harvard.edu/~elkies/M259.02/sieve.pdf#page=2)
+
+Restrict the Euler product for $G$ to primes up to $w=z^\eta$ for sufficiently small fixed $\eta>0$ depending on $m$. Its total mass is asymptotic up to bounded factors to $(\log w)^\kappa$ by the harmonic count. Under the normalized product distribution, a prime is included with probability $g(q)$. The expected logarithm of the squarefree product is at most $D\sum_{q\le w}(\log q)/q=O_m(\log w)$. Choose $\eta$ so this is less than half $\log z$ for all sufficiently large $Y$. By Markov's inequality at least half the mass comes from products at most $z$. This gives the claimed bound after absorbing $z^6=Y^{3/4}$. It also works on any fixed progression after excluding its modulus primes and changing the counting constants. The constants in this argument may depend on $m,c$ and the progression.
+
+## Complete lower-squareclass panel at degree 23
+
+For a sole lower defect at 23 and $H=6h^3$, the starting upper half must already be cube-full, so $6\mid h$. Write $H-1=23b u^2$ with $b$ squarefree, $23\nmid b u$, and $b\mid u$. If $b\le1000$, there is no positive solution, even without the last divisibility. Indeed $H\equiv0\bmod24$ and $u^2\equiv1\bmod24$ give $b\equiv1\bmod24$. The 580 possible squarefree coefficients prime to 23 leave 32 after this test. For $B=23b$ these enter the [prior even norm descent](../../p23/integral-descent/round4/argument.md) at trace one and norm $12(h/2)^3$. Construct every primitive binary cubic using all reduced forms and compare the per-field class and form counts with a certified ideal-class computation at the four orientations of norm 12. The two counts agree. The 108 homogeneous trace equations have zero solutions in the certified Thue solve. Thus this range is excluded at all heights. The [calculation](coefficients.json) shares the pinned PARI solver from the preceding campaign.
+
+At fixed $H=6h^3$ and any power $m=23^j$, the sieve above gives $O_j(Y/(\log(2Y))^{j+1})$. Coefficients outside the finite all-height panel and the possibility of a single successful degree remain open.
