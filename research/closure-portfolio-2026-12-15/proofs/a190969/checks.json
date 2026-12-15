@@ -1,0 +1,38 @@
+{
+  "catalogue_sha256": "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+  "declaration_sha256": {
+    "def a ": "d5fe195d4043b8f64c9adeb2585a433c3a09ac96235647083c6132b9c6e6a6be",
+    "def sMod ": "0ce05c65e3d317406fdefac43790b0b86eef1ab47dfa74e0bd6cda3635dd3cee",
+    "theorem conjecture_2": "44dac0e0ee2f790a2054ae7bebc9a30de4c28dcfacd7b0d6b6c91f7dcd20f6b1"
+  },
+  "external_source_pins": {
+    "Challenge.lean": "d012e89d3016dfa56b119f7fb0c927bf9401724752130b9189b14763b061351c",
+    "Solution.lean": "e3ecb0227679019b74e9c79298c4a34a963d1b21092fa281b13017063d6f0dd3"
+  },
+  "primes_through": 501,
+  "counts": {
+    "inert": 48,
+    "ramified": 1,
+    "split": 45
+  },
+  "terms_at_seven_mod49": [
+    0,
+    18,
+    29,
+    2,
+    0,
+    0,
+    0
+  ],
+  "first_inert_nonzero_mod_p_cubed": [
+    3,
+    18
+  ],
+  "first_nonvanishing_individual_sum_mod_p_reported_mod_p_squared": [
+    11,
+    [
+      115,
+      0
+    ]
+  ]
+}

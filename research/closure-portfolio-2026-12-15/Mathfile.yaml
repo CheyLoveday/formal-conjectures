@@ -1,0 +1,246 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "FC-closure-1215",
+  "claims": [
+    {
+      "lane": "a113258",
+      "claim": "FC1215/a113258",
+      "scope": "universal",
+      "revision": "f1271c832b3a63e540d9551ee65ed01a1ef416ce40ffefe7df4c41e78176cc99"
+    },
+    {
+      "lane": "a190969",
+      "claim": "FC1215/a190969",
+      "scope": "universal",
+      "revision": "ef95ccb4281b9aa71e6a5e844050920459d9b5c2ba35ec1de9667584d94dbb99"
+    },
+    {
+      "lane": "e137",
+      "claim": "FC1215/e137",
+      "scope": "universal",
+      "revision": "99df74ae315d307536ac479128d334a3f0f7fe0d8a8d1694a37805dc5790a82a"
+    },
+    {
+      "lane": "e367",
+      "claim": "FC1215/e367",
+      "scope": "universal",
+      "revision": "6fb2d0b0a196136d12566da842457c8f4fe30b37c0d84d91d27db0e523d9cedd"
+    },
+    {
+      "lane": "e936",
+      "claim": "FC1215/e936",
+      "scope": "universal",
+      "revision": "f9d3c9ad4cc653e92aa16523ed4106ef3b3d866781aafc1a985cfd2b4550a8a0"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/113258.lean": {
+      "bytes": 1472,
+      "sha256": "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4"
+    },
+    "inputs/137.lean": {
+      "bytes": 2252,
+      "sha256": "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c"
+    },
+    "inputs/190969.lean": {
+      "bytes": 2637,
+      "sha256": "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601"
+    },
+    "inputs/367.lean": {
+      "bytes": 10810,
+      "sha256": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5"
+    },
+    "inputs/936.lean": {
+      "bytes": 1747,
+      "sha256": "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0"
+    },
+    "inputs/LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "inputs/targets.json": {
+      "bytes": 425,
+      "sha256": "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd"
+    },
+    "PLAN.md": {
+      "bytes": 1545,
+      "sha256": "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 5,
+    "seconds_per_attempt": 5400,
+    "total_seconds": 27000
+  },
+  "research": {
+    "source": {
+      "owner": "google-deepmind/formal-conjectures",
+      "commit": "d7374a80e898669310656782dac731c1739a4665",
+      "path": "FormalConjectures/ErdosProblems/137.lean",
+      "member": "inputs/137.lean",
+      "sha256": "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c"
+    },
+    "allocation": {
+      "id": "FC-closure-1215",
+      "authority_sha256": "a7bf1c24a65e1b09c3d228c6e4f741d0e1b70e4ff7b7382a38360358d72d9967"
+    },
+    "cards": [
+      {
+        "id": "a113258",
+        "round": "first",
+        "obligation": "a113258",
+        "gap": "open_premise",
+        "route": "No A113258 term at index n > 4 is a nontrivial integer power.",
+        "representation": "* A113258. Reduce perfect powers to prime exponents via explicit two-logarithm estimates, then exhaust the residual domain independently. Recover the cube at four.",
+        "preservation": "Preserve every domain, sign and quantifier from the pinned source.",
+        "method": "Prove the full statement and replay the controls specified in the plan.",
+        "inputs": [
+          "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4",
+          "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+          "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd",
+          "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+        ],
+        "conclusions": [
+          "a113258"
+        ],
+        "adverse": "* A113258. Reduce perfect powers to prime exponents via explicit two-logarithm estimates, then exhaust the residual domain independently. Recover the cube at four.",
+        "stop": "A complete proof, a counterexample or the exact unproved obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      },
+      {
+        "id": "a190969",
+        "round": "first",
+        "obligation": "a190969",
+        "gap": "open_premise",
+        "route": "A190969 conjecture_1 for all odd primes, using the existing split theorem.",
+        "representation": "* A190969. Supply the missing inert case by a quadratic transformation and audit the known split case. Retain small primes, including seven. Check prior solutions.",
+        "preservation": "Preserve every domain, sign and quantifier from the pinned source.",
+        "method": "Prove the full statement and replay the controls specified in the plan.",
+        "inputs": [
+          "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4",
+          "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+          "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd",
+          "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+        ],
+        "conclusions": [
+          "a190969"
+        ],
+        "adverse": "* A190969. Supply the missing inert case by a quadratic transformation and audit the known split case. Retain small primes, including seven. Check prior solutions.",
+        "stop": "A complete proof, a counterexample or the exact unproved obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      },
+      {
+        "id": "e137",
+        "round": "first",
+        "obligation": "e137",
+        "gap": "open_premise",
+        "route": "Erdos137.erdos_137.variants.multiple_powerful_factors for every k using classical abc.",
+        "representation": "* Erd\u0151s 137, multiple factors variant. Preserve uniformity in the start. Attack via fixed consecutive blocks, valuation losses and a separate small-start bound. Seek a sharp lower envelope. Keep the existential main question separate.",
+        "preservation": "Preserve every domain, sign and quantifier from the pinned source.",
+        "method": "Prove the full statement and replay the controls specified in the plan.",
+        "inputs": [
+          "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4",
+          "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+          "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd",
+          "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+        ],
+        "conclusions": [
+          "e137"
+        ],
+        "adverse": "* Erd\u0151s 137, multiple factors variant. Preserve uniformity in the start. Attack via fixed consecutive blocks, valuation losses and a separate small-start bound. Seek a sharp lower envelope. Keep the existential main question separate.",
+        "stop": "A complete proof, a counterexample or the exact unproved obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      },
+      {
+        "id": "e367",
+        "round": "first",
+        "obligation": "e367",
+        "gap": "open_premise",
+        "route": "Erdos367.erdos_367.parts.i at every fixed length using classical abc.",
+        "representation": "* Erd\u0151s 367(i). Transfer the fixed-block radical estimate to the product of full parts and supply the exact vanishing exponent. Retain the single-site case and overlap controls.",
+        "preservation": "Preserve every domain, sign and quantifier from the pinned source.",
+        "method": "Prove the full statement and replay the controls specified in the plan.",
+        "inputs": [
+          "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4",
+          "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+          "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd",
+          "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+        ],
+        "conclusions": [
+          "e367"
+        ],
+        "adverse": "* Erd\u0151s 367(i). Transfer the fixed-block radical estimate to the product of full parts and supply the exact vanishing exponent. Retain the single-site case and overlap controls.",
+        "stop": "A complete proof, a counterexample or the exact unproved obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      },
+      {
+        "id": "e936",
+        "round": "first",
+        "obligation": "e936",
+        "gap": "open_premise",
+        "route": "All four eventual nonpowerfulness statements of Erdos936 using classical abc.",
+        "representation": "* Erd\u0151s 936. Simultaneously handle both signs and both input sequences, retaining the quantifier of eventual exclusion. Do not claim absence of small exceptions.",
+        "preservation": "Preserve every domain, sign and quantifier from the pinned source.",
+        "method": "Prove the full statement and replay the controls specified in the plan.",
+        "inputs": [
+          "3886866441a040b6a3a80737b184683fa88c6b45610f3c5272d4c07eb02308d4",
+          "aec701ac8a19a3959478c27efc22b135b5ba4d073f7cde4000973f1bb3d0576c",
+          "14e548382af234843672f5ce00dc42382914e1676bcbae3adc9274bebca2f601",
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "89cd34cc0590a9e247d156eb56ffefe47dabc1a221b62077ca016981028b34a0",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "a01c56a318fe0a99e4357f2f3b965a4d484612e8a491be87a0ccb0631717bddd",
+          "355477c3b801fb357db0dbf19435c6e82a90b57c1a27bf803a8cdd042ccf9e1c"
+        ],
+        "conclusions": [
+          "e936"
+        ],
+        "adverse": "* Erd\u0151s 936. Simultaneously handle both signs and both input sequences, retaining the quantifier of eventual exclusion. Do not claim absence of small exceptions.",
+        "stop": "A complete proof, a counterexample or the exact unproved obligation.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 5400,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 4,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}

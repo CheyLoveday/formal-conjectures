@@ -1,0 +1,116 @@
+{
+  "sieve_through": 1000000,
+  "certified_prefix": 26166,
+  "last": 688067,
+  "endpoint_control_at_five": [
+    2,
+    1
+  ],
+  "intervals": [
+    {
+      "base": 1024,
+      "length": 32,
+      "minimum": 0,
+      "maximum": 6,
+      "empty": 161
+    },
+    {
+      "base": 1024,
+      "length": 128,
+      "minimum": 4,
+      "maximum": 12,
+      "empty": 0
+    },
+    {
+      "base": 1024,
+      "length": 1024,
+      "minimum": 51,
+      "maximum": 66,
+      "empty": 0
+    },
+    {
+      "base": 4096,
+      "length": 64,
+      "minimum": 0,
+      "maximum": 10,
+      "empty": 350
+    },
+    {
+      "base": 4096,
+      "length": 256,
+      "minimum": 6,
+      "maximum": 22,
+      "empty": 0
+    },
+    {
+      "base": 4096,
+      "length": 4096,
+      "minimum": 193,
+      "maximum": 220,
+      "empty": 0
+    },
+    {
+      "base": 16384,
+      "length": 128,
+      "minimum": 0,
+      "maximum": 15,
+      "empty": 160
+    },
+    {
+      "base": 16384,
+      "length": 512,
+      "minimum": 9,
+      "maximum": 35,
+      "empty": 0
+    },
+    {
+      "base": 16384,
+      "length": 16384,
+      "minimum": 708,
+      "maximum": 757,
+      "empty": 0
+    },
+    {
+      "base": 65536,
+      "length": 256,
+      "minimum": 0,
+      "maximum": 25,
+      "empty": 40
+    },
+    {
+      "base": 65536,
+      "length": 1024,
+      "minimum": 19,
+      "maximum": 59,
+      "empty": 0
+    },
+    {
+      "base": 65536,
+      "length": 65536,
+      "minimum": 2547,
+      "maximum": 2681,
+      "empty": 0
+    },
+    {
+      "base": 131072,
+      "length": 362,
+      "minimum": 0,
+      "maximum": 30,
+      "empty": 72
+    },
+    {
+      "base": 131072,
+      "length": 1448,
+      "minimum": 35,
+      "maximum": 85,
+      "empty": 0
+    },
+    {
+      "base": 131072,
+      "length": 131072,
+      "minimum": 4840,
+      "maximum": 5057,
+      "empty": 0
+    }
+  ]
+}

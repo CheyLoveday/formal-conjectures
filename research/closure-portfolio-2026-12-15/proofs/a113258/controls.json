@@ -1,0 +1,19 @@
+{
+  "values": [
+    125,
+    16824569,
+    1329227995784915877642188398793079569
+  ],
+  "simple_prime": [
+    23,
+    661
+  ],
+  "literal_residue_checks": 8,
+  "rejected": [
+    "missing_first_prime",
+    "composite_modulus",
+    "missed_zero_length_terminal_row",
+    "unrecorded_survivor",
+    "extra_row"
+  ]
+}

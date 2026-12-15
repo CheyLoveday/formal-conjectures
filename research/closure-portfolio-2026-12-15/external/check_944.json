@@ -1,0 +1,12 @@
+{
+  "matching_definitions": [
+    "IsCriticalEdges",
+    "Subgraph.IsCriticalVerts",
+    "Subgraph.IsCriticalVertex",
+    "IsCritical",
+    "SimpleGraph.IsErdos944"
+  ],
+  "matching_pins": 8,
+  "external_manifest_matches_source": true,
+  "lean_replay": false
+}

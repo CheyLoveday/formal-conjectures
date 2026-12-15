@@ -1,0 +1,20 @@
+{
+  "scope": "Ordinary supplementary mathematics outside the five SnakeMath submissions",
+  "lean_replay": false,
+  "abc_used_for_prime_counts": false,
+  "reviews": [
+    {
+      "reviewer": "new_oeis",
+      "files": {"ramanujan.md": "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28"},
+      "finding": "The two short-interval exponents, union over lengths, floors and distant tail agree with Guth–Maynard v2. The excluded first halves give the stated gap sum."
+    },
+    {
+      "reviewer": "intake",
+      "files": {
+        "ramanujan.md": "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+        "refinement.md": "db0f7cf48d8c308fd7946ba301453e8d4a8f7022eeefdde2c27af9587aef3455"
+      },
+      "finding": "The exceptional set union, endpoint rounding, integral lower bound and distant tail all give the required margin for c=1/10. Only the starting point needs to be good. Both one-sided real intervals fit."
+    }
+  ]
+}

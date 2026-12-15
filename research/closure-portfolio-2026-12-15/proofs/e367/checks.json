@@ -1,0 +1,44 @@
+{
+  "degrees": [
+    0,
+    0,
+    1,
+    4,
+    11,
+    26,
+    57,
+    120,
+    247
+  ],
+  "products": 25200,
+  "transfers": 10000,
+  "lower": [
+    {
+      "r": 5,
+      "prime": 13,
+      "depth": 6,
+      "root": 690890,
+      "input_bits": 7163,
+      "exponent": "131/105",
+      "transferred": "656/525"
+    },
+    {
+      "r": 7,
+      "prime": 5,
+      "depth": 8,
+      "root": 300163,
+      "input_bits": 40455,
+      "exponent": "351/301",
+      "transferred": "2458/2107"
+    },
+    {
+      "r": 9,
+      "prime": 13,
+      "depth": 10,
+      "root": 65554576978,
+      "input_bits": 191777,
+      "exponent": "739/657",
+      "transferred": "6652/5913"
+    }
+  ]
+}
