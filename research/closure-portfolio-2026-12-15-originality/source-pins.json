@@ -1,0 +1,107 @@
+{
+  "andrei": {
+    "url": "https://raw.githubusercontent.com/IulianRobert94/erdos367-rfull-consecutive/80d43ab8ca790d471f3210017c0e520e709d9a13/rfull-consecutive.tex",
+    "bytes": 27318,
+    "sha256": "de5e28044afbd93afb9b59612a770e78b4dda6d154c6e6fab69d5189c11bf3fd"
+  },
+  "andreiF": {
+    "url": "https://raw.githubusercontent.com/IulianRobert94/erdos367-rfull-consecutive/6cfe6aa39dddbcd1bbe9e44a818a4f6c424bc8a7/README.md",
+    "bytes": 8178,
+    "sha256": "99a9d76f03926548833fffda5b09f81fd87ead69aa8614f7937b5c30d55c5393"
+  },
+  "gupta": {
+    "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/74825e944506857970023fc8a412068987d38a7f/FormalConjectures/ErdosProblems/367.lean",
+    "bytes": 8648,
+    "sha256": "93db82e72e6dd2ea9bb60686379a709ba19ebf4214ef9604b531ddc99a4b5644"
+  },
+  "khimba": {
+    "url": "https://raw.githubusercontent.com/steven-khimba/palomar367/fc7eca507e6365f073981286848dac09f1215be1/README.md",
+    "bytes": 1776,
+    "sha256": "78959693698a1d6820adae0d2ca7f39ebc703ad9ce8613c7abcabc4ea3ea6f8e"
+  },
+  "hughes": {
+    "url": "https://raw.githubusercontent.com/scottdhughes/erdos367/6666c2f1bf7be45a2b91e70a24b1f1a2ab8b672b/README.md",
+    "bytes": 2527,
+    "sha256": "9694ec31bfbff58e7f9ccb7e36e1ef4b0c959e60951369a82a4d4dadfdfda445"
+  },
+  "crx": {
+    "url": "https://raw.githubusercontent.com/max-otc/crx-erdos-367/26af47608c3a5fde079024d6ee06e3da20d68d8b/README.md",
+    "bytes": 6649,
+    "sha256": "40553fdcbcb7832146e96cc3c04a2bc86e18fd853305282c16790f2c8af2dfdb"
+  },
+  "catalogue": {
+    "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/0b3f236e5a2c4f02e0759dcfd338bbdb151af4cf/FormalConjectures/ErdosProblems/367.lean",
+    "bytes": 10810,
+    "sha256": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5"
+  },
+  "venkat.pdf": {
+    "url": "https://hexagonmath.org/pdf/2611.00598v1",
+    "bytes": 364172,
+    "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459"
+  },
+  "ban.pdf": {
+    "url": "https://zenodo.org/api/records/24744616/files/Farhad_Banazadeh_Zenodo24744616_Second_Hardy_Littlewood_Conjecture_Extended_Results_v1.pdf/content",
+    "bytes": 795814,
+    "sha256": "16d440f05fd524cb25dfa09b133ac7dd3ccba689d82b81f16713d1f463958cc1"
+  },
+  "24637999.pdf": {
+    "url": "https://zenodo.org/api/records/24638000/files/note-v2.pdf/content",
+    "bytes": 51105,
+    "sha256": "06db12e6ea4a6efa01499d0c78538ea8c58de05793edbc39d7710ec97d23b420"
+  },
+  "24749107.pdf": {
+    "url": "https://zenodo.org/api/records/24749108/files/Consecutive_Powerful_Parts.pdf/content",
+    "bytes": 62178,
+    "sha256": "037d04b3315925996a9fe47023fb8d3d4d52f171b7579e3d9bfd2c02c071205b"
+  },
+  "1612.05438v1.pdf": {
+    "url": "https://arxiv.org/pdf/1612.05438v1",
+    "bytes": 213552,
+    "sha256": "eb14b189fad3cd6a5db56cbdb4b80dd4ae14ed871ea13d41a1f00895371993a3"
+  },
+  "2405.20552v2.pdf": {
+    "url": "https://arxiv.org/pdf/2405.20552v2",
+    "bytes": 656298,
+    "sha256": "915392cf7d0ecd108479814a9a1481e23423ef63415776471cec3975ae482cae"
+  },
+  "2206.00433v2.pdf": {
+    "url": "https://arxiv.org/pdf/2206.00433v2",
+    "bytes": 208611,
+    "sha256": "2f182dfe40a387f280fe2fce9444fa4da41ebaec286568d7bca3b8ea2505b9a4"
+  },
+  "1902.05065v2.pdf": {
+    "url": "https://arxiv.org/pdf/1902.05065v2",
+    "bytes": 115857,
+    "sha256": "ffb89d6c42d536ddf63c6cdaefde9f7b4056cc969f36a301c7d0b290826735a2"
+  },
+  "1401.7179.pdf": {
+    "url": "https://arxiv.org/pdf/1401.7179v2",
+    "bytes": 283595,
+    "sha256": "41deed635c46da9eab0c53e14ae8329c3cd8cbd018b1ff660e2ea8f5512aa08f"
+  },
+  "1210.6991.pdf": {
+    "url": "https://arxiv.org/pdf/1210.6991v2",
+    "bytes": 347236,
+    "sha256": "982b8cde471b0dd5b1c2c73b18b430018c083f933a8ec3f510de065250afddec"
+  },
+  "2505.24017.pdf": {
+    "url": "https://arxiv.org/pdf/2505.24017v1",
+    "bytes": 580759,
+    "sha256": "8c297c2aaa9d8cb4b764e66db4377696d913d4dea294ac9fe677f0e35abb0a76"
+  },
+  "1105.2249.pdf": {
+    "url": "https://arxiv.org/pdf/1105.2249v2",
+    "bytes": 150290,
+    "sha256": "3f33f85aeb2d6df36e77dfd939f4507ecfd424cdd937065659a8c06a39a3f909"
+  },
+  "gupta-registry": {
+    "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000004-v1.json",
+    "sha256": "d753a416e46fed2ae3c361b575f82449abc45d826986b21c6021f7314f629c6c",
+    "bytes": 14298
+  },
+  "r9-inputs": {
+    "url": "https://raw.githubusercontent.com/IulianRobert94/erdos367-rfull-consecutive/6cfe6aa39dddbcd1bbe9e44a818a4f6c424bc8a7/verification/composite-r/instance_r9.txt",
+    "sha256": "6eef3801e4f0fed7aad33c644dbd46d39483a983de82fff9becb3676f17f856a",
+    "bytes": 275
+  }
+}

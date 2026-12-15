@@ -1,0 +1,77 @@
+{
+  "odd_exponents_through": 101,
+  "table": [
+    {
+      "r": 7,
+      "andrei_C_L2": "57/49",
+      "gupta_andrei_D": "351/301",
+      "three_from_D": "2458/2107",
+      "best_F_parameter_D": 301,
+      "pair_from_F": "351/301",
+      "three_from_F": "2458/2107",
+      "ceiling": "7/6"
+    },
+    {
+      "r": 9,
+      "andrei_C_L2": "91/81",
+      "gupta_andrei_D": "739/657",
+      "three_from_D": "6652/5913",
+      "best_F_parameter_D": 1425,
+      "pair_from_F": "1603/1425",
+      "three_from_F": "14428/12825",
+      "ceiling": "9/8"
+    },
+    {
+      "r": 11,
+      "andrei_C_L2": "133/121",
+      "gupta_andrei_D": "1343/1221",
+      "three_from_D": "14774/13431",
+      "best_F_parameter_D": 1221,
+      "pair_from_F": "1343/1221",
+      "three_from_F": "14774/13431",
+      "ceiling": "11/10"
+    },
+    {
+      "r": 15,
+      "andrei_C_L2": "241/225",
+      "gupta_andrei_D": "3391/3165",
+      "three_from_D": "50866/47475",
+      "best_F_parameter_D": 11005,
+      "pair_from_F": "11791/11005",
+      "three_from_F": "176866/165075",
+      "ceiling": "15/14"
+    },
+    {
+      "r": 21,
+      "andrei_C_L2": "463/441",
+      "gupta_andrei_D": "9283/8841",
+      "three_from_D": "194944/185661",
+      "best_F_parameter_D": 42441,
+      "pair_from_F": "44563/42441",
+      "three_from_F": "935824/891261",
+      "ceiling": "21/20"
+    }
+  ],
+  "r9_divisibility": [
+    {
+      "parameter": 7,
+      "n_bits": 67558,
+      "lower_bound_pair_bits": 75926
+    },
+    {
+      "parameter": 17,
+      "n_bits": 84361,
+      "lower_bound_pair_bits": 94828
+    },
+    {
+      "parameter": 29,
+      "n_bits": 94796,
+      "lower_bound_pair_bits": 106566
+    },
+    {
+      "parameter": 100000000000000000129,
+      "n_bits": 883521,
+      "lower_bound_pair_bits": 993813
+    }
+  ]
+}
