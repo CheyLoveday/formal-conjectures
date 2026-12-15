@@ -1,0 +1,29 @@
+{
+  "walks": {
+    "length": 14,
+    "legal": 3432,
+    "pops_including_legal_prefixes": 28620,
+    "label_words": 16384
+  },
+  "primes": {
+    "origins_80": 6,
+    "limit": 200000,
+    "horizon": 1000000,
+    "primes": 17984,
+    "horizon_primes": 78498,
+    "ramanujan": 8392,
+    "overlapping": {
+      "RR": 4631,
+      "RRR": 2508,
+      "BB": 5832,
+      "BBB": 3682,
+      "BBBBB": 1568,
+      "BBBBBBBBBB": 240
+    },
+    "completed_terms": 8391,
+    "origins": 363,
+    "distinct_ramanujan_gaps": 51,
+    "distinct_delayed_first_pops": 5,
+    "gap_mass": 6684
+  }
+}

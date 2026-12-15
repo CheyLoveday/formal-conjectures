@@ -1,0 +1,27 @@
+{
+  "two_values": {
+    "degree_bound": 110,
+    "determinant_checks": 111,
+    "roots_mod_23": [
+      0,
+      0
+    ]
+  },
+  "distinct": {
+    "resultant": 952115684949,
+    "survivors": {
+      "32": [
+        1,
+        17,
+        33,
+        561
+      ],
+      "81": [
+        1,
+        13,
+        187,
+        2431
+      ]
+    }
+  }
+}

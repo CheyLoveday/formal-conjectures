@@ -1,0 +1,1 @@
+{"campaign_sha256":"ad0e5d33575d5b2879a357b9c3bfc2e3de5e948fd5938c4f8ed2a259fc7079c1","event":{"action":"reserve","attempt":"ram3","event_id":"reserve.ram3","lane":"ram3","revision":"ba23e2fe8fdfa0ab8fd34b0b5e671eb1d821883990e0eabc72e32a606d91ce3d","seconds":7200},"schema":"snakemath/attempt-event-v2"}

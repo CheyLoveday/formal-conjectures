@@ -1,0 +1,104 @@
+{
+  "inputs/367.lean": {
+    "bytes": 10810,
+    "sha256": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15/inputs/367.lean"
+  },
+  "inputs/LICENSE": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15/inputs/LICENSE"
+  },
+  "inputs/README.md": {
+    "bytes": 11049,
+    "sha256": "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15-originality/README.md"
+  },
+  "inputs/full.md": {
+    "bytes": 7346,
+    "sha256": "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15/proofs/e367/proof.md"
+  },
+  "inputs/implication-test.md": {
+    "bytes": 9382,
+    "sha256": "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15-originality/implication-test.md"
+  },
+  "inputs/ramanujan.md": {
+    "bytes": 4928,
+    "sha256": "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+    "repo": "CheyLoveday/formal-conjectures",
+    "rev": "45f36c4b6835a20643c86d18bd93b157ead99589",
+    "path": "research/closure-portfolio-2026-12-15/consequences/ramanujan.md"
+  },
+  "andrei": {
+    "url": "https://raw.githubusercontent.com/IulianRobert94/erdos367-rfull-consecutive/80d43ab8ca790d471f3210017c0e520e709d9a13/rfull-consecutive.tex",
+    "bytes": 27318,
+    "sha256": "de5e28044afbd93afb9b59612a770e78b4dda6d154c6e6fab69d5189c11bf3fd"
+  },
+  "andreiF": {
+    "url": "https://raw.githubusercontent.com/IulianRobert94/erdos367-rfull-consecutive/6cfe6aa39dddbcd1bbe9e44a818a4f6c424bc8a7/README.md",
+    "bytes": 8178,
+    "sha256": "99a9d76f03926548833fffda5b09f81fd87ead69aa8614f7937b5c30d55c5393"
+  },
+  "2405.20552v2.pdf": {
+    "url": "https://arxiv.org/pdf/2405.20552v2",
+    "bytes": 656298,
+    "sha256": "915392cf7d0ecd108479814a9a1481e23423ef63415776471cec3975ae482cae"
+  },
+  "1105.2249.pdf": {
+    "url": "https://arxiv.org/pdf/1105.2249",
+    "bytes": 150290,
+    "sha256": "3f33f85aeb2d6df36e77dfd939f4507ecfd424cdd937065659a8c06a39a3f909"
+  },
+  "2206.00433v2.pdf": {
+    "url": "https://arxiv.org/pdf/2206.00433v2",
+    "bytes": 208611,
+    "sha256": "2f182dfe40a387f280fe2fce9444fa4da41ebaec286568d7bca3b8ea2505b9a4"
+  },
+  "venkat.pdf": {
+    "url": "https://hexagonmath.org/pdf/2611.00598v1",
+    "bytes": 364172,
+    "sha256": "342ea354e6df5e4ac30caf9e4581daf4ed7f4955fb9f123bd2db963dba38e459"
+  },
+  "hegarty.pdf": {
+    "bytes": 86832,
+    "sha256": "b62eefd53382c7398efc2ee5f27dee5bd89cf0eec981af124757592ee50d5963",
+    "url": "https://arxiv.org/pdf/1201.3847v1"
+  },
+  "j.pdf": {
+    "bytes": 821366,
+    "sha256": "8eb9d780353908ae22e910f4e039ebab579ae9bf2e5dd8a83b6e38cf33268098",
+    "url": "https://compositio.nl/Content/prize2018_maynard.pdf"
+  },
+  "may.pdf": {
+    "bytes": 367767,
+    "sha256": "a35152d886073391e7ebae01dec2ab835af1752a17ec3bf0859d8b9c70dd2f5f",
+    "url": "https://arxiv.org/pdf/1405.2593v2"
+  },
+  "prior.md": {
+    "bytes": 12113,
+    "sha256": "d4141a4dbc835417f4ed182124945be427fb0d084e6598f3fb7c6cce987457ec",
+    "url": "https://raw.githubusercontent.com/accorneroluca/open-math-agents/5a3dac246dec84b9c5030bbcf5e3e5deb01fde9b/research/oeis-a194184/RamanujanRuns.md"
+  },
+  "ding.pdf": {
+    "bytes": 560979,
+    "sha256": "bb49a35f4ed9d13bc51d91a061746bbbf9ac88f1483c7871f93e8b9c3d6d2ff2",
+    "url": "https://arxiv.org/pdf/2612.11137v1"
+  },
+  "gaps.pdf": {
+    "bytes": 434255,
+    "sha256": "7a4a37fa92b30f4e9749ed16a6e8d715eb98ab0c0332cc5061ac6b2a067009ed",
+    "url": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/main.pdf"
+  }
+}

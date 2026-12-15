@@ -1,0 +1,281 @@
+{
+  "schema": "snakemath/campaign-v2",
+  "campaign": "FC-Ram367",
+  "claims": [
+    {
+      "lane": "ram1",
+      "claim": "R367/ram1",
+      "scope": "universal",
+      "revision": "0a606bb886db245165890bc8b47fe1e104cdb404037f2c369b6a07705bac4b1c"
+    },
+    {
+      "lane": "full1",
+      "claim": "R367/full1",
+      "scope": "universal",
+      "revision": "6c5fb99c17f93b9f77a0423eb3bc2b528f0cfdb4136f8fbb48e5206e8eec023c"
+    },
+    {
+      "lane": "ram2",
+      "claim": "R367/ram2",
+      "scope": "universal",
+      "revision": "cb799b30110462c45d0f3685e63f86486112860fad2ca599840b668988b5ac08"
+    },
+    {
+      "lane": "full2",
+      "claim": "R367/full2",
+      "scope": "universal",
+      "revision": "a6b53ac562b36309bf998eaf9023eed6580ef354372c226e6249bf3e910dcb0e"
+    },
+    {
+      "lane": "ram3",
+      "claim": "R367/ram3",
+      "scope": "universal",
+      "revision": "ba23e2fe8fdfa0ab8fd34b0b5e671eb1d821883990e0eabc72e32a606d91ce3d"
+    },
+    {
+      "lane": "full3",
+      "claim": "R367/full3",
+      "scope": "universal",
+      "revision": "a969ba92a8ef87a23ff8dd5f24369d86603e1fb3a4b66fbbc7e70cd1ea17eed3"
+    }
+  ],
+  "derivations": [],
+  "members": {
+    "inputs/367.lean": {
+      "bytes": 10810,
+      "sha256": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5"
+    },
+    "inputs/LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "inputs/README.md": {
+      "bytes": 11049,
+      "sha256": "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293"
+    },
+    "inputs/full.md": {
+      "bytes": 7346,
+      "sha256": "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15"
+    },
+    "inputs/implication-test.md": {
+      "bytes": 9382,
+      "sha256": "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114"
+    },
+    "inputs/ramanujan.md": {
+      "bytes": 4928,
+      "sha256": "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28"
+    },
+    "inputs/targets.json": {
+      "bytes": 1016,
+      "sha256": "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16"
+    },
+    "PLAN.md": {
+      "bytes": 2564,
+      "sha256": "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+    }
+  },
+  "budget": {
+    "per_lane": 1,
+    "total_attempts": 6,
+    "seconds_per_attempt": 7200,
+    "total_seconds": 43200
+  },
+  "research": {
+    "source": {
+      "owner": "CheyLoveday/formal-conjectures",
+      "commit": "45f36c4b6835a20643c86d18bd93b157ead99589",
+      "path": "research/closure-portfolio-2026-12-15-originality/README.md",
+      "member": "inputs/README.md",
+      "sha256": "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293"
+    },
+    "allocation": {
+      "id": "FC-Ram367",
+      "authority_sha256": "bf46662d0bdb225ae7f5133e86d1ae0881a650a5b83c7e12338462b440f461b8"
+    },
+    "cards": [
+      {
+        "id": "ram1",
+        "round": "round1",
+        "obligation": "ram1",
+        "gap": "open_premise",
+        "route": "Assuming joint local convergence of primes and doubled primes to independent Poisson processes of rates 1 and 1/2 on log scale, prove the joint local limit including the actual permanent Ramanujan marks.",
+        "representation": "1. **Mechanism.** Test for a local-to-infinite transfer using total survivor density and a finite matching. In parallel test a two-pole Pell construction with seventh order critical points. Check a boundary drop and the zero residue requirement for integration.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 1. **Mechanism.** Test for a local-to-infinite transfer using total survivor density and a finite matching. In parallel test a two-pole Pell construction with seventh order critical points. Check a boundary drop and the zero residue requirement for integration.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "ram1"
+        ],
+        "adverse": "Check boundary losses on moving the future horizon.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      },
+      {
+        "id": "full1",
+        "round": "round1",
+        "obligation": "full1",
+        "gap": "open_premise",
+        "route": "Derive a sufficient Pell Laurent criterion with all finite branching of order seven for a single fixed block with seventh-full exponent at least 7/6.",
+        "representation": "1. **Mechanism.** Test for a local-to-infinite transfer using total survivor density and a finite matching. In parallel test a two-pole Pell construction with seventh order critical points. Check a boundary drop and the zero residue requirement for integration.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 1. **Mechanism.** Test for a local-to-infinite transfer using total survivor density and a finite matching. In parallel test a two-pole Pell construction with seventh order critical points. Check a boundary drop and the zero residue requirement for integration.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "full1"
+        ],
+        "adverse": "Distinguish finite k and variable width and check all denominator and valuation losses.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      },
+      {
+        "id": "ram2",
+        "round": "round2",
+        "obligation": "ram2",
+        "gap": "open_premise",
+        "route": "Give explicit prime tuple hypotheses implying a limiting law for consecutive Ramanujan runs among the ordinary primes.",
+        "representation": "2. **Arithmetic.** Feed the first results to the prime-correlation and fixed-width attacks. Try to discharge the stochastic input explicitly or obtain an unconditional substitute. Seek exact rational identities or a rigorous improvement. Reject incompatible marginal conditions, especially uncontrolled future drops and clearing denominators depending on the height.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 2. **Arithmetic.** Feed the first results to the prime-correlation and fixed-width attacks. Try to discharge the stochastic input explicitly or obtain an unconditional substitute. Seek exact rational identities or a rigorous improvement. Reject incompatible marginal conditions, especially uncontrolled future drops and clearing denominators depending on the height.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "ram2"
+        ],
+        "adverse": "Check boundary losses on moving the future horizon.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      },
+      {
+        "id": "full2",
+        "round": "round2",
+        "obligation": "full2",
+        "gap": "open_premise",
+        "route": "Find a fixed block length k with E_7(k) at least 7/6, using the first round arithmetic constraints or an alternative construction.",
+        "representation": "2. **Arithmetic.** Feed the first results to the prime-correlation and fixed-width attacks. Try to discharge the stochastic input explicitly or obtain an unconditional substitute. Seek exact rational identities or a rigorous improvement. Reject incompatible marginal conditions, especially uncontrolled future drops and clearing denominators depending on the height.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 2. **Arithmetic.** Feed the first results to the prime-correlation and fixed-width attacks. Try to discharge the stochastic input explicitly or obtain an unconditional substitute. Seek exact rational identities or a rigorous improvement. Reject incompatible marginal conditions, especially uncontrolled future drops and clearing denominators depending on the height.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "full2"
+        ],
+        "adverse": "Distinguish finite k and variable width and check all denominator and valuation losses.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      },
+      {
+        "id": "ram3",
+        "round": "round3",
+        "obligation": "ram3",
+        "gap": "open_premise",
+        "route": "Obtain an unconditional theorem on the local structure of Ramanujan primes and their complement beyond a transfer of short-interval prime counts.",
+        "representation": "3. **Consequences and challenge.** Push toward actual runs, gaps or another observable and try to remove assumptions. Reattack 7/6 using the best surviving structure. Compare against existing results and assign independent return review. Retain exact obstruction or residual if closure fails.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 3. **Consequences and challenge.** Push toward actual runs, gaps or another observable and try to remove assumptions. Reattack 7/6 using the best surviving structure. Compare against existing results and assign independent return review. Retain exact obstruction or residual if closure fails.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "ram3"
+        ],
+        "adverse": "Check boundary losses on moving the future horizon.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      },
+      {
+        "id": "full3",
+        "round": "round3",
+        "obligation": "full3",
+        "gap": "open_premise",
+        "route": "For a single k independent of epsilon prove infinitely many n with product of the B_7(n+i) over 0 <= i < k at least n^(7/6-epsilon) for each epsilon > 0, after adversarial review of both earlier approaches.",
+        "representation": "3. **Consequences and challenge.** Push toward actual runs, gaps or another observable and try to remove assumptions. Reattack 7/6 using the best surviving structure. Compare against existing results and assign independent return review. Retain exact obstruction or residual if closure fails.",
+        "preservation": "Keep the actual arithmetic witness and the order of limits.",
+        "method": "ODskills structural invariants and hostile controls. 3. **Consequences and challenge.** Push toward actual runs, gaps or another observable and try to remove assumptions. Reattack 7/6 using the best surviving structure. Compare against existing results and assign independent return review. Retain exact obstruction or residual if closure fails.",
+        "inputs": [
+          "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5",
+          "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "2465c1940c4ca5cd4a2053af2b0377bbd1c349932e7d36897776ffe9375ff293",
+          "b39d8ce037bfb848e113f40bba1f3c67f4bc5b4d26a14c520a046809cd0aeb15",
+          "f4d50534c606b2f928df6dddd9176e2fd72833d30ea378298193e99d976a1114",
+          "d4a9398ce168e6c087be9ce8b0fadd08da3a24b7119251647d95b10350f5ce28",
+          "7769e306de9b4bb0d90fc711cd48cb16168ae2b38c1fe0beff84e7d23aa51c16",
+          "93c584d8fea41ee2d9be36b5b39b58d053f484203f8219290f6ef320f0e16f3e"
+        ],
+        "conclusions": [
+          "full3"
+        ],
+        "adverse": "Distinguish finite k and variable width and check all denominator and valuation losses.",
+        "stop": "Proof, counterexample or exact unproved obligation after this route.",
+        "reentry": "Choose the exact next lemma that survives the bridge and controls.",
+        "return_contract": "Exact maps, checked controls, actual scope and first unresolved global statement.",
+        "seconds": 7200,
+        "parent": null
+      }
+    ],
+    "adaptive": {
+      "max_depth": 4,
+      "seconds_per_child": 5400,
+      "triggers": [
+        "missing_lemma",
+        "insufficient_coverage",
+        "counterexample"
+      ]
+    }
+  }
+}
