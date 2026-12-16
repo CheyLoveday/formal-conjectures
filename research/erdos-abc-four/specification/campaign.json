@@ -1,0 +1,6 @@
+{
+  "ceiling_usd": "30",
+  "cpu_usd_per_core_hour": "0.141912",
+  "memory_usd_per_gib_hour": "0.024012",
+  "other_reserved_usd_per_run": "1.50"
+}

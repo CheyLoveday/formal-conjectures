@@ -1,0 +1,18 @@
+Classical abc and four Erdős deductions
+
+Open the uploaded erdos-abc-four-open-math.zip in the project Linux machine.
+Use its OPEN_MATH.md as the implementation and acceptance brief.
+
+Your task is to deliver a checked Lean 4.35.0 candidate and reference for
+the constant and finite-exception forms of classical abc and all thirteen
+existing conclusions for Erdős 393, 373, 977 and 935. Start from the supplied
+source and reviewed statement witnesses. First run intake and the two-role
+checks. Repair actual failures, keep an exact patch and retest from fresh
+source trees with only the locked Mathlib dependencies restored.
+
+Return a source-only archive, patch, manifest and complete test logs.
+Include the first failure and a minimal reproducer for any unfinished gate.
+The witnesses, reference signatures, protected definitions and axiom policy
+are verification inputs. Propose any changes to them separately for review.
+The $30 Modal campaign comes after this handoff and uses odProof. Use the
+Open Math Linux machine for all Lean development and preliminary tests.

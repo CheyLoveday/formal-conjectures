@@ -40,12 +40,18 @@ def main():
         selection = root / "specification/selection.json"
         for label, field, duplicate in [
             ("missing target", "targets", False), ("duplicate target", "targets", True),
+            ("missing abc target", "targets", False),
             ("missing project definition", "protected_definitions", False),
+            ("missing bridge radical", "protected_definitions", False),
             ("missing dependency definition", "dependency_protected_definitions", False),
         ]:
             full = json.loads(selection.read_bytes())
             if duplicate:
                 full[field].append(full[field][0])
+            elif label == "missing abc target":
+                full[field].remove("OAI.NumberTheory.ABC.abc")
+            elif label == "missing bridge radical":
+                full[field].remove("OpenAIAbcBridge.naturalRadical")
             else:
                 full[field].pop()
             reject(label, selection, json.dumps(full).encode(),
@@ -53,6 +59,7 @@ def main():
         for name, file, diagnostic in [
             ("candidate edit", "candidate/Four/SharpSpan.lean", "candidate source changed"),
             ("reference edit", "reference/Four/SharpSpan.lean", "reference source changed"),
+            ("abc reference edit", "reference/OAI/NumberTheory/ABC/Main.lean", "reference source changed"),
             ("statement witness edit", "candidate/check/Boundaries.lean", "Focused scratch digest mismatch"),
         ]:
             path = root / file

@@ -1,6 +1,6 @@
 # What the Lean statements say
 
-The [paper PDF](../paper/Factorials.pdf) and the [selected declarations](selection.json) agree on the four main conclusions. The [witness file](../candidate/check/Boundaries.lean) restates each selected type and checks the definitions by reflexivity. Each witness has a proof using the corresponding exported theorem. No proof module imports the witnesses.
+The [paper PDF](../paper/Factorials.pdf) and the [selected declarations](selection.json) agree on the four main conclusions. The [witness file](../candidate/check/Boundaries.lean) restates the two classical abc types and each of the 13 downstream types. It checks the protected definitions and radical identities by reflexivity. Each witness uses the corresponding exported theorem.
 
 ## 393 · Least span
 
@@ -56,4 +56,4 @@ The witness starts at the second lift. It uses [divisibility and a product inequ
 
 The factorial subsequence in §3, the bounded census in §4 and the extensions in §§5–7 have no additional selected declarations. Section 6 computes the leading term of the cancellation polynomial. Section 7 gives the exact power of five in the Pell lift and the limsup at width one. See the [16 December results](../verification/CLOSURE.md).
 
-The [classical abc source](../candidate/OAI/NumberTheory/ABC/Main.lean) provides both the finite-exception and constant formulations. In the article $q=1+\varepsilon$ and enlarging the constant gives the weak inequality. The ports supply actual proofs of these inputs in the project. The submitted theorem types contain no assumed abc premise. See the [verification record](../verification/README.md) for the limits of the local checks.
+The [classical abc source](../candidate/OAI/NumberTheory/ABC/Main.lean) provides both the finite-exception and constant formulations. In the article $q=1+\varepsilon$ and enlarging the constant gives the weak inequality. The theorem types use the classical input through checked proof terms in the development sources. Direct assurance for both inputs and their consumers is tracked in the [formal abc record](../verification/formal-abc/README.md).

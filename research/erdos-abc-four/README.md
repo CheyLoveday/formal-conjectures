@@ -9,11 +9,11 @@ These are reconstructions of earlier work. The paper makes no priority claim. It
 - **Read the [ten-page paper](paper/Factorials.pdf)**. Sections 1–2 give the statements and shared estimates. Sections 3–7 give the proofs. Section 8 records antecedents and scope.
 - **Read the [16 December closure and stress tests](verification/CLOSURE.md)** for the four lists through one million in 373, the sharp power-neighbour exponent in §5, and the exact Pell valuation and growth exponent in 935. The record includes the exhaustive search arguments and reproduction commands.
 - **Review the [statement crosswalk](specification/CROSSWALK.md)** for the precise relation between the claims and the Lean declarations. The moving shifts and powerful neighbourhoods in §5 and the explicit logarithmic comparison in §7 are ordinary proofs.
-- **Inspect the [15 December verification record](verification/README.md)** for the earlier candidate build and statement checks. The [odProof handoff](#odproof-handoff) passed fresh offline intake on 16 December. Axiom readback, complete reference verification and independent kernel replay remain pending.
+- **Start Lean development in [Open Math OS](OPEN_MATH.md)** using the source-only handoff and [paste-ready brief](OPEN_MATH_BRIEF.txt). The [formal abc record](verification/formal-abc/README.md) gives the 15-target odProof campaign, budget and acceptance gates. The [15 December verification record](verification/README.md) contains the earlier candidate build and 13 downstream statement checks.
 
 ## odProof handoff
 
-All further Lean work goes through odProof. The [selection](specification/selection.json) names 13 targets and five protected definitions. The [focused plan](specification/focused.json) binds the exact [statement witnesses](candidate/check/Boundaries.lean) and expected axiom lists. The full comparison uses a reference with separately stated signatures and shared proof bodies. It needs independent review.
+Open Math OS handles Lean development and preliminary testing. odProof handles the full assurance run after review of the Open Math return. The [selection](specification/selection.json) names the two classical abc declarations, 13 downstream declarations and nine protected definitions. The [focused plan](specification/focused.json) binds the exact [statement witnesses](candidate/check/Boundaries.lean) and axiom allowlists. The reference has separate statement transcriptions and shares proof bodies.
 
 The following commands check the retained files and prepare a fresh pair of projects with odProof 0.1.0rc1. Run them from this directory. The preview uses offline placeholders and has no submission path. It neither runs Lean nor restores Mathlib.
 

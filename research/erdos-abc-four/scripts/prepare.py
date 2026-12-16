@@ -56,14 +56,15 @@ def stage(out, role, files):
     print(f"Staged {role} in {tree}", flush=True)
 
 
-def preview(out, exe, mode, selection):
+def preview(out, exe, mode, selection, *, refresh=False):
     args = [exe, "verify", str(out / "candidate"), str(out / (mode + "-result")),
             "--check-only", "--modal", "--modal-app", "preview-app",
             "--modal-image", "im-PreviewOnly", "--modal-volume", "preview-volume",
             "--modal-environment", selection["mathlib_environment"],
-            "--allocation-profile", str(SPEC / ("allocation-" + mode + ".json"))]
+            "--allocation-profile", str(SPEC / ("allocation-" + mode + ".json")),
+            "--campaign-budget", str(SPEC / "campaign.json")]
     if mode == "focused":
-        args.extend(["--focused-checks", str(SPEC / "focused.json")])
+        args.extend(["--focused-checks", str(SPEC / "focused.json"), "--keep-for-repair"])
     else:
         args.extend(["--reference", str(out / "reference")])
         for field, flag in [("targets", "--target"),
@@ -75,10 +76,12 @@ def preview(out, exe, mode, selection):
     data = json.loads(proc.stdout)
     if data["operation"] != "modal-preview":
         raise ValueError("Unexpected odProof operation")
-    frozen = json.loads((BASE / "verification" / (mode + ".preview.json")).read_bytes())
-    for key in ("selection_sha256", "source_inventory"):
-        if data[key] != frozen[key]:
-            raise ValueError(f"{mode} preview changed {key}")
+    if not refresh:
+        receipt = BASE / "verification" / "formal-abc" / (mode + ".preview.json")
+        frozen = json.loads(receipt.read_bytes())
+        for key in ("selection_sha256", "source_inventory"):
+            if data[key] != frozen[key]:
+                raise ValueError(f"{mode} preview changed {key}")
     dest = out / (mode + ".preview.json")
     dest.write_bytes(proc.stdout)
     print(mode, data["selection_sha256"], flush=True)
@@ -90,10 +93,13 @@ def checked_selection():
     if check["sha256"] != digest(BASE / "candidate" / check["scratch"]):
         raise ValueError("Focused scratch digest mismatch")
     targets = set(selection["targets"])
-    if (len(selection["targets"]) != 13 or len(targets) != 13 or
+    abc = {"OAI.NumberTheory.ABC.abc", "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul"}
+    if (len(selection["targets"]) != 15 or len(targets) != 15 or not abc <= targets or
             targets != set(check["axioms"]) or targets != set(check["type_witnesses"])):
         raise ValueError("Target lists differ")
-    protected = ["Erdos393.f", "Erdos373.S", "Erdos367.B", "OAI.NumberTheory.ABC.radical"]
+    protected = ["Erdos393.f", "Erdos373.S", "Erdos367.B", "OAI.NumberTheory.ABC.radical",
+                 "ABC.radical", "AbcConsequences.naturalRadical", "OpenAIAbcBridge.radical",
+                 "OpenAIAbcBridge.naturalRadical"]
     if (sorted(selection["protected_definitions"]) != sorted(protected) or
             selection["dependency_protected_definitions"] != ["Nat.maxPrimeFac"]):
         raise ValueError("Protected definitions differ")
@@ -104,6 +110,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="A fresh directory outside this handoff")
     parser.add_argument("--preview", action="store_true", help="Run odProof RC1 --check-only")
+    parser.add_argument("--refresh-preview", action="store_true",
+                        help="Stage fresh preview reports after an intentional selection change")
     parser.add_argument("--odproof", default="odproof", help="Path to the RC1 executable")
     options = parser.parse_args()
     out = options.output.resolve()
@@ -114,9 +122,9 @@ def main():
     out.mkdir(parents=True, exist_ok=False)
     for role, inventory_files in files.items():
         stage(out, role, inventory_files)
-    if options.preview:
+    if options.preview or options.refresh_preview:
         for mode in ["focused", "strict"]:
-            preview(out, options.odproof, mode, selection)
+            preview(out, options.odproof, mode, selection, refresh=options.refresh_preview)
 
 
 if __name__ == "__main__":

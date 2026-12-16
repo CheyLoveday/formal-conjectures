@@ -1,6 +1,8 @@
 {
   "mathlib_environment": "mathlib-preparations/e0bd0089e793424cbd7f3d0d24b7342c@aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4",
   "targets": [
+    "OAI.NumberTheory.ABC.abc",
+    "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul",
     "Erdos393.sharp_span",
     "Erdos393.f_le_sub_two",
     "Erdos393.span_asymptotic",
@@ -19,7 +21,11 @@
     "Erdos393.f",
     "Erdos373.S",
     "Erdos367.B",
-    "OAI.NumberTheory.ABC.radical"
+    "OAI.NumberTheory.ABC.radical",
+    "ABC.radical",
+    "AbcConsequences.naturalRadical",
+    "OpenAIAbcBridge.radical",
+    "OpenAIAbcBridge.naturalRadical"
   ],
   "dependency_protected_definitions": [
     "Nat.maxPrimeFac"

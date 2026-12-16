@@ -27,6 +27,8 @@ See the [licence](Apache-2.0.txt).
 
 ## MIT and CC BY 4.0
 
+Chey Loveday's odProof RC1 verification helper is reproduced byte for byte as [FocusedAxioms-rc1.lean.txt](../specification/FocusedAxioms-rc1.lean.txt) under the [odProof MIT licence](odproof-MIT.txt).
+
 Mark Vladimir Prizmic, copyright 2026. The [MIT licence](Prizmic-MIT.txt) is identical in the two code sources.
 
 - [Erdős 373](https://github.com/markprizmic1-source/erdos373-abc-lean/tree/7645045cff72e79a51639cb6081b43ac8bf2e939/Erdos373Abc) supplies the four `Erdos373Abc` modules. `Analysis.lean` uses a Chebyshev upper bound and the local short-interval port.

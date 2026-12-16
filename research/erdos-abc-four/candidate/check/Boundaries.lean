@@ -21,8 +21,24 @@ example (r n : ℕ) : Erdos367.B r n =
     ∏ p ∈ n.factorization.support with r ≤ n.factorization p, p ^ n.factorization p := rfl
 example (n : ℕ) : Nat.maxPrimeFac n = n.primeFactorsList.getLastD n := rfl
 example (n : ℕ) : OAI.NumberTheory.ABC.radical n = n.primeFactors.prod id := rfl
+example (n : ℕ) : ABC.radical n = OAI.NumberTheory.ABC.radical n := rfl
+example (n : ℕ) : AbcConsequences.naturalRadical n = OAI.NumberTheory.ABC.radical n := rfl
+example (n : ℕ) : OpenAIAbcBridge.radical n = OAI.NumberTheory.ABC.radical n := rfl
+example (n : ℕ) : OpenAIAbcBridge.naturalRadical n = OAI.NumberTheory.ABC.radical n := rfl
+example : OAI.NumberTheory.ABC.radical 72 = 6 := by decide +kernel
 
 -- Proof-bearing type witnesses for odProof.
+-- Classical abc signatures come from specification/ClassicalABC.lean.txt.
+theorem abcFinite (ε : ℝ) (hε : 0 < ε) :
+    {(a, b, c) : ℕ × ℕ × ℕ | 0 < a ∧ 0 < b ∧ 0 < c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
+    a + b = c ∧ (OAI.NumberTheory.ABC.radical <| a * b * c : ℝ)^(1 + ε) < c}.Finite :=
+  OAI.NumberTheory.ABC.abc ε hε
+
+theorem abcConstant (ε : ℝ) (hε : 0 < ε) : ∃ K,
+    ∀ (a b c : ℕ), 0 < a → 0 < b → 0 < c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →
+    c < K * (OAI.NumberTheory.ABC.radical <| a * b * c : ℝ)^(1 + ε) :=
+  OAI.NumberTheory.ABC.abc.variants.lt_constant_mul ε hε
+
 theorem sharp :
     ∀ δ : ℝ, 0 < δ → ∀ᶠ n : ℕ in atTop,
       (n : ℝ) - (1 + δ) * (Real.log (n : ℝ) / Real.log 2) ≤ (Erdos393.f n : ℝ) :=

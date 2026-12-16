@@ -11,8 +11,18 @@
         "four"
       ],
       "scratch": "check/Boundaries.lean",
-      "sha256": "56347337c4ef7278bb40805334944239ad08f8a0570a3f0bff456236f7cdf526",
+      "sha256": "11ad4bdfa87e86a850dd2c1f7b0ad37c0b95e8f95dd625d5676a06ae665011b5",
       "axioms": {
+        "OAI.NumberTheory.ABC.abc": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
         "Erdos393.sharp_span": [
           "propext",
           "Classical.choice",
@@ -80,6 +90,8 @@
         ]
       },
       "type_witnesses": {
+        "OAI.NumberTheory.ABC.abc": "FourSpec.abcFinite",
+        "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul": "FourSpec.abcConstant",
         "Erdos393.sharp_span": "FourSpec.sharp",
         "Erdos393.f_le_sub_two": "FourSpec.upper",
         "Erdos393.span_asymptotic": "FourSpec.ratio",

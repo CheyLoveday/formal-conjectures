@@ -1,4 +1,5 @@
 """Verify handoff hashes, selections and retained results. Does not execute Lean."""
+from decimal import Decimal
 import hashlib
 import json
 import sys
@@ -39,7 +40,9 @@ def check_sources():
     require(cand.keys() == ref.keys(), "Project inventories differ")
     changed = {name for name in cand if digest(cand[name]) != digest(ref[name])}
     require(changed == {"Four/Conclusion.lean", "Four/Factorial.lean", "Four/Pell.lean",
-                        "Four/SharpSpan.lean", "JSP324/Direct/Span.lean"}, "Reference modules")
+                        "Four/SharpSpan.lean", "JSP324/Direct/Span.lean",
+                        "OAI/NumberTheory/ABC/Basic.lean", "OAI/NumberTheory/ABC/Main.lean"},
+            "Reference modules")
     records = read(EVIDENCE / "abc-files.json")
     require(set(records) == {k for k in cand if k.startswith("OAI/")}, "abc inventory")
     modified = 0
@@ -61,15 +64,24 @@ def check_verification():
     job = checks[-1]
     require(digest(BASE / "candidate" / job["scratch"]) == job["sha256"], "Scratch file")
     goals = set(selection["targets"])
-    require(len(goals) == 13 and goals == set(job["axioms"]) == set(job["type_witnesses"]),
+    require(len(goals) == 15 and goals == set(job["axioms"]) == set(job["type_witnesses"]),
             "Inconsistent target names")
-    focused = read(EVIDENCE / "focused.preview.json")
-    strict = read(EVIDENCE / "strict.preview.json")
+    focused = read(EVIDENCE / "formal-abc/focused.preview.json")
+    strict = read(EVIDENCE / "formal-abc/strict.preview.json")
     require(focused["focused_checks"] == checks, "Focused preview drift")
+    require(digest(SPEC / "ClassicalABC.lean.txt") ==
+            "2ce60a2cf1345c89ca95999580db5c51f149a0a5d46548a303efc8de1204b27c", "ClassicalABC challenge")
+    campaign = read(SPEC / "campaign.json")
+    ceiling = Decimal(campaign["ceiling_usd"])
+    reserved = Decimal(0)
     for preview in [focused, strict]:
         require(preview["operation"] == "modal-preview", "Operation")
         require(preview["modal_allocation"]["environment_archive"] == selection["mathlib_environment"],
                 "Environment identity")
+        quote = preview["campaign_snapshot"]
+        require(Decimal(quote["ceiling_usd"]) == ceiling and quote["fits_at_preview"], "Budget preview")
+        reserved += Decimal(quote["compute_reserved_usd"]) + Decimal(quote["other_reserved_usd"])
+    require(reserved == Decimal("28.166592") and reserved <= ceiling == 30, "Combined budget")
     require(set(strict["source_inventory"]) == {"candidate", "reference"}, "Strict roles")
     require("Build completed successfully" in (EVIDENCE / "lean-build.txt").read_text(), "Build log")
     require((EVIDENCE / "boundaries.txt").read_text().strip() == "Boundaries exit 0", "Boundary log")

@@ -1,5 +1,7 @@
 # Proofs and stress tests · 16 December 2026
 
+The commands in this historical record refer to the four-problem edition at `9ad40a68`. The 15-declaration handoff has its own intake instructions and evidence. [Historical edition](https://github.com/CheyLoveday/formal-conjectures/tree/9ad40a689d9ea1e6e24164f56f502dbb5fb2d4f9/research/erdos-abc-four) · [Formal abc verification](formal-abc/README.md)
+
 The [paper](../paper/Factorials.pdf) gives ordinary proofs for all four selected problems from the classical abc inequality where used. The Pell lower bound in 935 and the examples at the critical exponent in §5 are elementary. The table records the scope of each conclusion and the computations that tested it. The [declaration crosswalk](../specification/CROSSWALK.md) identifies the 13 previously selected formal statements.
 
 | Problem | Mathematical conclusion | Exact check |
