@@ -1,0 +1,27 @@
+{
+  "mathlib_environment": "mathlib-preparations/e0bd0089e793424cbd7f3d0d24b7342c@aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4",
+  "targets": [
+    "Erdos393.sharp_span",
+    "Erdos393.f_le_sub_two",
+    "Erdos393.span_asymptotic",
+    "Erdos393.erdos_393",
+    "Erdos393.finite_level",
+    "Erdos393.not_infinitely_often_one",
+    "Erdos373.erdos_373",
+    "Erdos977.factorial_leading",
+    "Erdos977.erdos_977.variants.factorial",
+    "Erdos935.erdos_935.parts.i",
+    "Erdos935.erdos_935.parts.ii",
+    "Erdos935.erdos_935.parts.iii",
+    "Four.Pell.witness"
+  ],
+  "protected_definitions": [
+    "Erdos393.f",
+    "Erdos373.S",
+    "Erdos367.B",
+    "OAI.NumberTheory.ABC.radical"
+  ],
+  "dependency_protected_definitions": [
+    "Nat.maxPrimeFac"
+  ]
+}

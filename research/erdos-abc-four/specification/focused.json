@@ -1,0 +1,99 @@
+{
+  "checks": [
+    {
+      "id": "four",
+      "requires": [],
+      "module": "Four"
+    },
+    {
+      "id": "statements",
+      "requires": [
+        "four"
+      ],
+      "scratch": "check/Boundaries.lean",
+      "sha256": "56347337c4ef7278bb40805334944239ad08f8a0570a3f0bff456236f7cdf526",
+      "axioms": {
+        "Erdos393.sharp_span": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos393.f_le_sub_two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos393.span_asymptotic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos393.erdos_393": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos393.finite_level": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos393.not_infinitely_often_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos373.erdos_373": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos977.factorial_leading": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos977.erdos_977.variants.factorial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos935.erdos_935.parts.i": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos935.erdos_935.parts.ii": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos935.erdos_935.parts.iii": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Four.Pell.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "Erdos393.sharp_span": "FourSpec.sharp",
+        "Erdos393.f_le_sub_two": "FourSpec.upper",
+        "Erdos393.span_asymptotic": "FourSpec.ratio",
+        "Erdos393.erdos_393": "FourSpec.divergence",
+        "Erdos393.finite_level": "FourSpec.fibre",
+        "Erdos393.not_infinitely_often_one": "FourSpec.negative",
+        "Erdos373.erdos_373": "FourSpec.finiteness",
+        "Erdos977.factorial_leading": "FourSpec.leading",
+        "Erdos977.erdos_977.variants.factorial": "FourSpec.factorial",
+        "Erdos935.erdos_935.parts.i": "FourSpec.part_i",
+        "Erdos935.erdos_935.parts.ii": "FourSpec.part_ii",
+        "Erdos935.erdos_935.parts.iii": "FourSpec.part_iii",
+        "Four.Pell.witness": "FourSpec.pell"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "focused": {
+    "changed_fields": [
+      "bundle_sha256"
+    ],
+    "first_bundle": "57b9235218963d30bfec32239bd64ecea25608b440284ec9838a42bf69532b63",
+    "second_bundle": "66befb23a45e01f226174e71a5a9e40124f74537ddf4c90aaae67a97cd1b6f7f",
+    "selection_sha256": "38900eb799a38944ba80d0176f23aafde7a27ba229797fc5f776e4d1467272b2"
+  },
+  "strict": {
+    "changed_fields": [
+      "bundle_sha256"
+    ],
+    "first_bundle": "d1ebd27839fbc7281a01d214a2a6d5d694b08e2aa6935b7f02ec3b481b853e41",
+    "second_bundle": "2465d1ab7d855b0a8a104325d9f50fdc29451e255ebb96da47586951ab3aa618",
+    "selection_sha256": "b77ff34f5122632b9e739767589024333a8f2a20947c5b217a22379b2b947209"
+  }
+}

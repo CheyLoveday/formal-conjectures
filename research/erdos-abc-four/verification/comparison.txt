@@ -1,0 +1,6 @@
+FormalConjectures/ErdosProblems/367.lean 10810 True
+FormalConjectures/ErdosProblems/373.lean 3990 True
+FormalConjectures/ErdosProblems/393.lean 17303 True
+FormalConjectures/ErdosProblems/935.lean 5289 True
+FormalConjectures/ErdosProblems/977.lean 4127 True
+verified 5 catalogue and 5 PNT sources

@@ -1,0 +1,9 @@
+Elaborating JSP324/Direct/Span
+PASS JSP324/Direct/Span
+Elaborating Four/Sieve
+PASS Four/Sieve
+Elaborating Four/SharpSpan
+PASS Four/SharpSpan
+Elaborating Four/Factorial
+PASS Four/Factorial
+Elaborating Four/Pell

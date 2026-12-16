@@ -1,0 +1,14 @@
+note: using only cached resource files
+note: Running TeX ...
+warning: accessing absolute path `/System/Library/Fonts/Supplemental/STIXGeneral.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/System/Library/Fonts/Supplemental/STIXGeneralItalic.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/System/Library/Fonts/Supplemental/STIXGeneralBol.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/System/Library/Fonts/Supplemental/STIXGeneralBolIta.otf`; build may not be reproducible in other environments
+warning: accessing absolute path `/System/Library/Fonts/Supplemental/STIXTwoMath.otf`; build may not be reproducible in other environments
+note: Rerunning TeX because "article.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `article.pdf` (75.505859375 KiB)
+note: Writing `article.log` (35.3994140625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+Source 3a7e9d27841da374f2ec37833b9aa7f5f5cb684265b41f3a09fc713b6c9ee4b2 
+PDF ae75fb01361d1cda831d427d1889e96488ba84dbaca30d0168a86386f4fe1588

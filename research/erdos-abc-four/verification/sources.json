@@ -1,0 +1,191 @@
+{
+  "abc": {
+    "base": "lean",
+    "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+    "manifest": "abc-files.json",
+    "manifest_sha256": "debf61891b931771cf8d6bc118ab71408a1e7829ea28bebe9b97b29ab7474fba",
+    "repository": "https://github.com/openai/math"
+  },
+  "catalogue": {
+    "commit": "1888ddd409b7063999cf825847611f92f786f481",
+    "files": {
+      "FormalConjectures/ErdosProblems/367.lean": {
+        "git_blob_of_snapshot": "d0153f64133d7aaf5476a62f8aebc97d8f7e1c1d",
+        "sha256": "e6df0b27818a90ae92f9164d3b3468640c63b75797cc4f3e9f1d4eda6edefdf5"
+      },
+      "FormalConjectures/ErdosProblems/373.lean": {
+        "git_blob_of_snapshot": "83396832fa6058fada3b28e88083c1ec3354ee57",
+        "sha256": "c65fcaa1b1849e57e935bc5d1fd68d6233df959ac1a025f4a9d0a6a466745b8b"
+      },
+      "FormalConjectures/ErdosProblems/393.lean": {
+        "git_blob_of_snapshot": "8292964cbd3b59c54d738fd986b46db5c08a10b5",
+        "sha256": "4ab481a0fead1975fc8ce6f22efb6be368ef02bd484dd1079f71f6641e759fa6"
+      },
+      "FormalConjectures/ErdosProblems/935.lean": {
+        "git_blob_of_snapshot": "0f6c875be245830f2a38a7a014f556ea62a6275f",
+        "sha256": "785d39b23374fa71fedca5bcabc20d6825ce94e1bb5fdfd2fe5bfb9424b9f6ec"
+      },
+      "FormalConjectures/ErdosProblems/977.lean": {
+        "git_blob_of_snapshot": "7e53c5f82b1502bd76faad8793b4f98d3c378d35",
+        "sha256": "712eba1492fe0705520cd3b039bec2b84add930bf89e328ac5fb84b5cc060eb1"
+      }
+    },
+    "repository": "https://github.com/google-deepmind/formal-conjectures"
+  },
+  "consecutive": {
+    "commit": "b8bf9bcef11f6832802cbbe1bedb9827433b5bf3",
+    "files": {
+      "lean/openai_unconditional/MarkPort/Erdos367Abc.lean": {
+        "candidate": "MarkPort/Erdos367Abc.lean",
+        "git_blob_of_snapshot": "4fdb3b3201b705806590e95414ddf25328818a4f",
+        "modified": true,
+        "sha256": "686915883f6076b1eacb789190d0a2ce42b0990615d20da62a48e973cbf0fce5",
+        "staged_sha256": "d71dfe8be191541597d273570e7f558f16ad2312476b561f1b964e89024c5591"
+      },
+      "lean/openai_unconditional/MarkPort/Erdos935.lean": {
+        "candidate": "MarkPort/Erdos935.lean",
+        "git_blob_of_snapshot": "eb9abe33672d0f518b5a853d57755b6f2ae71a82",
+        "modified": false,
+        "sha256": "33347dbb068857509dec105a82150fa84cc57b40fa9081659f621e68a6c31153",
+        "staged_sha256": "33347dbb068857509dec105a82150fa84cc57b40fa9081659f621e68a6c31153"
+      },
+      "lean/openai_unconditional/MarkPort/Erdos935All.lean": {
+        "candidate": "MarkPort/Erdos935All.lean",
+        "git_blob_of_snapshot": "a09287d2e2b265e3060ce29364a3f4326aec61dc",
+        "modified": false,
+        "sha256": "bc9684e97769b4a59ec805c4d13a5c93413c211717ca3726465092343884c87b",
+        "staged_sha256": "bc9684e97769b4a59ec805c4d13a5c93413c211717ca3726465092343884c87b"
+      },
+      "lean/openai_unconditional/MarkPort/OpenAIAbcBridge.lean": {
+        "candidate": "MarkPort/OpenAIAbcBridge.lean",
+        "git_blob_of_snapshot": "15e4f6d1c59e2182e39d8b18b046e22fbc4244c0",
+        "modified": false,
+        "sha256": "979ecf83787647840bcc06585af34051894bb15b77224898e1fd7dc3599b02bd",
+        "staged_sha256": "979ecf83787647840bcc06585af34051894bb15b77224898e1fd7dc3599b02bd"
+      },
+      "paper/erdos935_abc.tex": {
+        "git_blob_of_snapshot": "923c4b2e79e3854d1833d9a4fe25e9549574d7f7",
+        "sha256": "1433e4472f502ba96623f0e350824000514f810d534901a2fb54dbab448064c1"
+      }
+    },
+    "repository": "https://github.com/markprizmic1-source/oeis-conjecture-proofs"
+  },
+  "factorials": {
+    "commit": "7645045cff72e79a51639cb6081b43ac8bf2e939",
+    "files": {
+      "Erdos373Abc/Analysis.lean": {
+        "candidate": "Erdos373Abc/Analysis.lean",
+        "git_blob_of_snapshot": "209bf474840de95dfce77e697162b718cac4fd95",
+        "modified": true,
+        "sha256": "d9f4ab892fff8eb4addcd550a6d5ee0ac76774fd5c9cfa8288c27af65c61c738",
+        "staged_sha256": "b445d6cab2b43baba871312aaca510dfd2423d2ea559d921193bacb69a22e800"
+      },
+      "Erdos373Abc/Basic.lean": {
+        "candidate": "Erdos373Abc/Basic.lean",
+        "git_blob_of_snapshot": "526fceb1f13fb1f132a6116e3678f3dc10ebcf73",
+        "modified": false,
+        "sha256": "7f4a894ea620ba4ea9da5c5afbd32c963408e129bfe35f29286ae8f7a6eef7f8",
+        "staged_sha256": "7f4a894ea620ba4ea9da5c5afbd32c963408e129bfe35f29286ae8f7a6eef7f8"
+      },
+      "Erdos373Abc/Bridge.lean": {
+        "candidate": "Erdos373Abc/Bridge.lean",
+        "git_blob_of_snapshot": "702c57937bfcae8f80c64475cf760cff571000b9",
+        "modified": false,
+        "sha256": "cf1d7dcad92b594a789dd0074f2090a234e9ac98f161de37ece7e6701a3cb772",
+        "staged_sha256": "cf1d7dcad92b594a789dd0074f2090a234e9ac98f161de37ece7e6701a3cb772"
+      },
+      "Erdos373Abc/Main.lean": {
+        "candidate": "Erdos373Abc/Main.lean",
+        "git_blob_of_snapshot": "a4a137ee495b055e1634ba1a39cfc8f207709c22",
+        "modified": false,
+        "sha256": "4597355288ca54614ae432f3b1b42ca810372a96ea7f8b2516deb9770fa66a29",
+        "staged_sha256": "4597355288ca54614ae432f3b1b42ca810372a96ea7f8b2516deb9770fa66a29"
+      }
+    },
+    "repository": "https://github.com/markprizmic1-source/erdos373-abc-lean"
+  },
+  "handoff": {
+    "name": "Erdos_393_373_977_935_Replay_Bundle_2026-12-14.zip",
+    "packet_index_sha256": "a18149f9ff00261076645037d95b9d27a60a0e1224cdb759a323c6be940dbd6a",
+    "replay_sha256": "3ae5d8f4c4824beb3689276e553ddfeefed8604765a71ea1bf5fcbce88af6091",
+    "report_sha256": "f915d6e597f413d3c9a9f52954ae58e11c31cf4bf9fb6305837776be1947b424",
+    "sha256": "0ddefed1f2e92ecc185b9967f24319c431ad38df1e46220f5d67a73796a614d9"
+  },
+  "pnt": {
+    "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "files": {
+      "Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean": {
+        "git_blob_of_snapshot": "0e388c9708a878ab7c8fd384d5722b08db515cbc",
+        "sha256": "da20ec04c88296d572e12ec8eccd8341ec0965b6b1af5a61162045842fe83fea"
+      },
+      "Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean": {
+        "git_blob_of_snapshot": "d31ff1510a126f4ddc6d5631752f1ac71cae7ef7",
+        "sha256": "d0dcbd1fb1c3047330cd0f49ac14b478bd10b5314acf7e7180e20f78e6de709c"
+      },
+      "Mathlib/NumberTheory/Chebyshev.lean": {
+        "git_blob_of_snapshot": "e04524b48d396688cd1992d29e322fb6d0a247c2",
+        "sha256": "d3a4521dc9c5bcf1b557028b9f25ba39251dfc364339bbddf98461f614d9b7f9"
+      },
+      "Mathlib/NumberTheory/LSeries/WeakPNT.lean": {
+        "git_blob_of_snapshot": "7a91700f3844e1af4d6b786d6b8c9ad19f24ca6c",
+        "sha256": "bd640757904ef7308aec299b7f54f145f51d23b35d5226c200063a108767da1f"
+      },
+      "Mathlib/NumberTheory/LSeries/WienerIkehara.lean": {
+        "git_blob_of_snapshot": "e508d2fb486534ca437f15f39bed78e50552919f",
+        "sha256": "9b9ca1808e4ade0b5f451a28e97c0bb1eb633f0248c32294cb265b51d642fe61"
+      }
+    },
+    "repository": "https://github.com/leanprover-community/mathlib4"
+  },
+  "radicals": {
+    "commit": "a2cb6dd610a2190615a75ea39d444a4bf610adc8",
+    "files": {
+      "research/ABCSix/Radicals.tex": {
+        "git_blob_of_snapshot": "04d7675fbfd9bfbb1e5a2bc5a482c01bf9f5a737",
+        "sha256": "432b0b61ec766d6c64835f91954418316776c0503c02ab131a24a9ff38e76ae7"
+      }
+    },
+    "repository": "https://github.com/steven-khimba/open-math-agents"
+  },
+  "span": {
+    "commit": "9f0d9b6e45d706261bc6def704766d2480f344e8",
+    "files": {
+      "JSP324/Direct/Count.lean": {
+        "candidate": "JSP324/Direct/Count.lean",
+        "git_blob_of_snapshot": "f9b11afc076808ddaaa594ff354813b80f697ca8",
+        "modified": false,
+        "sha256": "228718f784e2a4b12953aa02fac2bae209c7878960e9b047e4e2c4f2a86b63b4",
+        "staged_sha256": "228718f784e2a4b12953aa02fac2bae209c7878960e9b047e4e2c4f2a86b63b4"
+      },
+      "JSP324/Direct/Pair.lean": {
+        "candidate": "JSP324/Direct/Pair.lean",
+        "git_blob_of_snapshot": "e56f7a6b3940fa56da942fa430c5a84a57d21a1f",
+        "modified": false,
+        "sha256": "bf7dfaa6b2c0cc713dce0ee65b93bb6f8ba95e896302622c8f491acc91878266",
+        "staged_sha256": "bf7dfaa6b2c0cc713dce0ee65b93bb6f8ba95e896302622c8f491acc91878266"
+      },
+      "JSP324/Direct/Product.lean": {
+        "candidate": "JSP324/Direct/Product.lean",
+        "git_blob_of_snapshot": "925e5d3bd26eaa58aa2fa968142c3eccc370b5a5",
+        "modified": false,
+        "sha256": "70aa45941b53d125bbe152afe9ba23e243c47fea0f3876e60dd3796ae753d5d8",
+        "staged_sha256": "70aa45941b53d125bbe152afe9ba23e243c47fea0f3876e60dd3796ae753d5d8"
+      },
+      "JSP324/Direct/Scale.lean": {
+        "candidate": "JSP324/Direct/Scale.lean",
+        "git_blob_of_snapshot": "bcb3409f5ec5325161af867e71c7e13cdedfd9a3",
+        "modified": false,
+        "sha256": "ae296707c58b9e550afe0a9a93fafc2bb948723bee925782aee06f1881b0a173",
+        "staged_sha256": "ae296707c58b9e550afe0a9a93fafc2bb948723bee925782aee06f1881b0a173"
+      },
+      "JSP324/Direct/Span.lean": {
+        "candidate": "JSP324/Direct/Span.lean",
+        "git_blob_of_snapshot": "aa33f249346e688576555af3032cde4b38a6f404",
+        "modified": false,
+        "sha256": "a7a2911f72b57b2aa2cf44892560a944f962c4731027e82bfbb1f9d4877da77b",
+        "staged_sha256": "a7a2911f72b57b2aa2cf44892560a944f962c4731027e82bfbb1f9d4877da77b"
+      }
+    },
+    "repository": "https://github.com/peilinliu66-dev/jsp-000324-lean"
+  }
+}

@@ -1,0 +1,124 @@
+⚠ [9047/9054] Replayed Erdos373Abc.Basic
+warning: Erdos373Abc/Basic.lean:334:16: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9189/9243] Replayed OAI.NumberTheory.Transcendence.Shared.Rank
+warning: OAI/NumberTheory/Transcendence/Shared/Rank.lean:58:48: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+⚠ [9321/9375] Replayed OAI.NumberTheory.Transcendence.Arith.Place.Approx
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Approx.lean:278:4: `FractionalIdeal.spanSingleton_mul_spanSingleton` has been deprecated: use `map_mul`
+⚠ [9363/9375] Replayed OAI.NumberTheory.Transcendence.Schanuel.CAT.Basic
+warning: OAI/NumberTheory/Transcendence/Schanuel/CAT/Basic.lean:232:13: `unitInterval.one_minus_nonneg` has been deprecated: Use `unitInterval.one_sub_nonneg` instead
+
+Hint: Replace the deprecated name:
+  u̵n̵i̵t̵I̵n̵t̵e̵r̵v̵a̵l̵.̵o̵n̵e̵_̵m̵i̵n̵u̵s̵_̵n̵o̵n̵n̵e̵g̵u̲n̲i̲t̲I̲n̲t̲e̲r̲v̲a̲l̲.̲o̲n̲e̲_̲s̲u̲b̲_̲n̲o̲n̲n̲e̲g̲
+warning: OAI/NumberTheory/Transcendence/Schanuel/CAT/Basic.lean:293:13: `unitInterval.one_minus_nonneg` has been deprecated: Use `unitInterval.one_sub_nonneg` instead
+
+Hint: Replace the deprecated name:
+  u̵n̵i̵t̵I̵n̵t̵e̵r̵v̵a̵l̵.̵o̵n̵e̵_̵m̵i̵n̵u̵s̵_̵n̵o̵n̵n̵e̵g̵u̲n̲i̲t̲I̲n̲t̲e̲r̲v̲a̲l̲.̲o̲n̲e̲_̲s̲u̲b̲_̲n̲o̲n̲n̲e̲g̲
+⚠ [9434/9496] Replayed OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:5:0: 'Mathlib.Data.Prod.Lex' has been deprecated: please replace this import by
+
+import Mathlib.Order.Prod.Lex.Basic
+⚠ [9490/9564] Replayed OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Kernel
+warning: OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:259:8: `Finsupp.mapDomain_of_not_mem_image_support` has been deprecated: Use `Finsupp.mapDomain_of_notMem_image_support` instead
+
+Hint: Replace the deprecated name:
+  Finsupp.mapDomain_of_not_̵m̵M̲em_image_support
+⚠ [9555/9564] Replayed MarkPort.Erdos935
+warning: MarkPort/Erdos935.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MarkPort/Erdos935.lean:64:8: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+⚠ [9556/9564] Replayed MarkPort.Erdos367Abc
+warning: MarkPort/Erdos367Abc.lean:40:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:40:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:40:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:41:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:41:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MarkPort/Erdos367Abc.lean:41:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:43:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MarkPort/Erdos367Abc.lean:43:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:43:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos367Abc.lean:45:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MarkPort/Erdos367Abc.lean:45:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MarkPort/Erdos367Abc.lean:57:8: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+warning: MarkPort/Erdos367Abc.lean:64:8: `Finset.one_le_prod'` has been deprecated: Use `Finset.one_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.one_le_prod'̵
+⚠ [9570/9575] Replayed MarkPort.Erdos935All
+warning: MarkPort/Erdos935All.lean:80:14: `Polynomial.degree_sub_lt` has been deprecated: Use `Polynomial.degree_sub_lt_left` instead
+
+Hint: Replace the deprecated name:
+  degree_sub_lt_̲l̲e̲f̲t̲
+warning: MarkPort/Erdos935All.lean:51:54: Variable name `hg1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: MarkPort/Erdos935All.lean:209:8: `Finset.prod_le_prod_of_subset_of_one_le'` has been deprecated: Use `Finset.prod_le_prod_of_subset_of_one_le` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod_of_subset_of_one_le'̵
+warning: MarkPort/Erdos935All.lean:357:9: `Polynomial.finite_setOf_isRoot` has been deprecated: Use `Polynomial.finite_setOfPred_isRoot` instead
+
+Hint: Replace the deprecated name:
+  P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵.̵f̵i̵n̵i̵t̵e̵_̵s̵e̵t̵O̵f̵_̵i̵s̵R̵o̵o̵t̵f̲i̲n̲i̲t̲e̲_̲s̲e̲t̲O̲f̲P̲r̲e̲d̲_̲i̲s̲R̲o̲o̲t̲
+⚠ [9571/9575] Replayed MarkPort.OpenAIAbcBridge
+warning: MarkPort/OpenAIAbcBridge.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MarkPort/OpenAIAbcBridge.lean:24:38: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9573/9575] Built Four.Sieve (70s)
+warning: Four/Sieve.lean: imports `Mathlib.NumberTheory.SumPrimeReciprocals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Four/Sieve.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9574/9575] Built Four.SharpSpan (71s)
+✔ [9575/9575] Built Four (269s)
+Build completed successfully (9575 jobs).

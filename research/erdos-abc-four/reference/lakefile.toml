@@ -1,0 +1,26 @@
+name = "erdosAbcFour"
+defaultTargets = ["Four"]
+leanOptions = { autoImplicit = false }
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "OAI"
+
+[[lean_lib]]
+name = "Erdos373Abc"
+
+[[lean_lib]]
+name = "JSP324"
+
+[[lean_lib]]
+name = "MarkPort"
+
+[[lean_lib]]
+name = "PrimeAsymptotics"
+
+[[lean_lib]]
+name = "Four"
