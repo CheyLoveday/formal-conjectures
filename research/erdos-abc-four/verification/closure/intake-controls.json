@@ -1,0 +1,10 @@
+{
+  "missing target": "Target lists differ",
+  "duplicate target": "Target lists differ",
+  "missing project definition": "Protected definitions differ",
+  "missing dependency definition": "Protected definitions differ",
+  "candidate edit": "candidate source changed",
+  "reference edit": "reference source changed",
+  "statement witness edit": "Focused scratch digest mismatch",
+  "missing abc dependency": "Inventory mismatch"
+}

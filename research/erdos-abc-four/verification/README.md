@@ -1,5 +1,7 @@
 # Verification record · 15 December 2026
 
+This historical record covers the first manuscript and development build. The [15 December handoff](https://github.com/CheyLoveday/formal-conjectures/tree/81c7349000ec8899be25edad61ad37461ca4c18b/research/erdos-abc-four) preserves that edition and its checksums. The [16 December closure record](CLOSURE.md) covers the revised paper, new exact computations, campaign replay and repeated odProof intake.
+
 **Development checks are incomplete.** The combined candidate and all 13 proof-bearing statement checks passed in Lean. The local axiom readback and reference compilation were stopped for disk cleanup. The two odProof records are offline previews. There is no hosted job, independent kernel result, release or submission here.
 
 ## What ran

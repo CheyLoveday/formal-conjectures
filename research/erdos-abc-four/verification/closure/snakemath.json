@@ -1,0 +1,415 @@
+{
+  "packet_replay": {
+    "e393": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "30236315fcb1b85a5e507c0b86edce2ca24670510056a1b519d1764353028d98"
+    },
+    "e393sharp": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "6396d84713e0e042f4fc4c7169e08404ea6f5a2f6390ae815c6512ed6c828536"
+    },
+    "e373": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "2ccf21c22d701444f01ce238235492aeb80976b696e38629b4712d435f51deba"
+    },
+    "e977": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "d103d898c42d7feab14bd8a4781b1b2cf8bee6a363050ef65ac43138fd7d6812"
+    },
+    "e977shift": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "af655ab979cd95c862a629b82568e4ededff0ffba9918c54a02be611ca937c64"
+    },
+    "e977full": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "8e673d8c5def5f1a4dfc491e9ebe4d61415029a89d67b4ada75a1d401edf1e58"
+    },
+    "e935upper": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "40f0cd5e9197c57ca1f4a81c49f1de47b68bd8e3a0ca45c55d657030758f1a43"
+    },
+    "e935lower": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "d9197e9007846950d8b17963c3ce082b37cd4b2b5d331610ac808a8ac84cfe05"
+    },
+    "e935limit": {
+      "disposition": "GROUNDED",
+      "open_obligations": 0,
+      "sha256": "10ba7fe9c44d3e027494ea1428d4f71a978912ef426eb6f8677ac10be64c3342"
+    }
+  },
+  "formal_kernel_replay": "NOT_RUN",
+  "arithmetic_controls": {
+    "e393": {
+      "assurance": "Exact finite controls only; no numerical abc check and no Lean build.",
+      "attempt": "e393-proof-attempt-01",
+      "catalogue": {
+        "factorial_omission_controls": 33,
+        "invalid_guard_controls": 3,
+        "known_exact_minima": {
+          "2": 1,
+          "3": 1,
+          "4": 2,
+          "5": 2,
+          "6": 2,
+          "7": 2
+        }
+      },
+      "dyadic_sum_controls": 8256,
+      "intervals": {
+        "endpoint_subsets": 40880,
+        "full_interval_valuation_controls": 2880,
+        "intervals": 720,
+        "maximum_valuation_tie_cases": 6040,
+        "omitted_interior_cases": 40160,
+        "pairwise_gcd_controls": 552960,
+        "prime_valuation_controls": 163520,
+        "radical_overlap_controls": 40880,
+        "refined_valuation_controls": 163520,
+        "two_factor_cases": 720,
+        "unit_factor_cases": 511
+      },
+      "negative_controls": {
+        "distinctness": {
+          "multiset": [
+            2,
+            2
+          ],
+          "remaining_v2": 1,
+          "v2_width_factorial": 0,
+          "width": 0
+        },
+        "gcd_loss_family": {
+          "first": {
+            "k": 2,
+            "ratio": 2,
+            "u": 4,
+            "v": 8,
+            "wrong_cost": 4
+          },
+          "k": [
+            2,
+            20
+          ],
+          "last": {
+            "k": 20,
+            "ratio": 524288,
+            "u": 1048576,
+            "v": 2097152,
+            "wrong_cost": 4
+          }
+        },
+        "overlap": {
+          "factors": [
+            2,
+            4
+          ],
+          "incorrect_rhs": 2,
+          "lhs": 4
+        },
+        "unguarded_upper_bound": {
+          "f_n": 1,
+          "n": 2,
+          "n_minus_2": 0
+        }
+      },
+      "primitive_pairs": {
+        "noncoprime_pairs": 12693,
+        "pairs": 32640,
+        "unit_primitive_difference": 1210
+      },
+      "runtime_seconds": 0.553504332999978,
+      "schema": "e393-exact-controls-v1",
+      "scope": {
+        "dyadic_sum": {
+          "n": [
+            1,
+            128
+          ],
+          "t": "1..n"
+        },
+        "intervals": {
+          "primes": [
+            2,
+            3,
+            5,
+            7
+          ],
+          "start": [
+            1,
+            80
+          ],
+          "subsets": "all endpoint-containing subsets",
+          "width": [
+            1,
+            9
+          ]
+        },
+        "primitive_pairs": {
+          "guard": "u<v",
+          "u": [
+            1,
+            255
+          ],
+          "v": [
+            2,
+            256
+          ]
+        }
+      },
+      "status": "PASS"
+    },
+    "e373": {
+      "attempt_id": "e373-proof-attempt-01",
+      "status": "PASS_FINITE_CONTROLS",
+      "bounds": {
+        "binomial": "2<=n<=200, 1<=m<n",
+        "intervals": "2<=n<=200, 0<=a<=n-2",
+        "gcd_pairs": "1<=x<y<=200",
+        "factorial_list_enumeration": "0<=n<=30; all sorted lists with entries>=2 and head<n-1"
+      },
+      "counts": {
+        "binomial_coefficients": 19900,
+        "nonzero_binomial_prime_powers": 336325,
+        "interval_radical_divisibilities": 19900,
+        "two_smallest_radical_inequalities": 19900,
+        "primitive_gcd_normalisations": 19900
+      },
+      "solutions_in_enumerated_domain": [
+        {
+          "n": 9,
+          "entries": [
+            7,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "n": 10,
+          "entries": [
+            7,
+            6
+          ]
+        },
+        {
+          "n": 10,
+          "entries": [
+            7,
+            5,
+            3
+          ]
+        },
+        {
+          "n": 16,
+          "entries": [
+            14,
+            5,
+            2
+          ]
+        }
+      ],
+      "adverse_controls": {
+        "strict_head_guard": [
+          {
+            "n": 6,
+            "entries": [
+              5,
+              3
+            ],
+            "rejection": "head equals n-1"
+          },
+          {
+            "n": 24,
+            "entries": [
+              23,
+              4
+            ],
+            "rejection": "head equals n-1"
+          },
+          {
+            "n": 120,
+            "entries": [
+              119,
+              5
+            ],
+            "rejection": "head equals n-1"
+          }
+        ],
+        "unit_padding_rejected": true,
+        "missing_factorial_divisibility": {
+          "a": 25,
+          "n": 28,
+          "A": 25,
+          "delta": 19656
+        },
+        "unpaid_duplicate_radicals_rejected": {
+          "x": 12,
+          "y": 18
+        }
+      },
+      "source_controls": {
+        "exact_git_blob_hashes": 15,
+        "target_definitions_textually_equal": 3,
+        "abc_main_original_and_port_byte_equal": true,
+        "implementation_files_without_sorry_or_custom_axiom_source_text": 4,
+        "lean_elaboration_or_kernel_replay": "NOT_RUN"
+      },
+      "elapsed_seconds": 0.633267,
+      "asymptotic_finiteness_proved_by_this_script": false
+    },
+    "e977": {
+      "schema": "exact-interface-controls-v1",
+      "counts": {
+        "all_positive_pairs_1_le_u_lt_v_le_400": 79800,
+        "signed_factorial_shifts_n_2_to_10_absA_1_to_50_positive_result": 779,
+        "full_part_inequalities_N_1_to_20000_r_2_to_8": 140000,
+        "negative_controls_rejected": 4
+      },
+      "finite_scope_only": true,
+      "all_passed": true,
+      "runtime_ms": 408,
+      "script_sha256": "e34da05d71e00b629224a94b78e4f91e5e9106f1361e413da1a1461adfc24c2a"
+    },
+    "e935": {
+      "adverse_controls": {
+        "ell_one_limit_counterfamily": "n=8*y_j^2=x_j^2-1 gives B2(n(n+1))/n^2=(n+1)/n",
+        "eventual_not_all_n": {
+          "comparison": "39200^2 > 48^5",
+          "ell": 2,
+          "n": 48,
+          "powerful_part": 39200
+        },
+        "false_multiplicativity": {
+          "ell": 2,
+          "individual": 4,
+          "n": 2,
+          "whole": 8
+        },
+        "false_t1_five_power_lower": {
+          "actual": 144,
+          "false_lower": 360
+        },
+        "normalisation_required": {
+          "a": 375,
+          "b": 384,
+          "ell": 3,
+          "gcd": 3,
+          "n": 3
+        },
+        "width_uniformity_counterfamily": "epsilon=1, ell(n)=n^4-n, endpoint n^4 divides B2(block)"
+      },
+      "attempt": "e935-proof-attempt-01",
+      "counts": {
+        "finite_difference_identities": 44,
+        "full_part_cases": 8000,
+        "normalised_triples": 400,
+        "pell_exact_cases": 6,
+        "pell_modular_lifts": 40,
+        "polynomial_cases": 8
+      },
+      "pell_exact_rows": [
+        {
+          "j": 1,
+          "n": "8",
+          "n_bits": 4,
+          "t": 1,
+          "v5_n_plus_two": 1
+        },
+        {
+          "j": 7,
+          "n": "13051463048",
+          "n_bits": 34,
+          "t": 2,
+          "v5_n_plus_two": 2
+        },
+        {
+          "j": 37,
+          "n": "111877161389828005673834421188541996808298134288309890248",
+          "n_bits": 187,
+          "t": 3,
+          "v5_n_plus_two": 3
+        },
+        {
+          "j": 187,
+          "n_bits": 950,
+          "t": 4,
+          "v5_n_plus_two": 4
+        },
+        {
+          "j": 937,
+          "n_bits": 4764,
+          "t": 5,
+          "v5_n_plus_two": 5
+        },
+        {
+          "j": 4687,
+          "n_bits": 23838,
+          "t": 6,
+          "v5_n_plus_two": 6
+        }
+      ],
+      "polynomial_rows": [
+        {
+          "degree_a_b": 1,
+          "degree_difference": 0,
+          "ell": 1,
+          "leading_difference": -1
+        },
+        {
+          "degree_a_b": 2,
+          "degree_difference": 0,
+          "ell": 2,
+          "leading_difference": -1
+        },
+        {
+          "degree_a_b": 4,
+          "degree_difference": 1,
+          "ell": 3,
+          "leading_difference": -2
+        },
+        {
+          "degree_a_b": 8,
+          "degree_difference": 4,
+          "ell": 4,
+          "leading_difference": -6
+        },
+        {
+          "degree_a_b": 16,
+          "degree_difference": 11,
+          "ell": 5,
+          "leading_difference": -24
+        },
+        {
+          "degree_a_b": 32,
+          "degree_difference": 26,
+          "ell": 6,
+          "leading_difference": -120
+        },
+        {
+          "degree_a_b": 64,
+          "degree_difference": 57,
+          "ell": 7,
+          "leading_difference": -720
+        },
+        {
+          "degree_a_b": 128,
+          "degree_difference": 120,
+          "ell": 8,
+          "leading_difference": -5040
+        }
+      ],
+      "runtime_seconds": 0.087901,
+      "scope": "Exact finite arithmetic controls only; universal conclusions use the written proof and imported abc.",
+      "status": "PASS"
+    }
+  }
+}

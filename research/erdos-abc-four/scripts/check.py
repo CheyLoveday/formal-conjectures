@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
-from prepare import BASE, SPEC, digest, sources
+from prepare import BASE, SPEC, checked_selection, digest, sources
 
 EVIDENCE = BASE / "verification"
 
@@ -56,7 +56,7 @@ def check_sources():
 
 
 def check_verification():
-    selection = read(SPEC / "selection.json")
+    selection = checked_selection()
     checks = read(SPEC / "focused.json")["checks"]
     job = checks[-1]
     require(digest(BASE / "candidate" / job["scratch"]) == job["sha256"], "Scratch file")

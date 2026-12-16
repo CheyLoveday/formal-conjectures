@@ -46,10 +46,10 @@ def sources(role):
     return found
 
 
-def stage(out, role):
+def stage(out, role, files):
     tree = out / role
     tree.mkdir()
-    for key, src in sources(role).items():
+    for key, src in files.items():
         dest = tree / key
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(src, dest)
@@ -75,9 +75,29 @@ def preview(out, exe, mode, selection):
     data = json.loads(proc.stdout)
     if data["operation"] != "modal-preview":
         raise ValueError("Unexpected odProof operation")
+    frozen = json.loads((BASE / "verification" / (mode + ".preview.json")).read_bytes())
+    for key in ("selection_sha256", "source_inventory"):
+        if data[key] != frozen[key]:
+            raise ValueError(f"{mode} preview changed {key}")
     dest = out / (mode + ".preview.json")
     dest.write_bytes(proc.stdout)
     print(mode, data["selection_sha256"], flush=True)
+
+
+def checked_selection():
+    selection = json.loads((SPEC / "selection.json").read_text())
+    check = json.loads((SPEC / "focused.json").read_text())["checks"][1]
+    if check["sha256"] != digest(BASE / "candidate" / check["scratch"]):
+        raise ValueError("Focused scratch digest mismatch")
+    targets = set(selection["targets"])
+    if (len(selection["targets"]) != 13 or len(targets) != 13 or
+            targets != set(check["axioms"]) or targets != set(check["type_witnesses"])):
+        raise ValueError("Target lists differ")
+    protected = ["Erdos393.f", "Erdos373.S", "Erdos367.B", "OAI.NumberTheory.ABC.radical"]
+    if (sorted(selection["protected_definitions"]) != sorted(protected) or
+            selection["dependency_protected_definitions"] != ["Nat.maxPrimeFac"]):
+        raise ValueError("Protected definitions differ")
+    return selection
 
 
 def main():
@@ -89,15 +109,11 @@ def main():
     out = options.output.resolve()
     if out == BASE or BASE in out.parents:
         parser.error("Choose a fresh destination outside the source folder")
+    selection = checked_selection()
+    files = {role: sources(role) for role in ("candidate", "reference")}
     out.mkdir(parents=True, exist_ok=False)
-    for role in ["candidate", "reference"]:
-        stage(out, role)
-    selection = json.loads((SPEC / "selection.json").read_text())
-    check = json.loads((SPEC / "focused.json").read_text())["checks"][1]
-    if check["sha256"] != digest(out / "candidate" / check["scratch"]):
-        raise ValueError("Focused scratch digest mismatch")
-    if not (set(selection["targets"]) == set(check["axioms"]) == set(check["type_witnesses"])):
-        raise ValueError("Target lists differ")
+    for role, inventory_files in files.items():
+        stage(out, role, inventory_files)
     if options.preview:
         for mode in ["focused", "strict"]:
             preview(out, options.odproof, mode, selection)

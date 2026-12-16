@@ -1,7 +1,7 @@
 ---
 title: "Factorials, short intervals and the powerful part"
 subtitle: "Four deductions for Erdős problems 393, 373, 977 and 935"
-date: "15 December 2026  ·  Research draft"
+date: "16 December 2026  ·  Research draft"
 ---
 
 # 1. A common question about prime divisors
@@ -193,8 +193,11 @@ $h\le(1+o(1))\log_2 n$, as required. $\square$
 
 In particular $f(n)/n\to1$, so $f(n)\to\infty$. For fixed $m$, all
 sufficiently large $n$ have $f(n)>m$. The proposed infinitude at width
-one therefore has a **negative** answer. The upper estimate on the deficit
-does not assert that it is asymptotic to $\log_2 n$.
+one therefore has a **negative** answer. To see how large the deficit can
+actually be, take $n=k!-1$ for $k\ge3$ [2]. The product of the integers
+from $k+1$ to $n+1$ is $(n+1)!/k!=n!$. Hence $n-f(n)\ge k$ on this
+subsequence, where $k\sim\log n/\log\log n$ by Stirling's formula.
+The exact upper limit of $(n-f(n))/\log_2 n$ is a separate question.
 
 # 4. Products of factorials
 
@@ -268,6 +271,13 @@ Thus $n<(1+e^{288})m$, contradicting $m=o(n)$.
 
 Finally, bounded $n$ bounds every entry, and $2^k\le n!$ bounds the length.
 This gives finitely many lists, including possible repetitions. $\square$
+
+**Exact finite check.** Two enumerations through $n=10^6$ give four lists.
+At $n=9$ the list is $(7,3,3,2)$, at $n=10$ they are $(7,5,3)$ and
+$(7,6)$, and at $n=16$ it is $(14,5,2)$. The first enumeration uses
+$P^+(\Delta)!\mid\Delta$. The second uses the binary valuation of each
+whole prime gap. The accompanying record gives the coverage arguments.
+Finiteness supplies no explicit cutoff at $10^6$.
 
 \newpage
 
@@ -343,13 +353,33 @@ $$
  B_r(M+A)\ll_{r,\varepsilon} M^{r\beta/(r-1)+\varepsilon}.
 $$
 
-If $\beta<1/2$, take $r=2$ and $2\beta+\varepsilon<1$.
-A powerful neighbour would have $B_2(N)=N\sim M$, a contradiction.
-The centre itself may be powerful. For $\beta>1/2$, take
-$M=2^{2j}$ and $A=2^{j+1}+1$. Then $M+A=(2^j+1)^2$ is powerful and
-$A=o(M^\beta)$, although $\log\operatorname{rad}M/\log M=1/(2j)$.
-Since $A/\sqrt M=2+2^{-j}$, this example leaves the radius $\sqrt M$
-unresolved.
+Call $N>1$ *$r$-full* if every prime exponent in $N$ is at least $r$.
+For $\beta<1-1/r$ take $\varepsilon$ small enough that
+$r\beta/(r-1)+\varepsilon<1$. An $r$-full neighbour would satisfy
+$B_r(N)=N\sim M$, contradicting the bound above.
+
+**The critical exponent is attained.** For every fixed $r\ge2$ there
+are centres with $\log\operatorname{rad}M=o(\log M)$ and distinct
+$r$th powers $N$ at distance $o(M^{1-1/r})$. Take an integer $j\ge2$,
+let $Q=j$ and set $\alpha=2^j\,2^{1/r}$. Among the $Q+1$ fractional
+parts of $h\alpha$ for $0\le h\le Q$, two lie in the same one of $Q$
+equal subintervals of $[0,1)$. Subtracting gives integers $1\le q\le Q$
+and $k$ with $0<|q\alpha-k|<1/Q$. Irrationality gives the strict lower
+bound. This is [Dirichlet's approximation argument](https://www.math.uzh.ch/gorodnik/nt/lecture12.pdf).
+
+Put $M=2(2^jq)^r$ and $N=k^r$. We have $\operatorname{rad}M\le2q\le2j$
+and $\log M\ge rj\log2$. With $x=M^{1/r}=q\alpha$, factoring the
+difference of powers gives
+$$
+0<|N-M|<r(x+1)^{r-1}/j=o(M^{1-1/r}).
+$$
+At radius $\sqrt M$ the square exclusion fails even for every factorial
+$M=n!$, $n\ge2$. Bertrand's postulate gives a prime in $(n/2,n]$
+(use $p=2$ for $n=2,3$), of valuation one in $n!$. For any nonsquare
+$M$, put $a=\lfloor\sqrt M\rfloor$. The two positive gaps to the adjacent
+squares sum to $2a+1$, so the smaller is at most $a<\sqrt M$. Taking
+$M=2^{2j+1}$ gives the same conclusion with constant radical two.
+The little-$o$ construction above allows general low-radical centres.
 
 # 6. Cancellation for consecutive products
 
@@ -384,9 +414,13 @@ $$
  D_{\ell+1}(X)=D_\ell(X)V_\ell(X+1)-V_\ell(X)D_\ell(X+1).
 $$
 
-The two products have the same degree and leading coefficient, so at least
-one degree cancels. By induction the new degree is at most
-$(d-\ell)+d-1=2d-(\ell+1)$. Thus for all sufficiently large $n$,
+In fact $\deg D_\ell=d-\ell$ with leading coefficient $-(\ell-1)!$.
+For the induction step let $D_\ell$ have degree $m=d-\ell$ and leading
+coefficient $c$. In
+$D_\ell(X)(V_\ell(X+1)-V_\ell(X))-V_\ell(X)(D_\ell(X+1)-D_\ell(X))$,
+the coefficient of $X^{m+d-1}$ is $cd-cm=c\ell$.
+For $m=0$ the second difference is zero. The claim follows from $D_1=-1$.
+Thus for all sufficiently large $n$,
 
 $$
  0<|D_\ell(n)|\le S_\ell n^{d-\ell}, \tag{9}
@@ -465,9 +499,10 @@ $n_t=(\alpha^{j_t}-\alpha^{-j_t})^2/4\to\infty$ and
 $\log n_t<3\cdot5^{t-1}\log\alpha$, proving (10). $\square$
 
 The first index gives $n_1=8$ but $B_2(8\cdot9\cdot10)=144<5\cdot8\cdot9$.
-It is essential to wait one lift. At width one,
-$B_2(n_t(n_t+1))/n_t^2=1+1/n_t$, which explains the lower bound on
-$\ell$ in part iii.
+It is essential to wait one lift. At width one, the full product bounds
+$B_2(n(n+1))/n^2\le1+1/n$, with equality on the Pell sequence. Thus the
+limsup is exactly one. At each fixed width $\ell\ge2$, (10) and part i
+give $\limsup\log B_2(W_\ell(n))/\log n=2$, with unbounded quadratic ratio.
 
 **Integer recurrence for checking the construction.** The relation
 $j_{t+1}=5j_t+2$ sends $\gamma=x+y\sqrt8$ to
@@ -477,7 +512,11 @@ The new pair is obtained by taking the fifth power of $u+v\sqrt2$,
 so $v'=v(5u^4+20u^2v^2+4v^4)$. Starting at $(x,y)=(3,1)$,
 this raises the guaranteed power of five in $v$ at each step.
 The identity $x^2+1=2(x-2y)(x+2y)$ proves the same divisibility
-using integer arithmetic alone.
+using integer arithmetic alone. In fact $v_5(n_t+2)=t$. Whenever
+$5\mid v$, the norm equation implies $5\nmid y$, so $u\equiv2y$
+and $x-2y\equiv-4y$ are units modulo five. The multiplier $v'/v$
+is congruent to $5u^4$ modulo $25$. Thus each lift raises $v_5(v)$
+by exactly one, starting at $v=5$.
 
 \newpage
 
@@ -505,15 +544,18 @@ and uses Legendre's formula on $(n-f(n)-1)!$ to recover the constant one.
    source for the leading-constant argument. Peilin Liu's
    [direct formal proof](https://github.com/peilinliu66-dev/jsp-000324-lean/blob/9f0d9b6e45d706261bc6def704766d2480f344e8/JSP324/Direct/Span.lean)
    gives a logarithmic bound by a different count.
-3. **Factorial products.** F. Luca, *On factorials which are products of
-   factorials*, Math. Proc. Cambridge Philos. Soc. **143** (2007), 533–542.
+3. **Factorial products.** F. Luca, [*On factorials which are products of
+   factorials*](https://doi.org/10.1017/S0305004107000308), Math. Proc. Cambridge Philos. Soc. **143** (2007), 533–542.
    Our interval argument adapts [Mark Vladimir Prizmic's proof](https://github.com/markprizmic1-source/erdos373-abc-lean/tree/7645045cff72e79a51639cb6081b43ac8bf2e939).
    Neither $n\le16$ nor uniqueness of the two-factor solution follows from
    the finiteness argument here.
 4. **Factorial shifts.** M. Ram Murty and Siman Wong, *The ABC conjecture
    and prime divisors of the Lucas and Lehmer sequences* (2002), 43–54,
    as credited for the factorial consequence in the [977 catalogue](https://github.com/google-deepmind/formal-conjectures/blob/1888ddd409b7063999cf825847611f92f786f481/FormalConjectures/ErdosProblems/977.lean).
-   The separate $2^n-1$ question is outside this note.
+   For the separate $2^n-1$ question,
+   [Stewart, Theorem 1, equation (8)](https://arxiv.org/pdf/1008.1274#page=4)
+   gives $P^+(2^n-1)/n>\exp(\log n/(104\log\log n))\to\infty$
+   unconditionally by taking $a=2$, $b=1$.
 5. **Cancellation.** Mark Vladimir Prizmic,
    [Erdős Problems 367 and 935 under the abc conjecture, with Lean formalizations](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/b8bf9bcef11f6832802cbbe1bedb9827433b5bf3/paper/erdos935_abc.tex)
    (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

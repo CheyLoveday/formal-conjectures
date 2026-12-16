@@ -37,7 +37,7 @@ Section 4 uses exponent two and a split at $n^{1/12}$. The [formal inequalities]
 
 [`Erdos977.factorial_leading` and `Erdos977.erdos_977.variants.factorial`](../candidate/Four/Factorial.lean) respectively give the eventual inequalities for every $\delta>0$ and the [catalogue limit](https://github.com/google-deepmind/formal-conjectures/blob/1888ddd409b7063999cf825847611f92f786f481/FormalConjectures/ErdosProblems/977.lean). The former are equivalent to the lower limit being at least one, including the possibility of an infinite lower limit. Real division by $n\log n$ is only needed eventually. `Nat.maxPrimeFac` comes from pinned Mathlib.
 
-The proof uses $P^+(n!+1)>n$ and bounds the support of $n!(n!+1)$ by all primes up to $P^+(n!+1)$. The paper also treats nonzero signed shifts, polynomial windows, the entire $r$-full part and the square-root boundary example. Those extensions are ordinary proofs only. The separate question about $2^n-1$ lies outside this work.
+The proof uses $P^+(n!+1)>n$ and bounds the support of $n!(n!+1)$ by all primes up to $P^+(n!+1)$. The paper also treats signed shifts, polynomial windows, the entire $r$-full part, the sharp exponent $1-1/r$ for general low-radical centres, and squares within $\sqrt{n!}$ of every factorial for $n\ge2$. These extensions have ordinary proofs. Section 8 gives the separate $2^n-1$ conclusion by direct application of Stewart's published theorem.
 
 ## 935 · All three primary statements
 
@@ -53,5 +53,7 @@ The proof uses $P^+(n!+1)>n$ and bounds the support of $n!(n!+1)$ by all primes 
 The witness starts at the second lift. It uses [divisibility and a product inequality](../candidate/MarkPort/Erdos367Abc.lean), allowing prime factors to overlap. The lower-bound module imports no OpenAI module and uses no abc hypothesis. The comparison with $\log n$ in equation (10) is an additional ordinary argument. The [upper-bound module](../candidate/MarkPort/Erdos935All.lean) indexes its polynomials by $k=\ell-1$. The [bridge](../candidate/MarkPort/OpenAIAbcBridge.lean) supplies the constants from the classical theorem.
 
 ## Classical input and verification
+
+The factorial subsequence in §3, the bounded census in §4 and the extensions in §§5–7 have no additional selected declarations. Section 6 computes the leading term of the cancellation polynomial. Section 7 gives the exact power of five in the Pell lift and the limsup at width one. See the [16 December results](../verification/CLOSURE.md).
 
 The [classical abc source](../candidate/OAI/NumberTheory/ABC/Main.lean) provides both the finite-exception and constant formulations. In the article $q=1+\varepsilon$ and enlarging the constant gives the weak inequality. The ports supply actual proofs of these inputs in the project. The submitted theorem types contain no assumed abc premise. See the [verification record](../verification/README.md) for the limits of the local checks.

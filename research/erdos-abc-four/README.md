@@ -7,8 +7,9 @@ These are reconstructions of earlier work. The paper makes no priority claim. It
 ## Start here
 
 - **Read the [ten-page paper](paper/Factorials.pdf)**. Sections 1–2 give the statements and shared estimates. Sections 3–7 give the proofs. Section 8 records antecedents and scope.
+- **Read the [16 December closure and stress tests](verification/CLOSURE.md)** for the four lists through one million in 373, the sharp power-neighbour exponent in §5, and the exact Pell valuation and growth exponent in 935. The record includes the exhaustive search arguments and reproduction commands.
 - **Review the [statement crosswalk](specification/CROSSWALK.md)** for the precise relation between the claims and the Lean declarations. The moving shifts and powerful neighbourhoods in §5 and the explicit logarithmic comparison in §7 are ordinary proofs.
-- **Inspect the [verification record](verification/README.md)** for the completed checks and the outstanding odProof work. The candidate built and the statement and example checks passed. Only offline odProof previews have run. Axiom readback, complete reference verification and independent replay remain pending.
+- **Inspect the [15 December verification record](verification/README.md)** for the earlier candidate build and statement checks. The [odProof handoff](#odproof-handoff) passed fresh offline intake on 16 December. Axiom readback, complete reference verification and independent kernel replay remain pending.
 
 ## odProof handoff
 

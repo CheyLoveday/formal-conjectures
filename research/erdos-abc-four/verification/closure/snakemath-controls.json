@@ -1,0 +1,58 @@
+{
+  "full": {
+    "grounded": [
+      "abc",
+      "gap",
+      "e393",
+      "e373",
+      "e977",
+      "e977shift",
+      "e977full",
+      "e935upper",
+      "e935lower",
+      "e935limit",
+      "e393sharp"
+    ],
+    "blocked_count": 0
+  },
+  "withdraw": {
+    "grounded": [
+      "e935lower"
+    ],
+    "blocked_count": 10
+  },
+  "base": {
+    "grounded": [
+      "abc",
+      "gap",
+      "e393",
+      "e373",
+      "e977",
+      "e977shift",
+      "e977full",
+      "e935upper",
+      "e935lower",
+      "e935limit"
+    ],
+    "blocked_count": 0
+  },
+  "wrong_digest": {
+    "exit_code": 1,
+    "diagnostic": "snakemath: finding packet differs from the selected SHA-256"
+  },
+  "changed_member": {
+    "exit_code": 1,
+    "diagnostic": "snakemath: finding member differs from digest: blob-0a3ea6207427faa73d7a11b4b4a56e72d818c62336975290b7a1f26b3c25926b"
+  },
+  "unadmitted": {
+    "e393": 2,
+    "e393sharp": 2,
+    "e373": 2,
+    "e977": 2,
+    "e977shift": 2,
+    "e977full": 2,
+    "e935upper": 2,
+    "e935lower": 1,
+    "e935limit": 2
+  }
+}
