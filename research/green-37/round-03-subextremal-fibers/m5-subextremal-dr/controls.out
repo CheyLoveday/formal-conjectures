@@ -1,0 +1,4 @@
+base-digit injection: 30 nonempty subsets passed (1D and product)
+finite graph control: 6 lines; distinct directions and fiber caps passed
+scalar range: 3/2 <= h <= 1.577350269189626; interpolation margin 12-7h
+ALL CONTROLS PASSED (finite tests plus exact scalar identities)

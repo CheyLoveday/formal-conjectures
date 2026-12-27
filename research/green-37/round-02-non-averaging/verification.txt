@@ -1,0 +1,139 @@
+Green 37 round-02 closeout verification
+UTC 2026-12-23T08:58:09Z
+
+=== m1-fixed-start/verify_anchored.py ===
+k=2 t=2 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=2 t=3 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=2 t=5 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=3 t=2 |T|=2 |U|=3 ratio=1.500000 box_bound=1.500000 B=4
+k=3 t=3 |T|=3 |U|=4 ratio=1.333333 box_bound=1.333333 B=8
+k=3 t=5 |T|=5 |U|=6 ratio=1.200000 box_bound=1.200000 B=32
+k=4 t=2 |T|=4 |U|=8 ratio=2.000000 box_bound=2.250000 B=36
+k=4 t=3 |T|=9 |U|=15 ratio=1.666667 box_bound=1.777778 B=216
+k=4 t=5 |T|=25 |U|=35 ratio=1.400000 box_bound=1.440000 B=7776
+k=5 t=2 |T|=4 |U|=10 ratio=2.500000 box_bound=3.000000 B=72
+k=5 t=3 |T|=9 |U|=18 ratio=2.000000 box_bound=2.222222 B=432
+k=5 t=5 |T|=25 |U|=40 ratio=1.600000 box_bound=1.680000 B=15552
+k=8 t=2 |T|=16 |U|=60 ratio=3.750000 box_bound=6.750000 B=88200
+k=8 t=3 |T|=81 |U|=225 ratio=2.777778 box_bound=3.950617 B=18522000
+k=8 t=5 |T|=625 |U|=1275 ratio=2.040000 box_bound=2.419200 B=816820200000
+amplified k=3 t=4 R=3: |D|=12 |W|/|D|=1.250000, B=16, Q=34; AP checks passed
+amplified k=4 t=3 R=3: |D|=27 |W|/|D|=1.666667, B=216, Q=434; AP checks passed
+amplified k=5 t=3 R=2: |D|=18 |W|/|D|=2.000000, B=432, Q=866; AP checks passed
+amplified k=8 t=2 R=2: |D|=32 |W|/|D|=3.750000, B=88200, Q=176402; AP checks passed
+EXIT 0: m1-fixed-start/verify_anchored.py
+
+=== m2-strict-improvement/verify.py ===
+PASS transport: 273 slope/start/step cases; Q=12, M=3, K=72
+PASS slope-coordinate identities: 546 additional cases
+PASS averaging adverse control: sample mean=347/200
+control only: 1/alpha=0.596968283237315; alpha^3-4alpha+2=-8.882e-16
+These are exact transport/algebra controls, not a universal proof of Theorem S.
+EXIT 0: m2-strict-improvement/verify.py
+
+=== m2-strict-improvement/sources/gap_check.py ===
+Passed polynomial and budget checks, 5760 cut tests, 1024 distinct codes
+EXIT 0: m2-strict-improvement/sources/gap_check.py
+
+=== m3-difference-graph/verify.py ===
+graph counterexample residual (bits): -2 + log(3)/log(2)
+numeric: -0.41503749927884381855
+fiber-section subset/slope checks: 2044
+EXIT 0: m3-difference-graph/verify.py
+
+=== m4-finite-field/verify.py ===
+dimension-count controls: passed
+root-threshold countermodels: passed
+top-homogeneous countermodels: passed
+p= 3: explicit 2-AP cover size= 5, endpoint lower=3.372
+p= 5: explicit 2-AP cover size= 9, endpoint lower=5.424
+p= 7: explicit 2-AP cover size=13, endpoint lower=7.446
+p=11: explicit 2-AP cover size=21, endpoint lower=11.466
+p=13: explicit 2-AP cover size=25, endpoint lower=13.471
+p=17: explicit 2-AP cover size=33, endpoint lower=17.478
+p=19: explicit 2-AP cover size=37, endpoint lower=19.480
+p=23: explicit 2-AP cover size=45, endpoint lower=23.484
+p=29: explicit 2-AP cover size=57, endpoint lower=29.487
+p=31: explicit 2-AP cover size=61, endpoint lower=31.488
+difference-basis controls: passed
+n=1, k=2: ratio/k^n at m=10,100,1000 = [1.0, 1.0, 1.0]
+n=2, k=2: ratio/k^n at m=10,100,1000 = [0.9545454545454546, 0.995049504950495, 0.9995004995004995]
+n=2, k=5: ratio/k^n at m=10,100,1000 = [0.9272727272727274, 0.9920792079207921, 0.9992007992007992]
+n=4, k=3: ratio/k^n at m=10,100,1000 = [0.7065527065527066, 0.9613765678871333, 0.9960141752608663]
+diagonal n=3,k=10: log binomial/log p=2.249317
+diagonal n=3,k=100: log binomial/log p=2.611742
+diagonal n=3,k=1000: log binomial/log p=2.740654
+asymptotic controls: passed
+base-p carry obstruction control: passed
+alpha = 1.675130870566646070889622
+1/alpha = 0.5969682832373152241280423
+tail residual 1-1/alpha = 0.4030317167626847758719577
+EXIT 0: m4-finite-field/verify.py
+
+=== m5-counterexample-controls/verify_all.py ===
+=== linear finite-field controls ===
+sharp diagonal construction checked exactly modulo 2
+sharp diagonal construction checked exactly modulo 3
+sharp diagonal construction checked exactly modulo 5
+sharp diagonal construction checked exactly modulo 7
+sharp diagonal construction checked exactly modulo 11
+sharp diagonal construction checked exactly modulo 13
+1000 random linear models checked for each output normalization modulo 2
+1000 random linear models checked for each output normalization modulo 3
+1000 random linear models checked for each output normalization modulo 5
+1000 random linear models checked for each output normalization modulo 7
+nonlinear triangle: h0=0.636514168294813, ratio=1.725982457878719, excess_over_3/2=0.225982457878719
+=== rational fixed-gadget controls ===
+base triangle and explicit two-slope transformations checked with exact rational supports
+q=2, u=1: exact-support ratio=1.725982457879, guaranteed>=1.725982457879, orbit_upper=2.000000000000
+q=3, u=2: exact-support ratio=1.266319563349, guaranteed>=1.266319563349, orbit_upper=1.725982457879
+q=4, u=2: exact-support ratio=1.266319563349, guaranteed>=1.266319563349, orbit_upper=1.460845420618
+q=6, u=3: exact-support ratio=1.163070121085, guaranteed>=1.163070121085, orbit_upper=1.266319563349
+triangle constants: S=1.098612288668110, delta=0.462098120373297, sharp_q3=1.725982457878719
+EXIT 0: m5-counterexample-controls/verify_all.py
+
+=== m7-corner-extension/verify_corner_extension.py ===
+alpha = 1.675130870566646070889621798150060480808
+f_n-f_3 = -(beta - 1)*(n - 3)*(beta**2 - 4*beta + 2)/((beta**2 + 3*beta - 2)*(beta**2 + beta*n - n + 1))
+fixed-point residual P_n(alpha) = (n-3)*(alpha-1)*(alpha-2), where P_n=beta^3+(n-3)*beta^2+(5-3*n)*beta+2*n-4
+pendant, multiplicity omitted: f(alpha) = 1.60507852233998764253377307889; f(alpha)-alpha = -0.0700523482266584283558487192600
+pendant, multiplicity included: f(alpha) = 1.67513087056664607088962179815; f(alpha)-alpha = 1.55575381946528542678601601345E-61
+(6,7), multiplicity omitted: f(alpha) = 1.67294890973329980646444529816; f(alpha)-alpha = -0.00218196083334626442517649999038
+(6,7), multiplicity included: f(alpha) = 1.73621073605263776560927306824; f(alpha)-alpha = 0.0610798654859916947196512700918
+All symbolic identities and signed adverse controls passed.
+EXIT 0: m7-corner-extension/verify_corner_extension.py
+
+=== m8-cross-gap/verify_pair_count.py ===
+k=2: harmonic pair coefficient = 1.000000000000
+k=3: harmonic pair coefficient = 2.500000000000
+k=4: harmonic pair coefficient = 4.333333333333
+k=5: harmonic pair coefficient = 6.416666666667
+k=6: harmonic pair coefficient = 8.700000000000
+k=7: harmonic pair coefficient = 11.150000000000
+PASS: 3740 selected-AP instances; band, rough, and priority counts exact
+EXIT 0: m8-cross-gap/verify_pair_count.py
+
+=== m6-unjudged lightweight controls ===
+Shannon 2.0
+ZY 2.0
+Shannon only: 2
+best one-copy value and (C,B): (2.0, None)
+vectors [(1, 0, 0, 0), (0, 1, 0, 0), (1, 1, 0, 0), (1, -1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1), (0, 0, 1, 1), (0, 0, 1, -1), (1, 0, 0, -1), (0, -1, 1, 0)]
+n 10 rows 26033 nnz 120911 objective 2.0
+0 (1, 0, 0, 0) 1.0
+1 (0, 1, 0, 0) 1.0
+2 (1, 1, 0, 0) 1.0
+3 (1, -1, 0, 0) 2.0
+4 (0, 0, 1, 0) 1.0
+5 (0, 0, 0, 1) 1.0
+6 (0, 0, 1, 1) 1.0
+7 (0, 0, 1, -1) 2.0
+8 (1, 0, 0, -1) 1.0
+9 (0, -1, 1, 0) 1.0
+ZY 2.0 seconds 0.2312946319580078
+space counts by rank {0: 1, 1: 40, 2: 130, 3: 40, 4: 1}
+lines 40 spaces 212 rows 47426 objective 2.0 values [np.float64(-0.0), np.float64(1.0), np.float64(1.66666667), np.float64(2.0), np.float64(2.66666667), np.float64(3.0), np.float64(3.33333333), np.float64(3.66666667), np.float64(4.0)]
+n 10 order 3
+({'monotone': 5120, 'cmi': 11520, 'zy': 5040, 'mmrv': 12600}, {'monotone': 0, 'cmi': 0, 'zy': 0, 'mmrv': 0})
+seconds 0.6081931591033936
+EXIT 0: m6-unjudged lightweight controls

@@ -1,0 +1,31 @@
+sign control: A=(3,5), r=2, s=0, t=4 -> A_t=(7,3)
+PASS: d(A_t)=d(A)-t/(r-s)=3; the mandated plus value 7 is false
+PASS: interpolation at six parameters and exact Y,W invariance
+
+middle family: T={1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20}
+alpha=7, gamma=28, |G|=43, legal chains=528
+observations: Y=42, Z=21, W=84, lambda=3
+PASS: directions unique; genuine chain weights normalized; A,B,C marginals uniform
+t=1: A_t=(Fraction(1, 1), Fraction(20, 3)) in G, C_t=(Fraction(0, 1), Fraction(83, 3)) in G, B_t=(Fraction(1, 1), Fraction(80, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=2: A_t=(Fraction(2, 1), Fraction(19, 3)) in G, C_t=(Fraction(0, 1), Fraction(82, 3)) in G, B_t=(Fraction(2, 1), Fraction(76, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=3: A_t=(Fraction(3, 1), Fraction(6, 1)) in G, C_t=(Fraction(0, 1), Fraction(27, 1)) in G, B_t=(Fraction(3, 1), Fraction(24, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=4: A_t=(Fraction(4, 1), Fraction(17, 3)) in G, C_t=(Fraction(0, 1), Fraction(80, 3)) in G, B_t=(Fraction(4, 1), Fraction(68, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=5: A_t=(Fraction(5, 1), Fraction(16, 3)) in G, C_t=(Fraction(0, 1), Fraction(79, 3)) in G, B_t=(Fraction(5, 1), Fraction(64, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=6: A_t=(Fraction(6, 1), Fraction(5, 1)) in G, C_t=(Fraction(0, 1), Fraction(26, 1)) in G, B_t=(Fraction(6, 1), Fraction(20, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=7: A_t=(Fraction(7, 1), Fraction(14, 3)) in G, C_t=(Fraction(0, 1), Fraction(77, 3)) in G, B_t=(Fraction(7, 1), Fraction(56, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=8: A_t=(Fraction(8, 1), Fraction(13, 3)) in G, C_t=(Fraction(0, 1), Fraction(76, 3)) in G, B_t=(Fraction(8, 1), Fraction(52, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=9: A_t=(Fraction(9, 1), Fraction(4, 1)) in G, C_t=(Fraction(0, 1), Fraction(25, 1)) in G, B_t=(Fraction(9, 1), Fraction(16, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=10: A_t=(Fraction(10, 1), Fraction(11, 3)) in G, C_t=(Fraction(0, 1), Fraction(74, 3)) in G, B_t=(Fraction(10, 1), Fraction(44, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=11: A_t=(Fraction(11, 1), Fraction(10, 3)) in G, C_t=(Fraction(0, 1), Fraction(73, 3)) in G, B_t=(Fraction(11, 1), Fraction(40, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=12: A_t=(Fraction(12, 1), Fraction(3, 1)) in G, C_t=(Fraction(0, 1), Fraction(24, 1)) in G, B_t=(Fraction(12, 1), Fraction(12, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=13: A_t=(Fraction(13, 1), Fraction(8, 3)) in G, C_t=(Fraction(0, 1), Fraction(71, 3)) in G, B_t=(Fraction(13, 1), Fraction(32, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=14: A_t=(Fraction(14, 1), Fraction(7, 3)) in G, C_t=(Fraction(0, 1), Fraction(70, 3)) in G, B_t=(Fraction(14, 1), Fraction(28, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=15: A_t=(Fraction(15, 1), Fraction(2, 1)) in G, C_t=(Fraction(0, 1), Fraction(23, 1)) in G, B_t=(Fraction(15, 1), Fraction(8, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=16: A_t=(Fraction(16, 1), Fraction(5, 3)) in G, C_t=(Fraction(0, 1), Fraction(68, 3)) in G, B_t=(Fraction(16, 1), Fraction(20, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=17: A_t=(Fraction(17, 1), Fraction(4, 3)) in G, C_t=(Fraction(0, 1), Fraction(67, 3)) in G, B_t=(Fraction(17, 1), Fraction(16, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=18: A_t=(Fraction(18, 1), Fraction(1, 1)) in G, C_t=(Fraction(0, 1), Fraction(22, 1)) in G, B_t=(Fraction(18, 1), Fraction(4, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=19: A_t=(Fraction(19, 1), Fraction(2, 3)) in G, C_t=(Fraction(0, 1), Fraction(65, 3)) in G, B_t=(Fraction(19, 1), Fraction(8, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=20: A_t=(Fraction(20, 1), Fraction(1, 3)) in G, C_t=(Fraction(0, 1), Fraction(64, 3)) in G, B_t=(Fraction(20, 1), Fraction(4, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+PASS: all 20 prescribed nonzero shifts are outer-viable and middle-failing
+SCOPE: finite adverse control only; q-maximality, outer caps, moving-height uniformity,
+       asymptotic slope-roster growth and positive-exponent reservoirs are not modeled.

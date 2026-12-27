@@ -1,0 +1,9 @@
+cubic comparison: -(h**3 - 4*h + 2)/(h*(h - 1))
+saturation residual: h**3 + 2*h*rho - 4*h - rho + 2
+projective identities: PASS
+rational-height controls: PASS (244904 tuples)
+alpha = 1.67513087056665
+a = 1.35026174113329
+beta = a/h = 0.806063433525369
+target lower exponent = 0.544198307607923
+ALL SCALAR CONTROLS PASS

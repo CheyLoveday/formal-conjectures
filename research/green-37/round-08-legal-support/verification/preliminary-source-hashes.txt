@@ -1,0 +1,7 @@
+208c20a842d7e486d62dd58267878af92dc39c2f87ee7e0a43d62ec5b7efcb3f  .ultramath/smy0d8lw2/m3/conditioned_bsg_obstruction.md
+871ddd72e14da9e371f0a4526cb9cd15cd79155ae2e93f9ac01ec1739106ac80  .ultramath/smy0d8lw2/m3/controls.py
+bb8f4bbe0cbe9a039c2f52f351202b54bf2fb6668c4ff8eb80c83fef09d9ac0a  .ultramath/smy0d8lw2/m3/controls.out
+ded79cb74e4d8acf4f3f49de1cae1164dd46e4ace54723023a1c01803e4d695a  .ultramath/smy0d8lw2/m6/controls.py
+42e8b841f41ae64588d9a7ab4a961c954b639575a9ca2d714052f806c91f1f78  .ultramath/smy0d8lw2/m6/controls.out
+6636bab18649d1ecc72916ac11076c9a8365c67119cc8bcda14559eef2a750cd  .ultramath/smy0d98md/m1/independent-attempt.md
+415084141e6ed5dacecf485e7a44273bb0bc125f071b82edec3896721e779a91  .ultramath/smy0d98md/m1/primary-m2-audit.md

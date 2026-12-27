@@ -1,0 +1,35 @@
+Working directory: /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy0d8lw2/m1
+
+$ python3 -m py_compile controls.py
+exit=0
+
+$ python3 controls.py
+R: PASS
+b0 factored: PASS
+delta cubic: PASS
+zstar: PASS
+first-cut equality: PASS
+old lower factored: PASS
+A-fiber exponent defect: PASS
+B-fiber ratio identity and monotonicity: PASS
+h=5/3 constants: a=4/3, R=8/15, z0=3/2, b0=5/6, delta=1/30, zstar=22/15
+old lower bound is nonnegative exactly when h>=1+1/sqrt(3): PASS
+all h=5/3 failures: g_A>=8/5 and rho_B>=13/8: PASS
+sharpest eps=delta profile: g_A=8/5 and rho_B=5/3: PASS
+eps=1/60: x>=59/60, z>=89/60, 0<=K<=1/60
+eps=1/60: g_A=80/49, rho_B>=51/31
+shift sign and Y,W invariance: PASS
+Sat range consequence h>=3/2: PASS
+ALL EXACT ALGEBRA CONTROLS PASS
+No asymptotic graph sequence, counterexample, or proof of the target is computed here.
+
+$ sha256sum adversarial_signature.md controls.py controls.out
+c6b24415bf2487a9099de0612a9d0eb34d901cecb17380fd9b8d33de5ec8d358  adversarial_signature.md
+002a42458453acd3b2e972783896173eb0fe39e5881eb72aebb829247dafd48c  controls.py
+5086f7b6d3f54ff58c5f6e58cdafc8e446ca8cca6083b729aae42e0b76100a4a  controls.out
+
+$ wc -l adversarial_signature.md controls.py controls.out
+  322 adversarial_signature.md
+  119 controls.py
+   18 controls.out
+  459 total

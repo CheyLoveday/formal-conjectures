@@ -1,0 +1,14 @@
+a1740465d3b0ed687a0dd231b7b0c5a4495d63beb15dcbe189897f846a526db1  research/green-37/round-07-common-shift/candidates/shadow-m1/direct_saturation_proof.md
+2f93e80b7ce556cd86873557f0b998e3eae704c2489b769c49b4ae6dd512bfe2  research/green-37/round-07-common-shift/candidates/shadow-m1/entropy_countercontrol.py
+203aabc5916aa1b2e481c333252b4417b0eb5cda06a6d294be68afb193953bed  research/green-37/round-07-common-shift/candidates/shadow-m1/independent_counting.md
+81bf9d808d811dae4931a528c9c8c2a256709f9b414c1d74e454511550ca2a05  research/green-37/round-07-common-shift/candidates/shadow-m1/reviewed_primary.sha256
+f6e25ed89f5a91beeb0ae6221404b5a7e0002c915841a034319aaa2f84f5f5c5  research/green-37/round-07-common-shift/candidates/shadow-m1/round06_control_audit.py
+2ef51996c88981d617c5e645a0d52875c937f411f9b00f7b293d9431cea9dd49  research/green-37/round-07-common-shift/candidates/shadow-m1/saturation_check.py
+0299feb6680215e458d77177df01bbf936aec448f8576f79da292456dc0c5e26  research/green-37/round-07-common-shift/candidates/shadow-m1/shadow_review.md
+57bd9d5744d9e1b0a1aa5b74188c205b0efe98b12e2cf333db64cf3f59275105  research/green-37/round-07-common-shift/candidates/shadow-m1/shift_audit.md
+2bdc8e9e1a36cbb7a8ff01410f1630502d838bbac459f1ea39b7a47f8a33b42e  research/green-37/round-07-common-shift/candidates/shadow-m1/shift_check.py
+6f642972e0429eb1958fdefbf7e8cc5a8e7ba176cc7bb3200a86b2b0d03ce4e9  research/green-37/round-07-common-shift/candidates/shadow-m1/verification.txt
+cd5b5472ee72b865a011e26882052c175439162ddb850d863d1ee2843caf1cb8  research/green-37/round-07-common-shift/verification/shadow-entropy-countercontrol.out
+3771f0f79f98a88c6a727efdc0f458b2799b670f9604ce1af9989b71e9daf6e3  research/green-37/round-07-common-shift/verification/shadow-round06-control-audit.out
+57c4b7f298ab769fdd0ca057d3ed8926b08bdcc6c52a6abb356f2dc8565cb6fd  research/green-37/round-07-common-shift/verification/shadow-saturation-check.out
+96ee551db085e8617469402d72c629c48f4ce69433a1bd35811694c9a815c525  research/green-37/round-07-common-shift/verification/shadow-shift-check.out

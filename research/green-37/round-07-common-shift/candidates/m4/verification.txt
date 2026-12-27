@@ -1,0 +1,9 @@
+source shift/interpolation/Y controls: PASS (P_l=a+l*d, d_t=d-t/(r-s))
+optional opposite-convention algebraic sign check: PASS
+scalar exponent/cubic/deficit controls: PASS
+A-fiber expectation/reconstruction control: PASS
+  fiber sizes: [1, 2, 2] ; E log n = 0.5545177444479562
+weighted distinct-projection collision control: PASS
+  diagonal collision = 11/45 ; retained off-diagonal mass = 58/225
+height-roster upper-bound control: PASS (T=1,...,8)
+ALL FINITE CONTROLS PASS

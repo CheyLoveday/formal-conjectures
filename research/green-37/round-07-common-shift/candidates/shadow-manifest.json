@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "bytes": 7360,
+      "path": ".scratch/primary_m1/controls.py",
+      "sha256": "fdeff1569b83f7ac979d2ac1f5870a0f74d54544eef9cce7cad70e626b25dc3f"
+    },
+    {
+      "bytes": 442,
+      "path": ".scratch/primary_m1/rerun.out",
+      "sha256": "b9691c6297f42af50be629bf9b5ba104610ff8d811c92ea6c38cbe137b230e95"
+    },
+    {
+      "bytes": 5355,
+      "path": ".scratch/primary_m2/controls.py",
+      "sha256": "f2b0addcf15c258aa139ce97388c9e89bff5c1783c7845687c0bd62a911943e8"
+    },
+    {
+      "bytes": 481,
+      "path": ".scratch/primary_m2/rerun.out",
+      "sha256": "ca092763ee145f64260d21773be407e7afe673360c4381f566b7e19503122330"
+    },
+    {
+      "bytes": 6306,
+      "path": ".scratch/primary_m3/middle_incidence_control.py",
+      "sha256": "5b0feb78b174f4d1038de33e8db9623ab4b69f0340155055ae694fc1a054b372"
+    },
+    {
+      "bytes": 957,
+      "path": ".scratch/primary_m3/rerun.out",
+      "sha256": "e222ff6ab67070a7591ec31207667b262176863a749b459959fe202063bb6953"
+    },
+    {
+      "bytes": 1989,
+      "path": ".scratch/primary_m3/rerun_8.out",
+      "sha256": "3b71a34fae6c0b92cd8709448c95272c50d79ce4d9f97efa7afb82ae876ce325"
+    },
+    {
+      "bytes": 6877,
+      "path": ".scratch/primary_m4/controls.py",
+      "sha256": "e52b7af084b13e16ec290396327f353c8c294ab15ab765f8d5d0060cbc91e9c9"
+    },
+    {
+      "bytes": 474,
+      "path": ".scratch/primary_m4/rerun.out",
+      "sha256": "fb5f4dc6de4faabfffb94f132d4de097947a52ab82771ac8ed16cf41b72aaf0e"
+    },
+    {
+      "bytes": 2646,
+      "path": ".scratch/primary_m5/Algebra.lean",
+      "sha256": "94cf09db9a32fda55e0d5778a92b9b8fdd29197bf1da308776f30bf8de4ff51e"
+    },
+    {
+      "bytes": 11176,
+      "path": ".scratch/primary_m5/controls.py",
+      "sha256": "4ac0cda1af63046207d7da728b88f23331286c7c5a04f5f86ebd63bf2410abf1"
+    },
+    {
+      "bytes": 0,
+      "path": ".scratch/primary_m5/lean-final.out",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": ".scratch/primary_m5/lean-rerun.out",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 883,
+      "path": ".scratch/primary_m5/rerun.out",
+      "sha256": "5284b521210b6399b0c55089421a1d0f2364fd395049ea29f90d6ad24a712666"
+    },
+    {
+      "bytes": 3669,
+      "path": ".scratch/primary_m6/controls.py",
+      "sha256": "d195ba5e86481fd320f22715b62a99eedb2e02b2b6ee1964278c4627674116f0"
+    },
+    {
+      "bytes": 499,
+      "path": ".scratch/primary_m6/rerun.out",
+      "sha256": "b7b56341a22388623633f6a64e2617c38e2030dfec8917b2d7eb65ae25e0d694"
+    },
+    {
+      "bytes": 9721,
+      "path": "direct_saturation_proof.md",
+      "sha256": "a1740465d3b0ed687a0dd231b7b0c5a4495d63beb15dcbe189897f846a526db1"
+    },
+    {
+      "bytes": 1535,
+      "path": "entropy_countercontrol.py",
+      "sha256": "2f93e80b7ce556cd86873557f0b998e3eae704c2489b769c49b4ae6dd512bfe2"
+    },
+    {
+      "bytes": 7338,
+      "path": "independent_counting.md",
+      "sha256": "203aabc5916aa1b2e481c333252b4417b0eb5cda06a6d294be68afb193953bed"
+    },
+    {
+      "bytes": 1557,
+      "path": "reviewed_primary.sha256",
+      "sha256": "81bf9d808d811dae4931a528c9c8c2a256709f9b414c1d74e454511550ca2a05"
+    },
+    {
+      "bytes": 3292,
+      "path": "round06_control_audit.py",
+      "sha256": "f6e25ed89f5a91beeb0ae6221404b5a7e0002c915841a034319aaa2f84f5f5c5"
+    },
+    {
+      "bytes": 2048,
+      "path": "saturation_check.py",
+      "sha256": "2ef51996c88981d617c5e645a0d52875c937f411f9b00f7b293d9431cea9dd49"
+    },
+    {
+      "bytes": 13024,
+      "path": "shadow_review.md",
+      "sha256": "0299feb6680215e458d77177df01bbf936aec448f8576f79da292456dc0c5e26"
+    },
+    {
+      "bytes": 4113,
+      "path": "shift_audit.md",
+      "sha256": "57bd9d5744d9e1b0a1aa5b74188c205b0efe98b12e2cf333db64cf3f59275105"
+    },
+    {
+      "bytes": 2796,
+      "path": "shift_check.py",
+      "sha256": "2bdc8e9e1a36cbb7a8ff01410f1630502d838bbac459f1ea39b7a47f8a33b42e"
+    },
+    {
+      "bytes": 7869,
+      "path": "verification.txt",
+      "sha256": "6f642972e0429eb1958fdefbf7e8cc5a8e7ba176cc7bb3200a86b2b0d03ce4e9"
+    }
+  ],
+  "member": "m1",
+  "schema": "green37/round-07-shadow-copies-v1",
+  "source_root": ".ultramath/smy0big2u/m1",
+  "swarm": "smy0big2u"
+}

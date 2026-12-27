@@ -1,0 +1,9 @@
+graph lines: 216 realized (Z,W,J) pairs: 33696
+degree values s: [72] degree values v: [3]
+maximum within-stratum weight ratio: 1
+E log L = 0.3850817669776795
+H(Xi|Z,W) = 0.3850817669776795
+lower = -1.0012125941422112 upper = 4.543964850337351
+bins upper bound = 64
+EXACT DEGREE-STRATIFIED INEQUALITIES PASS
+stratum-size histogram: {1: 20736, 2: 12960}

@@ -1,0 +1,9 @@
+projective Y identity and interpolation: PASS
+projection interpolation in both sign conventions: PASS
+exact shifted Y and W invariance: PASS
+old-cap deficit delta=-F/(h(h-1)): PASS
+reservoir exponents and positive margin formulas: PASS
+h=5/3 exact profile: a=4/3, b=5/6, ell=8/15, delta=1/30, Delta=2/15
+cubic endpoint numerical cross-check: 1.67513087056665 delta=0
+ALL EXACT SCALAR/PROJECTIVE CONTROLS PASS
+NOT CHECKED: asymptotic graph entropy, below-cubic reservoir existence, full countermodel

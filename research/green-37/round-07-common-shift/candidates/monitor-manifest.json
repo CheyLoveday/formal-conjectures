@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "bytes": 11631,
+      "path": "artifact-inventory.json",
+      "sha256": "00a7efd4140564d1d228e31d411c67901bb87d6bdd5b776ccfcb8c4fa1468142"
+    },
+    {
+      "bytes": 29516,
+      "path": "custody-ledger.md",
+      "sha256": "a3438a2a992391ddbb143610b3c7900398f587699e288c504e57388b142d5c9f"
+    },
+    {
+      "bytes": 17535,
+      "path": "launch-incidents.json",
+      "sha256": "e65ae82b55ad63940dce21a78bd14062bfe3ced506fc2074af34c06cf95ddfcd"
+    },
+    {
+      "bytes": 8545,
+      "path": "monitor-report.md",
+      "sha256": "7a44c36e6c91efce275b912f4679750bbd2ad89c74aa5dcad001a957b011ed9c"
+    },
+    {
+      "bytes": 3773,
+      "path": "observe_transcripts.py",
+      "sha256": "2de48beba170602ef3a241865a1ecba9d7b413d56ea1919a400c5be093e070ac"
+    },
+    {
+      "bytes": 248356,
+      "path": "transcript-observations.json",
+      "sha256": "ab0d15145b5e6d09a108003202535878a2cca9eb523cd056b7bfcd51ffa9e306"
+    }
+  ],
+  "member": "m1",
+  "schema": "green37/round-07-monitor-copies-v1",
+  "source_root": ".ultramath/smy0bmgmw/m1",
+  "swarm": "smy0bmgmw"
+}

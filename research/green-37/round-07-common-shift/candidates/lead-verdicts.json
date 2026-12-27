@@ -1,0 +1,69 @@
+{
+  "judge": "lead-agent",
+  "records": [
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m1",
+      "reason": "Accepted only for the literal full maximizing Davis branch and the separately bounded reservoir criteria. Checked strict.md Sections 1\u20132, moving-q supremum, both cuts, smaller-height uniformity, outer caps, conditional independence and recoveries; reconstructed saturation, b_r<=a_y/h+o(1), a_y=b_r+w_r and genuine-posterior dyadic conversion. The A-fiber reservoir and Delta margin are correct, but common C,B,J survival remains unproved. Controls replayed byte-identically. No below-cubic closure, new exponent, Green-37 solution or full-premise counterexample.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m2",
+      "reason": "Accepted for the literal full Davis branch plus optional height/collision accounting. Checked double-small T', the <=2T'^2+1 roster bound and lambda height estimate, endpoint reconstruction, weighted collision diagonal subtraction and averaging obstruction. Controls replayed byte-identically (H=1..40, 1000 rational tuples, symbolic identities, 289 candidates). No polynomial-in-M roster, below-cubic improvement or Green-37 closure.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m3",
+      "reason": "Accepted in explicitly bounded scope. Independently reconstructed unique completion and {t:A_t in S_y}=K_A\u2229K_C\u2229K_B plus J identity; checked sign derivation and finite outer-viable/middle-missing construction. Exact Fraction controls for |T|=2,8,20 replayed byte-identically. No large reservoir, global cap model, degree margin, below-cubic closure or full-premise counterexample.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": false,
+      "finish": false,
+      "member": "m4",
+      "reason": "Initial submission rejected once: Section 2 adopted P_l=a-l*d as an alleged frozen convention and included an unsupported (d,c)->(-d,-c) bridge. Pinned strict.md uses P_l=a+l*d and requires d(A_t)=d(A)-t/(r-s). Requested a sign-only source-correspondence repair while retaining the sound scoped endpoint/reservoir/collision results. Controls had replayed byte-identically but could not cure the source error.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": true,
+      "member": "m4",
+      "reason": "Revision fixed the source convention, derived the minus sign, labelled the campaign plus erroneous and removed the unsupported bridge. Rechecked text and replayed controls byte-identically. Accepted for full Davis endpoint, exact A-fiber reservoir/surplus, degree accounting and collision limitations only; C/B/J survival and below-cubic joint cap remain open. Primary cohort finished with six scoped acceptances.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m5",
+      "reason": "Accepted for full Davis endpoint, exact finite controls and scalar/affine algebra. Checked entropy chain and r=u exclusion. Controls replayed byte-identically (46,945 legal tuples). Re-elaborated nine Lean declarations under Lean 4.37.0 with #print axioms: only propext, Classical.choice, Quot.sound. Not an asymptotic Lean proof, below-cubic result or Green-37 admission.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m6",
+      "reason": "Accepted for direct conditional-entropy reconstruction on Davis's actual maximizing branch and relaxed weighted-log criterion. Checked I(Z_r;D|Y)=b_u-w_r, saturation, K_r remainder and Delta. Criterion valid but same-Y/same-J reservoir remains unproved. Controls replayed byte-identically. No below-cubic bound, counterexample, new exponent or closure.",
+      "swarm": "smy0bfqy5"
+    },
+    {
+      "accepted": true,
+      "finish": true,
+      "member": "m1",
+      "reason": "Accepted as non-author shadow review and scoped Davis-branch proof. Checked independent counting, final primary review and initial/final sign chronology. Reran four own controls: 1002 shift cases, scalar checks, XOR control and 46,656 genuine round-06 walks. Round-06 posterior is genuine on this artifact due to constant product 216, but only bin (6,1)/ratio 1 is exercised; m5 supplies varying weights. S1/S2/S3 and below-cubic boundaries accurate. No fresh-isolation claim beyond documented pre-artifact work, common reservoir, new exponent, admission or Green-37 closure.",
+      "swarm": "smy0big2u"
+    },
+    {
+      "accepted": true,
+      "finish": true,
+      "member": "m1",
+      "reason": "Accepted for read-only custody through 16:41:34 only. Verified byte-identical 17-record excluded incident copy, all STOPPED_EXCLUDED; verified three-event launch hash chain, archived original brief hash and monitor JSON parsing. Preserves earlier failures/repairs, m4 rejection, receipt-versus-acceptance and stale roster fields. Subsequent primary/shadow verdicts recorded separately. Custody only: no mathematical replay, independence grant, admission, release or Green-37 closure.",
+      "swarm": "smy0bmgmw"
+    }
+  ],
+  "schema": "green37/round-07-lead-verdicts-v1"
+}

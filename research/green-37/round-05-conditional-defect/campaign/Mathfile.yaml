@@ -1,0 +1,46 @@
+schema: snakemath/campaign-v2
+campaign: green37-conditional-defect-r5
+claims:
+- lane: main
+  claim: green37/conditional-reverse-fiber-defect
+  revision: 2662da21ddc6ffb472eeb00243e5cdd7eb4429200c541308ef0a33529c65bd0d
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 7200
+  total_seconds: 7200
+members:
+  statement.md:
+    bytes: 928
+    sha256: 2662da21ddc6ffb472eeb00243e5cdd7eb4429200c541308ef0a33529c65bd0d
+research:
+  source:
+    owner: project-controlled-green37
+    commit: 34d9e91d29fc68f0e6ac4b782b27b48ed936e4c1
+    path: research/green-37/round-05-conditional-defect/campaign/statement.md
+    member: statement.md
+    sha256: 2662da21ddc6ffb472eeb00243e5cdd7eb4429200c541308ef0a33529c65bd0d
+  allocation:
+    id: green37-conditional-defect-r5
+    authority_sha256: 2add57a26c497f92e8f8c589a6d0a0caaa073ac19b68d90b8f59d4bc6f94d418
+  cards:
+  - id: conditional-defect-q-maximality
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: conditional entropy and graph-chain geometry
+    preservation: exact full-chain hypotheses and quantifier order
+    method: Prove the conditional reverse-fiber bound using q-maximality or construct an exact full-premise counterexample with independent review.
+    inputs:
+    - 2662da21ddc6ffb472eeb00243e5cdd7eb4429200c541308ef0a33529c65bd0d
+    conclusions:
+    - main
+    adverse: Local XOR, discarded outer caps, absent q-maximality, or a scalar-only model is not closure.
+    stop: Stop after 7200 seconds or after a checked proof/counterexample and independent shadow review.
+    reentry: Resume the same attempt only after roster/current-state reconciliation; do not duplicate it.
+    return_contract: Exact proof of the conditional interaction bound or an exact full-premise counterexample with witness checks.
+    seconds: 7200
+    parent: null

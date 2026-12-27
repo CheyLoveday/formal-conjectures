@@ -1,0 +1,12 @@
+Exact below-cubic controls
+h=8/5, a=6/5, b=16/15, F(h)=-38/125
+a/h=3/4, b-a/h=19/60, hb-a=38/75
+gamma=16/9, guaranteed outer projection entropy c0=9/10
+uniform projection gap c0-a/h=3/20
+piece scale<=1/2, piece size<=4/5
+full-cover deficit=2/5, outer-cover deficit=1/5
+best generous union exponent=9/5
+5h/6=4/3, adverse gap=7/15
+interpolation signs: 5h-6a=4/5, 5h-6*(union)=-14/5
+Finite cyclic control: R=60, lines=36, row size=6, column degree=10; all degree and integer-linear-form checks passed
+All controls passed.

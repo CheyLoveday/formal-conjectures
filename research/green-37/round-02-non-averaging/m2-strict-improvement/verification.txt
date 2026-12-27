@@ -1,0 +1,6 @@
+PASS transport: 273 slope/start/step cases; Q=12, M=3, K=72
+PASS slope-coordinate identities: 546 additional cases
+PASS averaging adverse control: sample mean=347/200
+control only: 1/alpha=0.596968283237315; alpha^3-4alpha+2=-8.882e-16
+These are exact transport/algebra controls, not a universal proof of Theorem S.
+Passed polynomial and budget checks, 5760 cut tests, 1024 distinct codes

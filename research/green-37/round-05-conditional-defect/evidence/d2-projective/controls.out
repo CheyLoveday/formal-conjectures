@@ -1,0 +1,6 @@
+symbolic projective and defect identities: PASS
+finite affine graph/chain covariance controls: PASS
+non-affine pole/injectivity controls: PASS
+virtual-line direction-collision adverse control: PASS
+ALL SCOPED CONTROLS PASS
+No full-premise counterexample or below-cubic universal proof is claimed.

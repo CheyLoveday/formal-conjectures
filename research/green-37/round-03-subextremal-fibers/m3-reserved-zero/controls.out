@@ -1,0 +1,11 @@
+PASS finite reserved-zero injections: k=1..4, 3^k inputs each (controls only)
+PASS: source-scale identities
+PASS: general interpolation margin and linear-in-k forms
+PASS: k=5 threshold h=12/7
+PASS: reserved-zero thresholds k=4 at h=7/4 and k=5 at h=9/5
+PASS: reserved-zero versus all-generic comparison has exact difference s-1
+PASS: minimal saturated-branch arities [('3/2', 3), ('8/5', 4), ('5/3', 5), ('7/4', 7)]
+PASS: relaxed output example h=3/2, s=7/5 needs k=15; k=5 fails
+PASS: s>=h admits no arity (tested 1<=k<=100, with general proof in Lean)
+PASS: loss boundary eta+delta=2-h destroys every margin in tested range
+These controls are scalar only; no graph/distribution realization is claimed.

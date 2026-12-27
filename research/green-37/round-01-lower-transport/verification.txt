@@ -1,0 +1,32 @@
+Green 37 round-01 verification record
+UTC 2026-12-23T07:46:52Z
+
+SymPy numeric control:
+roots: [-2.214319743377535187415497700848580488908, 0.5391888728108891165258759026985200080999, 1.675130870566646070889621798150060480808]
+alpha: 1.675130870566646070889621798150060480808
+1/alpha: 0.5969682832373152241280422784666016501276
+alpha-1: 0.6751308705666460708896217981500604808080
+1-1/alpha: 0.4030317167626847758719577215333983498724
+polynomial residual: -9.183549615799121156005754197048794357958e-41
+
+Averaging controls (exact rational arithmetic):
+E = [Fraction(7, 4), Fraction(3, 2)] weights = [1, 1] average = 13/8 min <= average: True average <= max: True
+E = [Fraction(7, 4), Fraction(3, 2)] weights = [3, 1] average = 27/16 min <= average: True average <= max: True
+E = [Fraction(8, 5), Fraction(8, 5), Fraction(8, 5), Fraction(8, 5)] weights = [1, 1, 1, 1] average = 8/5 min <= average: True average <= max: True
+
+Upstream declaration status:
+101:theorem green_37_lower_bound :
+102-    ∃ c : ℕ → ℝ, Tendsto c atTop (nhds 0) ∧
+103-      ∀ k, 0 < k → (fun N : ℕ ↦ (N : ℝ) ^ (1 - c k)) =O[atTop] fun N ↦ (m N k : ℝ) := by
+104-  sorry
+105-
+106-end Green37
+
+Canonical diff (empty means unchanged):
+
+Hashes:
+e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f  FormalConjectures/GreensOpenProblems/37.lean
+e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f  research/green-37/round-01-lower-transport/sources/upstream-main-37.lean
+06b68eca50af717a9de8beeb6f79e561e5faea6656343fdbd2c8f7475ce4f53d  .ultramath/smxxk2pb9/m6/sources/green-ruzsa-1712.02108.pdf
+8190c152f75a7b4ba8c0bb9fb5f93809ca946118c86b8d44c8d887117f2ff374  research/green-37/round-01-lower-transport/sources/katz-tao-math0102135.pdf
+178bd5df3a3ceaf966511bb2eb1dfb59e183e7610295f667383bcb13069f1800  research/green-37/round-01-lower-transport/sources/tao-2511.15135.pdf

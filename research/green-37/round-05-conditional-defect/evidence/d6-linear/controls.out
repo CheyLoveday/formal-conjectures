@@ -1,0 +1,12 @@
+algebra b-a/h: PASS
+algebra z0-zstar: PASS
+algebra R-(a-1): PASS
+algebra R-(a-b): PASS
+algebra F(phi)-(3-2phi): PASS
+below-cubic cap gaps at h=3/2 and h=5/3: PASS
+finite model outer projection ranks and kernels: PASS
+available q supremum: PASS (raw Q=4, normalized q=2.0)
+finite full local chain c=1: PASS (h=3/2,a_y=1,b_u=1,w_r=1/2,b_r=1/2,target w_r>=1/3)
+finite full local chain c=2: PASS (h=3/2,a_y=1,b_u=1,w_r=1/2,b_r=1/2,target w_r>=1/3)
+ALL EXACT CONTROLS PASS
+SCOPE: finite three-slope model only; no global extremal-sequence or growing-height claim

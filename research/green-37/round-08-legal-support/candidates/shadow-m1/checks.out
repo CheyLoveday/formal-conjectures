@@ -1,0 +1,13 @@
+scalar h=5/3: R=8/15, old=1/2, delta=1/30, Delta=2/15, a_y=4/3, a_y/h=4/5, b_old=5/6, z0=3/2, z_star=22/15, joint_cap=37/15
+signed margins: R-old=delta=1/30; outer-R=Delta=2/15
+affine: forward/inverse recoveries, D recovery, A recovery: exact
+shift: d(A_t)=d-t/(r-s), d(C_t)=D-t/lambda; Z,Y,W invariant
+wrong-plus control: P_r changes by 2*r*t/(r-s), not zero
+K threshold = delta-(1-x)-(z0-z), exactly
+first-cut coordinate identity and t-prime formula: exact
+finite chain: {'A': (Fraction(2, 1), Fraction(1, 1)), 'B': (Fraction(2, 1), Fraction(2, 1)), 'C': (Fraction(0, 1), Fraction(3, 1)), 'X': Fraction(3, 1), 'Y': Fraction(6, 1), 'Z': Fraction(5, 1), 'W': Fraction(13, 2)}
+finite recoveries and common-shift invariants: exact
+direct BSG small-sum defect=(h-1)/2; at h=5/3: 1/3
+m3 polarity: at Q=2, f<=2h-3 (<=1/3 at h=5/3), not >=
+m3 mixing lower bound: H(V|Z,Y)>=(2-h)/h (=1/5 at h=5/3)
+ALL EXACT CHECKS PASSED; scope: scalar/affine/finite controls only

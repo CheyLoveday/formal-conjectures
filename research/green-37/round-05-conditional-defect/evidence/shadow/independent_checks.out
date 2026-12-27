@@ -1,0 +1,9 @@
+alpha = 1.675130870566646
+a_y=1.350261741133292  z_0=1.481194304092016  b=0.806063433525370  R=0.544198307607923
+Cubic reductions: h*b=a_y, b=a_y/h, a_y-b=(1-1/h)*a_y: PASS
+Endpoint information budget: b_u=1 and 0<R<b_u: PASS
+Excluded endpoint control: w_u=0.350261741133292<R; R-w_u=(2-h)/h: PASS
+Second-cut upper-bound substitution: PASS
+Below-alpha control: old_joint-required_joint=delta=-F/(h*(h-1)); delta(5/3)=1/30: PASS
+Individual W cap is recorded as sufficient for the one-W route, not necessary for the target
+ALL INDEPENDENT ALGEBRA CHECKS PASS

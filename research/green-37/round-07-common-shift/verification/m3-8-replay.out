@@ -1,0 +1,19 @@
+sign control: A=(3,5), r=2, s=0, t=4 -> A_t=(7,3)
+PASS: d(A_t)=d(A)-t/(r-s)=3; the mandated plus value 7 is false
+PASS: interpolation at six parameters and exact Y,W invariance
+
+middle family: T={1, 2, 3, 4, 5, 6, 7, 8}
+alpha=10, gamma=20, |G|=19, legal chains=120
+observations: Y=40, Z=30, W=60, lambda=3
+PASS: directions unique; genuine chain weights normalized; A,B,C marginals uniform
+t=1: A_t=(Fraction(1, 1), Fraction(29, 3)) in G, C_t=(Fraction(0, 1), Fraction(59, 3)) in G, B_t=(Fraction(1, 1), Fraction(56, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=2: A_t=(Fraction(2, 1), Fraction(28, 3)) in G, C_t=(Fraction(0, 1), Fraction(58, 3)) in G, B_t=(Fraction(2, 1), Fraction(52, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=3: A_t=(Fraction(3, 1), Fraction(9, 1)) in G, C_t=(Fraction(0, 1), Fraction(19, 1)) in G, B_t=(Fraction(3, 1), Fraction(16, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=4: A_t=(Fraction(4, 1), Fraction(26, 3)) in G, C_t=(Fraction(0, 1), Fraction(56, 3)) in G, B_t=(Fraction(4, 1), Fraction(44, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=5: A_t=(Fraction(5, 1), Fraction(25, 3)) in G, C_t=(Fraction(0, 1), Fraction(55, 3)) in G, B_t=(Fraction(5, 1), Fraction(40, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=6: A_t=(Fraction(6, 1), Fraction(8, 1)) in G, C_t=(Fraction(0, 1), Fraction(18, 1)) in G, B_t=(Fraction(6, 1), Fraction(12, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=7: A_t=(Fraction(7, 1), Fraction(23, 3)) in G, C_t=(Fraction(0, 1), Fraction(53, 3)) in G, B_t=(Fraction(7, 1), Fraction(32, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=8: A_t=(Fraction(8, 1), Fraction(22, 3)) in G, C_t=(Fraction(0, 1), Fraction(52, 3)) in G, B_t=(Fraction(8, 1), Fraction(28, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+PASS: all 8 prescribed nonzero shifts are outer-viable and middle-failing
+SCOPE: finite adverse control only; q-maximality, outer caps, moving-height uniformity,
+       asymptotic slope-roster growth and positive-exponent reservoirs are not modeled.

@@ -1,0 +1,29 @@
+{
+  "schema": "green37/final-roster-reconciliation-v1",
+  "attempt": "um-30a132a17e3e51f24d4dbe8910e84a3447a5ecc6b764a56d933192ce677c48bf",
+  "historical_roster": "launch/roster-v2.json",
+  "primary": {
+    "swarm": "smy05zxft",
+    "state": "ended",
+    "accepted_scoped_submissions": ["d1/m4", "d2/m2", "d3/m5", "d4/m6", "d5/m3", "d6/m1"],
+    "scope": "cubic endpoint plus bounded adverse/structural analyses; not below-cubic closure"
+  },
+  "shadow": {
+    "swarm": "smy0618c1",
+    "state": "ended",
+    "accepted_scoped_submissions": ["d1/m1"],
+    "scope": "saturated endpoint proof and below-alpha joint-cap analysis; final primary artifacts were not independently shadow-reviewed before the lead's separate checks"
+  },
+  "monitor": {
+    "swarm": "smy062z9i",
+    "state": "ended",
+    "accepted_scoped_submissions": ["d1/m1"],
+    "scope": "custody only; no mathematical promotion or independence grant"
+  },
+  "excluded_incident_cohorts": ["smy060c09", "smy061mwf", "smy062beo"],
+  "normalization": "NOT_RUN",
+  "ingestion_preflight": "NOT_RUN",
+  "dry_run": "NOT_RUN",
+  "apply": "NOT_RUN",
+  "reason": "Below-cubic claim and full-premise counterexample remain unresolved; no admission, release, or owner acceptance was requested"
+}

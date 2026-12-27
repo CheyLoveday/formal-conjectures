@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "direction": "d1",
+  "direction_state": "abandoned",
+  "evidence": "Partial read-only custody through 2026-12-23T18:01:49.894622Z; manifest verified; 23 JSON captures parsed, 8 transcript sources and 55 artifact records in latest capture.",
+  "limitations": [
+    "No monitor report was submitted and no custody acceptance was granted.",
+    "The partial ledger records the earlier m3 verdict before the lead sharp-SS correction; issues/02-m3-sharp-ss-polarity supersedes that mathematical assessment.",
+    "No automatic restart occurred."
+  ],
+  "member": "m1",
+  "minutes_left_at_status": 46,
+  "model_calls": 60,
+  "outcome": "exhausted",
+  "schema": "green37/round-08-monitor-disposition-v1",
+  "submission": false,
+  "swarm": "smy0d9pkm",
+  "verdict": "NO_SUBMISSION_NO_VERDICT"
+}

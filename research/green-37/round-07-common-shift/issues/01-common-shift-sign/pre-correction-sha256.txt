@@ -1,0 +1,4 @@
+5506d8f7174cafd37634dcfad32e0644fe9d344bd165fa2f0372d494a80cbd93  research/green-37/round-07-common-shift/campaign/statement.md
+84b3afda542bd9758d9c5dd677214186ee65d74abce63e152a9ccdd1c88d721e  research/green-37/round-07-common-shift/campaign/Mathfile.yaml
+5afcd871808bb61deed8e5749feae021395d495791d09cb2ef8a9faead9c042c  research/green-37/round-07-common-shift/launch/brief.md
+709c94b84aaf46f0826b28cf404f3e7b3d8f96dd4db6228a4d104cf3455c35a6  research/green-37/round-07-common-shift/launch/events.jsonl

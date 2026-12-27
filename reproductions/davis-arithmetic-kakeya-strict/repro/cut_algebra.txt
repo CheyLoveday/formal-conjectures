@@ -1,0 +1,5 @@
+PASS first-cut rearrangement: residual 0
+PASS second-cut equation (5): residual 0
+PASS a/h=b residual: cubic/(h(h-1))
+PASS interpolation: 5h<=12h-12 is equivalent to h>=12/7
+PASS p(12/7)=62/343; p is increasing at and beyond 12/7

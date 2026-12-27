@@ -1,0 +1,55 @@
+{
+  "records": [
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m6",
+      "reason": "Accepted bounded two-scale/direct-recursion obstruction. Independently checked generalized cuts, target-scale equivalence to z<=z_*(h), defect window and inert direct reverse-fiber recursion. Controls replayed byte-identically. No below-cubic proof, counterexample, legal-support reservoir, new exponent or Green-37 closure.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-m3-sharp-ss-polarity/README.md",
+      "finish": false,
+      "member": "m3",
+      "reason": "Corrected scoped acceptance: exact factorization, fixed-V ceiling/mixing residual, small-sum feasibility, conditional positive lemma and copy/legal-support obstruction. ERRATUM R8-M3-01: the chain alone gives 0<=f<=2h-3 at Q=2; f>=2h-3 follows only after explicitly assuming the sharp SS certificate kappa=(2-h)/2. The earlier lead statement dismissing the shadow flag was too broad and is withdrawn. Controls still replay byte-identically, but they do not repair the prose quantifier. No unqualified direct-f lower bound, small-sum premise, reservoir, below-cubic closure or counterexample is accepted.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m1",
+      "reason": "Accepted bounded adversarial signature/range restriction. Checked h>=3/2 nonvacuity, exact failure windows including +K terms, dual-fiber defect/stability identities and h=5/3 sharpest profile. Controls and py_compile passed; output replayed byte-identically. No coexistence exclusion, fresh-chain transport, counterexample, below-cubic proof or Green-37 closure.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m4",
+      "reason": "Accepted exact U-fiber/product representation and sufficient posterior-moment criterion. Checked uniform A|U and A,D factorization, w=H(U|Z,Y), all recovery/leakage identities, exact legal posterior and collision formula, and the Renyi/Shannon-Jensen implication. All 46,656-walk controls and py_compile passed; output replayed byte-identically. No global moment bound, below-cubic proof, counterexample or closure.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m2",
+      "reason": "Accepted exact entropy-assignment obstruction for the listed relaxation/families. Checked recovery closure, Markov/scalar premises, primary MMRV formula, all domain counts, determinacy exclusions and a negative control. Full replay completed 2,822,086 checks in 248.763s with empty stderr; all substantive lines match, only timing differs. No probability law, graph sequence, moving-height/global-q model, legal support/J, full DFZ closure, below-cubic proof or counterexample.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "finish": true,
+      "member": "m5",
+      "reason": "Accepted bounded same-base clone/tensor obstruction and adverse quotient control. Checked exact clone recovery and n*w_r degeneracy, information-loss polarity, quotient ranks/collision/tensor profile, linear-pencil Vandermonde exclusion and scalar-only scope. Controls and py_compile passed; output replayed byte-identically. No cross-fiber inequality, legal reservoir, below-cubic proof, full-premise counterexample or Green-37 closure. Primary cohort finished with six scoped acceptances.",
+      "swarm": "smy0d8lw2"
+    },
+    {
+      "accepted": true,
+      "finish": true,
+      "member": "m1",
+      "reason": "Accepted independent non-author shadow audit. Pre-artifact derivation documented; all 12 primary hashes verify; own checks replay byte-identically. Final m2 and corrected m4 logs pass, m3 sharp-SS issue matches lead erratum, m4/m5 correction chronologies preserved. No below-cubic proof, full-premise counterexample, admission or closure.",
+      "swarm": "smy0d98md"
+    }
+  ],
+  "schema": "green37/round-08-lead-verdicts-v1"
+}

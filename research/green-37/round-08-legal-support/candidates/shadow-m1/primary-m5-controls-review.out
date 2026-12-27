@@ -1,0 +1,13 @@
+h=5/3: a,R,a/h,b_old,Delta,delta = [4/3, 8/15, 4/5, 5/6, 2/15, 1/30]
+old w = a-b_old = 1/2 ; target R = 8/15 ; residual = 1/30
+maximum allowed X-to-Y information loss at h=5/3: 2/15
+Y=p*Z_r+q*W_r coefficients verified; W_mu-W_r=(mu-lambda_r)D
+pinned P_l=a+l*d shift: d(A_t)-d(A)=-t/(r-s)
+quotient ranks: [6, 5, 5, 5, 5]
+pair recovery: all 10 pairs have rank 8
+collision sum C_i-Delta: 31/256 = 0.12109375
+tensor-2 ranks: [12, 10, 10, 10, 10]
+tensor-2 pair recovery: all 10 pairs have rank 16
+tensor-2 collision sum: 267/65536 = 0.0040740966796875
+normalized tensor-2 a,b_non-u,b_u,w_non-u: 4/3 5/6 1 1/2
+ALL EXACT CONTROLS PASS (bounded adverse controls, not closure)

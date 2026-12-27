@@ -1,0 +1,10 @@
+46,656-walk genuine chain, normalization and uniform marginals: PASS
+exact uniform A|U law and A,D product factorization: PASS
+uniform outer U|Z prior and all projective/recovery identities: PASS
+exact legal posterior q/N formula (including middle-line support): PASS
+exact posterior collision formula and Renyi-2/Shannon bounds: PASS
+  finite E posterior collision = 0.7222222222222222
+w=H(U|Z,Y), K+J, I(Z;Y)+J, and Z independent W | U: PASS
+sampled exact shift signs and Y,W preservation: PASS
+h=5/3 exact residual algebra: R=8/15, old=1/2, delta=1/30: PASS
+ALL CONTROLS PASS (finite algebra/factorization checks only; no asymptotic closure)

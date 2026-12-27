@@ -1,0 +1,7 @@
+'DavisInterpolation.first_cut_coordinate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.second_cut_coordinate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.second_cut_recovery_on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.graphPoly_eq_of_six_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.graphPoly_injective_of_unique_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.evaluation_injective_on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DavisInterpolation.card_graph_fifth_le_eval_product' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+graph recovery and conditional-information identities: PASS (numerical entropy checks)
+exact projective joint-coordinate identities: PASS
+exact A,D | V factorization: PASS
+exact weighted sumset joint-mass formula: PASS
+exact reverse-fiber support/intersection formula: PASS
+exact saturated-cut deficit algebra: PASS
+h=5/3: a=4/3, R=8/15, b_old=5/6, target b=4/5, delta=1/30
+ALL CONTROLS PASS (local finite chain only; no full-premise asymptotic claim)

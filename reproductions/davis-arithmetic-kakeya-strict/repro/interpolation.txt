@@ -1,0 +1,2 @@
+PASS exact six-evaluation injection: 1024/1024 inputs have distinct output tuples
+Expected unique inputs: 1024; observed unique inputs: 1024

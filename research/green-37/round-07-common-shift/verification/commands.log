@@ -1,0 +1,37 @@
+# Lead-executed verification commands
+
+All commands ran from the project root. No dependencies were installed.
+
+python3 .ultramath/smy0bfqy5/m1/controls.py
+python3 .ultramath/smy0bfqy5/m2/controls.py
+python3 .ultramath/smy0bfqy5/m3/middle_incidence_control.py
+python3 .ultramath/smy0bfqy5/m3/middle_incidence_control.py --shifts 1,2,3,4,5,6,7,8
+python3 .ultramath/smy0bfqy5/m3/middle_incidence_control.py --shifts 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20
+python3 .ultramath/smy0bfqy5/m4/controls.py
+python3 .ultramath/smy0bfqy5/m5/controls.py
+python3 .ultramath/smy0bfqy5/m6/controls.py
+
+Every fresh output was diffed against the corresponding member-supplied output and matched byte-for-byte. m4 was rerun after its source-convention revision.
+
+The exact m5 source was copied to verification/M5AlgebraAudit.lean with these appended commands:
+#print axioms davis_cap_gap
+#print axioms davis_cap_at_cubic
+#print axioms davis_first_cut_gap
+#print axioms common_shift_source_convention
+#print axioms common_shift_opposite_convention
+#print axioms common_shift_preserves_Y
+#print axioms first_cut_affine
+#print axioms second_cut_affine
+#print axioms davis_gap_five_thirds
+
+lean --version
+lean .scratch/green37-r7/M5AlgebraAudit.lean
+
+Observed compiler: Lean 4.37.0. All nine declarations compiled and reported only propext, Classical.choice and Quot.sound. Repository pin: 4.33.1. Compatibility with the pin was not tested.
+
+Original roster gate:
+.research-venv/bin/python results/snakemath-ultramath/adapter_v2.py launch-check --schedule research/green-37/round-07-common-shift/launch/schedule-v1.json --roster research/green-37/round-07-common-shift/launch/roster-v2.json --persisted-plan research/green-37/round-07-common-shift/launch/plan.json --current-plan research/green-37/round-07-common-shift/launch/plan.json --authority research/green-37/round-07-common-shift/authority --log research/green-37/round-07-common-shift/launch/events.jsonl --head research/green-37/round-07-common-shift/launch/head.json
+
+Result: VERIFIED; then verify-log returned events=3. This command ran before the campaign source correction and used the original frozen bytes now archived under issues/01-common-shift-sign/.
+
+Not run: repository-wide tests, canonical Lean transport, SnakeMath normalization/dry-run/apply, admission, release, owner acceptance.

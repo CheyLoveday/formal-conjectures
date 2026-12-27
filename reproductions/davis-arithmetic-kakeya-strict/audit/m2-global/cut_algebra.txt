@@ -1,0 +1,8 @@
+PASS: first-cut boundary and gamma limit
+PASS: second-cut boundary and gamma limit
+PASS: (upper-lower)*(h-1)^2 = -h**3 - 2*h*rho + 4*h + rho - 2
+PASS: b-a/h = -(h**3 - 4*h + 2)/(h*(h - 1))
+PASS: z0(q=2) = 1/(h-1)
+PASS: C(3/2) = -5/8; C(12/7) = 62/343
+PASS: 5h <= 12h-12 exactly when h >= 12/7
+largest cubic root = 1.67513087056665

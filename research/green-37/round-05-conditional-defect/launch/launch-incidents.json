@@ -1,0 +1,98 @@
+[
+  {
+    "schema": "green37/launch-incident-v1",
+    "attempt": "um-30a132a17e3e51f24d4dbe8910e84a3447a5ecc6b764a56d933192ce677c48bf",
+    "role": "shadow",
+    "error": "ultramath_start invoked without explicit members/minutes/member_steps",
+    "requested": {
+      "members": 1,
+      "minutes": 90,
+      "member_steps": 120,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "returned": {
+      "swarm": "smy060c09",
+      "members": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
+      ],
+      "member_steps": 100,
+      "deadline_minutes_from_budget": 1600,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "action": "ultramath_stop called immediately; all eight members stopped; every artifact/evidence item from this cohort is excluded",
+    "disposition": "STOPPED_EXCLUDED",
+    "retry": "Only the exact requested 1-member/90-minute/120-step shadow may be launched after recording this incident; no evidence reuse",
+    "recorded_at_ms": 1798032329128
+  },
+  {
+    "schema": "green37/launch-incident-v1",
+    "attempt": "um-30a132a17e3e51f24d4dbe8910e84a3447a5ecc6b764a56d933192ce677c48bf",
+    "role": "monitor",
+    "error": "ultramath_start invoked without explicit members/minutes/member_steps",
+    "requested": {
+      "members": 1,
+      "minutes": 90,
+      "member_steps": 60,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "returned": {
+      "swarm": "smy061mwf",
+      "members": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
+      ],
+      "member_steps": 100,
+      "deadline_minutes_from_budget": 1600,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "action": "ultramath_stop called immediately; all eight members stopped; every artifact/evidence item from this cohort is excluded",
+    "disposition": "STOPPED_EXCLUDED",
+    "retry": "Only the exact requested 1-member/90-minute/60-step monitor may be launched after recording this incident; no evidence reuse",
+    "recorded_at_ms": 1798032384638
+  },
+  {
+    "schema": "green37/launch-incident-v1",
+    "attempt": "um-30a132a17e3e51f24d4dbe8910e84a3447a5ecc6b764a56d933192ce677c48bf",
+    "role": "monitor",
+    "error": "ultramath_start invoked without explicit members/minutes/member_steps (repeat)",
+    "requested": {
+      "members": 1,
+      "minutes": 90,
+      "member_steps": 60,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "returned": {
+      "swarm": "smy062beo",
+      "members": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
+      ],
+      "member_steps": 100,
+      "deadline_minutes_from_budget": 1600,
+      "model": "moonshotai/kimi-k3.1-pro"
+    },
+    "action": "ultramath_stop called immediately; all eight members stopped; every artifact/evidence item from this cohort is excluded",
+    "disposition": "STOPPED_EXCLUDED",
+    "retry": "Only the exact requested 1-member/90-minute/60-step monitor may be launched after recording this incident; no evidence reuse",
+    "recorded_at_ms": 1798032416341
+  }
+]

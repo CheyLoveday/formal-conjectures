@@ -1,0 +1,18 @@
+R: PASS
+b0 factored: PASS
+delta cubic: PASS
+zstar: PASS
+first-cut equality: PASS
+old lower factored: PASS
+A-fiber exponent defect: PASS
+B-fiber ratio identity and monotonicity: PASS
+h=5/3 constants: a=4/3, R=8/15, z0=3/2, b0=5/6, delta=1/30, zstar=22/15
+old lower bound is nonnegative exactly when h>=1+1/sqrt(3): PASS
+all h=5/3 failures: g_A>=8/5 and rho_B>=13/8: PASS
+sharpest eps=delta profile: g_A=8/5 and rho_B=5/3: PASS
+eps=1/60: x>=59/60, z>=89/60, 0<=K<=1/60
+eps=1/60: g_A=80/49, rho_B>=51/31
+shift sign and Y,W invariance: PASS
+Sat range consequence h>=3/2: PASS
+ALL EXACT ALGEBRA CONTROLS PASS
+No asymptotic graph sequence, counterexample, or proof of the target is computed here.

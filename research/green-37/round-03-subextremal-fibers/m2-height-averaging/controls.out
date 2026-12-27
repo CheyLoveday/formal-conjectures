@@ -1,0 +1,20 @@
+PASS: all exact GF(5) rank and rational-exponent checks
+h=5/3, a=4/3, b=5/6, a/h=4/5, b-a/h=1/30
+normalized entropy ranks (rank/6):
+  |G|=q^10, hence H(A)=10/6
+  H(Y)=10/6, H(A|Y)=8/6
+  H(P_0(A)|Y)=6/6
+  H(P_1(A)|Y)=5/6
+  H(X,D_C)=16/6
+global ranks by slope t: {0: 6, 1: 6, 2: 10, 3: 10, 4: 8}
+conditional ranks by slope t: {0: 6, 1: 5, 2: 8, 3: 8, 4: 6}
+Only slopes 0 and 1 have global projection cap rank 6 (=M).
+No three-line chain, growing-height cap, or source theorem counterexample is claimed.
+R=(): sum(C_r-Delta)=0, off-diagonal union=0
+R=(0,): sum(C_r-Delta)=44/225, off-diagonal union=44/225
+R=(1, 3): sum(C_r-Delta)=8/25, off-diagonal union=8/25
+R=(0, 1, 2, 3, 4): sum(C_r-Delta)=34/45, off-diagonal union=34/45
+scalar N=16, bad=4, average=17/20, excess=1/20, N*excess=4/5
+scalar N=81, bad=9, average=37/45, excess=1/45, N*excess=9/5
+scalar N=256, bad=16, average=13/16, excess=1/80, N*excess=16/5
+PASS: exact collision identities; scalar average control is not a graph realization

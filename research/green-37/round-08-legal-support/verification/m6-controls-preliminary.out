@@ -1,0 +1,18 @@
+h=5/3 R = 8/15
+h=5/3 old_reverse = 1/2
+h=5/3 a = 4/3
+h=5/3 b_old = 5/6
+h=5/3 b_star = 4/5
+h=5/3 delta = 1/30
+h=5/3 g_old = 8/5
+h=5/3 eta_old = 1/15
+h=5/3 z_old = 3/2
+h=5/3 z_star = 22/15
+h=5/3 target: rho_consistent=1/63, rho_small_sum=1/75
+h=5/3 old: rho_consistent=19/105, rho_small_sum=19/125
+h=5/3 target q=2 small-sum overshoot = 1/12
+h=5/3 old-scale q=2 small-sum overshoot = 19/20
+scalar-only target-window point: L=347/210, y=497/300, U=93/56
+P_l=a+l*d shift sign and exact Y,W invariance: PASS
+ALL EXACT SCALAR CONTROLS PASS
+SCOPE: no fresh graph chain, growing-height model, legal-walk bound, or counterexample is constructed

@@ -1,0 +1,12 @@
+PASS: all exact GF(5) rank and rational-exponent checks
+h=5/3, a=4/3, b=5/6, a/h=4/5, b-a/h=1/30
+normalized entropy ranks (rank/6):
+  |G|=q^10, hence H(A)=10/6
+  H(Y)=10/6, H(A|Y)=8/6
+  H(P_0(A)|Y)=6/6
+  H(P_1(A)|Y)=5/6
+  H(X,D_C)=16/6
+global ranks by slope t: {0: 6, 1: 6, 2: 10, 3: 10, 4: 8}
+conditional ranks by slope t: {0: 6, 1: 5, 2: 8, 3: 8, 4: 6}
+Only slopes 0 and 1 have global projection cap rank 6 (=M).
+No three-line chain, growing-height cap, or source theorem counterexample is claimed.

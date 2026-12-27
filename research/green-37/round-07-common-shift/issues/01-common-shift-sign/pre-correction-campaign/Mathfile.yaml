@@ -1,0 +1,49 @@
+schema: snakemath/campaign-v2
+campaign: green37-common-shift-r7
+claims:
+- lane: main
+  claim: green37/common-shift-counting
+  revision: 5506d8f7174cafd37634dcfad32e0644fe9d344bd165fa2f0372d494a80cbd93
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 9000
+  total_seconds: 9000
+members:
+  statement.md:
+    bytes: 2209
+    sha256: 5506d8f7174cafd37634dcfad32e0644fe9d344bd165fa2f0372d494a80cbd93
+  common-shift-brief.txt:
+    bytes: 7438
+    sha256: 6721eab65053bc87f0cf2c41818f4fa5461a1c4f6d065ce24c44cc518da2ddf2
+research:
+  source:
+    owner: project-controlled-green37
+    commit: 34d9e91d29fc68f0e6ac4b782b27b48ed936e4c1
+    path: research/green-37/round-07-common-shift/campaign/statement.md
+    member: statement.md
+    sha256: 5506d8f7174cafd37634dcfad32e0644fe9d344bd165fa2f0372d494a80cbd93
+  allocation:
+    id: green37-common-shift-r7
+    authority_sha256: 689c93268b2ceb4aa7e9764768ff72e77c073588742f55b85e6d15ef53515fbf
+  cards:
+  - id: common-shift-counting
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: legal-walk counting and conditional incidence ensembles
+    preservation: corrected shift signs, exact full-chain hypotheses and quantifier order
+    method: Construct common shift reservoirs, prove middle-line incidence, and close the weighted legal-walk count with independent shadow review.
+    inputs:
+    - 5506d8f7174cafd37634dcfad32e0644fe9d344bd165fa2f0372d494a80cbd93
+    conclusions:
+    - main
+    adverse: Sign errors, discarded outer caps, absent q-maximality, local-only models, or merely citing a counting criterion are not closure.
+    stop: Stop after 9000 seconds or after a checked proof/counterexample and independent shadow review.
+    reentry: Resume the same attempt only after roster/current-state reconciliation; do not duplicate it.
+    return_contract: Exact proof of the legal-walk counting bound or an exact full-premise counterexample with witness checks.
+    seconds: 9000
+    parent: null

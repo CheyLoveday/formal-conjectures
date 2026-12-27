@@ -1,0 +1,8 @@
+p=7: N=p^3=343, |G|=p^5=16807, h=5/3
+directions=16807; |P0(G)|=|P1(G)|=343; |P2(G)|=16807
+q=1.993197278912 = 2-1/(3p^2); y=1.666666666667; a_y=1.333333333333
+H(X,D)=2.659863945578; b_u=0.993197278912; w_2=0.0
+target (1-1/h)a_y=0.533333333333; defect=0.533333333333
+for every lambda: (5-p^-2)/3 <= H(D+lambda X) <= 5/3 (normalized)
+PASS: exact multiplicities, direction uniqueness, P2 recovery, Y uniformity, AY recovery
+LOCAL TWO-CAP CONTROL ONLY: P2 is injective, so growing-height availability fails.

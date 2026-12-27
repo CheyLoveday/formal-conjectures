@@ -1,0 +1,4 @@
+PASS exact XOR control: I(Z;D)=0 but I(Z;D|Y)=1 bit
+PASS identity: I(Z;X|D)-I(Z;Y)=1 bit
+SCOPE: adverse scalar control only; no graph, outer caps, q-maximality,
+       moving heights, direction uniqueness, or full recovery model

@@ -1,0 +1,56 @@
+schema: snakemath/campaign-v2
+campaign: green37-legal-support-r8
+claims:
+- lane: main
+  claim: green37/legal-support-below-cubic
+  revision: 5eeaeab6c665591b3553e2c80241837ebccfe418281d62dc8c760b168dc80ac7
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 9000
+  total_seconds: 9000
+members:
+  statement.md:
+    bytes: 4912
+    sha256: 5eeaeab6c665591b3553e2c80241837ebccfe418281d62dc8c760b168dc80ac7
+  research-notes.md:
+    bytes: 3271
+    sha256: 212a88acd2d81d2d03ce52a3636fe0921cb39af3739e3bfbd37a5d0081757f73
+research:
+  source:
+    owner: project-controlled-green37
+    commit: 34d9e91d29fc68f0e6ac4b782b27b48ed936e4c1
+    path: research/green-37/round-08-legal-support/campaign/statement.md
+    member: statement.md
+    sha256: 5eeaeab6c665591b3553e2c80241837ebccfe418281d62dc8c760b168dc80ac7
+  allocation:
+    id: green37-legal-support-r8
+    authority_sha256: 3507e2cf66d6ff36b4ffd6fb5bd0c0aeacc87aba9789442d64396be4be5ca0fb
+  cards:
+  - id: legal-support-below-cubic
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: conditional independent-sum fibers and legal-support ensembles
+    preservation: below-cubic quantifiers, corrected shift signs, full-chain premises
+      and genuine posterior law
+    method: Construct a same-Y/same-J surviving legal-support reservoir or prove an
+      equivalent joint cap/cross-information bound; independently falsify all shortcuts.
+    inputs:
+    - 5eeaeab6c665591b3553e2c80241837ebccfe418281d62dc8c760b168dc80ac7
+    - 212a88acd2d81d2d03ce52a3636fe0921cb39af3739e3bfbd37a5d0081757f73
+    conclusions:
+    - main
+    adverse: Saturated endpoint-only proofs, discarded global premises, outer-only
+      shifts, unguarded entropy BSG use, and restated criteria are not closure.
+    stop: Stop after 9000 seconds or after a checked below-cubic proof/counterexample
+      and independent shadow review.
+    reentry: Do not duplicate an active attempt; resume only after current roster
+      and authority reconciliation.
+    return_contract: Uniform below-cubic proof reaching R(h), or an exact full-premise
+      counterexample with premise checks and an explicit residual otherwise.
+    seconds: 9000
+    parent: null

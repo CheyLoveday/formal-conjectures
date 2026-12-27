@@ -1,0 +1,17 @@
+import Paper.DavisCuts
+import Paper.DavisInterpolation
+
+#print axioms Davis.saturation
+#print axioms Davis.no_endpoint_under_finite_premises
+#print axioms Davis.root_lt_twelve_sevenths
+#print axioms Davis.fiberExponent_eq_div_of_cubic
+#print axioms Davis.xs_eq_one_at_endpoint
+#print axioms Davis.last_cut_upper_at_endpoint
+
+#print axioms DavisInterpolation.first_cut_coordinate_identity
+#print axioms DavisInterpolation.second_cut_coordinate_identity
+#print axioms DavisInterpolation.second_cut_recovery_on_graph
+#print axioms DavisInterpolation.graphPoly_eq_of_six_eval
+#print axioms DavisInterpolation.graphPoly_injective_of_unique_directions
+#print axioms DavisInterpolation.evaluation_injective_on_graph
+#print axioms DavisInterpolation.card_graph_fifth_le_eval_product

@@ -1,0 +1,7 @@
+PASS: independently enumerated 46656 legal walks; genuine law sums to 1
+PASS: source posterior equals genuine chain law exactly on every (Z,W,J) atom
+REASON: every B has constant degree product 216
+BIN COVERAGE: deg_s values=[72], deg_v values=[3], J values=[(6, 1)]
+LIMIT: one degree product and one bin pair; within-stratum ratio is 1, not a varying-weight test
+PASS: recomputed E log L=0.385081766977679, H(Xi|Z,W)=0.385081766977679
+SCOPE: finite identity control only; no q-maximality/caps/height premises tested

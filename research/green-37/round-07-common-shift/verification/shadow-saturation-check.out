@@ -1,0 +1,6 @@
+PASS: second-cut upper bound and q=2 z0 identities are exact
+PASS: b_old-a/h=delta=-F/(h(h-1)); cubic gives exact margin
+PASS: 1-R=(2h-1)(2-h)/h and h=5/3 deficit is 1/30
+PASS: excluded r=u falls short by R-w_u=(2-h)/h
+PASS: cubic root alpha=1.675130870566646; sampled below-cubic deficits positive
+SCOPE: scalar algebra only; no finite model or below-cubic counterexample

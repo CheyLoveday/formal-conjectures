@@ -1,0 +1,9 @@
+PASS exact symbolic budgets, feasibility identities, and h=5/3 values
+h=5/3: R=8/15, Delta=2/15, Q0=9/5, Qstar=29/15
+       at Q=2: kappa>=1/6, direct f>=1/3, mixing residual=1/5
+PASS exact genuine-chain support, recoveries, and A,D | V factorization
+PASS numerical entropy bookkeeping E=s+f, w=H(V|Z,Y)+f,
+     and s>=max(H(X|Z,V),H(D|Z,V)) for r=1,-1
+LIMIT: finite chain only; no Sat(h), growing-height, q-supremum,
+       asymptotic reservoir, or full-premise counterexample is claimed.
+ALL CONTROLS PASS

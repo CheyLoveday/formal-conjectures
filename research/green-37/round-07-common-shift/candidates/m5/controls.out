@@ -1,0 +1,16 @@
+saturation/second-cut/below-cubic scalar algebra: PASS
+excluded r=u endpoint defect (2-h)/h: PASS
+first/second projective identities: PASS
+common shift: interpolation, Y and W invariance: PASS
+direction sign: minus for P_l=a+l*d; plus for P_l=a-l*d: PASS
+genuine chain law: PASS (217 lines, 46945 legal tuples)
+P_0 degrees: [72, 73] P_1 degrees: [1, 3]
+legal reconstruction and exact output-fiber masses: PASS
+degree strata: nontrivial = 12960 varying-weight = 12960 maximum weight ratio = 1.0138888888888888
+genuine E log L = 0.38068180486536524
+H(Xi|Z,W) = 0.3806687439353422 ; bounds = (-1.0056125562545253, 4.539564888225037)
+genuine dyadic entropy inequalities: PASS
+a_y=b_r+w_r and H(Xi|Z,W)=w_r: PASS
+b_u=H(D|Y)=H(X|Y), w_r=H(D|Z,Y): PASS
+distinct-projection collision budget on all finite (Y,j) fibers: PASS
+ALL CONTROLS PASS; finite computations are not an asymptotic proof

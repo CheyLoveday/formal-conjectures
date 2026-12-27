@@ -1,0 +1,23 @@
+PASS cubic(1.675)<0
+PASS cubic(1.676)>0
+PASS cubic is increasing on [1.675,1.676]
+PASS b identity modulo cubic
+PASS A0<12
+PASS B1>6
+PASS 0.80<b<0.81
+PASS f coefficient in (B) is <4
+PASS 4*alpha<7
+PASS rho<=3e follows from displayed crude bounds
+PASS second-cut identity modulo cubic
+PASS b_*<=0.81
+PASS inner deficit factor <30
+PASS sumset excess <0.043
+  exact excess upper bound = 316758251/7500000000 = 0.0422344334667
+PASS U lower-loss budget <34 tau
+PASS telescoping range
+PASS one-step amplification <10^3920
+PASS sixth input condition: 30*200^1699*10^6 < 10^4400
+PASS post-sixth deficit would fail another input condition
+PASS final strict interpolation margin >0
+  final margin lower bound = 1/100 - 5/10^480
+FAIL BSG walk exponent -- AssertionError in initial control: `(1-2)+2*(1-4)` was compared with `-10`; at kappa=tau=1 the identity `3*kappa-10*tau` evaluates to `-7`. This was a checker-encoding error, not a source failure. Corrected in quantitative_controls.py and rerun in controls.out.

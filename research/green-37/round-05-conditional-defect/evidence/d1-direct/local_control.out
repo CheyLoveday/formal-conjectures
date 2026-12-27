@@ -1,0 +1,8 @@
+scalar identities: PASS
+h=5/3, a=4/3, b=5/6, a/h=4/5, b-a/h=1/30
+linear ranks: PASS; |G|=2^10, outer projections=2^6, inner=(2^8;2^6,2^5)
+joint law: PASS; |J|=2^18, A and Y uniform, X=P0(A) independent of Y
+all conditional fibers: PASS; size=2^8, P0=2^6, P1=2^5
+dense-relation law (6) at p=2: PASS; Lambda=Y-X uniform and independent of X
+normalized entropy identities: PASS
+LOCAL MODEL ONLY: no growing-height/all-available-r or full B-chain claim

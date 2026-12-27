@@ -1,0 +1,4 @@
+PASS: 1002 exact-rational common-shift cases
+PASS: plus d(A) for P_l=a-l*d; minus d(A) for strict.md P_l=a+l*d
+PASS: minus d(C), fixed Z_r/W_r, exact Y and projective recovery
+PASS: inconsistent signs fail for nonzero t; isolated d(A) typo is Y-silent

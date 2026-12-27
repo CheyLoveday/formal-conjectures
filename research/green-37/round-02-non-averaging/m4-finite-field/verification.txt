@@ -1,0 +1,26 @@
+dimension-count controls: passed
+root-threshold countermodels: passed
+top-homogeneous countermodels: passed
+p= 3: explicit 2-AP cover size= 5, endpoint lower=3.372
+p= 5: explicit 2-AP cover size= 9, endpoint lower=5.424
+p= 7: explicit 2-AP cover size=13, endpoint lower=7.446
+p=11: explicit 2-AP cover size=21, endpoint lower=11.466
+p=13: explicit 2-AP cover size=25, endpoint lower=13.471
+p=17: explicit 2-AP cover size=33, endpoint lower=17.478
+p=19: explicit 2-AP cover size=37, endpoint lower=19.480
+p=23: explicit 2-AP cover size=45, endpoint lower=23.484
+p=29: explicit 2-AP cover size=57, endpoint lower=29.487
+p=31: explicit 2-AP cover size=61, endpoint lower=31.488
+difference-basis controls: passed
+n=1, k=2: ratio/k^n at m=10,100,1000 = [1.0, 1.0, 1.0]
+n=2, k=2: ratio/k^n at m=10,100,1000 = [0.9545454545454546, 0.995049504950495, 0.9995004995004995]
+n=2, k=5: ratio/k^n at m=10,100,1000 = [0.9272727272727274, 0.9920792079207921, 0.9992007992007992]
+n=4, k=3: ratio/k^n at m=10,100,1000 = [0.7065527065527066, 0.9613765678871333, 0.9960141752608663]
+diagonal n=3,k=10: log binomial/log p=2.249317
+diagonal n=3,k=100: log binomial/log p=2.611742
+diagonal n=3,k=1000: log binomial/log p=2.740654
+asymptotic controls: passed
+base-p carry obstruction control: passed
+alpha = 1.675130870566646070889622
+1/alpha = 0.5969682832373152241280423
+tail residual 1-1/alpha = 0.4030317167626847758719577

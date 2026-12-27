@@ -1,0 +1,13 @@
+ordered disjoint tuples 166824 premise counts [3730, 35218, 10144, 10144, 35218]
+negative conditional-Ingleton instances 9
+(1, [64, 16, 128, 2], -1)
+(1, [64, 16, 128, 6], -1)
+(1, [16, 64, 128, 2], -1)
+(2, [16, 64, 128, 2], -1)
+(4, [16, 64, 128, 2], -1)
+(1, [16, 64, 128, 6], -1)
+(2, [16, 64, 128, 6], -1)
+(4, [64, 16, 2, 128], -1)
+(4, [64, 16, 6, 128], -1)
+NOTE: zero CIs in the certificate can be accidental; only CI consequences
+proved from the genuine chain may be used in the polytope obstruction.

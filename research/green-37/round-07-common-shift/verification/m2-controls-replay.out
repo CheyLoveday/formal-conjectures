@@ -1,0 +1,8 @@
+PASS roster bounds: H=1..40; |R(H)|<=2H^2+1
+PASS lambda height bound: 1000 exact rational tuples
+PASS exact first-cut, second-cut, and common-shift Y identities
+PASS cubic deficit and saturation sandwich algebra
+PASS weighted collision sum=32/225<=1; unweighted pair sum=3
+PASS dyadic bins: 25 strata on 289 candidates
+PASS scalar average-to-uniform control (not a graph/chain model)
+SCOPE: finite/symbolic controls only; no asymptotic premise or full-premise countermodel checked

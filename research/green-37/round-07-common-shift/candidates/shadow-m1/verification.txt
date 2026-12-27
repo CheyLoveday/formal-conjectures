@@ -1,0 +1,136 @@
+Green 37 shadow verification
+UTC: 2026-12-23T16:30:09Z
+Member directory: .ultramath/smy0big2u/m1/
+
+== Own runnable checks ==
+$ python3 shift_check.py
+PASS: 1002 exact-rational common-shift cases
+PASS: plus d(A) for P_l=a-l*d; minus d(A) for strict.md P_l=a+l*d
+PASS: minus d(C), fixed Z_r/W_r, exact Y and projective recovery
+PASS: inconsistent signs fail for nonzero t; isolated d(A) typo is Y-silent
+
+$ python3 saturation_check.py
+PASS: second-cut upper bound and q=2 z0 identities are exact
+PASS: b_old-a/h=delta=-F/(h(h-1)); cubic gives exact margin
+PASS: 1-R=(2h-1)(2-h)/h and h=5/3 deficit is 1/30
+PASS: excluded r=u falls short by R-w_u=(2-h)/h
+PASS: cubic root alpha=1.675130870566646; sampled below-cubic deficits positive
+SCOPE: scalar algebra only; no finite model or below-cubic counterexample
+
+$ python3 entropy_countercontrol.py
+PASS exact XOR control: I(Z;D)=0 but I(Z;D|Y)=1 bit
+PASS identity: I(Z;X|D)-I(Z;Y)=1 bit
+SCOPE: adverse scalar control only; no graph, outer caps, q-maximality,
+       moving heights, direction uniqueness, or full recovery model
+
+$ python3 round06_control_audit.py
+PASS: independently enumerated 46656 legal walks; genuine law sums to 1
+PASS: source posterior equals genuine chain law exactly on every (Z,W,J) atom
+REASON: every B has constant degree product 216
+BIN COVERAGE: deg_s values=[72], deg_v values=[3], J values=[(6, 1)]
+LIMIT: one degree product and one bin pair; within-stratum ratio is 1, not a varying-weight test
+PASS: recomputed E log L=0.385081766977679, H(Xi|Z,W)=0.385081766977679
+SCOPE: finite identity control only; no q-maximality/caps/height premises tested
+
+== Independent primary reruns from member-owned copies ==
+m1: reviewed source and executed copy are identical (controls.py)
+m2: reviewed source and executed copy are identical (controls.py)
+m3: reviewed source and executed copy are identical (middle_incidence_control.py)
+m4: reviewed source and executed copy are identical (controls.py)
+m5: reviewed source and executed copy are identical (controls.py)
+m6: reviewed source and executed copy are identical (controls.py)
+
+-- m1 rerun output --
+symbolic shift, Y/W, projective, saturation, cubic, and margin identities: PASS
+original walk: ((3, 5), (3, 2), (-3, 4))
+shifted walk: ((7, 3), (7, 2/3), (3, 2))
+common (Z,W,Y): (13, 11, 12)
+A_t,C_t viable but B_t absent in G_missing; completed in G_full: PASS
+legal candidates, common dyadic bin, and genuine chain posterior weights: PASS
+fixed-Y legal A-support and sample distinct-projection collision budget: PASS
+ALL EXACT CONTROLS PASS
+
+-- m2 rerun output --
+PASS roster bounds: H=1..40; |R(H)|<=2H^2+1
+PASS lambda height bound: 1000 exact rational tuples
+PASS exact first-cut, second-cut, and common-shift Y identities
+PASS cubic deficit and saturation sandwich algebra
+PASS weighted collision sum=32/225<=1; unweighted pair sum=3
+PASS dyadic bins: 25 strata on 289 candidates
+PASS scalar average-to-uniform control (not a graph/chain model)
+SCOPE: finite/symbolic controls only; no asymptotic premise or full-premise countermodel checked
+
+-- m3 rerun output --
+sign control: A=(3,5), r=2, s=0, t=4 -> A_t=(7,3)
+PASS: d(A_t)=d(A)-t/(r-s)=3; the mandated plus value 7 is false
+PASS: interpolation at six parameters and exact Y,W invariance
+
+middle family: T={1, 2}
+alpha=10, gamma=20, |G|=7, legal chains=24
+observations: Y=40, Z=30, W=60, lambda=3
+PASS: directions unique; genuine chain weights normalized; A,B,C marginals uniform
+t=1: A_t=(Fraction(1, 1), Fraction(29, 3)) in G, C_t=(Fraction(0, 1), Fraction(59, 3)) in G, B_t=(Fraction(1, 1), Fraction(56, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=2: A_t=(Fraction(2, 1), Fraction(28, 3)) in G, C_t=(Fraction(0, 1), Fraction(58, 3)) in G, B_t=(Fraction(2, 1), Fraction(52, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+PASS: all 2 prescribed nonzero shifts are outer-viable and middle-failing
+SCOPE: finite adverse control only; q-maximality, outer caps, moving-height uniformity,
+       asymptotic slope-roster growth and positive-exponent reservoirs are not modeled.
+
+-- m3 eight-shift tail --
+PASS: directions unique; genuine chain weights normalized; A,B,C marginals uniform
+t=1: A_t=(Fraction(1, 1), Fraction(29, 3)) in G, C_t=(Fraction(0, 1), Fraction(59, 3)) in G, B_t=(Fraction(1, 1), Fraction(56, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=2: A_t=(Fraction(2, 1), Fraction(28, 3)) in G, C_t=(Fraction(0, 1), Fraction(58, 3)) in G, B_t=(Fraction(2, 1), Fraction(52, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=3: A_t=(Fraction(3, 1), Fraction(9, 1)) in G, C_t=(Fraction(0, 1), Fraction(19, 1)) in G, B_t=(Fraction(3, 1), Fraction(16, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=4: A_t=(Fraction(4, 1), Fraction(26, 3)) in G, C_t=(Fraction(0, 1), Fraction(56, 3)) in G, B_t=(Fraction(4, 1), Fraction(44, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=5: A_t=(Fraction(5, 1), Fraction(25, 3)) in G, C_t=(Fraction(0, 1), Fraction(55, 3)) in G, B_t=(Fraction(5, 1), Fraction(40, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=6: A_t=(Fraction(6, 1), Fraction(8, 1)) in G, C_t=(Fraction(0, 1), Fraction(18, 1)) in G, B_t=(Fraction(6, 1), Fraction(12, 1)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=7: A_t=(Fraction(7, 1), Fraction(23, 3)) in G, C_t=(Fraction(0, 1), Fraction(53, 3)) in G, B_t=(Fraction(7, 1), Fraction(32, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+t=8: A_t=(Fraction(8, 1), Fraction(22, 3)) in G, C_t=(Fraction(0, 1), Fraction(52, 3)) in G, B_t=(Fraction(8, 1), Fraction(28, 3)) NOT in G; Y,Z,W fixed; A_t not in S_Y
+PASS: all 8 prescribed nonzero shifts are outer-viable and middle-failing
+SCOPE: finite adverse control only; q-maximality, outer caps, moving-height uniformity,
+       asymptotic slope-roster growth and positive-exponent reservoirs are not modeled.
+
+-- m4 rerun output --
+source shift/interpolation/Y controls: PASS (P_l=a+l*d, d_t=d-t/(r-s))
+optional opposite-convention algebraic sign check: PASS
+scalar exponent/cubic/deficit controls: PASS
+A-fiber expectation/reconstruction control: PASS
+  fiber sizes: [1, 2, 2] ; E log n = 0.5545177444479562
+weighted distinct-projection collision control: PASS
+  diagonal collision = 11/45 ; retained off-diagonal mass = 58/225
+height-roster upper-bound control: PASS (T=1,...,8)
+ALL FINITE CONTROLS PASS
+
+-- m5 rerun output --
+saturation/second-cut/below-cubic scalar algebra: PASS
+excluded r=u endpoint defect (2-h)/h: PASS
+first/second projective identities: PASS
+common shift: interpolation, Y and W invariance: PASS
+direction sign: minus for P_l=a+l*d; plus for P_l=a-l*d: PASS
+genuine chain law: PASS (217 lines, 46945 legal tuples)
+P_0 degrees: [72, 73] P_1 degrees: [1, 3]
+legal reconstruction and exact output-fiber masses: PASS
+degree strata: nontrivial = 12960 varying-weight = 12960 maximum weight ratio = 1.0138888888888888
+genuine E log L = 0.38068180486536524
+H(Xi|Z,W) = 0.3806687439353422 ; bounds = (-1.0056125562545253, 4.539564888225037)
+genuine dyadic entropy inequalities: PASS
+a_y=b_r+w_r and H(Xi|Z,W)=w_r: PASS
+b_u=H(D|Y)=H(X|Y), w_r=H(D|Z,Y): PASS
+distinct-projection collision budget on all finite (Y,j) fibers: PASS
+ALL CONTROLS PASS; finite computations are not an asymptotic proof
+
+-- m6 rerun output --
+projective Y identity and interpolation: PASS
+projection interpolation in both sign conventions: PASS
+exact shifted Y and W invariance: PASS
+old-cap deficit delta=-F/(h(h-1)): PASS
+reservoir exponents and positive margin formulas: PASS
+h=5/3 exact profile: a=4/3, b=5/6, ell=8/15, delta=1/30, Delta=2/15
+cubic endpoint numerical cross-check: 1.67513087056665 delta=0
+ALL EXACT SCALAR/PROJECTIVE CONTROLS PASS
+NOT CHECKED: asymptotic graph entropy, below-cubic reservoir existence, full countermodel
+
+-- m5 Algebra.lean --
+$ lean .scratch/primary_m5/Algebra.lean
+PASS: Lean exited 0 (scalar/affine identities only)
+
+BOUNDARY: no asymptotic Lean formalization and no repository-wide tests.

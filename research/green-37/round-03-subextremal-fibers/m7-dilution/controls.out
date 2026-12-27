@@ -1,0 +1,7 @@
+All exact algebra assertions passed.
+alpha = 1.67513087056664607
+P upper root = 1.68989794855663562
+2(a-1)-b at alpha = -0.105539951258785268
+Q_1 middle root = 1.64853527218163731
+Scalar error countermodel: eta=t^(1/k), fixed-k convergence but never eta=o(t), k>=1.
+No graph/distribution realization or structure-stability proof is claimed.

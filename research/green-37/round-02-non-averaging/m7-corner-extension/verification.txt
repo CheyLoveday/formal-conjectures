@@ -1,0 +1,8 @@
+alpha = 1.675130870566646070889621798150060480808
+f_n-f_3 = -(beta - 1)*(n - 3)*(beta**2 - 4*beta + 2)/((beta**2 + 3*beta - 2)*(beta**2 + beta*n - n + 1))
+fixed-point residual P_n(alpha) = (n-3)*(alpha-1)*(alpha-2), where P_n=beta^3+(n-3)*beta^2+(5-3*n)*beta+2*n-4
+pendant, multiplicity omitted: f(alpha) = 1.60507852233998764253377307889; f(alpha)-alpha = -0.0700523482266584283558487192600
+pendant, multiplicity included: f(alpha) = 1.67513087056664607088962179815; f(alpha)-alpha = 1.55575381946528542678601601345E-61
+(6,7), multiplicity omitted: f(alpha) = 1.67294890973329980646444529816; f(alpha)-alpha = -0.00218196083334626442517649999038
+(6,7), multiplicity included: f(alpha) = 1.73621073605263776560927306824; f(alpha)-alpha = 0.0610798654859916947196512700918
+All symbolic identities and signed adverse controls passed.

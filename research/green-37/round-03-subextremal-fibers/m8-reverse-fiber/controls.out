@@ -1,0 +1,10 @@
+scalar controls: PASS
+  (L,y,U)= (3/2, 5/2, 3)  (a,bhat,a/h,bu,k)= (1/2, 1/2, 1/3, 0, 1/2)
+  refined residual= -3/8 ; necessary y-cap for (A)= 9/4
+graph-chain control N=2: PASS (8 lines, 64 chain samples)
+  exponents (a,b_u,k,b_r for r!=1)=(1/2,0,1/2,1/2); target a/h=1/3
+  chosen Q=2, unrestricted other Q=5/2; |P_2(G)|=N^3>M=N^2 (global premises deliberately fail)
+graph-chain control N=3: PASS (27 lines, 729 chain samples)
+  exponents (a,b_u,k,b_r for r!=1)=(1/2,0,1/2,1/2); target a/h=1/3
+  chosen Q=2, unrestricted other Q=5/2; |P_2(G)|=N^3>M=N^2 (global premises deliberately fail)
+ALL CONTROLS PASS

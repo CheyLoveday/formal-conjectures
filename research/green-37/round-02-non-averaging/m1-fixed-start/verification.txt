@@ -1,0 +1,19 @@
+k=2 t=2 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=2 t=3 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=2 t=5 |T|=1 |U|=1 ratio=1.000000 box_bound=1.000000 B=1
+k=3 t=2 |T|=2 |U|=3 ratio=1.500000 box_bound=1.500000 B=4
+k=3 t=3 |T|=3 |U|=4 ratio=1.333333 box_bound=1.333333 B=8
+k=3 t=5 |T|=5 |U|=6 ratio=1.200000 box_bound=1.200000 B=32
+k=4 t=2 |T|=4 |U|=8 ratio=2.000000 box_bound=2.250000 B=36
+k=4 t=3 |T|=9 |U|=15 ratio=1.666667 box_bound=1.777778 B=216
+k=4 t=5 |T|=25 |U|=35 ratio=1.400000 box_bound=1.440000 B=7776
+k=5 t=2 |T|=4 |U|=10 ratio=2.500000 box_bound=3.000000 B=72
+k=5 t=3 |T|=9 |U|=18 ratio=2.000000 box_bound=2.222222 B=432
+k=5 t=5 |T|=25 |U|=40 ratio=1.600000 box_bound=1.680000 B=15552
+k=8 t=2 |T|=16 |U|=60 ratio=3.750000 box_bound=6.750000 B=88200
+k=8 t=3 |T|=81 |U|=225 ratio=2.777778 box_bound=3.950617 B=18522000
+k=8 t=5 |T|=625 |U|=1275 ratio=2.040000 box_bound=2.419200 B=816820200000
+amplified k=3 t=4 R=3: |D|=12 |W|/|D|=1.250000, B=16, Q=34; AP checks passed
+amplified k=4 t=3 R=3: |D|=27 |W|/|D|=1.666667, B=216, Q=434; AP checks passed
+amplified k=5 t=3 R=2: |D|=18 |W|/|D|=2.000000, B=432, Q=866; AP checks passed
+amplified k=8 t=2 R=2: |D|=32 |W|/|D|=3.750000, B=88200, Q=176402; AP checks passed

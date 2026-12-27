@@ -1,0 +1,19 @@
+=== linear finite-field controls ===
+sharp diagonal construction checked exactly modulo 2
+sharp diagonal construction checked exactly modulo 3
+sharp diagonal construction checked exactly modulo 5
+sharp diagonal construction checked exactly modulo 7
+sharp diagonal construction checked exactly modulo 11
+sharp diagonal construction checked exactly modulo 13
+1000 random linear models checked for each output normalization modulo 2
+1000 random linear models checked for each output normalization modulo 3
+1000 random linear models checked for each output normalization modulo 5
+1000 random linear models checked for each output normalization modulo 7
+nonlinear triangle: h0=0.636514168294813, ratio=1.725982457878719, excess_over_3/2=0.225982457878719
+=== rational fixed-gadget controls ===
+base triangle and explicit two-slope transformations checked with exact rational supports
+q=2, u=1: exact-support ratio=1.725982457879, guaranteed>=1.725982457879, orbit_upper=2.000000000000
+q=3, u=2: exact-support ratio=1.266319563349, guaranteed>=1.266319563349, orbit_upper=1.725982457879
+q=4, u=2: exact-support ratio=1.266319563349, guaranteed>=1.266319563349, orbit_upper=1.460845420618
+q=6, u=3: exact-support ratio=1.163070121085, guaranteed>=1.163070121085, orbit_upper=1.266319563349
+triangle constants: S=1.098612288668110, delta=0.462098120373297, sharp_q3=1.725982457878719

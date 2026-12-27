@@ -1,0 +1,163 @@
+{
+  "candidates": [
+    {
+      "artifacts": [
+        {
+          "bytes": 442,
+          "path": "controls.out",
+          "sha256": "b9691c6297f42af50be629bf9b5ba104610ff8d811c92ea6c38cbe137b230e95"
+        },
+        {
+          "bytes": 7360,
+          "path": "controls.py",
+          "sha256": "fdeff1569b83f7ac979d2ac1f5870a0f74d54544eef9cce7cad70e626b25dc3f"
+        },
+        {
+          "bytes": 14860,
+          "path": "proof.md",
+          "sha256": "f7088c5aaff72e4596294243d7691b63f8167fddfefb16770e99800d3ffd3644"
+        },
+        {
+          "bytes": 2030,
+          "path": "report.md",
+          "sha256": "60347238348f1fa6caf6ecc5cb9ca2f88492cb84e401769f0018c71181971ae7"
+        },
+        {
+          "bytes": 6919,
+          "path": "reservoir.md",
+          "sha256": "8fd4f1dc2cc6dc32240ddc8fa335b624ab582d235ff465fa2a9caa7e379f37ad"
+        }
+      ],
+      "member": "m1",
+      "source_root": ".ultramath/smy0bfqy5/m1"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 481,
+          "path": "controls.out",
+          "sha256": "ca092763ee145f64260d21773be407e7afe673360c4381f566b7e19503122330"
+        },
+        {
+          "bytes": 5355,
+          "path": "controls.py",
+          "sha256": "f2b0addcf15c258aa139ce97388c9e89bff5c1783c7845687c0bd62a911943e8"
+        },
+        {
+          "bytes": 15884,
+          "path": "height_roster.md",
+          "sha256": "9640c81ac57db659aa70eab7b27e1eee0582b484917df242381d6207000f17a3"
+        }
+      ],
+      "member": "m2",
+      "source_root": ".ultramath/smy0bfqy5/m2"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 12760,
+          "path": "middle_incidence.md",
+          "sha256": "73218de869d8a96e7d943fc1994eaf74193145566fcfe8f52611b237750a97cd"
+        },
+        {
+          "bytes": 957,
+          "path": "middle_incidence_control.out",
+          "sha256": "e222ff6ab67070a7591ec31207667b262176863a749b459959fe202063bb6953"
+        },
+        {
+          "bytes": 6306,
+          "path": "middle_incidence_control.py",
+          "sha256": "5b0feb78b174f4d1038de33e8db9623ab4b69f0340155055ae694fc1a054b372"
+        },
+        {
+          "bytes": 4083,
+          "path": "middle_incidence_control_20.out",
+          "sha256": "8e91517998c6ec8cdaf0ad512a37dea19242b30cda830e1e4d5eda5ac2371e97"
+        },
+        {
+          "bytes": 1989,
+          "path": "middle_incidence_control_8.out",
+          "sha256": "3b71a34fae6c0b92cd8709448c95272c50d79ce4d9f97efa7afb82ae876ce325"
+        }
+      ],
+      "member": "m3",
+      "source_root": ".ultramath/smy0bfqy5/m3"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 6877,
+          "path": "controls.py",
+          "sha256": "e52b7af084b13e16ec290396327f353c8c294ab15ab765f8d5d0060cbc91e9c9"
+        },
+        {
+          "bytes": 13389,
+          "path": "proof.md",
+          "sha256": "63a708a08fa77392a01b02e8b2c58df61e267eea14745a1ab5191d4210d8ab4e"
+        },
+        {
+          "bytes": 474,
+          "path": "verification.txt",
+          "sha256": "fb5f4dc6de4faabfffb94f132d4de097947a52ab82771ac8ed16cf41b72aaf0e"
+        }
+      ],
+      "member": "m4",
+      "source_root": ".ultramath/smy0bfqy5/m4"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 2646,
+          "path": "Algebra.lean",
+          "sha256": "94cf09db9a32fda55e0d5778a92b9b8fdd29197bf1da308776f30bf8de4ff51e"
+        },
+        {
+          "bytes": 883,
+          "path": "controls.out",
+          "sha256": "5284b521210b6399b0c55089421a1d0f2364fd395049ea29f90d6ad24a712666"
+        },
+        {
+          "bytes": 11176,
+          "path": "controls.py",
+          "sha256": "4ac0cda1af63046207d7da728b88f23331286c7c5a04f5f86ebd63bf2410abf1"
+        },
+        {
+          "bytes": 37,
+          "path": "lean.out",
+          "sha256": "d43f22c1f9ff808c477d5cd5617d65665f2d124f28028e1c0f43a1b3da9ed6ac"
+        },
+        {
+          "bytes": 15301,
+          "path": "report.md",
+          "sha256": "95c934c9280ef7e4897d2352adfc6489c45f9108d6ad4d809af44954365e7a9e"
+        }
+      ],
+      "member": "m5",
+      "source_root": ".ultramath/smy0bfqy5/m5"
+    },
+    {
+      "artifacts": [
+        {
+          "bytes": 499,
+          "path": "controls.out",
+          "sha256": "b7b56341a22388623633f6a64e2617c38e2030dfec8917b2d7eb65ae25e0d694"
+        },
+        {
+          "bytes": 3669,
+          "path": "controls.py",
+          "sha256": "d195ba5e86481fd320f22715b62a99eedb2e02b2b6ee1964278c4627674116f0"
+        },
+        {
+          "bytes": 12253,
+          "path": "direct_entropy.md",
+          "sha256": "3505c7aa627de6982443594a5bf90b4af52356ce4c36e306526265c12b97179f"
+        }
+      ],
+      "member": "m6",
+      "source_root": ".ultramath/smy0bfqy5/m6"
+    }
+  ],
+  "model": "moonshotai/kimi-k3.1-pro",
+  "schema": "green37/round-07-candidate-copies-v1",
+  "swarm": "smy0bfqy5"
+}

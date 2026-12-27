@@ -1,0 +1,5 @@
+PASS: first-cut identity, second-cut identity, z0 substitution,
+      second-cut upper expression, saturation residual, and hb-a cubic identity.
+saturation residual times (h-1)^2 = h**3 + 2*h*rho - 4*h - rho + 2
+hb-a = -(h**3 - 4*h + 2)/(h - 1)
+cubic(12/7) = 62/343

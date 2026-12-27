@@ -1,0 +1,8 @@
+symbolic shift, Y/W, projective, saturation, cubic, and margin identities: PASS
+original walk: ((3, 5), (3, 2), (-3, 4))
+shifted walk: ((7, 3), (7, 2/3), (3, 2))
+common (Z,W,Y): (13, 11, 12)
+A_t,C_t viable but B_t absent in G_missing; completed in G_full: PASS
+legal candidates, common dyadic bin, and genuine chain posterior weights: PASS
+fixed-Y legal A-support and sample distinct-projection collision budget: PASS
+ALL EXACT CONTROLS PASS

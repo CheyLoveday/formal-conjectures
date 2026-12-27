@@ -1,0 +1,4 @@
+
+Pinned source integrity (size and local digest):
+23669 ../../../research/green-37/round-02-non-averaging/m2-strict-improvement/sources/strict.md
+b377f4fc27d2a375cc39a17a09a5847b213f19841fd6cd4392dd1d93761a3f0c  ../../../research/green-37/round-02-non-averaging/m2-strict-improvement/sources/strict.md
