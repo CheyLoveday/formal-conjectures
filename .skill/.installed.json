@@ -1,4 +1,9 @@
 {
   "erdos-problems-query": "sha256:96a7296c0248dad4d0a629a82aee090561247c818b8b64aed11cd90fb2d4d078",
-  "siege-workflow": "sha256:646bc91a2b5bd3762a2de9df1a87b5d87790e9dedcc38495c6ed15631fe94f34"
+  "lean-project-architecture": "sha256:1118bf9fe3289aeae2a918d81013bdc09faf50444054f155e69e1ea8b5d3c115",
+  "lean-statement-audit": "sha256:de2a8d37a057207d90d3cf0a0b7b70084a802c8e3e166c2d3539dcd773a62b33",
+  "lean-workflow": "sha256:3e8c48908208af56662820435b9bde26237c5bcf6ffa2f6566093adeb42b5ae0",
+  "math-paper-reproduction": "sha256:d623b9d932c4208de14ff048f7a89d504a4b32bf451a6de29b8dd620dda6b29c",
+  "siege-workflow": "sha256:646bc91a2b5bd3762a2de9df1a87b5d87790e9dedcc38495c6ed15631fe94f34",
+  "zbmath-query": "sha256:a8b126522690a42696f5126ddf842eed2a707a1f862dff45ce00fb08cc64dff4"
 }
