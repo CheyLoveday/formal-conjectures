@@ -1,0 +1,8 @@
+All saturated h=5/3 scalar entropies (scale 6 bits): PASS
+Genuine B, then independent uniform A/C meeting-fiber sampler: PASS
+D<->C, (U,V)->B, (A,Y)->(A,B,C), (X,Y)<->(X,D): PASS
+A independent D | U, A independent D | V, X independent D and Y: PASS
+Exact period law D=(T,S), S uniform and independent of (X,T): PASS
+Residual dependence I(A;D|T)=1 bit=1/6, H(A|T)=9 bits, H(U|T)=5 bits: PASS
+ALL 262144 EXACT PROBABILITY-LAW ROWS PASS
+SCOPE: coordinate chain law only; no algebraic pencil/direction graph, Z_r, W_r, growing heights, or global moving-q realization.

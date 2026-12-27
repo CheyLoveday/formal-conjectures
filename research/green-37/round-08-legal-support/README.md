@@ -18,7 +18,7 @@ No canonical file was edited. No SnakeMath normalization, dry-run, application, 
 | Member | Accepted bounded result | Verification and exact boundary |
 | --- | --- | --- |
 | m1 | Necessary range $h\ge3/2$ and exact adversarial failure windows; dual-fiber signature | Controls and `py_compile` replayed. The sharpest failure would require $g_A<h=\rho_B$, but coexistence is not excluded. |
-| m2 | Exact adverse entropy assignment attaining $H(Z,Y)=5/2$, $K=0$, $b=5/6$, $w=1/2$ | Full 2,822,086-check replay passed in 248.763 s with empty stderr; shadow independently passed it in 250.196 s. This is a polymatroid, not a probability law or graph counterexample. |
+| m2 | Exact adverse entropy assignment attaining $H(Z,Y)=5/2$, $K=0$, $b=5/6$, $w=1/2$ | Full 2,822,086-check replay passed in 248.763 s with empty stderr; shadow independently passed it in 250.196 s. **Use the reclosed artifact:** original table omits $(W,Y)\to Z$ and is invalid; see R8-M2-02. Reclosed full replay passed in 282.135 s. This is a polymatroid, not a probability law or graph counterexample. |
 | m3 | Conditioned-BSG feasibility and fixed-$V$ ceiling/mixing residual; conditional positive lemma | Controls replayed. **Subject to R8-M3-01:** unqualified `direct f>=...` is withdrawn; only an explicit sharp-SS certificate supplies the reverse bound. |
 | m4 | Exact $U=P_s(A)=P_s(B)$ product representation, legal posterior and sufficient collision-moment criterion | All 46,656-walk controls replayed. The required global posterior-collision bound remains unproved. |
 | m5 | Same-base clone degeneracy: every nonempty joint section has entropy $w_r$, and tensoring gives only $n w_r$ | Exact quotient, collision, tensor and scalar controls replayed. The quotient model is adverse only, not a full graph-chain realization. |
@@ -54,6 +54,8 @@ The conditional $A\mid Y$ population is strictly subextremal, while $B\mid W_r$ 
 ### Entropy-polytope obstruction
 
 The m2 assignment satisfies the encoded Sat scalars, fixed outer and first-cut caps, both genuine Markov families and all encoded recoveries. It remains feasible after the listed grouped ZY/MMRV, product-copy and conditional-Ingleton families. Independent lead checks verified the primary MMRV formula, all enumeration counts, determinacy exclusions and a deliberate invalid-certificate rejection. Arbitrary cross-copy groupings, the full DFZ closure, all available slopes, moving heights and global $q$ geometry are not exhausted.
+
+**Recovery erratum R8-M2-02:** the original table omitted $(W,Y)\to Z$ and is invalid as written. Use `candidates/m2/certificate_reclosed.py`; [the issue record](issues/03-full-recovery-closure/README.md) documents the defect and full replay. This correction does not change the scoped old-cap obstruction.
 
 ### Conditioned BSG and the m3 erratum
 

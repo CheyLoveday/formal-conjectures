@@ -1,0 +1,5 @@
+counts {'mono': 11264, 'CMI': 28160, 'CI': 62, 'cIng': 120832, 'ZY': 7920, 'MMRV': 41580}
+bad count 0
+H(Z,Y)=75/30=5/2; K=0; w=15/30=1/2; target is 37/15, K>=1/30, w>=8/15
+PASS encoded scalar/recovery/CI/Shannon/conditional-Ingleton/singleton-ZY/MMRV audit
+SCOPE: entropy assignment only; Type-I and grouped MMRV not checked here; no genuine law.

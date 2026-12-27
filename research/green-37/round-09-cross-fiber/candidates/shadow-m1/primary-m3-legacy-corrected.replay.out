@@ -1,0 +1,13 @@
+Exact integer certificate: displayed entropies are RANK/6; no law is asserted.
+PASS base: 1024 monotonicity, 1792 Shannon CMI, 30 exact Markov identities, all scalar/recovery identities
+PASS 7232 conditional-Ingleton instances (7168 direct + 64 type-I)
+PASS all 166824 ordered disjoint vector-group Zhang-Yeung inequalities
+PASS grouped MMRV counts [317520, 332640, 181440, 40320, 0] (total 871920)
+PASS 2-copy singleton-coordinate Zhang-Yeung: 43680
+PASS 3-copy singleton-coordinate Zhang-Yeung: 255024
+PASS 4-copy singleton-coordinate Zhang-Yeung: 863040
+PASS two-copy singleton-coordinate MMRV counts [131040, 480480] (total 611520)
+Residual: K=0 but required K=1/30; b=5/6 but target b=4/5; w=1/2 but target w=8/15.
+ALL EXACT POLYTOPE CONTROLS PASS
+elapsed_seconds=281.919
+SCOPE: exact adverse entropy assignment only; no genuine sampled-walk law, growing-height sequence, legal-support reservoir, or counterexample.

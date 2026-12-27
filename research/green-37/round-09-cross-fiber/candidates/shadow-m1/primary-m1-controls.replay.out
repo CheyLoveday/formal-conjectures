@@ -1,0 +1,17 @@
+Genuine chain: 46656 walks, 216 unique directions, exact weights: PASS
+Direction uniqueness and every stated A/D/U/X/Z/Y/W recovery: PASS
+Uniform A|U and exact conditional product law A independent D | U: PASS
+base r: all 33696 output fibers; C=delta+Gamma and posterior collisions: PASS
+base t: all 41472 output fibers; C=delta+Gamma and posterior collisions: PASS
+  full-walk diagonal numerator = 46656; denominator = 46656^2
+  cross-U numerators (r,t) = 25920, 10368
+  genuine E posterior collision (r) = 0.722222222222
+  genuine E posterior collision (t) = 0.888888888889
+Complete same-Y partition: 219816 ordered pairs in 12654 Y-fibers: PASS
+  categories (weighted numerators): diagonal=46656, same-U/s=91368, no-finite-meeting=40320
+  finite meetings: 41472 pairs over 3 distinct slopes: [Fraction(-2, 1), Fraction(2, 5), Fraction(1, 1)]
+  r=1 and t=-2 meeting masses match Gamma_r and Gamma_t; their events are disjoint: PASS
+Genuine posterior/dyadic-J sandwich and Renyi-2 lower bound: PASS (H=0.555556, ElogL=0.555556)
+h=5/3 residuals: 37/15 vs 5/2, 8/15 vs 1/2, K target 1/30 vs 0: PASS
+ALL EXACT CROSS-FIBER CONTROLS PASS
+SCOPE: one finite genuine graph law and universal algebra; no asymptotic Sat(h), moving-q, outer-cap, or full-premise realization is claimed.

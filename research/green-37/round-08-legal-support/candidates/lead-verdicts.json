@@ -31,9 +31,10 @@
     },
     {
       "accepted": true,
+      "erratum": "../issues/03-full-recovery-closure/README.md",
       "finish": false,
       "member": "m2",
-      "reason": "Accepted exact entropy-assignment obstruction for the listed relaxation/families. Checked recovery closure, Markov/scalar premises, primary MMRV formula, all domain counts, determinacy exclusions and a negative control. Full replay completed 2,822,086 checks in 248.763s with empty stderr; all substantive lines match, only timing differs. No probability law, graph sequence, moving-height/global-q model, legal support/J, full DFZ closure, below-cubic proof or counterexample.",
+      "reason": "ERRATUM: original table omitted (W,Y)->Z and is invalid as written. The original acceptance is superseded. The restored closure merges the obsolete classes and all original checks pass again; use the *_reclosed.py artifact. Scoped entropy obstruction only, no probability law, graph realization, genuine posterior or Green-37 closure. See the issue record.",
       "swarm": "smy0d8lw2"
     },
     {

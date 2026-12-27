@@ -1,0 +1,56 @@
+schema: snakemath/campaign-v2
+campaign: green37-cross-fiber-r9
+claims:
+- lane: main
+  claim: green37/cross-fiber-joint-cap
+  revision: 68df8faf0563b7a643ba67bd1e48f6fb2c9d8d0ac1ff7463154a5f55b5e8d647
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 10800
+  total_seconds: 10800
+members:
+  statement.md:
+    bytes: 4452
+    sha256: 68df8faf0563b7a643ba67bd1e48f6fb2c9d8d0ac1ff7463154a5f55b5e8d647
+  research-notes.md:
+    bytes: 2388
+    sha256: 99939a26d8c113c704909616e074b6495bc5ba0b9805f0947d747bb801a9f6b3
+research:
+  source:
+    owner: project-controlled-green37
+    commit: 7d6f770d0205a485854eaefd22acc00710b06b1e
+    path: research/green-37/round-09-cross-fiber/campaign/statement.md
+    member: statement.md
+    sha256: 68df8faf0563b7a643ba67bd1e48f6fb2c9d8d0ac1ff7463154a5f55b5e8d647
+  allocation:
+    id: green37-cross-fiber-r9
+    authority_sha256: 7fa9000396048f4855223d9ba47974aa08c7e01a64b488bda3b198b16788acd7
+  cards:
+  - id: cross-fiber-joint-cap
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: multi-fiber conditional entropy and genuine-chain joint laws
+    preservation: two-or-more base fibers, full-chain premises, corrected signs and
+      genuine posterior
+    method: Escape same-base clone degeneracy with a cross-fiber/global inequality
+      or an exact multi-fiber obstruction.
+    inputs:
+    - 68df8faf0563b7a643ba67bd1e48f6fb2c9d8d0ac1ff7463154a5f55b5e8d647
+    - 99939a26d8c113c704909616e074b6495bc5ba0b9805f0947d747bb801a9f6b3
+    conclusions:
+    - main
+    adverse: Same-base tensor recursions, one-slope LPs, scalar reformulations, capped
+      models and unguarded transfers are not new answers.
+    stop: Stop after 10800 seconds or after a checked proof/counterexample and independent
+      shadow review.
+    reentry: Do not duplicate an active attempt; resume only after roster/current-state
+      reconciliation.
+    return_contract: Uniform joint cap or full-premise counterexample; otherwise a
+      complete scoped multi-fiber certificate and exact remaining global implication.
+    seconds: 10800
+    parent: null

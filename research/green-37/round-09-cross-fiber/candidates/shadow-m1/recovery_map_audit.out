@@ -1,0 +1,6 @@
+PUBLISHED M4 DETERMINISM GAP: H(YW)=70/30 != H(ZYW)=75/30;
+and H(YS)=70/30 != H(TYS)=75/30, although the inverse maps force equality.
+PUBLISHED M5 DETERMINISM GAP tau=0 difference=20/120 on both pairs
+PUBLISHED M5 DETERMINISM GAP tau=1/4 difference=17/120 on both pairs
+CORRECTED M4: 51 closed classes; both determinism equalities hold at 75/30.
+Run m4_corrected_replay.py and m5_corrected_driver.py for all repaired rows.

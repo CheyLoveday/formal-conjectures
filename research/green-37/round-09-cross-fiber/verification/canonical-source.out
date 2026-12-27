@@ -1,0 +1,12 @@
+$ sha256sum FormalConjectures/GreensOpenProblems/37.lean
+e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f  FormalConjectures/GreensOpenProblems/37.lean
+$ rg -n theorem green_37_lower_bound\|sorry FormalConjectures/GreensOpenProblems/37.lean
+46:def green_37.answer : ℕ → ℕ → ℕ := sorry
+56:  sorry
+58:def green_37_asymptotic.answer : ℕ → ℕ → ℝ := sorry
+68:  sorry
+70:def green_37_theta.answer : ℕ → ℕ → ℝ := sorry
+76:  sorry
+101:theorem green_37_lower_bound :
+104:  sorry
+Lean build: NOT_RUN during closeout (source-level identity/status check only).

@@ -1,0 +1,922 @@
+{
+  "M": 64,
+  "N": 1024,
+  "all_q_normalized_upper_below_2": true,
+  "coefficient_count_per_orientation": 4,
+  "conditional_independence_A_D_given_U": true,
+  "conditional_independence_Z_W_given_U": true,
+  "direction_unique_mod5": true,
+  "h": "5/3",
+  "max_q_normalized_upper_exact": "479702413947/250000000000",
+  "max_q_upper_minus_2_exact": "-20297586053/250000000000",
+  "min_y_lower_minus_h_exact": "643545163729/3000000000000",
+  "min_y_normalized_lower": "1881181721243/1000000000000",
+  "orientation_count": 12,
+  "orientations": [
+    {
+      "q": {
+        "natural_log_lower": "7898853251621/1000000000000",
+        "natural_log_upper": "3949426625811/500000000000",
+        "normalized_lower": "474818183951/250000000000",
+        "normalized_midpoint": 1.8992727358040833,
+        "normalized_radius": 8.122216161318697e-15,
+        "normalized_upper": "379854547161/200000000000"
+      },
+      "r": "1",
+      "s": "0",
+      "u": "1/2",
+      "v": "1/2",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "9308898715849/1000000000000",
+          "natural_log_upper": "186177974317/20000000000",
+          "normalized_lower": "279789625281/125000000000",
+          "normalized_midpoint": 2.238317002248986,
+          "normalized_radius": 1.2737364460097158e-14,
+          "normalized_upper": "2238317002249/1000000000000"
+        },
+        "2": {
+          "natural_log_lower": "522013120397/62500000000",
+          "natural_log_upper": "8352209926353/1000000000000",
+          "normalized_lower": "401656394707/200000000000",
+          "normalized_midpoint": 2.0082819735354294,
+          "normalized_radius": 1.6610120738287438e-14,
+          "normalized_upper": "62758811673/31250000000"
+        },
+        "3": {
+          "natural_log_lower": "4171879310953/500000000000",
+          "natural_log_upper": "8343758621907/1000000000000",
+          "normalized_lower": "1003124932183/500000000000",
+          "normalized_midpoint": 2.006249864366546,
+          "normalized_radius": 1.6616518643646978e-14,
+          "normalized_upper": "2006249864367/1000000000000"
+        },
+        "4": {
+          "natural_log_lower": "9310113791447/1000000000000",
+          "natural_log_upper": "1163764223931/125000000000",
+          "normalized_lower": "559652291543/250000000000",
+          "normalized_midpoint": 2.238609166172117,
+          "normalized_radius": 1.2735438671022064e-14,
+          "normalized_upper": "2238609166173/1000000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "199502625441/25000000000",
+        "natural_log_upper": "7980105017641/1000000000000",
+        "normalized_lower": "1918809655787/1000000000000",
+        "normalized_midpoint": 1.9188096557871168,
+        "normalized_radius": 7.890124782989645e-15,
+        "normalized_upper": "479702413947/250000000000"
+      },
+      "r": "1/2",
+      "s": "0",
+      "u": "1",
+      "v": "1/2",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "4177761824509/500000000000",
+          "natural_log_upper": "8355523649019/1000000000000",
+          "normalized_lower": "2009078755411/1000000000000",
+          "normalized_midpoint": 2.009078755411472,
+          "normalized_radius": 1.648477513011346e-14,
+          "normalized_upper": "502269688853/250000000000"
+        },
+        "2": {
+          "natural_log_lower": "4672942564523/500000000000",
+          "natural_log_upper": "9345885129047/1000000000000",
+          "normalized_lower": "561802588683/250000000000",
+          "normalized_midpoint": 2.2472103547321156,
+          "normalized_radius": 1.2636775346226049e-14,
+          "normalized_upper": "2247210354733/1000000000000"
+        },
+        "3": {
+          "natural_log_lower": "4672502284837/500000000000",
+          "natural_log_upper": "373800182787/40000000000",
+          "normalized_lower": "1123499312479/500000000000",
+          "normalized_midpoint": 2.246998624959,
+          "normalized_radius": 1.2638886952232237e-14,
+          "normalized_upper": "7021870703/3125000000"
+        },
+        "4": {
+          "natural_log_lower": "334198035213/40000000000",
+          "natural_log_upper": "8354950880327/1000000000000",
+          "normalized_lower": "502235258413/250000000000",
+          "normalized_midpoint": 2.008941033652869,
+          "normalized_radius": 1.648899090606131e-14,
+          "normalized_upper": "2008941033653/1000000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "199502625441/25000000000",
+        "natural_log_upper": "7980105017641/1000000000000",
+        "normalized_lower": "1918809655787/1000000000000",
+        "normalized_midpoint": 1.9188096557871168,
+        "normalized_radius": 7.890124782989645e-15,
+        "normalized_upper": "479702413947/250000000000"
+      },
+      "r": "1",
+      "s": "0",
+      "u": "1/2",
+      "v": "1",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "952411380953/100000000000",
+          "natural_log_upper": "9524113809531/1000000000000",
+          "normalized_lower": "458013058729/200000000000",
+          "normalized_midpoint": 2.2900652936453896,
+          "normalized_radius": 1.3902702184141307e-14,
+          "normalized_upper": "1145032646823/500000000000"
+        },
+        "2": {
+          "natural_log_lower": "8771584034401/1000000000000",
+          "natural_log_upper": "4385792017201/500000000000",
+          "normalized_lower": "421824026239/200000000000",
+          "normalized_midpoint": 2.109120131195266,
+          "normalized_radius": 1.3068422400240654e-14,
+          "normalized_upper": "527280032799/250000000000"
+        },
+        "3": {
+          "natural_log_lower": "7941096411283/1000000000000",
+          "natural_log_upper": "1985274102821/250000000000",
+          "normalized_lower": "1909430068629/1000000000000",
+          "normalized_midpoint": 1.9094300686299643,
+          "normalized_radius": 1.571089989410822e-14,
+          "normalized_upper": "190943006863/100000000000"
+        },
+        "4": {
+          "natural_log_lower": "9103149906049/1000000000000",
+          "natural_log_upper": "182062998121/20000000000",
+          "normalized_lower": "2188844870987/1000000000000",
+          "normalized_midpoint": 2.188844870987698,
+          "normalized_radius": 1.5339918076048753e-14,
+          "normalized_upper": "547211217747/250000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "3961713051479/500000000000",
+        "natural_log_upper": "7923426102959/1000000000000",
+        "normalized_lower": "952590628799/500000000000",
+        "normalized_midpoint": 1.9051812575981693,
+        "normalized_radius": 7.931308808383402e-15,
+        "normalized_upper": "1905181257599/1000000000000"
+      },
+      "r": "1/2",
+      "s": "0",
+      "u": "1",
+      "v": "1",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "8749234975543/1000000000000",
+          "natural_log_upper": "1749846995109/200000000000",
+          "normalized_lower": "16435518113/7812500000",
+          "normalized_midpoint": 2.1037463184649243,
+          "normalized_radius": 1.2829241551964454e-14,
+          "normalized_upper": "420749263693/200000000000"
+        },
+        "2": {
+          "natural_log_lower": "901510513881/100000000000",
+          "natural_log_upper": "9015105138811/1000000000000",
+          "normalized_lower": "86706983179/40000000000",
+          "normalized_midpoint": 2.1676745794757992,
+          "normalized_radius": 1.5570437025345527e-14,
+          "normalized_upper": "541918644869/250000000000"
+        },
+        "3": {
+          "natural_log_lower": "1903341358489/200000000000",
+          "natural_log_upper": "4758353396223/500000000000",
+          "normalized_lower": "2288284282509/1000000000000",
+          "normalized_midpoint": 2.28828428250934,
+          "normalized_radius": 1.3674866910479576e-14,
+          "normalized_upper": "228828428251/100000000000"
+        },
+        "4": {
+          "natural_log_lower": "1955903709301/250000000000",
+          "natural_log_upper": "1564722967441/200000000000",
+          "normalized_lower": "1881181721243/1000000000000",
+          "normalized_midpoint": 1.8811817212433113,
+          "normalized_radius": 1.6037717513017377e-14,
+          "normalized_upper": "470295430311/250000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "796484011469/100000000000",
+        "natural_log_upper": "7964840114691/1000000000000",
+        "normalized_lower": "1915139222489/1000000000000",
+        "normalized_midpoint": 1.9151392224895438,
+        "normalized_radius": 7.68250937580583e-15,
+        "normalized_upper": "191513922249/100000000000"
+      },
+      "r": "1",
+      "s": "1/2",
+      "u": "0",
+      "v": "0",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "491815562797/62500000000",
+          "natural_log_upper": "7869049004753/1000000000000",
+          "normalized_lower": "1892106329277/1000000000000",
+          "normalized_midpoint": 1.8921063292780163,
+          "normalized_radius": 1.6439159575006527e-14,
+          "normalized_upper": "1892106329279/1000000000000"
+        },
+        "2": {
+          "natural_log_lower": "4762018579257/500000000000",
+          "natural_log_upper": "1904807431703/200000000000",
+          "normalized_lower": "2290046862971/1000000000000",
+          "normalized_midpoint": 2.290046862971931,
+          "normalized_radius": 1.3709125569665178e-14,
+          "normalized_upper": "572511715743/250000000000"
+        },
+        "3": {
+          "natural_log_lower": "9033904918421/1000000000000",
+          "natural_log_upper": "4516952459211/500000000000",
+          "normalized_lower": "33940546421/15625000000",
+          "normalized_midpoint": 2.1721949709448896,
+          "normalized_radius": 1.5822266855801586e-14,
+          "normalized_upper": "434438994189/200000000000"
+        },
+        "4": {
+          "natural_log_lower": "8739591317469/1000000000000",
+          "natural_log_upper": "873959131747/100000000000",
+          "normalized_lower": "2101427508851/1000000000000",
+          "normalized_midpoint": 2.10142750885158,
+          "normalized_radius": 1.2875801120333691e-14,
+          "normalized_upper": "525356877213/250000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "1594856425473/200000000000",
+        "natural_log_upper": "3987141063683/500000000000",
+        "normalized_lower": "1917409546633/1000000000000",
+        "normalized_midpoint": 1.917409546633268,
+        "normalized_radius": 7.687125942515436e-15,
+        "normalized_upper": "958704773317/500000000000"
+      },
+      "r": "0",
+      "s": "1/2",
+      "u": "1",
+      "v": "0",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "3941020639707/500000000000",
+          "natural_log_upper": "1576408255883/200000000000",
+          "normalized_lower": "947615155491/500000000000",
+          "normalized_midpoint": 1.895230310982272,
+          "normalized_radius": 1.6423913877028882e-14,
+          "normalized_upper": "1895230310983/1000000000000"
+        },
+        "2": {
+          "natural_log_lower": "297720919703/31250000000",
+          "natural_log_upper": "9527069430497/1000000000000",
+          "normalized_lower": "2290775970263/1000000000000",
+          "normalized_midpoint": 2.2907759702637733,
+          "normalized_radius": 1.3795560496139496e-14,
+          "normalized_upper": "286346996283/125000000000"
+        },
+        "3": {
+          "natural_log_lower": "141274866407/15625000000",
+          "natural_log_upper": "9041591450049/1000000000000",
+          "normalized_lower": "2174043191121/1000000000000",
+          "normalized_midpoint": 2.174043191121572,
+          "normalized_radius": 1.584481334285811e-14,
+          "normalized_upper": "1087021595561/500000000000"
+        },
+        "4": {
+          "natural_log_lower": "1748697145597/200000000000",
+          "natural_log_upper": "4371742863993/500000000000",
+          "normalized_lower": "2102363916641/1000000000000",
+          "normalized_midpoint": 2.1023639166413584,
+          "normalized_radius": 1.296817587613343e-14,
+          "normalized_upper": "1051181958321/500000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "1594856425473/200000000000",
+        "natural_log_upper": "3987141063683/500000000000",
+        "normalized_lower": "1917409546633/1000000000000",
+        "normalized_midpoint": 1.917409546633268,
+        "normalized_radius": 7.687125942515436e-15,
+        "normalized_upper": "958704773317/500000000000"
+      },
+      "r": "1",
+      "s": "1/2",
+      "u": "0",
+      "v": "1",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "273262676399/31250000000",
+          "natural_log_upper": "8744405644769/1000000000000",
+          "normalized_lower": "2102585109871/1000000000000",
+          "normalized_midpoint": 2.1025851098715616,
+          "normalized_radius": 1.2819518216138927e-14,
+          "normalized_upper": "131411569367/62500000000"
+        },
+        "2": {
+          "natural_log_lower": "361661130919/40000000000",
+          "natural_log_upper": "9041528272977/1000000000000",
+          "normalized_lower": "1087014000123/500000000000",
+          "normalized_midpoint": 2.1740280002466497,
+          "normalized_radius": 1.579586954821813e-14,
+          "normalized_upper": "2174028000247/1000000000000"
+        },
+        "3": {
+          "natural_log_lower": "9527083636391/1000000000000",
+          "natural_log_upper": "1190885454549/125000000000",
+          "normalized_lower": "2290779386059/1000000000000",
+          "normalized_midpoint": 2.290779386059505,
+          "normalized_radius": 1.3716335278986357e-14,
+          "normalized_upper": "114538969303/50000000000"
+        },
+        "4": {
+          "natural_log_lower": "7882650784521/1000000000000",
+          "natural_log_upper": "3941325392261/500000000000",
+          "normalized_lower": "1895376865981/1000000000000",
+          "normalized_midpoint": 1.8953768659814554,
+          "normalized_radius": 1.6276878495353478e-14,
+          "normalized_upper": "947688432991/500000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "7966475793107/1000000000000",
+        "natural_log_upper": "1991618948277/250000000000",
+        "normalized_lower": "1915532520013/1000000000000",
+        "normalized_midpoint": 1.9155325200130788,
+        "normalized_radius": 7.721542418529965e-15,
+        "normalized_upper": "957766260007/500000000000"
+      },
+      "r": "0",
+      "s": "1/2",
+      "u": "1",
+      "v": "1",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "874083376277/100000000000",
+          "natural_log_upper": "8740833762771/1000000000000",
+          "normalized_lower": "2101726253797/1000000000000",
+          "normalized_midpoint": 2.1017262537974024,
+          "normalized_radius": 1.2732737033109465e-14,
+          "normalized_upper": "1050863126899/500000000000"
+        },
+        "2": {
+          "natural_log_lower": "4516792378707/500000000000",
+          "natural_log_upper": "1129198094677/125000000000",
+          "normalized_lower": "434423597699/200000000000",
+          "normalized_midpoint": 2.172117988495447,
+          "normalized_radius": 1.5870173688355438e-14,
+          "normalized_upper": "135757374281/62500000000"
+        },
+        "3": {
+          "natural_log_lower": "1190747143881/125000000000",
+          "natural_log_upper": "9525977151049/1000000000000",
+          "normalized_lower": "2290513332573/1000000000000",
+          "normalized_midpoint": 2.290513332573194,
+          "normalized_radius": 1.3655164452530316e-14,
+          "normalized_upper": "1145256666287/500000000000"
+        },
+        "4": {
+          "natural_log_lower": "7869812653331/1000000000000",
+          "natural_log_upper": "1967453163333/250000000000",
+          "normalized_lower": "1892289947947/1000000000000",
+          "normalized_midpoint": 1.892289947947777,
+          "normalized_radius": 1.637943746794261e-14,
+          "normalized_upper": "473072486987/250000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "7923821098493/1000000000000",
+        "natural_log_upper": "3961910549247/500000000000",
+        "normalized_lower": "1905276233947/1000000000000",
+        "normalized_midpoint": 1.90527623394792,
+        "normalized_radius": 7.485353042775213e-15,
+        "normalized_upper": "476319058487/250000000000"
+      },
+      "r": "1/2",
+      "s": "1",
+      "u": "0",
+      "v": "0",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "7827095159379/1000000000000",
+          "natural_log_upper": "391354757969/50000000000",
+          "normalized_lower": "1882018561833/1000000000000",
+          "normalized_midpoint": 1.8820185618337826,
+          "normalized_radius": 1.5195024462793843e-14,
+          "normalized_upper": "941009280917/500000000000"
+        },
+        "2": {
+          "natural_log_lower": "9516666964757/1000000000000",
+          "natural_log_upper": "4758333482379/500000000000",
+          "normalized_lower": "1144137352987/500000000000",
+          "normalized_midpoint": 2.2882747059746564,
+          "normalized_radius": 1.2959282360737612e-14,
+          "normalized_upper": "91530988239/40000000000"
+        },
+        "3": {
+          "natural_log_lower": "9012734575967/1000000000000",
+          "natural_log_upper": "281647955499/31250000000",
+          "normalized_lower": "2167104579599/1000000000000",
+          "normalized_midpoint": 2.1671045795994752,
+          "normalized_radius": 1.4790676431275294e-14,
+          "normalized_upper": "5417761449/2500000000"
+        },
+        "4": {
+          "natural_log_lower": "4373858229507/500000000000",
+          "natural_log_upper": "1749543291803/200000000000",
+          "normalized_lower": "105169059621/50000000000",
+          "normalized_midpoint": 2.103381192420428,
+          "normalized_radius": 1.2294184837591995e-14,
+          "normalized_upper": "2103381192421/1000000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "7979585837599/1000000000000",
+        "natural_log_upper": "9974482297/1250000000",
+        "normalized_lower": "3069895711/1600000000",
+        "normalized_midpoint": 1.918684819375506,
+        "normalized_radius": 7.380030284587916e-15,
+        "normalized_upper": "119917801211/62500000000"
+      },
+      "r": "0",
+      "s": "1",
+      "u": "1/2",
+      "v": "0",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "9099532992241/1000000000000",
+          "natural_log_upper": "4549766496121/500000000000",
+          "normalized_lower": "546993796763/250000000000",
+          "normalized_midpoint": 2.187975187052137,
+          "normalized_radius": 1.4563880507343136e-14,
+          "normalized_upper": "2187975187053/1000000000000"
+        },
+        "2": {
+          "natural_log_lower": "3970615113401/500000000000",
+          "natural_log_upper": "7941230226803/1000000000000",
+          "normalized_lower": "95473112223/50000000000",
+          "normalized_midpoint": 1.9094622444609644,
+          "normalized_radius": 1.4980802217539808e-14,
+          "normalized_upper": "1909462244461/1000000000000"
+        },
+        "3": {
+          "natural_log_lower": "4385925776893/500000000000",
+          "natural_log_upper": "8771851553787/1000000000000",
+          "normalized_lower": "210918445601/100000000000",
+          "normalized_midpoint": 2.1091844560104045,
+          "normalized_radius": 1.2494282229490083e-14,
+          "normalized_upper": "2109184456011/1000000000000"
+        },
+        "4": {
+          "natural_log_lower": "9523759530079/1000000000000",
+          "natural_log_upper": "9523759530081/1000000000000",
+          "normalized_lower": "572495026861/250000000000",
+          "normalized_midpoint": 2.2899801074442423,
+          "normalized_radius": 1.3115402122621572e-14,
+          "normalized_upper": "457996021489/200000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "7979585837599/1000000000000",
+        "natural_log_upper": "9974482297/1250000000",
+        "normalized_lower": "3069895711/1600000000",
+        "normalized_midpoint": 1.918684819375506,
+        "normalized_radius": 7.380030284587916e-15,
+        "normalized_upper": "119917801211/62500000000"
+      },
+      "r": "1/2",
+      "s": "1",
+      "u": "0",
+      "v": "1/2",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "8351239205457/1000000000000",
+          "natural_log_upper": "4175619602729/500000000000",
+          "normalized_lower": "1004024282249/500000000000",
+          "normalized_midpoint": 2.0080485644984103,
+          "normalized_radius": 1.5678670749271554e-14,
+          "normalized_upper": "2008048564499/1000000000000"
+        },
+        "2": {
+          "natural_log_lower": "4671383769887/500000000000",
+          "natural_log_upper": "373710701591/40000000000",
+          "normalized_lower": "280807591621/125000000000",
+          "normalized_midpoint": 2.246460732968455,
+          "normalized_radius": 1.18339053782467e-14,
+          "normalized_upper": "2246460732969/1000000000000"
+        },
+        "3": {
+          "natural_log_lower": "4672864131907/500000000000",
+          "natural_log_upper": "1869145652763/200000000000",
+          "normalized_lower": "280896579577/125000000000",
+          "normalized_midpoint": 2.247172636616867,
+          "normalized_radius": 1.18218623389738e-14,
+          "normalized_upper": "2247172636617/1000000000000"
+        },
+        "4": {
+          "natural_log_lower": "8355066980249/1000000000000",
+          "natural_log_upper": "33420267921/4000000000",
+          "normalized_lower": "2008968949783/1000000000000",
+          "normalized_midpoint": 2.0089689497835765,
+          "normalized_radius": 1.560644497981033e-14,
+          "normalized_upper": "251121118723/125000000000"
+        }
+      }
+    },
+    {
+      "q": {
+        "natural_log_lower": "3951144691117/500000000000",
+        "natural_log_upper": "1580457876447/200000000000",
+        "normalized_lower": "1900098950569/1000000000000",
+        "normalized_midpoint": 1.9000989505697758,
+        "normalized_radius": 7.46045244900512e-15,
+        "normalized_upper": "190009895057/100000000000"
+      },
+      "r": "0",
+      "s": "1",
+      "u": "1/2",
+      "v": "1/2",
+      "y_by_c": {
+        "1": {
+          "natural_log_lower": "4655936178337/500000000000",
+          "natural_log_upper": "372474894267/40000000000",
+          "normalized_lower": "2239032011727/1000000000000",
+          "normalized_midpoint": 2.2390320117275295,
+          "normalized_radius": 1.1899501267240703e-14,
+          "normalized_upper": "139939500733/62500000000"
+        },
+        "2": {
+          "natural_log_lower": "1668412607127/200000000000",
+          "natural_log_upper": "2085515758909/250000000000",
+          "normalized_lower": "2005842162049/1000000000000",
+          "normalized_midpoint": 2.0058421620490363,
+          "normalized_radius": 1.5772570245889395e-14,
+          "normalized_upper": "40116843241/20000000000"
+        },
+        "3": {
+          "natural_log_lower": "521841167677/62500000000",
+          "natural_log_upper": "8349458682833/1000000000000",
+          "normalized_lower": "250952554913/125000000000",
+          "normalized_midpoint": 2.0076204393049326,
+          "normalized_radius": 1.5746849636693576e-14,
+          "normalized_upper": "401524087861/200000000000"
+        },
+        "4": {
+          "natural_log_lower": "9309981892761/1000000000000",
+          "natural_log_upper": "4654990946381/500000000000",
+          "normalized_lower": "1119288725621/500000000000",
+          "normalized_midpoint": 2.238577451242264,
+          "normalized_radius": 1.1888430594580477e-14,
+          "normalized_upper": "2238577451243/1000000000000"
+        }
+      }
+    }
+  ],
+  "projection_supports": [
+    64,
+    64,
+    64
+  ],
+  "q_maximizing_full_profiles": {
+    "1": {
+      "K": {
+        "natural_log_lower": "270584595679/500000000000",
+        "natural_log_upper": "1691153723/3125000000",
+        "normalized_lower": "5204947391/40000000000",
+        "normalized_midpoint": 0.1301236847759256,
+        "normalized_radius": 2.970276142133359e-14,
+        "normalized_upper": "16265460597/125000000000"
+      },
+      "a_y": {
+        "natural_log_lower": "1062394368709/250000000000",
+        "natural_log_upper": "4249577474837/1000000000000",
+        "normalized_lower": "1021807391469/1000000000000",
+        "normalized_midpoint": 1.0218073914699595,
+        "normalized_radius": 1.8328825029093398e-14,
+        "normalized_upper": "102180739147/100000000000"
+      },
+      "b_r": {
+        "natural_log_lower": "395071685437/125000000000",
+        "natural_log_upper": "3160573483497/1000000000000",
+        "normalized_lower": "379978640917/500000000000",
+        "normalized_midpoint": 0.7599572818342855,
+        "normalized_radius": 3.739546834162891e-14,
+        "normalized_upper": "151991456367/200000000000"
+      },
+      "joint": {
+        "natural_log_lower": "5758048566257/500000000000",
+        "natural_log_upper": "2303219426503/200000000000",
+        "normalized_lower": "553807207449/200000000000",
+        "normalized_midpoint": 2.7690360372457574,
+        "normalized_radius": 2.418741548768615e-14,
+        "normalized_upper": "1384518018623/500000000000"
+      },
+      "w": {
+        "natural_log_lower": "1089003991339/1000000000000",
+        "natural_log_upper": "54450199567/50000000000",
+        "normalized_lower": "52370021927/200000000000",
+        "normalized_midpoint": 0.26185010963567396,
+        "normalized_radius": 2.479200727800945e-14,
+        "normalized_upper": "65462527409/250000000000"
+      },
+      "x_r": {
+        "natural_log_lower": "1020746049127/250000000000",
+        "natural_log_upper": "4082984196509/1000000000000",
+        "normalized_lower": "245437543847/250000000000",
+        "normalized_midpoint": 0.9817501753884152,
+        "normalized_radius": 2.344400375959342e-15,
+        "normalized_upper": "981750175389/1000000000000"
+      },
+      "y": {
+        "natural_log_lower": "4177761824509/500000000000",
+        "natural_log_upper": "8355523649019/1000000000000",
+        "normalized_lower": "2009078755411/1000000000000",
+        "normalized_midpoint": 2.009078755411472,
+        "normalized_radius": 1.648477513011346e-14,
+        "normalized_upper": "502269688853/250000000000"
+      },
+      "z_r": {
+        "natural_log_lower": "1594856425473/200000000000",
+        "natural_log_upper": "3987141063683/500000000000",
+        "normalized_lower": "1917409546633/1000000000000",
+        "normalized_midpoint": 1.917409546633268,
+        "normalized_radius": 7.687125942515436e-15,
+        "normalized_upper": "958704773317/500000000000"
+      }
+    },
+    "2": {
+      "K": {
+        "natural_log_lower": "741257536163/1000000000000",
+        "natural_log_upper": "185314384041/250000000000",
+        "normalized_lower": "178234761907/1000000000000",
+        "normalized_midpoint": 0.1782347619074047,
+        "normalized_radius": 3.3612625555029945e-14,
+        "normalized_upper": "44558690477/250000000000"
+      },
+      "a_y": {
+        "natural_log_lower": "407401999351/125000000000",
+        "natural_log_upper": "3259215994809/1000000000000",
+        "normalized_lower": "783675792149/1000000000000",
+        "normalized_midpoint": 0.7836757921493158,
+        "normalized_radius": 1.4092442702186014e-14,
+        "normalized_upper": "15673515843/20000000000"
+      },
+      "b_r": {
+        "natural_log_lower": "265163732131/100000000000",
+        "natural_log_upper": "2651637321311/1000000000000",
+        "normalized_lower": "637584002281/1000000000000",
+        "normalized_midpoint": 0.6375840022818562,
+        "normalized_radius": 4.053200117660557e-14,
+        "normalized_upper": "318792001141/500000000000"
+      },
+      "joint": {
+        "natural_log_lower": "2999380612589/250000000000",
+        "natural_log_upper": "11997522450357/1000000000000",
+        "normalized_lower": "2884794357013/1000000000000",
+        "normalized_midpoint": 2.884794357013972,
+        "normalized_radius": 3.1560330649570186e-14,
+        "normalized_upper": "576958871403/200000000000"
+      },
+      "w": {
+        "natural_log_lower": "607578673497/1000000000000",
+        "natural_log_upper": "303789336749/500000000000",
+        "normalized_lower": "146091789867/1000000000000",
+        "normalized_midpoint": 0.14609178986745963,
+        "normalized_radius": 3.1976125527868544e-14,
+        "normalized_upper": "36522947467/250000000000"
+      },
+      "x_r": {
+        "natural_log_lower": "1020746049127/250000000000",
+        "natural_log_upper": "4082984196509/1000000000000",
+        "normalized_lower": "245437543847/250000000000",
+        "normalized_midpoint": 0.9817501753884152,
+        "normalized_radius": 2.344400375959342e-15,
+        "normalized_upper": "981750175389/1000000000000"
+      },
+      "y": {
+        "natural_log_lower": "4672942564523/500000000000",
+        "natural_log_upper": "9345885129047/1000000000000",
+        "normalized_lower": "561802588683/250000000000",
+        "normalized_midpoint": 2.2472103547321156,
+        "normalized_radius": 1.2636775346226049e-14,
+        "normalized_upper": "2247210354733/1000000000000"
+      },
+      "z_r": {
+        "natural_log_lower": "8655795790011/1000000000000",
+        "natural_log_upper": "2163948947503/250000000000",
+        "normalized_lower": "520319735883/250000000000",
+        "normalized_midpoint": 2.0812789435329613,
+        "normalized_radius": 4.41287182635269e-15,
+        "normalized_upper": "2081278943533/1000000000000"
+      }
+    },
+    "3": {
+      "K": {
+        "natural_log_lower": "725336155861/1000000000000",
+        "natural_log_upper": "362668077931/500000000000",
+        "normalized_lower": "174406479173/1000000000000",
+        "normalized_midpoint": 0.17440647917307195,
+        "normalized_radius": 3.302100431951322e-14,
+        "normalized_upper": "87203239587/500000000000"
+      },
+      "a_y": {
+        "natural_log_lower": "3260096554179/1000000000000",
+        "natural_log_upper": "163004827709/50000000000",
+        "normalized_lower": "391943760961/500000000000",
+        "normalized_midpoint": 0.7838875219224312,
+        "normalized_radius": 1.4094899630475975e-14,
+        "normalized_upper": "783887521923/1000000000000"
+      },
+      "b_r": {
+        "natural_log_lower": "2639134597097/1000000000000",
+        "natural_log_upper": "1319567298549/500000000000",
+        "normalized_lower": "317288866289/500000000000",
+        "normalized_midpoint": 0.634577732578588,
+        "normalized_radius": 4.0072095074838674e-14,
+        "normalized_upper": "634577732579/1000000000000"
+      },
+      "joint": {
+        "natural_log_lower": "2996034791693/250000000000",
+        "natural_log_upper": "11984139166773/1000000000000",
+        "normalized_lower": "2881576357537/1000000000000",
+        "normalized_midpoint": 2.8815763575375883,
+        "normalized_radius": 3.1097967619513334e-14,
+        "normalized_upper": "1440788178769/500000000000"
+      },
+      "w": {
+        "natural_log_lower": "620961957081/1000000000000",
+        "natural_log_upper": "620961957083/1000000000000",
+        "normalized_lower": "149309789343/1000000000000",
+        "normalized_midpoint": 0.14930978934384323,
+        "normalized_radius": 3.1519010918532166e-14,
+        "normalized_upper": "4665930917/31250000000"
+      },
+      "x_r": {
+        "natural_log_lower": "1020746049127/250000000000",
+        "natural_log_upper": "4082984196509/1000000000000",
+        "normalized_lower": "245437543847/250000000000",
+        "normalized_midpoint": 0.9817501753884152,
+        "normalized_radius": 2.344400375959342e-15,
+        "normalized_upper": "981750175389/1000000000000"
+      },
+      "y": {
+        "natural_log_lower": "4672502284837/500000000000",
+        "natural_log_upper": "373800182787/40000000000",
+        "normalized_lower": "1123499312479/500000000000",
+        "normalized_midpoint": 2.246998624959,
+        "normalized_radius": 1.2638886952232237e-14,
+        "normalized_upper": "7021870703/3125000000"
+      },
+      "z_r": {
+        "natural_log_lower": "69011929009/8000000000",
+        "natural_log_upper": "4313245563063/500000000000",
+        "normalized_lower": "1037116330661/500000000000",
+        "normalized_midpoint": 2.074232661322245,
+        "normalized_radius": 4.278365200172344e-15,
+        "normalized_upper": "2074232661323/1000000000000"
+      }
+    },
+    "4": {
+      "K": {
+        "natural_log_lower": "133526406937/250000000000",
+        "natural_log_upper": "534105627749/1000000000000",
+        "normalized_lower": "128425256743/1000000000000",
+        "normalized_midpoint": 0.12842525674392724,
+        "normalized_radius": 2.978529315082055e-14,
+        "normalized_upper": "16053157093/125000000000"
+      },
+      "a_y": {
+        "natural_log_lower": "531268780441/125000000000",
+        "natural_log_upper": "4250150243529/1000000000000",
+        "normalized_lower": "255486278307/250000000000",
+        "normalized_midpoint": 1.0219451132285624,
+        "normalized_radius": 1.8333265423390882e-14,
+        "normalized_upper": "1021945113229/1000000000000"
+      },
+      "b_r": {
+        "natural_log_lower": "3160403481541/1000000000000",
+        "natural_log_upper": "1580201740771/500000000000",
+        "normalized_lower": "189979101251/250000000000",
+        "normalized_midpoint": 0.7599164050046977,
+        "normalized_radius": 3.7447732702673085e-14,
+        "normalized_upper": "151983281001/200000000000"
+      },
+      "joint": {
+        "natural_log_lower": "11515354361867/1000000000000",
+        "natural_log_upper": "2878838590467/250000000000",
+        "normalized_lower": "2768857438657/1000000000000",
+        "normalized_midpoint": 2.768857438657567,
+        "normalized_radius": 2.423523945443284e-14,
+        "normalized_upper": "1384428719329/500000000000"
+      },
+      "w": {
+        "natural_log_lower": "544873380993/500000000000",
+        "natural_log_upper": "1089746761987/1000000000000",
+        "normalized_lower": "262028708223/1000000000000",
+        "normalized_midpoint": 0.26202870822386465,
+        "normalized_radius": 2.4840122531481878e-14,
+        "normalized_upper": "2047099283/7812500000"
+      },
+      "x_r": {
+        "natural_log_lower": "1020746049127/250000000000",
+        "natural_log_upper": "4082984196509/1000000000000",
+        "normalized_lower": "245437543847/250000000000",
+        "normalized_midpoint": 0.9817501753884152,
+        "normalized_radius": 2.344400375959342e-15,
+        "normalized_upper": "981750175389/1000000000000"
+      },
+      "y": {
+        "natural_log_lower": "334198035213/40000000000",
+        "natural_log_upper": "8354950880327/1000000000000",
+        "normalized_lower": "502235258413/250000000000",
+        "normalized_midpoint": 2.008941033652869,
+        "normalized_radius": 1.648899090606131e-14,
+        "normalized_upper": "2008941033653/1000000000000"
+      },
+      "z_r": {
+        "natural_log_lower": "7966475793107/1000000000000",
+        "natural_log_upper": "1991618948277/250000000000",
+        "normalized_lower": "1915532520013/1000000000000",
+        "normalized_midpoint": 1.9155325200130788,
+        "normalized_radius": 7.721542418529965e-15,
+        "normalized_upper": "957766260007/500000000000"
+      }
+    }
+  },
+  "q_maximizing_orientation": {
+    "q": {
+      "natural_log_lower": "199502625441/25000000000",
+      "natural_log_upper": "7980105017641/1000000000000",
+      "normalized_lower": "1918809655787/1000000000000",
+      "normalized_midpoint": 1.9188096557871168,
+      "normalized_radius": 7.890124782989645e-15,
+      "normalized_upper": "479702413947/250000000000"
+    },
+    "r": "1/2",
+    "s": "0",
+    "u": "1",
+    "v": "1/2",
+    "y_by_c": {
+      "1": {
+        "natural_log_lower": "4177761824509/500000000000",
+        "natural_log_upper": "8355523649019/1000000000000",
+        "normalized_lower": "2009078755411/1000000000000",
+        "normalized_midpoint": 2.009078755411472,
+        "normalized_radius": 1.648477513011346e-14,
+        "normalized_upper": "502269688853/250000000000"
+      },
+      "2": {
+        "natural_log_lower": "4672942564523/500000000000",
+        "natural_log_upper": "9345885129047/1000000000000",
+        "normalized_lower": "561802588683/250000000000",
+        "normalized_midpoint": 2.2472103547321156,
+        "normalized_radius": 1.2636775346226049e-14,
+        "normalized_upper": "2247210354733/1000000000000"
+      },
+      "3": {
+        "natural_log_lower": "4672502284837/500000000000",
+        "natural_log_upper": "373800182787/40000000000",
+        "normalized_lower": "1123499312479/500000000000",
+        "normalized_midpoint": 2.246998624959,
+        "normalized_radius": 1.2638886952232237e-14,
+        "normalized_upper": "7021870703/3125000000"
+      },
+      "4": {
+        "natural_log_lower": "334198035213/40000000000",
+        "natural_log_upper": "8354950880327/1000000000000",
+        "normalized_lower": "502235258413/250000000000",
+        "normalized_midpoint": 2.008941033652869,
+        "normalized_radius": 1.648899090606131e-14,
+        "normalized_upper": "2008941033653/1000000000000"
+      }
+    }
+  },
+  "representation": "exact graph and genuine probability law in (Z/5Z)^6; not merely an entropy assignment",
+  "scope": "fixed finite three-slope model; not a growing-height extremal sequence and not a full-premise counterexample",
+  "targets": {
+    "K": "1/30",
+    "joint": "37/15",
+    "old_joint": "5/2",
+    "old_w": "1/2",
+    "w": "8/15"
+  },
+  "two_base_posterior_file": "posteriors.json"
+}

@@ -1,0 +1,21 @@
+VIOLATION value=5 groups=T,V,U,W,Z
+VIOLATION value=5 groups=T,D,U,W,Z
+VIOLATION value=5 groups=T,VD,U,W,Z
+VIOLATION value=5 groups=V,T,U,W,Z
+VIOLATION value=5 groups=D,T,U,W,Z
+VIOLATION value=5 groups=VD,T,U,W,Z
+VIOLATION value=5 groups=T,V,U,Z,W
+VIOLATION value=5 groups=T,D,U,Z,W
+VIOLATION value=5 groups=T,VD,U,Z,W
+VIOLATION value=5 groups=V,T,U,Z,W
+VIOLATION value=5 groups=D,T,U,Z,W
+VIOLATION value=5 groups=VD,T,U,Z,W
+VIOLATION value=5 groups=Z,V,U,S,T
+VIOLATION value=5 groups=Z,D,U,S,T
+VIOLATION value=5 groups=Z,VD,U,S,T
+VIOLATION value=5 groups=V,Z,U,S,T
+VIOLATION value=5 groups=D,Z,U,S,T
+VIOLATION value=5 groups=VD,Z,U,S,T
+VIOLATION value=5 groups=Z,V,U,T,S
+VIOLATION value=5 groups=Z,D,U,T,S
+order=2 input_ranks=51 domain=362797056 scanned=158838240 violations=48 worst_positive=5 worst_groups=T,V,U,W,Z

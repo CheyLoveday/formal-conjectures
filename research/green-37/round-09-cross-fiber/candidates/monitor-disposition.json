@@ -1,0 +1,21 @@
+{
+  "accepted": false,
+  "direction": "d1",
+  "direction_state": "abandoned",
+  "evidence": "Partial read-only custody: 71,987-byte narrative ledger through S9 (2026-12-27T20:53:58Z), 17 inventory records, 333 observed-event records, and polling through 2026-12-27T21:40:26Z. Polling captures the final m1/m6 submissions but no lead verdicts.",
+  "limitations": [
+    "No monitor report was submitted and no custody acceptance was granted.",
+    "The narrative custody-ledger.md is partial and predates the final m1/m6 submissions; polling-final.log and observed-events.jsonl extend later but are not a completed final ledger.",
+    "Final primary m6/m1 verdicts were issued by the lead after the monitor observation window and are recorded in candidates/lead-verdicts.json and CLOSEOUT.json.",
+    "No automatic restart occurred."
+  ],
+  "member": "m1",
+  "minutes_left_at_status": 2,
+  "model_calls": "NOT_CONFIRMED",
+  "outcome": "exhausted",
+  "schema": "green37/round-09-monitor-disposition-v1",
+  "step_budget": 70,
+  "submission": false,
+  "swarm": "smy69e9ev",
+  "verdict": "NO_SUBMISSION_NO_VERDICT"
+}

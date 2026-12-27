@@ -1,0 +1,40 @@
+/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy69ddkf/m4/two_base_obstruction.md: OK
+/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy69ddkf/m4/two_base_certificate.py: OK
+/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy69ddkf/m4/two_base_certificate.out: OK
+/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy69ddkf/m4/model_lp_no_typeI_solution.npz: OK
+PASS budgets: 8/15 37/15 5/2 1/30 2/15
+exact mixed output O=(Z,Y)= (Fraction(10, 1), Fraction(2, 1)) Q= 5/54 unnormalized q= {Fraction(-2, 1): Fraction(1, 27), Fraction(-5, 1): Fraction(1, 18)} posterior= {Fraction(-2, 1): Fraction(2, 5), Fraction(-5, 1): Fraction(3, 5)}
+PASS exact finite genuine-chain control
+lines 9 occuring chains 19
+U base fibers 6 V base fibers 8 Y fibers 10
+output fibers 18 with >=2 candidate U 1
+maximum candidate-U roster in one output fiber 2
+exact posterior collision expectation 43/45 = 0.9555555555555556
+floating nats: H(chain)= 2.8714940871411203 H(O)= 2.809178192047671 H(U|O)= 0.06231589509344948
+checked every chain: Y/Z/W inverse maps; A,Y chain recovery; Z,X / U,Z / U,Z,D / Z,D,Y maps;
+extra Z_t and W_mu residual-chain recovery; three signed shifts; U/V conditional independence.
+SCOPE: no Sat(5/3), no extremal sequence, no moving-height or moving-q premise;
+this is a probability-law control, not a target counterexample or joint-cap proof.
+EXACT TWO-BASE ENTROPY ASSIGNMENT; units=1/30; no probability law asserted
+PASS scalar, recovery, outer/first-cut/moving-q caps: 25 rows
+PASS 11264 monotonicity, 28160 Shannon CMI, 62 Markov rows
+PASS 120832 direct conditional-Ingleton rows (63488 V + 57344 U; no type-I asymptotic antecedents)
+PASS 7920 singleton-coordinate ZY rows; singleton MMRV counts [13860, 27720]
+Both bases: H(O)=75/30=5/2, b=25/30=5/6, w=15/30=1/2, K=0
+Targets: H(O)<=74/30=37/15, b<=24/30=4/5, w>=16/30=8/15, K>=1/30; each residual=1/30
+Joint two-base entropy H(O_r,O_t)=90/30=3; H(O_t|O_r)=15/30=1/2 (clone degeneracy is preserved)
+ALL 209843 EXACT ENCODED-ROW CHECKS PASS
+SCOPE: entropy assignment only. No graph/probability realization, growing-height sequence, global q-supremum transport, legal-support/J, or genuine sampled-walk posterior is constructed.
+PASS published RANK == audited vector on 57 closed classes
+counts {'mono': 11264, 'CMI': 28160, 'CI': 62, 'cIng': 120832, 'ZY': 7920, 'MMRV': 41580}
+bad count 0
+H(Z,Y)=75/30=5/2; K=0; w=15/30=1/2; target is 37/15, K>=1/30, w>=8/15
+PASS encoded scalar/recovery/CI/Shannon/conditional-Ingleton/singleton-ZY/MMRV audit
+SCOPE: entropy assignment only; Type-I and grouped MMRV not checked here; no genuine law.
+input_ranks=57 scanned=33105600 violations=0 worst_positive=0
+order=2 input_ranks=57 domain=362797056 scanned=158838240 violations=0 worst_positive=0
+order=3 input_ranks=57 domain=1977326743 scanned=451725120 violations=0 worst_positive=0
+negative controls: ZY status=1 MMRV2 status=1 (both must be 1)
+input_ranks=57 scanned=33105600 violations=28 worst_positive=5 worst_groups=T,V,Z,W
+order=2 input_ranks=57 domain=362797056 scanned=158838240 violations=48 worst_positive=5 worst_groups=T,V,U,W,Z
+ALL RUN CHECKS PASS; entropy-only and finite-coverage scopes still apply.

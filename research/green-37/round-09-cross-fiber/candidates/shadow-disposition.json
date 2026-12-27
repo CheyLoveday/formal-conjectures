@@ -1,0 +1,18 @@
+{
+  "accepted": false,
+  "direction": "d1",
+  "direction_state": "abandoned",
+  "evidence": "Unsubmitted review.md and runnable controls preserved. The lead independently verified its recovery and source corrections and used them in errata. Grouped scans and repaired replay outputs remain scoped to their exact artifacts.",
+  "exclusions": [
+    "Compiled binaries excluded; C++ sources and outputs retained.",
+    "No restart occurred."
+  ],
+  "member": "m1",
+  "minutes_left_at_status": 73,
+  "model_calls": 140,
+  "outcome": "exhausted",
+  "schema": "green37/round-09-shadow-disposition-v1",
+  "submission": false,
+  "swarm": "smy69dur7",
+  "verdict": "NO_SUBMISSION_NO_ADMINISTRATIVE_ACCEPTANCE"
+}

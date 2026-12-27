@@ -1,0 +1,5 @@
+COUNTEREXAMPLE AT r=u: same O_r=(Z,Y), U!=Uprime, but D=Dprime.
+A,B,C = ((8, 0), (-8, 0)) ((8, 0), (1, 0)) ((10, 0), (0, 0))
+Aprime,Bprime,Cprime = ((6, 0), (-6, 0)) ((6, 0), (2, 0)) ((10, 0), (0, 0))
+Both atoms occur in the genuine chain on this five-line direction-unique graph.
+Repair: retain D!=Dprime only for r!=s,u; handle rho=u in Theorem 2 via (U,X)->A.

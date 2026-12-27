@@ -1,0 +1,12 @@
+EXACT TWO-BASE VARIATIONAL SEGMENT; actual entropy=entry/120
+PASS tau=0: all 209843 encoded rows
+PASS tau=1/4: all 209843 encoded rows
+TOTAL ENDPOINT REPLAYS: 419686; linearity covers every tau in [0,1/4]
+MAXIMAL STEP: I(T;S|V)(tau)=(1-4*tau)/30; it is zero at 1/4
+and negative for every tau>1/4, so no larger step stays Shannon-feasible.
+Auxiliary motion: H(E)=80/120 -> 83/120; H(E,W)=220/120 -> 223/120.
+Both bases throughout: H(O)=5/2, b=5/6, w=1/2, K=0; joint H(O_r,O_t)=3.
+Targets: H(O)<=37/15, b<=4/5, w>=8/15, K>=1/30; residual=1/30 each.
+NEGATIVE CONTROL PASS: H(empty)=1 was rejected
+ALL 419686 EXACT ENDPOINT ROWS AND VARIATIONAL CONTROLS PASS
+SCOPE: entropy assignments only. No probability/graph realization, growing-height sequence, global q-supremum transport, legal-support/J, or genuine sampled-walk posterior is constructed.

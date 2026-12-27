@@ -1,0 +1,46 @@
+$ python3 -m py_compile controls.py period_counterexample.py
+exit=0
+$ python3 -u controls.py > controls.out 2> controls.err
+exit=0
+$ python3 -u period_counterexample.py > period_counterexample.out 2> period_counterexample.err
+exit=0
+--- controls.out ---
+Genuine chain: 46656 walks, 216 unique directions, exact weights: PASS
+Direction uniqueness and every stated A/D/U/X/Z/Y/W recovery: PASS
+Uniform A|U and exact conditional product law A independent D | U: PASS
+base r: all 33696 output fibers; C=delta+Gamma and posterior collisions: PASS
+base t: all 41472 output fibers; C=delta+Gamma and posterior collisions: PASS
+  full-walk diagonal numerator = 46656; denominator = 46656^2
+  cross-U numerators (r,t) = 25920, 10368
+  genuine E posterior collision (r) = 0.722222222222
+  genuine E posterior collision (t) = 0.888888888889
+Complete same-Y partition: 219816 ordered pairs in 12654 Y-fibers: PASS
+  categories (weighted numerators): diagonal=46656, same-U/s=91368, no-finite-meeting=40320
+  finite meetings: 41472 pairs over 3 distinct slopes: [Fraction(-2, 1), Fraction(2, 5), Fraction(1, 1)]
+  r=1 and t=-2 meeting masses match Gamma_r and Gamma_t; their events are disjoint: PASS
+Genuine posterior/dyadic-J sandwich and Renyi-2 lower bound: PASS (H=0.555556, ElogL=0.555556)
+h=5/3 residuals: 37/15 vs 5/2, 8/15 vs 1/2, K target 1/30 vs 0: PASS
+ALL EXACT CROSS-FIBER CONTROLS PASS
+SCOPE: one finite genuine graph law and universal algebra; no asymptotic Sat(h), moving-q, outer-cap, or full-premise realization is claimed.
+--- period_counterexample.out ---
+All saturated h=5/3 scalar entropies (scale 6 bits): PASS
+Genuine B, then independent uniform A/C meeting-fiber sampler: PASS
+D<->C, (U,V)->B, (A,Y)->(A,B,C), (X,Y)<->(X,D): PASS
+A independent D | U, A independent D | V, X independent D and Y: PASS
+Exact period law D=(T,S), S uniform and independent of (X,T): PASS
+Residual dependence I(A;D|T)=1 bit=1/6, H(A|T)=9 bits, H(U|T)=5 bits: PASS
+ALL 262144 EXACT PROBABILITY-LAW ROWS PASS
+SCOPE: coordinate chain law only; no algebraic pencil/direction graph, Z_r, W_r, growing heights, or global moving-q realization.
+--- stderr byte counts ---
+0 controls.err
+0 period_counterexample.err
+0 total
+--- sha256 ---
+c6f105831cfbb86f99a940e936a78221d808ddc256cf12c4d635db2fb6a23a06  cross_fiber_collision.md
+aee5e9d57e703ad9784ae0381b52ae8971dc570cc417c17e09bdcc70ede4f428  report.md
+5005a8633a9f4e86033453a5b729797f3737276f326b4eac43cd09fb8e1f1a30  controls.py
+8421f5004c297248242c8db6de6a3b0fd6b99c35f7b309c77f7dddb44f365664  controls.out
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  controls.err
+55b8e29e6e3622c5d524229681a163ceea5336695e7ad10bc1dca3be70037aa0  period_counterexample.py
+2fe3c9e5fa3141e1ded157dd44ed510a102baeb7fde904ba4a5097ef41c4bab6  period_counterexample.out
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  period_counterexample.err

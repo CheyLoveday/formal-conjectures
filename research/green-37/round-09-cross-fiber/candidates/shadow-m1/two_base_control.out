@@ -1,0 +1,12 @@
+exact mixed output O=(Z,Y)= (Fraction(10, 1), Fraction(2, 1)) Q= 5/54 unnormalized q= {Fraction(-2, 1): Fraction(1, 27), Fraction(-5, 1): Fraction(1, 18)} posterior= {Fraction(-2, 1): Fraction(2, 5), Fraction(-5, 1): Fraction(3, 5)}
+PASS exact finite genuine-chain control
+lines 9 occuring chains 19
+U base fibers 6 V base fibers 8 Y fibers 10
+output fibers 18 with >=2 candidate U 1
+maximum candidate-U roster in one output fiber 2
+exact posterior collision expectation 43/45 = 0.9555555555555556
+floating nats: H(chain)= 2.8714940871411203 H(O)= 2.809178192047671 H(U|O)= 0.06231589509344948
+checked every chain: all pairwise Z/W/Y and T/S/Y inverse maps; A,Y chain recovery;
+Z,X / U,Z / U,Z,D / Z,D,Y maps; extra Z_t and W_mu recovery; signed shifts; U/V CI.
+SCOPE: no Sat(5/3), no extremal sequence, no moving-height or moving-q premise;
+this is a probability-law control, not a target counterexample or joint-cap proof.

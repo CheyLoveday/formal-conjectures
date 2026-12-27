@@ -1,0 +1,66 @@
+{
+  "attempt": "um-0352a17aae63de2c6685654b4b11654216c8fd94541ce543841d068eb2735ec7",
+  "canonical": {
+    "path": "FormalConjectures/GreensOpenProblems/37.lean",
+    "sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "status": "OPEN; green_37_lower_bound still contains sorry; source-level check only"
+  },
+  "green_37": "OPEN; no below-cubic proof and no full-premise counterexample",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "no_actions": [
+    "canonical edit",
+    "SnakeMath normalization",
+    "SnakeMath journal write",
+    "admission",
+    "release",
+    "owner acceptance",
+    "dependency installation",
+    "nested agents",
+    "automatic restart"
+  ],
+  "observed_at_utc": "2026-12-27T21:45:38Z",
+  "reasoning_effort": "max",
+  "roster": [
+    {
+      "accepted_reports": 6,
+      "member_steps": 160,
+      "members": 6,
+      "minutes": 180,
+      "minutes_left_at_status": 61,
+      "role": "primary",
+      "state": "solved",
+      "state_scope": "six scoped reports accepted; NOT Green-37 closure",
+      "submissions": 6,
+      "swarm": "smy69ddkf",
+      "waiting_for_verdict": 0
+    },
+    {
+      "accepted_reports": 0,
+      "member_steps": 140,
+      "members": 1,
+      "minutes": 150,
+      "minutes_left_at_status": 30,
+      "model_calls": 140,
+      "role": "shadow",
+      "state": "exhausted",
+      "submission": false,
+      "swarm": "smy69dur7",
+      "verdict": "NO_SUBMISSION_NO_ADMINISTRATIVE_ACCEPTANCE; lead-audited unsubmitted review retained"
+    },
+    {
+      "accepted_reports": 0,
+      "member_steps": 70,
+      "members": 1,
+      "minutes": 120,
+      "minutes_left_at_status": 2,
+      "model_calls": "NOT_CONFIRMED",
+      "role": "monitor",
+      "state": "exhausted",
+      "submission": false,
+      "swarm": "smy69e9ev",
+      "verdict": "NO_SUBMISSION_NO_VERDICT; partial custody retained"
+    }
+  ],
+  "running_swarms": [],
+  "schema": "green37/round-09-closeout-v1"
+}

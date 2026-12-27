@@ -108,7 +108,7 @@
       "swarm": "smy0d8lw2"
     },
     {
-      "accepted_scope": "exact entropy-assignment obstruction for the listed relaxation and inequality families only",
+      "accepted_scope": "exact entropy-assignment obstruction for the listed relaxation and inequality families only; ORIGINAL TABLE INVALID, accepted only after full-recovery reclosure",
       "artifacts": [
         {
           "bytes": 1179,
@@ -129,9 +129,30 @@
           "bytes": 921,
           "path": "certificate.out",
           "sha256": "791bd91f93594fc7e55f2dec65eaef588336e322a526dfc83d790e9f1b6839a1"
+        },
+        {
+          "bytes": 9738,
+          "path": "certificate_reclosed.py",
+          "sha256": "d05638f880948af9dc4bb6b08aef43c0ca443c12c10c43bf2d174fb65275acf6"
+        },
+        {
+          "bytes": 921,
+          "path": "certificate_reclosed.out",
+          "sha256": "746a272c113bca5342f9c06909d0437529ac5800fdd195460a0d5ce805a8c9ef"
+        },
+        {
+          "bytes": 0,
+          "path": "certificate_reclosed.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 204,
+          "path": "ERRATUM.md",
+          "sha256": "8fde31ad2262ded0d83f164ba08abbb01655da625d33120ce319096dea4f43a7"
         }
       ],
       "direction": "d1",
+      "erratum": "../issues/03-full-recovery-closure/README.md",
       "member": "m2",
       "source_root": ".ultramath/smy0d8lw2/m2",
       "swarm": "smy0d8lw2"

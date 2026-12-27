@@ -1,0 +1,94 @@
+{
+  "base_variable": "U=P_s(A)=P_s(B); (U,Z) recovers A",
+  "law": "genuine B-uniform chain, then A and C uniform in their joining fibers",
+  "two_distinct_Y_fibers": [
+    {
+      "Y_mod5": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Z_mod5": [
+        0,
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      "collision_probability": "6577/13122",
+      "output_probability": "81/13404160",
+      "posterior": [
+        {
+          "U_mod5": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probability": "77/162"
+        },
+        {
+          "U_mod5": [
+            1,
+            1,
+            1,
+            4,
+            2,
+            0
+          ],
+          "probability": "85/162"
+        }
+      ]
+    },
+    {
+      "Y_mod5": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "Z_mod5": [
+        0,
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      "collision_probability": "26261/52441",
+      "output_probability": "229/26808320",
+      "posterior": [
+        {
+          "U_mod5": [
+            0,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "probability": "110/229"
+        },
+        {
+          "U_mod5": [
+            4,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "probability": "119/229"
+        }
+      ]
+    }
+  ]
+}

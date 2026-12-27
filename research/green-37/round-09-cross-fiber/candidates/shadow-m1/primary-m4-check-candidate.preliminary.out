@@ -1,0 +1,3 @@
+conditional count 121344
+min margins {'mono': (0,), 'CMI': (0,), 'cIng': (0,), 'typeI': (0,), 'ZY': (-1,), 'MMRV': (-1,)}
+bad count 12 [('ZY', -1), ('ZY', -1), ('ZY', -1), ('ZY', -1), ('ZY', -1), ('ZY', -1), ('ZY', -1), ('ZY', -1), ('MMRV', -1), ('MMRV', -1), ('MMRV', -1), ('MMRV', -1)]

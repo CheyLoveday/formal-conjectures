@@ -1,0 +1,5 @@
+corrected closed classes 51 nonzero tangent entries 20
+PASS endpoint row counts 209843 209843
+PASS blocking CMI values 4 0 at scale 120
+PASS 419686 rows on original endpoints restricted to full closure;
+linearity covers the corrected segment and its maximal step.

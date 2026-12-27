@@ -1,0 +1,15 @@
+PASS exact J/CMI decomposition coefficients against all 10 original DFZ rows (DFZ-8 uses original/Lean coefficient 1)
+PASS corrected full-recovery page: 1024 monotonicity + 1792 Shannon CMI + 30 Markov identities
+PASS primary-source diagnostic: DFZ-77(W,U,X,Y)=5/6 on the corrected old-cap page
+PASS h=5/3 residuals: joint 5/2 vs 37/15; b 5/6 vs 4/5; w 1/2 vs 8/15; K 0 vs 1/30 (all deficit 1/30)
+PASS corrected old-cap page: all 166824 ordered disjoint vector-group Ingleton quadruples (minimum 0)
+PASS two-page Shannon polymatroid: 245760 monotonicity + 860160 elemental CMI checks
+PASS all 65536 page-function CI pairs given U; each page keeps old cap and K=0
+PASS cross-fiber nondegeneracy: H(O2|O1,U)=12/6=2, versus same-base w=3/6=1/2
+PASS diagnostic redundancy: all 32760 singleton ordered quadruples satisfy all 10 DFZ rows and Matus(s>=1)
+PASS 353 closed states: all 124609 joins/meets, monotonicity and submodularity matrix checks
+PASS exact elimination: zero candidates, certifying Ingleton>=0 on all 15527402881 ordered closed quadruples
+CONSEQUENCE: every encoded vector-group instance of all 10 DFZ rows and Matus(s>=1) is nonnegative by the verified decompositions
+ALL CORE EXACT CONTROLS PASS
+elapsed_seconds=15.745
+SCOPE: entropy assignment only; no graph/probability law, moving heights, global q-supremum, mixed cross-page scalars, legal support, or genuine sampled-walk posterior

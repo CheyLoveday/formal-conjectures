@@ -1,0 +1,10 @@
+p=7: lines=343, chain atoms=16807, output fibers=2401
+exact exponents: h=3/2, q=2, y=h, x_s=x_u=x_v=1, a=1
+D is uniform on the whole direction space; coset T is trivial
+I(A;D|T)=I(A;D)=log p, normalized 1/2 = 2-h (nonzero)
+every (Z,Y) fiber has p distinct legal A-lines and uniform posterior
+normalized w=1/2, exact h=3/2 target R=1/3 (control satisfies it)
+h=5/3 budget: joint 5/2 vs 37/15; reverse 1/2 vs 8/15; K 0 vs 1/30
+PASS: graph law, saturation, restricted sums, recoveries, two-base posterior
+PASS: erroneous assertion A independent D | T is explicitly rejected
+SCOPE: finite-field local control only; no growing-height/global-q claim

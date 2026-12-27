@@ -1,0 +1,1035 @@
+AIRR.SCIENCE · ARR-2026-0A6RKD7CYT9H7REA v1 [math.CO] 12 Dec 2026
+                                                                    Sharp Shannon and Non-Shannon Barriers at 7/4 for
+                                                                        the 4-Slope Katz–Tao Constant and an Exact
+                                                                    All-Abelian-Group 185/106 Separation at Five Slopes
+
+                                                                                                            Lluis Eriksson
+                                                                                              Independent Researcher, Östersund, Sweden
+                                                                                                       editor@airr.science
+
+                                                                                                         December 12, 2026
+                                                                           AIRR Record: ARR-2026-0A6RKD7CYT9H7REA | Companion MIT Repository:
+                                                                                 https://github.com/lluiseriksson/c3c-4slope-katz-tao
+
+
+                                                                                                                Abstract
+                                                                          The 4-slope Katz–Tao sum–difference constant C3c = SD({0, 1, 2, ∞}; −1) is the least
+                                                                      exponent c such that H(X − Y ) ≤ c max(H(X), H(Y ), H(X + Y ), H(X + 2Y )) for all finitely
+                                                                      supported discrete random variables X, Y in R (or in a torsion-free abelian group). While the
+                                                                      3-slope constant C3b = SD({0, 1, ∞}; −1) has recently seen its classical 11/6 bound broken by
+                                                                      stacked conditional-copy and non-Shannon entropy certificates, Katz and Tao’s 1999 upper
+                                                                      bound C3c ≤ 7/4 = 1.75 remains unbroken after twenty-seven years.
+                                                                          This paper establishes a sharp structural explanation for this phenomenon and proves an
+                                                                      exact phase transition between four and five slopes:
+                                                                        1. Universal Single-Fiber Shannon Barrier at 7/4 (Theorem 2.1): For any finite
+                                                                           set of distinct input slopes Σ ⊂ Q ∪ {∞} (of arbitrary cardinality |Σ|), any target slope
+                                                                           τ ∈/ Σ, and any number of conditional copies m ≥ 1 sharing a single nonzero linear
+                                                                           reading, we construct an explicit integer-valued polymatroid on the entire characteristic-
+                                                                           zero subspace lattice proving that the single-fiber Shannon linear program optimum is
+                                                                           always at least 7/4.
+                                                                        2. Exact Five-Slope Non-Shannon Separation Below 7/4 in Every Abelian Group
+                                                                           (Theorem 4.1): Adjoining the single slope X +3Y shatters the 7/4 barrier immediately
+                                                                           on a single 2-leaf Y -star once one non-Shannon inequality—Dougherty–Freiling–Zeger
+                                                                           entry 77 (DFZ-77)—is allowed. Using only integral abelian-group recoveries (no division
+                                                                           by 2 or 3) and concavity over fiber selections, we prove that for every finitely supported
+                                                                           pair (X, Y ) in every discrete abelian group,
+
+                                                                           106 H(X − Y ) ≤ 51 H(X) + 55 H(Y ) + 47 H(X + Y ) + 28 H(X + 2Y ) + 4 H(X + 3Y ),
+
+                                                                           giving SD({0, 1, 2, 3, ∞}; −1) ≤ 185/106 = 1.745283 . . . < 7/4 (an exact separation of
+                                                                           1/212).
+                                                                        3. Whole-Page and Two-Page Q4 Non-Shannon Barrier at 7/4 for C3c (Theo-
+                                                                           rems 5.2 and 5.3): For four slopes {0, 1, 2, ∞}, we construct an explicit 13-plane, 40-
+                                                                           closed-space integer closure polymatroid h(U ) = w(c(U )) on the full characteristic-zero
+                                                                           subspace lattice of any two-leaf page (covering all four input fibers X, Y, X + Y, X + 2Y )
+                                                                           and its amalgamated two-page extension H∗ (A, B) on Q4 across seven canonical scalar
+                                                                           glues. Exhaustive exact verification confirms that every Shannon inequality, every Ingle-
+                                                                           ton inequality, the entire infinite Matúš family (s ≥ 1), and the ten DFZ non-Shannon
+                                                                           inequalities in Table 3 hold at ratio 7/4 over all tuples of within-page linear readings.
+                                                                        4. Exact All-Abelian-Group 7/4 Inequality, Quantitative Slack, and 2-Leaf
+                                                                           Classification (Theorems 3.1–3.2 and Proposition 3.4): We give an exact 16-row
+                                                                           integral proof of 3H(X, Y ) + H(X − Y ) ≤ 2H(X) + 2H(Y ) + 2H(X + Y ) + H(X + 2Y )
+
+
+                                                                                                                    1
+            valid in every abelian group, prove the quantitative support-dependent slack 7M −
+            4H(X − Y ) ≥ min(M/2, M 4 /(165888 n2 )) (n = | supp(X + Y )|), classify all five 2-leaf
+            fibers (X, Y, S → 7/4; A = X + 2Y → 11/6 via a denominator-3 incidence obstruction;
+            D = X −Y → 2), and contrast these barriers with the 3-slope Ingleton drop (9/5 < 11/6)
+            and a 6-pair pure-Shannon 3-slope calibration (262/143 < 11/6).
+      All core algebraic certificates, the 119-row Copy-Lemma proof of DFZ-77, the 5-slope 185/106
+      theorem, the 4-slope 7/4 theorem, the universal Matúš/DFZ Ingleton implication, and the
+      exhaustive verification of all 404 = 2,560,000 Ingleton quadruples on the 40-closed-space
+      single-page barrier are formally verified in pure-Init Lean 4.36.0 (zero Mathlib, zero sorry,
+      zero Classical.choice, zero native_decide), supplemented by an AST-audited zero-float
+      Python verifier and an exact-integer C++ checker for the seven two-page Q4 lattices (covering
+      up to 10234 > 1.095 × 1012 quadruples). We make no claim of improving C3c < 7/4 and
+      explicitly isolate mixed cross-page scalar forms as the remaining frontier.
+
+
+1     Introduction and Main Results
+Let G be a discrete abelian group and let (X, Y ) be a finitely supported G × G-valued random
+variable. For any finite set of rational slopes Σ ⊂ Q ∪ {∞} and target slope τ ∈  / Σ (with the
+convention π∞ (x, y) = y and πs (x, y) = x + sy for s ∈ Q, when the denominators are invertible
+in G), the sum–difference exponent SD(Σ; τ ) is the least constant c ≥ 1 such that
+
+                                  H(X + τ Y ) ≤ c max H(πs (X, Y ))                                    (1)
+                                                     s∈Σ
+
+for all finitely supported discrete random variables (X, Y ) in R2 (where H denotes Shannon
+entropy in natural logarithms). Equivalently, in combinatorial set-cardinality form [10, 5],
+                                                    Γ                      Γ
+SD(Σ; τ ) is the least exponent c such that |A + τ B| ≤ maxs∈Σ |A + sB|c for all finite subsets
+A, B ⊂ R and graphs Γ ⊂ A × B.
+   Pioneered by Bourgain [1] and Katz and Tao [10, 9, 11], these exponents are the discrete
+backbone of the arithmetic Kakeya conjecture, which asserts that inf Σ SD(Σ; −1) = 1 over finite
+Σ ⊂ Q ∪ {∞} [5, 15]. Two canonical benchmark constants are tracked in the Optimization
+Constants in Mathematics repository [16]:
+
+    • The 3-slope constant C3b = SD({0, 1, ∞}; −1), where Katz and Tao [10] proved C3b ≤
+      11/6 = 1.8333 . . . via a single conditional copy over X + Y . In late 2026, this classical
+      11/6 barrier was broken unconditionally by Farnamfar [3] (1.826348 . . . for 2-torsion-free
+      groups and 1.826416 . . . for all abelian groups, using 42-vertex stacked conditional copies
+      plus Matúš and DFZ non-Shannon inequalities) and by Iqbal [7] (122/67 = 1.820895 . . . for
+      all abelian groups via a 7-vertex 3-step pure-Shannon system).
+
+    • The 4-slope constant C3c = SD({0, 1, 2, ∞}; −1), where Katz and Tao [10] proved
+      C3c ≤ 7/4 = 1.75. Despite successive lower-bound refinements [12, 4, 8, 14] culminating in
+      C3c > 1.67489421130711623 . . ., no upper bound below 7/4 has been proved in twenty-seven
+      years.
+
+1.1    Why C3c ≤ 7/4 Resists Standard Techniques: A Sharp k = 3, 4, 5 Phase
+       Transition
+Our investigation uncovers a sharp structural dichotomy separating k = 3, k = 4, and k = 5
+slopes across pure-Shannon, Ingleton, Matúš, and Dougherty–Freiling–Zeger (DFZ) information
+inequalities [6, 17, 13, 2]. Table 1 summarizes the exact bounds and obstructions established in
+this paper.
+
+
+
+
+                                                    2
+Slope set Σ (τ = −1)             Single-Fiber Shannon          2-Leaf + Ingleton              2-Leaf + Matúš/DFZ                    Stacked / Exact Bound
+3 slopes: {0, 1, ∞} (C3b )           11/6 (S-star)                9/5 = 1.80                      11/6 (S-star)              262/143 < 11/6 (6-pair pure Shannon)
+4 slopes: {0, 1, 2, ∞} (C3c )   7/4 (X, Y, S; A → 11/6)      7/4 (40-space & Q4 )             7/4 (40-space & Q4 )           7/4 unbroken (mixed cross-page open)
+5 slopes: {0, 1, 2, 3, ∞}          ≥ 7/4 (Thm. 2.1)             12/7 ≈ 1.7143                    185/106 < 7/4               185/106 (all abelian groups, DFZ-77)
+Any finite Σ (|Σ| ≥ 4)             ≥ 7/4 (Thm. 2.1)       ≤ 12/7 if {0, 1, 2, 3, ∞} ⊆ Σ   ≤ 185/106 if {0, 1, 2, 3, ∞} ⊆ Σ              < 7/4 (cf. [11])
+
+
+Table 1: Exact structural phase transition across 3, 4, and 5 input slopes. Single-fiber pure-
+Shannon relaxations are universally blocked at 7/4 regardless of |Σ|. Non-Shannon inequalities
+(DFZ-77) break 7/4 immediately on a single 2-leaf Y -star at k = 5, whereas k = 4 (C3c ) admits
+an exact 40-closed-space single-page and two-page Q4 Ingleton/Matúš/DFZ barrier at 7/4.
+
+
+1.2        Scope, Priority Discipline, and Verification Architecture
+We state our scope with strict mathematical precision:
+
+     • We do not improve the upper bound C3c ≤ 7/4; rather, we prove why every single-fiber
+       Shannon relaxation (for any number of leaves and any number of slopes) and every single-
+       page or two-page Q4 within-page Ingleton/Matúš/DFZ relaxation for C3c is strictly blocked
+       at 7/4.
+
+     • For the 5-slope constant SD({0, 1, 2, 3, ∞}; −1) ≤ 185/106 < 7/4, we make no claim of
+       general priority over multi-slope Kakeya literature (where asymptotic bounds below 7/4 for
+       large slope sets are known since [11]); its role here is to establish an explicit, elementary,
+       all-abelian-group proof that shatters the Universal Single-Fiber Shannon Barrier 7/4 on a
+       single 2-leaf star using one DFZ-77 cut, demonstrating that the 7/4 non-Shannon barrier
+       is specific to k = 4 rather than uniform in |Σ|.
+
+     • Every finite algebraic step in this paper is independently certified by (i) a pure-Init
+       Lean 4.36.0 library (C3cKatzTao, compiled with -DwarningAsError=true, zero Mathlib,
+       zero sorry, zero Classical.choice, zero native_decide), (ii) an AST-audited zero-float
+       Python standard-library verifier (verify_zero_float.py, rejecting 10/10 planted adver-
+       sarial controls), and (iii) an exact-integer C++17 exhaustive checker (exhaustive.cpp)
+       for the seven two-page Q4 lattices.
+
+
+2        The Universal Single-Fiber Shannon Barrier at 7/4
+Fix any integer m ≥ 1 and consider m copies (X1 , Y1 ), . . . , (Xm , Ym ) of a pair (X, Y ) that
+are conditionally independent and identically distributed given a single nonzero linear reading
+g = αX + βY . Over a field F of characteristic zero (or any field in which all slopes in Σ ∪ {τ }
+are distinct), the linear readings of ((X1 , Y1 ), . . . , (Xm , Ym )) form the (m + 1)-dimensional vector
+space
+                                         E = ⟨g, e1 , . . . , em ⟩,
+where ei is a fixed complementary reading on leaf i. A single-fiber Shannon LP maximizes
+h(difference1 ) over polymatroids h : L(E) → R≥0 on the full subspace lattice L(E) satisfying:
+(i) h(0) = 0, monotonicity, and submodularity h(U ) + h(V ) ≥ h(U + V ) + h(U ∩ V ); (ii)
+h(πs (Xi , Yi )) ≤ 1 for all s ∈ Σ and 1 ≤ i ≤ m; (iii) copy permutation symmetry Sm ; (iv)
+conditional independence h(BS∪T ) + h(B∅ ) = h(BS ) + h(BT ) for disjoint index blocks S, T ⊆
+{1, . . . , m} where BS = ⟨g, ei : i ∈ S⟩; and (v) difference injectivity h(differencei ) = h(g, ei ) on
+every leaf.
+
+Theorem 2.1 (Universal Single-Fiber Shannon Barrier). For every finite set of distinct input
+slopes Σ, every target slope τ ∈
+                               / Σ, every nonzero shared direction g, and every number of copies
+m ≥ 1, the single-fiber Shannon LP optimum is at least 7/4. In particular, for Σ = {0, 1, 2, ∞},
+τ = −1, and every m ≥ 2, optimizing over the shared direction gives exact optimum 7/4.
+
+
+                                                                                 3
+Proof. We construct an explicit integer-valued polymatroid h : L(E) → Z≥0 satisfying all
+single-fiber constraints with input value 4 and target value 7, so dividing by 4 yields 7/4.
+Case 1: g is not an input direction (including g = τ ). On a single 2-dimensional pair
+⟨X, Y ⟩, set h1 (0) = 0, h1 (L) = 4 for every input line L ∈ Σ, h1 (L) = 7 for every non-input line
+L, and h1 (⟨X, Y ⟩) = 7. Since 4 + 4 ≥ 7, h1 is submodular. Pull h1 back along the diagonal
+map ∆ : (X, Y ) 7→ ((X, Y ), . . . , (X, Y )), setting h(U ) = h1 (∆∗ (U )). Since h(BS ) = 7 for all S
+(including B∅ = ⟨g⟩ because g ∈   / Σ), every conditional independence identity 7 + 7 = 7 + 7 holds,
+together with Sm -symmetry and difference injectivity h(differencei ) = h(g, ei ) = 7 (including
+when g = τ ).
+Case 2: g is an input direction. An input line at leaf i is a 1-dimensional subspace ⟨ei + tg⟩
+corresponding to a slope in Σ \ {g}. Call U ≤ E special if g ∈ U or if U contains a non-input
+line ⟨ei + tg⟩ for some i ∈ {1, . . . , m} (in particular, any space containing a difference reading is
+special). Write d(U, P ) := dim U − dim(U ∩ P ).
+     Consider three families of listed subspaces P ≤ E with integer weights w(P ) and rates r(P )
+(all indices in a single family element being distinct):
+
+ Type    Listed subspace P ≤ E                                                 Weight w(P )   Rate r(P )
+ B       BS = ⟨g, ei : i ∈ S⟩ for any S ⊆ {1, . . . , m}                           4 + 3|S|           5
+ A       Span of a input lines on distinct leaves (0 ≤ a ≤ 3)                            4a           6
+ C       Lifted plane on 3 indices (see below) + b ∈ {0, 1} fresh input line        11 + 4b           6
+
+Here a Type C plane on a triple of distinct indices {i1 , i2 , i3 } is any 2-dimensional subspace
+P0 ≤ ⟨g, ei1 , ei2 , ei3 ⟩ whose projection π(P0 ) (dropping the g-coordinate) is a 2-dimensional
+hyperplane a1 zi1 + a2 zi2 + a3 zi3 = 0 with a1 a2 a3 ̸= 0 (hence π(P0 ) contains no coordinate axis).
+Call each input line appearing in Type A or added to Type C an anchor, and define the support
+supp(P ) ⊆ {1, . . . , m} as the set of private leaf indices involved in P .
+   Define h : L(E) → Z≥0 by
+
+                                 h(U ) := min w(P ) + r(P ) d(U, P ) ,                                (2)
+                                                                       
+                                             P
+
+where the minimum runs over Type B spaces when U is special, and over all Type A, B, and C
+spaces otherwise.
+Step 1 (Monotonicity and valid upper bounds for special spaces). Clearly h(U ) ∈ Z≥0 , h(0) = 0,
+and d(U, P ) ≤ d(V, P ) whenever U ≤ V . If U is special and P is any nonzero Type A or Type C
+space with support S, let Q = BS if g ∈ U and Q = BS∪{i} if U contains a non-input line
+at i. Because no Type A or C space is special, P misses at least one special line in U ∩ Q,
+so d(U, Q) ≤ d(U, P ) − 1. Moreover w(P ) ≥ 3|S| + 1 for every nonzero Type A or C space
+(4a ≥ 3a + 1 for 1 ≤ a ≤ 3, and 11 + 4b ≥ 3(3 + b) + 1), whence w(Q) ≤ 4 + 3(|S| + 1) ≤ w(P ) + 6.
+Since r(Q) = 5 < 6 = r(P ),
+
+              w(Q) + 5 d(U, Q) ≤ (w(P ) + 6) + 6(d(U, P ) − 1) = w(P ) + 6 d(U, P ).
+
+Thus every nonzero Type A or C space gives a valid upper bound even when U is special, and
+monotonicity holds across all inclusions U ≤ V .
+Step 2 (Marginals, symmetry, and conditional independence). The definition is invariant under
+Sm . For U = ⟨g⟩ (special), h(g) = w(B∅ ) = 4. For an input line L at leaf i (nonspecial), Type A
+with a = 1 gives h(L) = 4. For any non-input line L at leaf i (special), B{i} gives h(L) = 7, while
+B∅ gives 4 + 5 = 9; hence h(differencei ) = h(g, ei ) = 7. For any special U , letting π drop g,
+
+                     h(U ) = 4 +      min        3|S| + 5 dim(πU mod ⟨ei : i ∈ S⟩) .
+                                                                                   
+                                   S⊆{1,...,m}
+
+
+
+
+                                                      4
+In particular h(BS ) = 4 + 3|S|, so for any disjoint blocks S, T , h(BS∪T ) + h(B∅ ) = (4 + 3|S| +
+3|T |) + 4 = h(BS ) + h(BT ), establishing all conditional independence identities.
+Step 3 (Submodularity). Let U, V ≤ E, with J = U + V and I = U ∩ V . Let P, Q achieve the
+minima in (2) for U and V respectively. We use two elementary linear-algebra identities valid for
+all subspaces U, V, P, Q ≤ E:
+
+            d(J, P + Q) + d(I, P ∩ Q) ≤ d(U, P ) + d(V, Q),                                       (3)
+                           d(I, P ∩ Q) = d(I, Q) + d(I ∩ Q, P ) ≤ d(V, Q) + d(Q, P ),             (4)
+
+where (3) follows from (U ∩ P ) + (V ∩ Q) ≤ J ∩ (P + Q) and the Grassmann dimension formula,
+and (4) uses d(I, Q) ≤ d(V, Q) and d(I ∩ Q, P ) ≤ d(Q, P ). Note also the triangle inequality
+d(X, Z) ≤ d(X, Y ) + d(Y, Z) for all X, Y, Z ≤ E. We verify h(J) + h(I) ≤ w(P ) + r(P )d(U, P ) +
+w(Q) + r(Q)d(V, Q) by exhausting all four type pairs (P, Q):
+  • Both P = BS and Q = BT are Type B: Then P + Q = BS∪T and P ∩ Q = BS∩T are both
+    Type B with w(BS∪T ) + w(BS∩T ) = w(BS ) + w(BT ), and (3) multiplied by 5 closes the
+    case immediately.
+
+  • P = BS (Type B, rate 5) and Q is Type A or C (rate 6) with support T : Cover P +Q ≤ BS∪T
+    by BS∪T , which has weight w(BS )+3|T \S| and gives h(J) ≤ w(BS )+3|T \S|+5 d(J, P +Q).
+    We construct a listed space L ≤ P ∩ Q (Type A or C) such that
+
+                         w(L) + 6 d(P ∩ Q, L) + d(Q, P ) ≤ w(Q) − 3|T \ S|.                       (5)
+
+     Indeed, L retains every anchor of Q whose index lies in S (at cost 4) and deletes every
+     anchor outside S (each deleted anchor drops |T \ S| by 1, saving 4 − 3 = 1, which pays for its
+     1 unit of d(Q, P )). If Q is Type A this establishes (5) with equality (d(P ∩Q, L) = 0). If Q is
+     Type C, write k ∈ {0, 1, 2, 3} for the number of indices of its 3-index triple lying in S; since
+     the projected hyperplane has all three coefficients nonzero, intersecting with ⟨g, ei : i ∈ S⟩
+     leaves a subspace of the plane of dimension 0, 0, 1, 2 for k = 0, 1, 2, 3 respectively. Including
+     the plane in L only when k = 3 (and paying 6 for the single residual dimension when k = 2)
+     satisfies (5) in every case:
+
+                   Retained triple indices k                       0     1     2     3
+                   Remaining plane dim / lost dim in d(Q, P )    0/2   0/2   1/1   2/0
+                   Cost wplane (L) + 6 d(P ∩ Q, L)                 0     0     6    11
+                   LHS contribution (cost + lost dim)              2     2     7    11
+                   Available budget 11 − 3(3 − k)                  2     5     8    11
+
+     Since V is nonspecial (its minimizer Q is Type A or C), I = U ∩ V is also nonspecial, so
+     L is valid for I and the triangle inequality d(I, L) ≤ d(I, P ∩ Q) + d(P ∩ Q, L) together
+     with (5) yields
+
+                h(I) ≤ w(L) + 6 d(I, L) ≤ w(Q) − 3|T \ S| − d(Q, P ) + 6 d(I, P ∩ Q).
+
+     Adding h(J) ≤ w(BS ) + 3|T \ S| + 5 d(J, P + Q) and substituting 5 d(J, P + Q) + 6 d(I, P ∩
+     Q) − d(Q, P ) = 5(d(J, P + Q) + d(I, P ∩ Q)) + (d(I, P ∩ Q) − d(Q, P )) ≤ 5 d(U, P ) + 6 d(V, Q)
+     via (3) and (4) proves submodularity.
+
+  • Both P and Q are Type A or C with at least one nonzero: Then P + Q ̸= 0, so by Step 1
+    any nonzero listed cover of P + Q is valid even if J is special, while I is nonspecial (as both
+    U and V are nonspecial). By (3) and the triangle inequality at rate 6, it suffices to cover
+    P + Q (by a nonzero listed space) and P ∩ Q (by any listed space, paying 6 per residual
+    dimension) at total cost ≤ w(P ) + w(Q).
+
+                                                 5
+Strip from P and Q any anchor at a leaf outside the other support (its coefficient vanishes
+in P ∩ Q) and any identical common anchor shared by both (which splits directly off
+P ∩ Q). Reinserting each stripped private anchor into the cover of P + Q (and each identical
+common anchor into both covers) costs at most 4 per deleted anchor: in a Type B cover a
+new leaf costs 3; in a Type A or C cover adding an anchor costs 4, switching to Type B
+at the 4th anchor of Type A (4 · 4 = 16 = 4 + 3 · 4) or the 2nd extra anchor of Type C
+(11 + 4 · 2 = 19 = 4 + 3 · 5) with zero excess.
+For the surviving reduced pair (P, Q), note a crucial structural fact about the g-coordinate:
+because g ∈     / P and g ∈ / Q, the projection π : E → E/⟨g⟩ is injective on P , on Q, and
+hence on P ∩ Q, so dim(P ∩ Q) = dim(π(P ∩ Q)). Writing a vector v ∈ P ∩ Q as a linear
+combination of the basis of P and of the basis of Q determines its g-coordinate in two
+ways, whose difference imposes a linear equation on the private coordinates (c1 , . . . , cm ) of
+π(v). Whenever an index e carries mismatched anchors ⟨ee + te g⟩ ≤ P and ⟨ee + t′e g⟩ ≤ Q
+(te ̸= t′e ), this g-compatibility equation takes the form (te − t′e ) ce + Λ(c̸=e ) = 0 with nonzero
+coefficient on ce , so it is automatically linearly independent of any projected triple equation
+whose support excludes e (regardless of how the Type C plane is lifted in the g-direction).
+It remains to check the three reduced configurations (where every surviving anchor lies
+inside the other support and differs from any anchor at the same leaf):
+
+  1. Two Type A spaces on the same k ∈ {0, 1, 2, 3} leaves with distinct readings on each
+     leaf: k = 0 is trivial. For k ∈ {1, 2, 3}, P + Q = BS has weight 4 + 3k, while P ∩ Q
+     projects injectively to the hyperplane kr=1 (tr − t′r ) cr = 0 with all k coefficients
+                                                P
+
+     nonzero (hence dim(P ∩ Q) = k − 1). Covering P ∩ Q by 0 (for k = 1, 2, paying
+     6(k − 1) ∈ {0, 6}) or by a Type C plane (for k = 3, weight 11) gives total cost
+     (4 + 3k) + (0, 6, 11) ∈ {7, 16, 24} ≤ 8k = w(P ) + w(Q).
+  2. Type A (j anchors on the triple of Q, plus b ∈ {0, 1} mismatched extra anchor at e)
+     and Type C (w(Q) = 11 + 4b): If j = 0, b = 0, retain Q for P + Q and 0 for P ∩ Q. If
+     j = 0, b = 1, the supports meet only at e where te ̸= t′e , so P ∩ Q = 0, and BS∪T covers
+     P + Q at cost 16 ≤ 4 + 15. If j ≥ 1, BS∪T covers P + Q at cost 4 + 3(3 + b) = 13 + 3b,
+     leaving budget 4(j + b) + (11 + 4b) − (13 + 3b) = 4j + 5b − 2 for P ∩ Q. In π(P ∩ Q), the
+     projected triple equation gives one constraint on the j triple coordinates, and when
+     b = 1 the g-compatibility equation (te − t′e ) ce + Λ(ctriple ) = 0 expresses ce uniquely
+     in terms of the j triple coordinates; hence dim(P ∩ Q) = dim(π(P ∩ Q)) ≤ j − 1 for
+     every g-lift of the Type C plane. At rate 6, 6(j − 1) ≤ 4j + 5b − 2 holds for all (j, b)
+     except j = 3, b = 0 when dim(P ∩ Q) = 2; in that case dim(Q) = 2 forces Q ≤ P , so
+     P + Q = P and P ∩ Q = Q already achieve w(P ) + w(Q).
+  3. Two Type C spaces with triples T1 , T2 , extra-anchor counts b, c ∈ {0, 1}, and support
+     overlap i = | supp(P ) ∩ supp(Q)|: because every anchor outside the other support has
+     been stripped, any extra anchor e1 of P (b = 1) lies in supp(Q) and any extra anchor
+     e2 of Q (c = 1) lies in supp(P ). Covering P + Q by BS∪T (weight 4 + 3(6 + b + c − i))
+     leaves exact budget (11 + 4b) + (11 + 4c) − (22 + 3b + 3c − 3i) = 3i + b + c for
+     P ∩ Q. Writing q = |T1 ∩ T2 | ∈ {0, 1, 2, 3}, the table below exhausts every realizable
+     configuration (q, b, c) (up to swapping P, Q) and exhibits the exact independent linear
+     constraints on π(P ∩ Q) ≤ Fi proving 6 dim(P ∩ Q) ≤ 3i + b + c in every case (except
+     P = Q, where retaining P, Q gives equality):
+
+
+
+
+                                              6
+            q   (b, c)        Extras          i   Independent equations on π(P ∩ Q) ≤ Fi                             dim ≤   6 dim ≤ 3i + b + c
+            3   (0, 0)          none          3   Equal planes ⇒ P = Q; unequal planes ⇒ dim ≤ 1                       1           6≤9
+            3   (1, 1)        e1 = e2         4   Triple eq. on T1 + g-eq. on e1 (coeff. te1 − t′e1 ̸= 0)              2          12 ≤ 14
+            2   (0, 0)          none          2   Restricted T1 eq. a1 c1 + a2 c2 = 0 (a1 a2 ̸= 0)                     1           6≤6
+            2   (1, 0)      e1 ∈ T2 \ T1      3   T1 eq. on T1 ∩ T2 (no ce1 ) + T2 eq. (nonzero ce1 )                  1           6 ≤ 10
+            2   (1, 1)   e1 = e2 ∈/ T1 ∪ T2   3   T1 eq. on T1 ∩ T2 (no ce1 ) + g-eq. on e1 (nonzero ce1 )             1           6 ≤ 11
+            2   (1, 1)    e1 ∈ T2 , e2 ∈ T1   4   T1 eq. (no ce1 ) + T2 eq. (nonzero ce1 )                             2          12 ≤ 14
+            1   (0, 0)          none          1   Restricted T1 eq. a1 c1 = 0 ⇒ c1 = 0                                 0           0≤3
+            1   (1, 0)      e1 ∈ T2 \ T1      2   Restricted T1 eq. a1 c1 = 0                                          1           6≤7
+            1   (1, 1)   e1 = e2 ∈/ T1 ∪ T2   2   Restricted T1 eq. a1 c1 = 0                                          1           6≤8
+            1   (1, 1)    e1 ∈ T2 , e2 ∈ T1   3   T1 eq. on {1, e2 } (no ce1 ) + T2 eq. on {1, e1 } (nonzero ce1 )     1           6 ≤ 11
+            0   (0, 0)          none          0   Disjoint supports ⇒ P ∩ Q = 0                                        0           0≤0
+            0   (1, 0)        e1 ∈ T2         1   Restricted T2 eq. be1 ce1 = 0                                        0           0≤4
+            0   (1, 1)        e1 = e2         1   Mismatched g-eq. (te1 − t′e1 )ce1 = 0                                0            0≤5
+            0   (1, 1)    e1 ∈ T2 , e2 ∈ T1   2   ae2 ce2 = 0 and be1 ce1 = 0                                          0           0≤8
+
+           (When q = 3, (b, c) = (1, 0) and (0, 1) are impossible after stripping since e1 ∈
+                                                                                           / T1 =
+           T2 = supp(Q).)
+
+    • Both P = Q = 0 (zero Type A space): The right side is 6(dim U + dim V ), and I is
+      nonspecial. If J is nonspecial, h(J) + h(I) ≤ 6(dim J + dim I) = 6(dim U + dim V ). If J is
+      special, then r := dim J ≥ 2 (as neither U nor V is special); covering J by B∅ (if g ∈ J,
+      cost 4 + 5(r − 1)) or B{i} (if J contains a non-input line at i, cost 7 + 5(r − 1) ≤ 6r since
+      r ≥ 2) gives h(J) + h(I) ≤ 6r + 6 dim I = 6(dim U + dim V ).
+
+Hence h is a valid polymatroid on all of L(E) with h(differencei )/h(input) = 7/4.
+
+Remark 2.2 (Exhaustive Finite-Field Lattice Audit of Theorem 2.1). As an independent compu-
+tational audit of Step 3 (including arbitrary dense subspaces and all Type A/B/C interactions),
+the companion script audit_single_fiber_lattice.py enumerates the entire subspace lattice
+L(Fm+1
+    p   ) and verifies monotonicity, submodularity, marginals, and conditional independence on
+every ordered pair (U, V ) across four complete finite-field lattices: (p, m) = (5, 2) and (5, 3) (4
+input slopes: shared g plus leaf slopes t ∈ {0, 1, 2}, non-input slopes t ∈ {3, 4}; 64 spaces / 4,096
+pairs and 1,120 spaces / 1,254,400 pairs), (7, 3) (4 input slopes g, 0, 1, 2 and 4 non-input slopes;
+3,652 spaces / 13,337,104 pairs), and (3, 4) (3 input slopes g, 0, 1 and non-input slope t = 2,
+exercising all m = 4 Type C+anchor interactions; 2,664 spaces / 7,096,896 pairs)—21,692,496
+ordered pairs in total, with zero violations.
+
+
+3     Exact All-Abelian-Group 4-Slope Inequality, Quantitative
+      Slack, and 2-Leaf Classification
+We next record the sharp all-abelian-group 7/4 inequality, its quantitative support-dependent
+slack, and the exact classification of all five 2-leaf fiberings for C3c .
+
+Theorem 3.1 (Exact All-Abelian-Group 4-Slope Inequality). Let G be any discrete abelian
+group (with arbitrary torsion) and let (X, Y ) be a finitely supported G × G-valued random variable.
+Write S = X + Y , A = X + 2Y , and D = X − Y . Then
+
+                         3 H(X, Y ) + H(D) ≤ 2 H(X) + 2 H(Y ) + 2 H(S) + H(A).                                                              (6)
+
+Equivalently, with δ := H(X, Y | D) = H(X, Y ) − H(D) ≥ 0,
+
+                             4 H(D) + 3δ ≤ 2 H(X) + 2 H(Y ) + 2 H(S) + H(A).                                                                (7)
+
+In particular, H(D) ≤ 74 max(H(X), H(Y ), H(S), H(A)), and for every finite graph Γ ⊂ A × B
+                                  Γ                               Γ             Γ
+in any abelian group, |A − B|4 ≤ |A|2 |B|2 |A + B|2 |A + 2B|.
+
+
+
+
+                                                                      7
+Proof. Let (x, y) and (w, z) be conditionally independent copies of (X, Y ) given X, so w = x and
+F := H(x, y, w, z) = 2H(X, Y ) − H(X). Define s = x + y, u = w + z, a = x + 2y, t = w + 2z,
+d = x − y, and the single mixed linear form
+
+                          k := y − t = y − x − 2z = s − 2u = −d − 2z.
+
+All recoveries below are purely integral (no division by 2 or 3):
+
+  1. Since k = y − t is determined by (y, t) and k = s − 2u is determined by (s, u), while
+     (y, t, s, u) recovers (x, y, w, z) via x = s − y, w = x, z = u − w, submodularity of (y, t, k)
+     and (s, u, k) over k yields
+
+          F + H(k) = H(y, t, s, u, k) + H(k) ≤ H(y, t) + H(s, u) ≤ H(Y ) + H(A) + 2H(S).
+
+  2. Since d = −k − 2z is determined by (k, z) and (k, z, d, x) recovers (x, y, w, z) via y = x − d
+     and w = x, submodularity of (k, z, d) and (d, x) over d yields
+
+          F + H(d) = H(k, z, d, x) + H(d) ≤ H(k, z) + H(d, x) ≤ H(k) + H(Y ) + H(X, Y ).
+
+Adding the two inequalities cancels H(k) and gives 2F + H(D) ≤ 2H(Y ) + 2H(S) + H(A) +
+H(X, Y ). Substituting F = 2H(X, Y )−H(X) produces (6) immediately; substituting H(X, Y ) =
+H(D) + δ yields (7). The weighted cardinality bound follows by placing the uniform distribution
+                                                   Γ
+on one chosen edge (a, b) ∈ Γ per element of A − B.
+
+Theorem 3.2 (Quantitative Support-Dependent Slack). Let (X, Y ) be a finitely supported random
+variable in any abelian group with M = max(H(X), H(Y ), H(S), H(A)) (natural logarithms)
+and n = | supp(S)|. Then the slack b := 7M − 4H(D) satisfies
+                                                                !
+                                            M    M4
+                                    b ≥ min   ,                     .                             (8)
+                                            2 165888 n2
+
+In particular, H(D) < 47 M strictly for every non-degenerate finite distribution (M > 0).
+
+Proof. Retaining the exact mutual-information remainders in the two submodularity steps of
+Theorem 3.1 gives H(Y ) + H(A) + 2H(S) − F − H(k) = I(y; t) + I(s; u) + I(y, t; s, u | k) and
+H(k) + H(Y ) + H(X, Y ) − F − H(d) = I(k; z) + I(k, z; x | d). Adding these two identities,
+substituting F = 2H(X, Y )−H(X) and H(X, Y ) = H(D)+δ, and adding 2(M −H(X))+2(M −
+H(Y )) + 2(M − H(S)) + (M − H(A)) yields the exact telescoping identity for b = 7M − 4H(D):
+
+              b = 2(M − H(X)) + 2(M − H(Y )) + 2(M − H(S)) + (M − H(A))
+                  + 3δ + I(y; t) + I(s; u) + I(y, t; s, u | k) + I(k; z) + I(k, z; x | d).
+
+In particular, 2(M − H(X)) + 2(M − H(S)) + 3δ ≤ b, so (M − H(X)) + (M − H(S)) + δ ≤ b/2.
+Since H(X, S) = H(X, Y ) = H(D) + δ = (7M − b)/4 + δ, we obtain
+                                            M +b                                 M −b
+  I(X; S) = H(X) + H(S) − H(X, S) =              − (M − H(X)) − (M − H(S)) − δ ≥      .
+                                             4                                    4
+Let pj = Pr(S = j) and qj = Pr(S = j | X) for j ∈ supp(S), and define v := j∈supp(S) E[(qj −
+                                                                                     P
+
+pj )2 ]. Because s and u are conditionally i.i.d. given X, the collision probability satisfies Pr(s =
+u) = j E[qj2 ] = j p2j + v = Prprod (s = u) + v. Applying the data-processing inequality to the
+        P          P
+
+event {s = u} followed by Pinsker’s inequality on binary relative entropy yields
+                                                                             
+                b ≥ I(s; u) ≥ DKL Bern(Pr(s = u)) ∥ Bern( Pr (s = u)) ≥ 2v 2 .
+                                                                prod
+
+
+                                                   8
+On the other hand, writing rj = qj /pj ≥ 0 (so E[rj ] = 1), we claim the elementary inequality
+                                               √
+                     r log r − (r − 1) ≤ (1 + 2 r) |r − 1|     for all r ≥ 0.                 (9)
+                                                                                √
+Indeed, for 0 ≤ r ≤ 1, log r ≤ 0 so r log r − (r − 1) ≤ 1 − r = |r − 1| ≤ (1 + 2 r)|r − 1|. For
+               √
+r ≥ 1, put t = r ≥ 1; since log t ≤ t − 1,
+r log r − (r − 1) = 2t2 log t − (t2 − 1) ≤ (2t2 − t − 1)(t − 1) ≤ (2t2 + 3t + 1)(t − 1) = (1 + 2t)(t2 − 1),
+proving (9) for all r ≥ 0. Multiplying (9) by pj , taking expectations, and summing over
+j ∈ supp(S) (using E[qj − pj ] = 0 and E[qj /pj ] = 1) gives, by Cauchy–Schwarz,
+
+            I(X; S) =        pj E[rj log rj − (rj − 1)]
+                         X
+
+                         j
+                                                   "s               #
+                                                         qj             √      √      √
+                             E|qj − pj | + 2                |qj − pj | ≤ nv + 2 nv = 3 nv.
+                         X                     X
+                     ≤                             E
+                         j                     j
+                                                         pj
+                                                           √
+If b ≥ M/2, (8) holds trivially. Otherwise b < M/2, so 3 nv ≥ I(X; S) ≥ (M − b)/4 ≥ M/8,
+giving v ≥ M 2 /(576 n) and hence b ≥ 2v 2 ≥ 2M 4 /(5762 n2 ) = M 4 /(165888 n2 ).
+
+Remark 3.3. Theorem 3.2 uses the actual probability law via Pinsker’s inequality and vanishes
+as n → ∞; it does not improve the uniform exponent 7/4. Moreover, by invertible linear
+reparametrizations, Theorem 3.1 immediately yields the twin bounds SD({0, 1, −1, ∞}; 2) ≤ 7/4
+in every abelian group (via (X ′ , Y ′ ) = (X + Y, −Y ), which maps X − Y 7→ X ′ + 2Y ′ and
+X + 2Y 7→ X ′ − Y ′ ) and SD({0, 1, 1/2, ∞}; −1) ≤ 7/4 in every 2-torsion-free abelian group (via
+(X, Y ) 7→ (Y, X), since Y + 2X = 2(X + Y /2)).
+Proposition 3.4 (Complete Classification of All Five 2-Leaf Single-Fiber Optima for C3c ).
+Over characteristic zero (allowing all linear readings on two copies sharing one direction g ∈
+{X, Y, S, A, D}), the exact 2-leaf single-fiber Shannon LP optimum (in both general and difference-
+injective regimes) is:
+
+
+Shared fiber g   Exact 2-leaf Shannon optimum          Key mechanism
+X                              7/4                     k = Y − A′ = S − 2S ′ = −D − 2Y ′ (Theorem 3.1)
+Y                              7/4                     k = X − S ′ = S − A′ = D − X ′ (all abelian groups)
+S =X +Y                        7/4                     k = 2X − X ′ = A′ − 2Y = D + Y ′ (all abelian groups)
+A = X + 2Y                     11/6                    Denominator-3 incidence polymatroid obstruction
+D =X −Y                         2                      Diagonal pullback of rank-2 polymatroid
+
+Proof. For g ∈ {X, Y, S}, the upper bound 7/4 follows by the same two-step submodularity
+argument as Theorem 3.1 using the displayed integral mixed readings (for g = S, pairing (k, Y ′ , D)
+with (D, X) in Step 2 so all recoveries remain integral even under 2-torsion), while the lower
+bound 7/4 is Theorem 2.1. For g = D, the upper bound 2 is subadditivity and the lower bound
+2 is the diagonal pullback of the 2D polymatroid assigning 1 to input lines and 2 to non-input
+lines and the plane.
+    For the exceptional input g = A = X + 2Y , write y = Y , z = Y ′ , FA = 2H(X, Y ) − H(A),
+and set K = 2z − y = S − X ′ and L = X + z = 2S − S ′ . Applying submodularity twice
+gives H(K) + H(L) + 2FA ≤ 3H(Y ) + 2H(X) + 3H(S), and since L − 2K = A − 3z = D′
+decodes (X ′ , z) at cost δ and then y = 2z − K, we get FA ≤ H(K) + H(L) + δ, yielding
+6H(D) + 5δ ≤ 2H(X) + 3H(Y ) + 3H(S) + 3H(A), hence ratio ≤ 11/6.
+    For the matching lower bound 11/6 on g = A = X + 2Y , work in the 3D row space ⟨g, y, z⟩
+with the two leaf planes ⟨g, y⟩, ⟨g, z⟩ (vertex planes) and the 9 cross planes spanned by one input
+line ⟨y − ig/2⟩ (i ∈ {0, 1, 2}, corresponding to Y , X = g − 2Y , and S = g − Y ) and one ⟨z − jg/2⟩
+(j ∈ {0, 1, 2}). Since D = X − Y = g − 3y, the difference lines are ⟨y − 31 g⟩ = ⟨y − 32 (g/2)⟩ and
+⟨z − 13 g⟩ = ⟨z − 23 (g/2)⟩, which have index 2/3 in units of g/2. Assign h(0) = 0, h(E) = 16, and:
+
+                                                        9
+    • lines: 6 for input lines, 11 for difference lines (⟨y − g/3⟩, ⟨z − g/3⟩), 8 for other leaf lines
+      and mixed lines on ≥ 2 cross planes, and 10 for remaining mixed lines;
+
+    • planes: 11 for vertex planes, 12 for cross planes, 16 for non-vertex planes containing a
+      difference line, and 14 for all other planes.
+
+Submodularity reduces to checking that no input line (value 6) and value-8 line can span a
+value-16 plane. Any such value-8 line would be mixed, hence of the form ⟨y + qz − ℓg/2⟩ lying
+on two cross planes, forcing ℓ = i + qj = i′ + qj ′ with i, j, i′ , j ′ ∈ {0, 1, 2}, so q ∈ {±1, ±2, ±1/2}
+and ℓ ∈ 12 Z. Replacing one input index i (or j) by the difference-line index 2/3 (in units of
+g/2) would require ℓ − qj = 2/3 (or (ℓ − i)/q = 2/3), which is arithmetically impossible because
+ℓ ∈ 12 Z and q ∈ {±1, ±2, ±1/2} never produce a reduced denominator 3 (3 ∤ 2). All remaining
+submodularity cases follow immediately (6 + 11 ≥ 16, vertex–cross meets on an input of value 6,
+two cross planes meet on a value-8 line, 12 + 12 ≥ 16 + 8). Dividing by 6 gives exact optimum
+11/6.
+
+
+4     Shattering the 7/4 Barrier at Five Slopes in Every Abelian
+      Group
+Theorem 2.1 proves that adding more input slopes can never break 7/4 within any single-fiber
+pure-Shannon relaxation. We now prove that adjoining just one fifth slope X + 3Y shatters 7/4
+immediately on a single 2-leaf Y -star once a single non-Shannon inequality (DFZ entry 77 [2]) is
+invoked, with zero torsion assumptions.
+
+Theorem 4.1 (Exact All-Abelian-Group Five-Slope Separation). Let G be any discrete abelian
+group and let (X, Y ) be any finitely supported G × G-valued random variable. Then
+
+    106 H(X − Y ) ≤ 51 H(X) + 55 H(Y ) + 47 H(X + Y ) + 28 H(X + 2Y ) + 4 H(X + 3Y ). (10)
+
+Consequently, for every discrete abelian group G and every finite graph Γ ⊂ A × B ⊂ G × G,
+                                                  185                          7
+                      SD({0, 1, 2, 3, ∞}; −1) ≤       = 1.7452830188679 . . . < ,
+                                                  106                          4
+strictly beating the Universal Single-Fiber Shannon Barrier 7/4 by 1/212.
+
+Proof. The proof proceeds in three completely rigorous stages.
+Stage 1 (Copy-Lemma Proof of DFZ-77). For any four discrete random variables
+(A, B, C, F ), Dougherty–Freiling–Zeger entry 77 [2] states (writing juxtaposition for joint entropy):
+
+ 0 ≤ −5A − 13B − 10C + 14AB + 15AC + 23BC − 24ABC + 4AF + 4BF − 4ABF − 4CF. (11)
+
+In our companion artifact (certificates/cert_k5_185_106.json, formally verified in pure-
+Init Lean 4.36.0 in FiveSlopeDFZ77.lean, theorem dfz77_from_copy_lemma), (11) is derived
+from scratch via three tuple-valued Copy-Lemma steps:
+
+    1. copy (A, F ) conditionally independently of (A, B, C, F ) given (B, C) as (R, S ′ );
+
+    2. copy the tuple (A, R) conditionally independently of (A, B, C, F, R, S ′ ) given (B, C) as T ′ ;
+
+    3. copy C conditionally independently of (A, B, C, F, R, S ′ , T ′ ) given (A, B, R, T ′ ) as U ′ .
+
+Multiplying (11) by 6, the resulting inequality is an exact integer-weighted sum of 119 elementary
+Shannon submodularity, conditional-independence, and equal-law rows over the 8 variables
+(A, B, C, F, R, S ′ , T ′ , U ′ ). Thus (11) holds unconditionally for all discrete random variables, and
+
+                                                    10
+Stage 1 + Stage 2 also constitutes a finite stacked pure-Shannon proof using tuple-valued auxiliary
+copies.
+Stage 2 (Single 2-Leaf Y -Star Integral Substitution on Difference-Injective Support).
+First assume (X, Y ) is difference-injective, i.e., D = X − Y deterministically recovers (X, Y ),
+so h := H(X, Y ) = H(D). Write x, y, s, t, r for the entropies of X, Y, X + Y, X + 2Y, X + 3Y
+respectively. Draw Z conditionally independently of X given Y with the same conditional law, so
+        d
+(Z, Y ) = (X, Y ) is also difference-injective and W := H(X, Y, Z) = 2h − y. Define four G-valued
+random variables
+            A := X + Y,          B := X − Y − Z,               C := X + Y + Z,           F := X + 2Y.
+We upper-bound every term on the right-hand side of (11) using only integral abelian-group
+operations (zero division by 2 or 3!) and difference injectivity on (X, Y ) and (Z, Y ), as recorded
+in Table 2.
+Coef.   Term           Exact bound   Purely integral group recovery (no torsion assumption)
+  −5    H(A)           =s            A=X +Y
+ −13    H(B)           ≥W −x         B + Z = X − Y recovers (X, Y ); hence (B, Z) recovers (X, Y, Z)
+ −10    H(C)           ≥W −t         C − F = Z − Y recovers (Y, Z), then F − 2Y = X; hence (C, F ) recovers (X, Y, Z)
+ +14    H(A, B)        ≤s+t          A − B = Z + 2Y , so (A, B) is a function of (X + Y, Z + 2Y )
+ +15    H(A, C)        ≤s+x          C − A = Z, so (A, C) is a function of (X + Y, Z)
+ +23    H(B, C)        ≤x+s          B = X − (Y + Z) and C = X + (Y + Z): function of (X, Y + Z) (no ÷2!)
+ −24    H(A, B, C)     =W            C − A = Z, then B + Z = X − Y recovers (X, Y )
+  +4    H(A, F )       ≤h            Both A, F are functions of (X, Y )
+  +4    H(B, F )       ≤t+r          F − B = Z + 3Y , so (B, F ) is a function of (X + 2Y, Z + 3Y )
+  −4    H(A, B, F )    =W            F − A = Y , A − Y = X, X − Y − B = Z (even without diff. injectivity)
+  −4    H(C, F )       =W            C − F = Z − Y recovers (Y, Z), then F − 2Y = X
+
+Table 2: The 11 purely integral abelian-group substitutions in Theorem 4.1. Note how the
++23 H(B, C) row writes (B, C) as a one-way function of (X, Y + Z) without dividing by 2, and
+how the fifth slope X + 3Y enters solely through F − B = Z + 3Y with coefficient +4.
+
+    Substituting Table 2 into (11) and collecting coefficients yields:
+                 0 ≤ (13 + 15 + 23) x + (−5 + 14 + 15 + 23) s + (10 + 14 + 4) t + 4 r
+                        + 4 h − (13 + 10 + 24 + 4 + 4) W
+                      = 51 x + 47 s + 28 t + 4 r + 4 h − 55 (2h − y)
+                      = 51 x + 55 y + 47 s + 28 t + 4 r − 106 h,
+which is precisely (10) on difference-injective support.
+Stage 3 (Concavity Extension to Arbitrary Laws in Every Abelian Group). Let (X, Y )
+be any finitely supported random variable on G × G, and let D = X − Y . For each d ∈ supp(D),
+let µd be the conditional distribution of (X, Y ) given D = d. Consider the product probability
+space Ω = d∈supp(D) (supp(µd ), µd ) of independent fiber selections ω = (ωd )d∈supp(D) . For each
+             Q
+
+fixed ω ∈ Ω, define the difference-injective random pair (Xω , Yω ) by drawing D from its original
+marginal law pD and setting (Xω , Yω ) := ωD . Then Xω − Yω = D deterministically recovers
+(Xω , Yω ), so Stage 2 applies to every ω ∈ Ω:
+   106 H(D) ≤ 51 H(Xω ) + 55 H(Yω ) + 47 H(Xω + Yω ) + 28 H(Xω + 2Yω ) + 4 H(Xω + 3Yω ).
+For any deterministic map ϕ : G × G → G, the mixture distribution Eω [L(ϕ(Xω , Yω ))] =
+  d pD (d) E      [δ      ] equals the exact marginal distribution L(ϕ(X, Y )). Taking expectations
+P
+           Qωd ∼µd ϕ(ωd )
+over ω ∼ d µd and applying concavity of Shannon entropy, H(Eω [νω ]) ≥ Eω [H(νω )], to each
+of the five positive-weight input terms yields (10) for every finitely supported law. Placing the
+                                                                                   Γ
+uniform distribution on one chosen edge (a, b) ∈ Γ per element of A − B yields the set-cardinality
+exponent 185/106.
+
+                                                          11
+Remark 4.2 (Diagnostic 12/7 Ingleton Bound for Five Slopes). Substituting the same 11 rows of
+Table 2 directly into the Ingleton inequality 0 ≤ J(A, B; C, F ) = −H(A) − H(B) + H(A, B) +
+H(A, C) + H(B, C) − H(A, B, C) + H(A, F ) + H(B, F ) − H(A, B, F ) − H(C, F ) gives
+
+0 ≤ (−s)+(x−W )+(s+t)+(s+x)+(x+s)−W +h+(t+r)−W −W = 3x+4y +2s+2t+r−7h,
+
+yielding the 2-leaf Ingleton diagnostic ratio 12/7 ≈ 1.7143 reported in Table 1.
+
+
+5     The 4-Slope Non-Shannon Barrier at 7/4: Whole-Page and
+      Two-Page Q4 Obstructions
+Why did DFZ-77 break 7/4 immediately on a single 2-leaf star for five slopes (Theorem 4.1),
+yet fail across every single-page and two-page search for four slopes (C3c )? We now prove that
+for four slopes {0, 1, 2, ∞}, an explicit 40-closed-space rational closure polymatroid satisfies all
+Shannon inequalities, all Ingleton inequalities, the entire infinite Matúš family, and all ten DFZ
+inequalities at ratio 7/4—both on the full infinite subspace lattice of a single page and across
+seven two-page Q4 amalgamations.
+
+5.1     Universal Matúš (s ≥ 1) and 10-DFZ Implication from Ingleton
+Both Matúš [13] and Dougherty–Freiling–Zeger [2] formulate their non-Shannon inequalities as
+Ingleton plus conditional mutual information terms; we record and formally certify in Lean 4.36.0
+the exact positive-weight decompositions needed to lift our Ingleton barriers in Theorems 5.2
+and 5.3.
+
+Theorem 5.1 (Positive Ingleton Decomposition of Matúš and DFZ). Let h be any real-valued
+polymatroid on a lattice L. For any A, B, C, F ∈ L, write the Ingleton quantity as
+
+                 J(A, B; C, F ) := I(A; B | C) + I(A; B | F ) + I(C; F ) − I(A; B).
+
+Then:
+
+    1. For every integer s ≥ 1, the Matúš non-Shannon inequality Is (A, B, C, F ) ≥ 0 [13] equals
+       the exact positive integer linear combination
+
+                                   s(s + 1)               s(s + 1)
+              s J(A, B; C, F ) +            I(A; B | C) +          I(A; C | B) + I(B; C | A).
+                                       2                      2
+
+    2. Each of the ten Dougherty–Freiling–Zeger non-Shannon inequalities (indices 5, 7, 8, 33, 35,
+       56, 60, 77, 107, and 109 [2]) equals a non-negative integer combination of J, I(A; B | C),
+       I(A; C | B), I(B; C | A), and I(C; F | A) with the exact weights given in Table 3.
+
+Consequently, any polymatroid satisfying Shannon submodularity and Ingleton J ≥ 0 on L
+automatically satisfies the entire infinite Matúš family (s ≥ 1) and all ten DFZ inequalities on L.
+
+Proof. Direct symbolic expansion of the joint entropy coefficients in each row; formally verified uni-
+versally over s ∈ N and for all ten DFZ entries in C3cKatzTao/NonShannonDecomposition.lean
+(zero sorry, zero Classical.choice).
+
+
+
+
+                                                  12
+Inequality   J   I(A; B|C)    I(A; C|B)   I(B; C|A)   I(C; F |A)        Inequality   J    I(A; B|C)   I(A; C|B)   I(B; C|A)   I(C; F |A)
+                      s+1         s+1
+Matúš Is     s         2            2            1            0         DFZ-56       3           6           2           2            0
+DFZ-5        2            1          3           2            0         DFZ-60       3           2           6           2            0
+DFZ-7        2            3          2           1            0         DFZ-77       4          10           9           1            0
+DFZ-8        2            2          3           1            0         DFZ-107      4           9           9           1            7
+DFZ-33       3            2          4           2            4         DFZ-109      3           5           5           1            0
+DFZ-35       6            9         10           2           11
+
+
+Table 3: Exact non-negative integer decompositions of the infinite Matúš family (s ≥ 1) and
+all ten DFZ inequalities in terms of Ingleton J and conditional mutual informations (formally
+verified in Lean 4.36.0 in NonShannonDecomposition.lean).
+
+
+5.2        The 13-Plane, 40-Closed-Space Single-Page Closure Polymatroid
+Work over any field F of characteristic zero. For any choice of shared input g ∈ {X, Y, X + Y, X +
+2Y }, introduce page coordinates (g, e, f ) with e on leaf 1 and the same linear functional f on
+leaf 2 according to the unified dictionary:
+
+             (g, e) ∈ (X, 2Y + X), (Y, X + Y ), (X + Y, −Y ), (X + 2Y, 2Y − (X + 2Y )) .
+                      
+
+
+In all four cases, the remaining three input lines on leaf 1 are ⟨e + ig⟩ (i ∈ {−1, 0, 1}) up to
+nonzero scale, those on leaf 2 are ⟨f + jg⟩ (j ∈ {−1, 0, 1}), and the difference line on each leaf is
+a distinct fifth direction in its leaf plane.
+    Define the rational hyperplane arrangement H13 consisting of 13 planes in F3 :
+
+   • 2 leaf planes ⟨g, e⟩ and ⟨g, f ⟩ (normals (0, 0, 1), (0, 1, 0)), weight 7;
+
+   • 9 grid planes ⟨e + ig, f + jg⟩ for i, j ∈ {−1, 0, 1} (normals (1, −i, −j)), weight 8;
+
+   • 2 diagonal planes ⟨g, e ± f ⟩ (normals (0, 1, 1), (0, 1, −1)), weight 9.
+
+Let C40 be the intersection closure of H13 (including the ambient space F3 of weight 10 and {0}
+of weight 0). Every line L ∈ C40 lies either in a leaf plane (an input line, weight 4) or outside
+both leaf planes, where it receives weight 5, 6, or 7 according as it lies on 3, 2, or 1 of the 9 grid
+planes. This produces exactly 40 closed spaces with weight multiplicities
+
+                               {0 : 1, 4 : 7, 5 : 2, 6 : 12, 7 : 6, 8 : 9, 9 : 2, 10 : 1}.
+
+For every subspace U ≤ F3 , define its closure c(U ) :=                                  {H ∈ H13 : U ≤ H} ∈ C40 and set
+                                                                                     T
+
+h(U ) := w(c(U )).
+
+Theorem 5.2 (Whole-Page 4-Slope Non-Shannon Barrier at 7/4). On the entire infinite subspace
+lattice L(F3 ) over any field F of characteristic zero, the function h(U ) = w(c(U )) satisfies:
+
+   1. Exact single-page marginals: every input line costs 4, every non-input leaf line (including
+      X − Y ) closes to its leaf plane and costs 7, the full page costs 10 = 7 + 7 − 4 (exact
+      conditional independence), and leaf interchange (g, e, f ) 7→ (g, f, e) preserves h.
+
+   2. Monotonicity, Shannon submodularity, and every Ingleton inequality J(A, B; C, F ) ≥ 0
+      over all quadruples (A, B, C, F ) ∈ L(F3 )4 of arbitrary dimensions.
+
+   3. By Theorem 5.1, every Matúš inequality (s ≥ 1) and the ten DFZ non-Shannon inequalities
+      in Table 3 over all tuples of subspaces in L(F3 ).
+
+Hence no single-page proof for C3c using any combination of Shannon, Ingleton, Matúš (s ≥ 1),
+and the ten DFZ inequalities in Table 3 can achieve an upper bound below 7/4.
+
+
+
+                                                                   13
+Proof. Because c : L(F3 ) → C40 is an extensive, monotone, idempotent closure operator (U ≤
+c(U ), U ≤ V ⇒ c(U ) ≤ c(V ), c(c(U )) = c(U )), we have c(U + V ) = c(c(U ) + c(V )) = c(U ) ∨ c(V )
+and c(U ∩ V ) ≤ c(U ) ∩ c(V ) = c(U ) ∧ c(V ) in the finite lattice (C40 , ∨, ∧). Since every join-only
+inequality (including Ingleton J ≥ 0) pulls back verbatim through c(U + V ) = c(U ) ∨ c(V ),
+and submodularity pulls back via monotonicity w(c(U ∩ V )) ≤ w(c(U ) ∧ c(V )), it suffices to
+verify monotonicity, submodularity, and all 404 = 2,560,000 Ingleton quadruples on the finite
+40-element lattice C40 (whose rational incidences are invariant under characteristic-zero field
+extensions).
+    All three properties—all 1,600 monotonicity pairs, all 1,600 submodularity pairs, and all
+2,560,000 Ingleton quadruples—are formally verified without native_decide in pure-Init
+Lean 4.36.0 (SinglePageBarrier40.lean: theorems barrier40_mono, barrier40_submod, and
+barrier40_ingleton_all), using the exact 13-bit plane-mask representation where join is
+bitwise AND and meet is proved to be the greatest lower bound via bitwise induction.
+
+5.3    Amalgamated Two-Page Q4 Non-Shannon Barrier at 7/4
+Now draw two i.i.d. pages conditionally independently given a shared line K ≤ F3 , forming a
+4-vertex, 5-dimensional coupling Q4 . Let k = c(K) ∈ C40 , and for any closed page-local spans
+A, B ∈ C40 (representing arbitrary joint tuples of within-page linear forms on pages 1 and 2),
+write A+ := A ∨ k and define the amalgamated rank function
+
+                      H∗ (A, B) := min w(A) + w(B), w(A+ ) + w(B + ) − w(k) .                                 (12)
+                                         
+
+
+Rounding (A, B) up to (A+ , B + ) whenever the second branch attains the minimum (including
+ties) defines a closure operator on C40 × C40 with unchanged cost H∗ , preserving page restric-
+tions (H∗ (A, 0) = w(A)), page-swap symmetry, leaf-swap symmetries fixing K, full conditional
+independence H∗ (F3 , F3 ) = 20 − w(k), and all linear transfer dependencies across the shared line
+K.
+
+Theorem 5.3 (Two-Page Q4 Within-Page Non-Shannon Barrier at 7/4, Computer-Assisted
+Exact Certificate). For each of the seven canonical scalar glues K listed in Table 4 (including the
+exact X-star glue K = 2(y − x − 2z) and the exact S-star glue K = a − b + u), the amalgamated
+function H∗ in (12) satisfies monotonicity, Shannon submodularity, all Ingleton inequalities, the
+entire infinite Matúš family (s ≥ 1), and the ten DFZ non-Shannon inequalities in Table 3 over
+all tuples of arbitrary within-page linear readings (of all dimensions) while attaining ratio 7/4.
+
+
+Code   Glue vector K in (g, e, f )           w(k)   Joint cost 20 − w(k)   Closed pairs n   Certified quadruples n4
+ X     (−1, 1, −2) (X-star: 2(y − x − 2z))      6                    14              598           127,880,620,816
+ S     (1, 1, 1) (S-star: a − b + u)            6                    14              517            71,443,409,521
+ Z     (0, 1, 1) (e + f )                       5                    15              745           308,052,750,625
+ F     (2, 1, −2) (2g + e − 2f )                8                    12              328            11,574,317,056
+ E     (0, 1, 0) (e)                            4                    16              896           644,513,529,856
+ P     (1, 1, 0) (g + e)                        4                    16              804           417,853,645,056
+ G     (1, 0, 0) (g)                            4                    16            1,023         1,095,222,947,841
+
+Table 4: All seven two-page Q4 glues certified exhaustively in exact integer arithmetic by
+barrier_q4/prove_q4.py and exhaustive.cpp (totalling 2.676 × 1012 certified quadruples).
+Codes E, P, and G also subsume 3-vertex mixed-slope paths and 3-leaf stars.
+
+
+Proof. First we prove algebraically that the rounding map ρ : C40 ×C40 → C40 ×C40 —sending (A, B)
+to (A+ , B + ) when w(A)+w(B) ≥ w(A+ )+w(B + )−w(k) and to (A, B) otherwise—is an extensive,
+idempotent, order-preserving closure operator for every k ∈ C40 . Set ∆(A) := w(A ∨ k) − w(A). If
+
+
+                                                       14
+A ≤ A′ in C40 , then A ≤ A′ ∧(A∨k) and A′ ∨(A∨k) = A′ ∨k, so monotonicity and submodularity
+of w (Theorem 5.2) yield
+
+          w(A′ ∨ k) + w(A) ≤ w(A′ ∨ (A ∨ k)) + w(A′ ∧ (A ∨ k)) ≤ w(A′ ) + w(A ∨ k),
+
+proving that ∆ is antitone: ∆(A′ ) ≤ ∆(A). The rounding condition is precisely ∆(A) +
+∆(B) ≤ w(k). Extensivity (A, B) ≤ ρ(A, B) is immediate; idempotence holds because ∆(A+ ) =
+∆(B + ) = 0 ≤ w(k) and (A+ )+ = A+ ; and order-preservation follows because (A, B) ≤ (A′ , B ′ )
+and ∆(A) + ∆(B) ≤ w(k) imply ∆(A′ ) + ∆(B ′ ) ≤ w(k), whence ρ(A, B) = (A+ , B + ) ≤
+((A′ )+ , (B ′ )+ ) = ρ(A′ , B ′ ). Consequently, the image of ρ is a finite quotient lattice of n closed
+pairs under componentwise meet and rounded join, and every linear relation across the shared
+line K (which equates (A ∨ k, B) with (A ∨ k, B ∨ k) since ∆(A ∨ k) = 0 and ∆(B) ≤ w(k)) is
+automatically respected by ρ and H∗ .
+    For each of the seven glues K, barrier_q4/prove_q4.py constructs this exact quotient
+lattice of size n and verifies monotonicity and Shannon submodularity of H∗ directly on all n2
+pairs. The compiled C++17 exact-integer verifier exhaustive.cpp then certifies J(A, B; C, F ) =
+I(A; B | C) + I(A; B | F ) + I(C; F ) − I(A; B) ≥ 0 for all n4 quadruples using four algebraically
+sound exact-integer eliminations (given submodularity and monotonicity of H∗ ):
+   1. Symmetry and diagonal triviality: J is symmetric in (A, B) and in (C, F ); A = 0 gives
+      I(A; B) = 0 ≤ I(A; B | C) + I(A; B | F ) + I(C; F ); and C = F yields J(A, B; C, C) =
+      I(A; B | C)+[H∗ (A∨C)−H∗ (A)−(H∗ (A∨B ∨C)−H∗ (A∨B))]+[H∗ (B ∨C)−H∗ (B)] ≥ 0
+      by submodularity of (A ∨ B, A ∨ C) and monotonicity.
+
+   2. Common-meet elimination: Writing M = A ∧ B, submodularity gives H∗ (M ∨ C) + H∗ (A ∨
+      B ∨ C) ≤ H∗ (A ∨ C) + H∗ (B ∨ C), so I(A; B | C) ≥ H∗ (M ∨ C) − H∗ (C) and similarly for
+      F ; adding I(C; F ) and applying H∗ (M ∨ C) + H∗ (M ∨ F ) ≥ H∗ (M ) + H∗ (C ∨ F ) gives
+      J(A, B; C, F ) ≥ H∗ (A ∧ B) − I(A; B). Thus any pair (A, B) with I(A; B) ≤ H∗ (A ∧ B)
+      (including A = B) satisfies J ≥ 0 for all (C, F ).
+
+   3. Conditional-MI and order-dominance elimination: If I(A; B | C) ≥ I(A; B), then J ≥
+      I(A; B | F ) + I(C; F ) ≥ 0. Moreover, if C ′ < C satisfies I(A; B | C ′ ) ≤ I(A; B | C), then
+      submodularity of (C, C ′ ∨ F ) gives I(C ′ ; F ) ≤ I(C; F ), so J(A, B; C ′ , F ) ≤ J(A, B; C, F )
+      for every F ; processing C in increasing order of sub-element count therefore guarantees
+      that no eliminated C can participate in a minimal violation.
+
+   4. Top-bound pre-filter and exact join check: For surviving unordered pairs {C, F }, H∗ (C∨F ) ≤
+      20 − w(k) =: T gives J ≥ I(A; B | C) + I(A; B | F ) + H∗ (C) + H∗ (F ) − T − I(A; B), and
+      every pair failing this conservative bound is evaluated via the exact integer join H∗ (C ∨ F ).
+All seven glues return zero violations across 2.676 × 1012 total quadruples (with the F glue
+re-verified on every GitHub Actions CI run), and Theorem 5.1 extends the barrier to all Matúš
+(s ≥ 1) and ten DFZ inequalities.
+
+Proposition 5.4 (Unlimited Single-Input Tree Obstruction for Vertex-Local Readings). Consider
+any finite tree of pairs (Xv , Yv ) where each new vertex attaches to a previous vertex along a
+single input line, and let R be any finite collection of vertex-local linear readings (every slope on
+every vertex, with no mixed cross-vertex scalar combinations). Then there exists a representable
+(linear) polymatroid on 2R satisfying all Shannon, Ingleton, Matúš, and DFZ inequalities with
+input cost 1 and difference cost 2.
+Proof. In the row space of the tree, assign to each reading r ∈ R at vertex v the subspace
+Φ(r) := ⟨r⟩ if r is an input line at v, and Φ(r) := Pv = ⟨Xv , Yv ⟩ (the full 2-dimensional vertex
+plane) if r is a non-input line at v. Define h(S) := dim r∈S Φ(r) for every subset S ⊆ R.
+                                                           P
+
+As the rank function of a finite subspace arrangement over F, h is a linear (representable)
+
+                                                   15
+polymatroid and therefore automatically satisfies Shannon submodularity, Ingleton, and every
+Matúš/DFZ inequality. Each attached vertex adds dimension 1 conditionally over its attachment
+line, matching conditional independence and labeled tree isomorphisms. By induction from a
+terminal leaf plane Pv , any linear relation recovering a terminal reading from other vertices must
+pass through the attachment line, which is preserved by Φ; hence h respects all vertex-local
+dependencies and difference injectivity while attaining ratio 2.
+
+
+6     Calibration Against Three Slopes (C3b ) and Computational
+      Scope
+To confirm that our LP and non-Shannon separation engines are genuinely calibrated to detect
+improvements below classical single-fiber bounds, we test them on the 3-slope constant C3b =
+SD({0, 1, ∞}; −1) (classical bound 11/6).
+
+Proposition 6.1 (Three-Slope S-Star Ingleton Drop and 6-Pair Pure-Shannon Calibration).
+For three input slopes {0, 1, ∞} and target −1:
+
+    1. On a single 2-leaf S-star (a, b), (a + u, b − u) sharing a + b, with K = a − b + u and
+       W = 2h − H(a + b) on difference-injective support, a single application of Ingleton to
+       (a, b; K, u) immediately yields 5 H(a − b) ≤ 3H(a) + 3H(b) + 3H(a + b), giving the diagnostic
+       ratio 9/5 = 1.80 < 11/6.
+
+    2. Using a 6-pair, 3-step stacked conditional-copy system (copying over a, copying the first
+       two pairs over (b, c), and copying again over (a + b, c)) with five cross-page scalars {b −
+       e, a + b + d, a + c + d, a + c − e, b + c − e}, exact rational LP verification over 313 flats and
+       276 symmetry classes yields the pure-Shannon characteristic-zero bound
+                                                                         262                    11
+         143 H(X − Y ) ≤ 98 H(X) + 94 H(Y ) + 70 H(X + Y ),                  = 1.8321678 . . . < .
+                                                                         143                    6
+
+Proof. For (1), u = (a+u)−a and K = a−(b−u) give H(a, K) ≤ H(a)+H(b−u) = H(a)+H(b),
+H(b, K) ≤ H(b) + H(a), H(a, u) ≤ 2H(a), and H(b, u) ≤ 2H(b), while (K, u) recovers
+K − u = a − b (hence (a, b) by difference injectivity, hence u), so H(K, u) = H(a, b, K) =
+H(a, b, u) = W . Plugging into Ingleton 0 ≤ −H(a) − H(b) + h + H(a, K) + H(b, K) + H(a, u) +
+H(b, u) − H(K, u) − H(a, b, K) − H(a, b, u) yields 0 ≤ 3H(a) + 3H(b) + 3H(a + b) − 5h (for-
+mally verified in Lean 4.36.0 as three_slope_ingleton_9_5). Part (2) is replayed in ex-
+act rational arithmetic over all 313 flats and 276 classes by verify_calibration.py from
+certificates/calibration_c3b_262_143.json.
+
+    Across a bounded exploratory sweep of 59 multi-step couplings (16 two-edge paths, 24 double-
+glued couplings, 8 independent-copy scalar glues plus vector sum, 6 Katz–Tao grid variants, and
+4 reduced 7-vertex systems) plus 36 Y -page glue pairs, 7/4 remained feasible in every 4-slope test
+under pure Shannon, whereas C3b broke 11/6 both under pure Shannon (262/143, and in the
+literature to 122/67 [7] and 1.82635 [3]) and under Ingleton (9/5 on a single 2-leaf star), and five
+slopes {0, 1, 2, 3, ∞} broke 7/4 both under Ingleton (12/7) and unconditionally under DFZ-77
+(185/106, Theorem 4.1).
+
+The Exact Remaining Frontier for C3c . Theorem 5.3 covers all tuples of arbitrary within-
+page linear readings on Q4 , leaving open mixed cross-page scalar forms (single linear combinations
+of private coordinates from different pages) and deeper (3+-step) stacked systems incorporating
+them. Extending our 40-space closure formula naively to mixed cross-page scalars fails sub-
+modularity in exploratory closure tests, showing that any breakthrough on C3c < 7/4—or any
+universal multi-step barrier—must confront cross-page scalar cancellations directly.
+
+                                                   16
+7     Formal Verification, Reproducibility, and Artifact Provenance
+All code, exact JSON certificates, C++ sources, pytest suites, and Lean 4.36.0 proofs are released
+under the MIT license at https://github.com/lluiseriksson/c3c-4slope-katz-tao (tag
+v1.0.0).
+
+    • Pure-Init Lean 4.36.0 Formalization (lean/C3cKatzTao/): Compiled with
+     -DwarningAsError=true and zero external dependencies (zero Mathlib). The audit module
+      AuditAxioms.lean verifies that all 14 exported theorems depend only on Lean’s construc-
+      tive core axioms [propext, Quot.sound]—with zero sorryAx, zero Classical.choice,
+      zero Lean.ofReduceBool (native_decide), and zero Lean.trustCompiler:
+
+         1. Core.lean: Ordered abelian group engine LinOrdGroup R (instantiated by R with
+            zero Classical.choice) and kernel-checked certificate soundness cert_sound.
+         2. NonShannonDecomposition.lean: Universal proof of Matúš Is for every s ∈ N (theo-
+            rem matus_universal_from_ingleton) and all ten DFZ decompositions (dfz5_from_
+            ingleton through dfz109_from_ingleton).
+         3. FiveSlopeDFZ77.lean: Complete 119-row Copy-Lemma proof of DFZ-77 (dfz77_
+            from_copy_lemma), the 11-row integral substitution proof (five_slope_all_
+            abelian_groups), and the combined bound five_slope_end_to_end_185_106
+            (106 H(X − Y ) ≤ 185 M ).
+         4. FourSlopeExact.lean: Exact all-abelian-group 4-slope theorems (four_slope_7_
+            4 and four_slope_strong_all_abelian) together with the 3-slope Ingleton drop
+            (three_slope_ingleton_9_5).
+         5. SinglePageBarrier40.lean: Complete 13-bit mask formalization of the 40-closed-
+            space barrier, proving exact marginals, monotonicity, submodularity on all 1,600 pairs,
+            and barrier40_ingleton_all on all 404 = 2,560,000 quadruples.
+
+    • AST-Pure Zero-Float Verifier (verify_zero_float.py): Pure Python standard li-
+      brary (fractions.Fraction and exact int); self-audits to (0, 0, 0) (zero float literals, zero
+      float calls, zero banned imports), verifies all certificates and the 40-space barrier, and
+      rejects 10/10 planted adversarial negative controls.
+
+    • Test Suite and Empirical Torsion Checks (tests/test_all.py): 10/10 tests passing
+      under pytest -W error, including 480 randomized non-degenerate distributions across 12
+      cyclic groups (Z/2Z through Z/16Z, explicitly exercising 2-torsion and 3-torsion) confirming
+      both (6) and (10), plus quantitative slack checks for (8).
+
+    • Two-Page Q4 C++ Exhaustive Checker (barrier_q4/): Contains prove_q4.py and
+      exhaustive.cpp, compiled with g++ -O3 -std=c++17 and independently replayed across
+      all seven glues (X, S, Z, F, E, P, G) totalling 2.676 × 1012 quadruples with zero violations.
+
+
+Acknowledgments
+Portions of the exploratory linear-programming searches, certificate discovery, and initial barrier
+sketches were conducted with AI computational assistance under the author’s direction, indepen-
+dent mathematical audit (including correction of an auxiliary scalar inequality in the proof of
+Theorem 3.2), and end-to-end formal verification in Lean 4.36.0.
+
+
+
+
+                                                17
+References
+ [1] Jean Bourgain. On the dimension of Kakeya sets and related maximal inequalities. Geometric
+     and Functional Analysis, 9(2):256–282, 1999.
+
+ [2] Randall Dougherty, Christopher Freiling, and Kenneth Zeger. Non-Shannon information
+     inequalities in four random variables, 2011.
+
+ [3] Atrin Farnamfar. A new record for the Katz–Tao sum–difference exponent, 2026.
+
+ [4] Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao, and Adam Zsolt Wagner. Mathe-
+     matical exploration and discovery at scale, 2025.
+
+ [5] Ben Green and Imre Z. Ruzsa. On the arithmetic Kakeya conjecture of Katz and Tao.
+     Periodica Mathematica Hungarica, 78(1):135–151, 2019.
+
+ [6] Aubrey W. Ingleton. Representation of matroids. In D. J. A. Welsh, editor, Combinatorial
+     Mathematics and its Applications, pages 149–167. Academic Press, 1971.
+
+ [7] Rahim Iqbal. Exact pure-Shannon proof of C3b ≤ Call ≤ 122/67 via 7-vertex conditional-copy
+     exchangeability. Optimization Constants repository entry 3b.md, 2026.
+
+ [8] Manvir Jaswal. Two-law entropy certificate for C3c . Zenodo, https://doi.org/10.5281/
+     zenodo.23289305, 2026.
+
+ [9] Nets Hawk Katz, Izabella Łaba, and Terence Tao. An improved bound on the Minkowski
+     dimension of Besicovitch sets in R3 . Annals of Mathematics, 152(2):383–446, 2000.
+
+[10] Nets Hawk Katz and Terence Tao. Bounds on arithmetic projections, and applications to
+     the Kakeya conjecture. Mathematical Research Letters, 6(5–6):625–630, 1999.
+
+[11] Nets Hawk Katz and Terence Tao. New bounds for Kakeya problems. Journal d’Analyse
+     Mathématique, 87:231–263, 2002.
+
+[12] Marius Lemm. New counterexamples for sums-differences. Proceedings of the American
+     Mathematical Society, 143(9):3863–3868, 2015.
+
+[13] František Matúš. Infinitely many information inequalities. In Proceedings of the 2007 IEEE
+     International Symposium on Information Theory (ISIT), pages 41–44, 2007.
+
+[14] Ricardo Pinho. Explicit two-law 71+71 point base-71 entropy lower bound for C3c . Opti-
+     mization Constants repository entry 3c.md, 2026.
+
+[15] Terence Tao. Sum-difference exponents for boundedly many slopes, and rational complexity,
+     2025.
+
+[16] Terence Tao and contributors. Optimization constants in mathematics. https://github.
+     com/teorth/optimizationproblems, 2026.
+
+[17] Zhen Zhang and Raymond W. Yeung. On characterization of entropy function via information
+     inequalities. IEEE Transactions on Information Theory, 44(4):1440–1452, 1998.
+
+
+
+
+                                              18
+

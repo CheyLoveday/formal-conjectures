@@ -1,0 +1,51 @@
+{
+  "records": [
+    {
+      "accepted": true,
+      "erratum": "../issues/01-full-recovery-closure/README.md",
+      "finish": false,
+      "member": "m4",
+      "reason": "FULL PAIR ERRATUM: original table omitted both (W,Y)->Z and (S,Y)->T and is invalid as written. The first partial repair was also incomplete. Full pair-reclosed scripts retain 51 closed classes and pass all original checks with outputs identical to the original scoped outputs. Scoped entropy obstruction only; no graph realization or Green-37 closure.",
+      "swarm": "smy69ddkf"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/01-full-recovery-closure/README.md",
+      "finish": false,
+      "member": "m5",
+      "reason": "FULL PAIR ERRATUM: original table omitted both (W,Y)->Z and (S,Y)->T and is invalid as written. The first partial repair was also incomplete. Full pair-reclosed scripts retain 51 closed classes and pass all original checks with outputs identical to the original scoped outputs. Scoped entropy obstruction only; no graph realization or Green-37 closure.",
+      "swarm": "smy69ddkf"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m2",
+      "reason": "scoped exact period/coset collapse and finite graph countercheck only. Full controls and source/premise checks passed; no graph realization, global moving-q or Green-37 closure.",
+      "swarm": "smy69ddkf"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-c3c-dfz8-source-note/README.md",
+      "finish": false,
+      "member": "m3",
+      "reason": "bounded shared-U two-page non-Shannon entropy obstruction with full-recovery repair only. Full controls and source/premise checks passed; no graph realization, global moving-q or Green-37 closure. SOURCE-NOTE ERRATUM: direct extraction shows the pinned C3c PDF already uses DFZ-8 coefficient 1, so the claimed PDF typo does not exist. The mathematical two-page certificate is unaffected.",
+      "swarm": "smy69ddkf"
+    },
+    {
+      "accepted": true,
+      "finish": false,
+      "member": "m6",
+      "reason": "Bounded exact fixed-finite graph/probability certificate only. Full graph replay and fresh separate maximizing/exact-posterior replay passed; all artifact hashes and exact JSON endpoints checked. q<=479702413947/250000000000<2 and y>=1881181721243/1000000000000>5/3 throughout the 12-orientation x 4-coefficient domain. No full-premise counterexample, growing-height/global-q/J result or Green-37 closure.",
+      "swarm": "smy69ddkf"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/03-m1-domain-and-necessity-wording/README.md",
+      "finish": true,
+      "member": "m1",
+      "reason": "Exact two-walk collision/meeting law, sufficient output-weighted cross-U criterion and scoped coordinate adverse law only. Fresh controls and period replays passed byte-identically with empty stderr. W_r requires r not in {s,u}; extension to rho=u uses O_u=(X,Y). Necessity wording corrected to LARGE Shannon conditional entropy need not imply small collision probability. Output-weighted domination remains unproved; no cap or full-premise counterexample.",
+      "swarm": "smy69ddkf"
+    }
+  ],
+  "schema": "green37/round-09-lead-verdicts-v1"
+}
