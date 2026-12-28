@@ -1,0 +1,7 @@
+{
+  "tested": 1024,
+  "mode": "singletons",
+  "elapsed_seconds": 13.675888866186142,
+  "nonzero_statuses": [],
+  "scope": "fixed old-cap one-page polymatroid; LP feasibility only, no graph construction"
+}

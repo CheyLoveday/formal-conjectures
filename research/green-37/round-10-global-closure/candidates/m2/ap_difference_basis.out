@@ -1,0 +1,62 @@
+GREEDY STALL 1 uncovered 242
+ADD 137 size 3 new 2 uncovered 240
+ADD 53 size 4 new 2 uncovered 238
+ADD 212 size 5 new 2 uncovered 236
+ADD 168 size 6 new 2 uncovered 234
+ADD 44 size 7 new 4 uncovered 230
+ADD 181 size 8 new 2 uncovered 228
+ADD 194 size 9 new 4 uncovered 224
+ADD 49 size 10 new 4 uncovered 220
+ADD 39 size 11 new 4 uncovered 216
+ADD 142 size 12 new 4 uncovered 212
+ADD 124 size 13 new 4 uncovered 208
+ADD 80 size 14 new 4 uncovered 204
+ADD 146 size 15 new 6 uncovered 198
+ADD 209 size 16 new 4 uncovered 194
+ADD 179 size 17 new 6 uncovered 188
+ADD 9 size 18 new 6 uncovered 182
+ADD 126 size 19 new 6 uncovered 176
+ADD 160 size 20 new 6 uncovered 170
+ADD 116 size 21 new 6 uncovered 164
+ADD 95 size 22 new 8 uncovered 156
+ADD 215 size 23 new 8 uncovered 148
+ADD 155 size 24 new 8 uncovered 140
+ADD 66 size 25 new 6 uncovered 134
+ADD 52 size 26 new 8 uncovered 126
+ADD 48 size 27 new 8 uncovered 118
+GREEDY RESULT [0, 9, 39, 44, 48, 49, 52, 53, 66, 80, 95, 106, 116, 124, 126, 137, 142, 146, 155, 160, 168, 179, 181, 194, 209, 212, 215] covered 125
+RESTART 0 current 132 best 118
+RESTART 1 current 128 best 118
+BEST 116 restart 2 iter 292 [0, 9, 11, 39, 44, 48, 49, 52, 66, 71, 80, 95, 106, 116, 124, 126, 137, 146, 160, 168, 179, 181, 194, 209, 215, 221, 226]
+RESTART 2 current 130 best 116
+RESTART 3 current 128 best 116
+BEST 114 restart 4 iter 2363 [0, 9, 12, 29, 39, 44, 46, 49, 66, 76, 80, 106, 116, 119, 120, 124, 132, 141, 148, 149, 163, 172, 181, 192, 194, 203, 209]
+RESTART 4 current 128 best 114
+BEST 112 restart 5 iter 352 [0, 9, 12, 29, 39, 44, 46, 49, 66, 80, 96, 106, 116, 119, 120, 124, 132, 134, 141, 148, 163, 172, 181, 192, 194, 203, 209]
+BEST 110 restart 5 iter 630 [0, 9, 12, 23, 29, 39, 44, 46, 49, 66, 80, 96, 106, 119, 120, 126, 132, 133, 134, 141, 148, 163, 172, 181, 192, 194, 203]
+RESTART 5 current 118 best 110
+RESTART 6 current 120 best 110
+RESTART 7 current 128 best 110
+RESTART 8 current 118 best 110
+RESTART 9 current 118 best 110
+RESTART 10 current 116 best 110
+RESTART 11 current 140 best 110
+RESTART 12 current 116 best 110
+RESTART 13 current 122 best 110
+RESTART 14 current 126 best 110
+RESTART 15 current 118 best 110
+RESTART 16 current 132 best 110
+RESTART 17 current 122 best 110
+RESTART 18 current 130 best 110
+RESTART 19 current 122 best 110
+RESTART 20 current 122 best 110
+RESTART 21 current 134 best 110
+RESTART 22 current 134 best 110
+RESTART 23 current 126 best 110
+RESTART 24 current 120 best 110
+RESTART 25 current 136 best 110
+RESTART 26 current 124 best 110
+RESTART 27 current 124 best 110
+RESTART 28 current 124 best 110
+RESTART 29 current 122 best 110
+FAILED TO REACH FULL COVER; best uncovered 110

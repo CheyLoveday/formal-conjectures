@@ -1,0 +1,10 @@
+custody-ledger.md: OK
+ledger.jsonl: OK
+inventory.jsonl: OK
+submission-manifest.json: OK
+latest-status.md: OK
+poll-history.jsonl: OK
+monitor.py: OK
+poll_loop.py: OK
+build_submission_manifest.py: OK
+final-poll.json: OK

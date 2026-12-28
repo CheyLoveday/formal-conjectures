@@ -1,0 +1,9 @@
+walks 649 H(A) 3.871201 H(D) 3.871201 H(A,D) 6.251593
+t_0 == H(A)? True  |supp O_0| == |supp A|? True
+min slack of m5 transport (3.1) on genuine chain: 9.16910393459451
+affine identity failures: 0
+(U,O) injective: True  distinct (U,O) = 649 of 649
+(D,O) injective: True  distinct = 649
+outputs: 635  total mass 1.0  max |H(.|O)-H(U|O)|, |I(U;D|O)-H(U|O)| over all fibres: 0.0
+worst: 0.0 (148, 148) [-0.0, -0.0, -0.0, -0.0]
+    ((4, 48), 4, 100, 48, '1/240')

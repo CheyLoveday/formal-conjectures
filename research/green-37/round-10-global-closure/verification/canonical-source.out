@@ -9,4 +9,4 @@ $ rg -n theorem green_37_lower_bound\|sorry FormalConjectures/GreensOpenProblems
 76:  sorry
 101:theorem green_37_lower_bound :
 104:  sorry
-Lean build: NOT_RUN for this checkpoint.
+Lean build: NOT_RUN for round 10.

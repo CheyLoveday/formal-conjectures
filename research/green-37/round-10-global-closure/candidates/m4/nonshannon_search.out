@@ -1,0 +1,18 @@
+{
+  "family": "ZY",
+  "sampled": 5000000,
+  "worst_value_over_6": 0,
+  "worst_state_indices": [
+    227,
+    308,
+    350,
+    113
+  ],
+  "worst_groups": [
+    "1V|1Y|2V|2D|2X|2Y",
+    "1V|1X|1W|2V|2X|2W",
+    "1U|1V|1Y|2A|2V|2D|2X|2Z|2Y|2W",
+    "1V|1W|2Z"
+  ],
+  "hits": []
+}

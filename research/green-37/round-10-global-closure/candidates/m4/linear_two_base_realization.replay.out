@@ -1,0 +1,104 @@
+PASS all 256 subset entropies equal the corrected old-cap assignment
+PASS all displayed recoveries, including (W,Y)->Z
+PASS exact B-conditioned independent uniform four-bit A/C residual fibers
+PASS exhaustive 2^18 latent control: 64 U-fibers of size 2^12; (A,D) bijective
+PASS exact conditional-product two-page sampler counts
+{
+  "latent_space": "F_2^18 with uniform probability 2^-18",
+  "subset_entropy_checks": 256,
+  "subset_entropy_mismatches": 0,
+  "U_values": 64,
+  "latent_vectors_per_U_fiber": [
+    4096
+  ],
+  "joint_AD_outputs": 262144,
+  "joint_entropy_bits": 15,
+  "K_bits": 0,
+  "reverse_entropy_bits": 3,
+  "conditional_product_joint_entropy_bits": 30,
+  "conditional_product_cross_page_CI": "exact by independent residual sampling given U",
+  "scope_warning": "abstract linear chain law only; no geometric graph, moving heights, global q-maximality, or legal middle-line support"
+}
+SCOPE: not a geometric/full-premise counterexample
+PASS two-base exact linear probability law: all scalar and recovery maps
+PASS (W,Y)->Z and (S,Y)->T; all U,D,W,S and U,V,E pair recoveries
+PASS all seven displayed moving-q pair caps and outer/first-cut caps
+PASS 62 exact A-measurable Markov rows
+PASS K=0, H(O)=15 bits, reverse entropy=3 bits on both distinct bases
+PASS exact abstract genuine posterior: 8 uniform walks/output; cross-U=7/8
+PASS exhaustive both-base posterior replay: every off-diagonal pair has U!=U' and D!=D'
+{
+  "probability_law": "uniform on F_2^18; every variable is an exact linear image",
+  "subset_entropy_scope": "all 2^11 subset entropies are entropic linear-image entropies",
+  "scalar_and_cap_values_bits": {
+    "A": 10,
+    "D": 10,
+    "Y": 10,
+    "U V": 10,
+    "U": 6,
+    "V": 6,
+    "X": 6,
+    "Z": 6,
+    "T": 6,
+    "A D": 18,
+    "U D": 14,
+    "X D": 16,
+    "X V": 12,
+    "Z Y": 15,
+    "T Y": 15,
+    "Z W": 15,
+    "T S": 15,
+    "Z Y T": 18,
+    "W": 9,
+    "S": 9,
+    "Z V": 10,
+    "T V": 12,
+    "X E": 10,
+    "Z E": 10,
+    "T E": 10,
+    "E W": 12,
+    "E S": 12,
+    "E": 4
+  },
+  "markov_rows": 62,
+  "joint_caps": {
+    "Z_W": 15,
+    "T_S": 15,
+    "target_times_6": 14.8
+  },
+  "K_bits": {
+    "Z_W": 0,
+    "T_S": 0,
+    "required_times_6": 0.2
+  },
+  "posterior": {
+    "walks_per_output": 8,
+    "distribution": "uniform, with distinct U values",
+    "same_U_collision_fraction": "1/8",
+    "cross_U_fraction": "7/8",
+    "sufficient_target_cross_U_fraction": "1-2^(-16/5)",
+    "expected_log_legal_walks_bits": 3,
+    "required_expected_log_bits": "16/5",
+    "normalized_deficit": "1/30"
+  },
+  "exhaustive_posterior_replay": {
+    "Z_W": {
+      "outputs": 32768,
+      "walks_per_output": 8,
+      "off_diagonal_unordered_pairs": 917504,
+      "same_U_ordered_pairs": 262144,
+      "cross_U_ordered_pairs": 1835008,
+      "all_off_diagonal_pairs_have_U_ne_and_D_ne": true
+    },
+    "T_S": {
+      "outputs": 32768,
+      "walks_per_output": 8,
+      "off_diagonal_unordered_pairs": 917504,
+      "same_U_ordered_pairs": 262144,
+      "cross_U_ordered_pairs": 1835008,
+      "all_off_diagonal_pairs_have_U_ne_and_D_ne": true
+    }
+  },
+  "scope_warning": "abstract chain only; no geometric graph, growing heights, global q-maximality, or geometric legal support"
+}
+SCOPE: not a geometric/full-premise counterexample

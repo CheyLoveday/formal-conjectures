@@ -1,0 +1,14 @@
+PASS genuine chain: 6 direction-unique lines, 36 equal-weight legal walks
+PASS all recoveries: (W,Y)->Z, (S,Y)->T, (U,O), (D,O), (A,Y), (U,W)
+PASS every two-projection A recovery used at r=1 and t=-2
+PASS exact A independent D | U and uniform two-line A | U fibers
+PASS 8 nontrivial output fibers; (U,O),(D,O),(X,O) injective; r,t != u
+CONTROL output ((Fraction(0, 1), Fraction(1, 1)), (Fraction(-2, 1), Fraction(4, 1))): two walks share one output-only virtual line but have different U,D
+  U values = [(Fraction(0, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(0, 1))], genuine posterior weights = [1, 1]/2
+PASS shift convention d(A_t)=d(A)-t/(r-s); shifted support not assumed
+PASS exact h=5/3 ledger: {'a': '4/3', 'R': '8/15', 'target_joint': '37/15', 'old_joint': '5/2', 'old_b': '5/6', 'target_b': '4/5', 'defect': '1/30', 'J': '3'}
+EXPECTED_FAIL direct mixed-page old-cap substitution gives 31/6, not a cap improvement
+PASS 81 determinant controls: det(L+tI) is monic nonzero
+PASS polarity control: H(A)=-log(3)/(2*log(2)) + 2>1=H(B), collision(A)=7/12>1/2=collision(B)
+ALL EXACT CONDITIONED-Q CONTROLS PASS
+SCOPE: finite recovery/posterior controls and universal algebra only; no Sat(h) sequence, no uniform cap, no full-premise counterexample

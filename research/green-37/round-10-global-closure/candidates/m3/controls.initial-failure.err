@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy7q8r7q/m3/controls.py", line 150, in <module>
+    assert A_t[1] == sub(A[1], mul(Fraction(tau, r-s), (1, 1)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

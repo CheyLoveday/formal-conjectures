@@ -1,0 +1,27 @@
+{
+  "acceptance_scope": "CUSTODY_ONLY",
+  "accepted": true,
+  "direction": "d1",
+  "evidence": {
+    "inventory_polls": 82,
+    "ledger_rows": 2815,
+    "poll_history_rows": 80,
+    "primary_artifact_files": 130,
+    "sha256sums_entries": 9,
+    "shadow_artifact_files": 369,
+    "submission_receipts": 9
+  },
+  "limitations": [
+    "No mathematical acceptance, independence grant, normalization, admission or release follows from custody.",
+    "Monitor-visibility limitation: no lead adjudication was observed by the monitor; seven primary and two shadow scoped verdicts and one monitor custody verdict occurred separately.",
+    "The roster file is stale relative to submission receipts; STATUS.json is the authoritative final roster.",
+    "Post-cutoff activity was not observed and is not inferred.",
+    "Green 37 remains open."
+  ],
+  "member": "m1",
+  "observed_at_utc": "2026-12-28T23:28:33.640040+00:00",
+  "outcome": "FINAL_CUSTODY_ACCEPTED",
+  "schema": "green37/round-10-monitor-final-disposition-v1",
+  "submission": true,
+  "swarm": "smy7q9lt0"
+}

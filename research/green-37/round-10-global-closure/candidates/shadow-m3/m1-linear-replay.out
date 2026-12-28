@@ -1,0 +1,28 @@
+PASS all 256 subset entropies equal the corrected old-cap assignment
+PASS all displayed recoveries, including (W,Y)->Z
+PASS exact B-conditioned independent uniform four-bit A/C residual fibers
+PASS exhaustive 2^18 latent control: 64 U-fibers of size 2^12; (A,D) bijective
+PASS exact conditional-product two-page sampler counts
+{
+  "latent_space": "F_2^18 with uniform probability 2^-18",
+  "subset_entropy_checks": 256,
+  "subset_entropy_mismatches": 0,
+  "U_values": 64,
+  "latent_vectors_per_U_fiber": [
+    4096
+  ],
+  "joint_AD_outputs": 262144,
+  "joint_entropy_bits": 15,
+  "K_bits": 0,
+  "reverse_entropy_bits": 3,
+  "conditional_product_joint_entropy_bits": 30,
+  "conditional_product_cross_page_CI": "exact by independent residual sampling given U",
+  "scope_warning": "abstract linear chain law only; no geometric graph, moving heights, global q-maximality, or legal middle-line support"
+}
+SCOPE: not a geometric/full-premise counterexample
+LINEAR OLD-CAP DIAGONAL CONTROL: PASS
+  every output: reverse entropy=3 bits, collision=max atom=1/8
+  target threshold=31/10 bits; required genuine mass>=1/31; actual mass=1
+  cross-U fraction=1-collision=7/8
+  normalized old profile: w=1/2, R=8/15, epsilon=1/30, K=0
+SCOPE: abstract linear probability law; no geometric graph, moving heights, global q, or legal middle support.

@@ -1,0 +1,16 @@
+{
+  "latent_space": "F_2^18 with uniform probability 2^-18",
+  "subset_entropy_checks": 256,
+  "subset_entropy_mismatches": 0,
+  "U_values": 64,
+  "latent_vectors_per_U_fiber": [
+    4096
+  ],
+  "joint_AD_outputs": 262144,
+  "joint_entropy_bits": 15,
+  "K_bits": 0,
+  "reverse_entropy_bits": 3,
+  "conditional_product_joint_entropy_bits": 30,
+  "conditional_product_cross_page_CI": "exact by independent residual sampling given U",
+  "scope_warning": "abstract linear chain law only; no geometric graph, moving heights, global q-maximality, or legal middle-line support"
+}

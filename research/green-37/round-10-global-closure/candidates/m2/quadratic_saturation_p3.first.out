@@ -1,0 +1,16 @@
+p 3 N 243 M 27 walks 19683
+projection supports P0,P1,P2 27 27 81
+directions and all A/B recovery decoders 243
+q multiplicity histogram {9: 27, 3: 648}
+q normalized 1.9629629629629626 expected 1.962962962962963
+Y support 243 fiber min/max 72 99
+y normalized 1.6630386432528956 h 1.6666666666666667
+O support 6561 walks per output {3}
+H(Z,Y)/(log M) 2.666666666666667 w=H(A|Z,Y)/(log M) 0.3333333333333333
+target joint 2.466666666666667 fixed excess 0.19999999999999973
+target reverse 0.5333333333333333 fixed deficit 0.2
+legal L on every output 3 single J degree pair (9, 9)
+recoveries including (W,Y)->Z and (S,Y)->T 19683
+conditional independence exhaustive True (universal proof used for larger p)
+EXACT INTEGER CHECKS PASS
+SCOPE: P2 has exponent 4/3, so the available-r outer cap FAILS; no growing-height/rational/global-q claim

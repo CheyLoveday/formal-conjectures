@@ -1,0 +1,48 @@
+components 1 trial 0 uncovered 2536 support (125, 125, 125)
+components 2 trial 1 uncovered 2075 support (246, 242, 242)
+components 3 trial 2 uncovered 1687 support (367, 355, 356)
+components 4 trial 3 uncovered 1369 support (480, 465, 470)
+components 5 trial 4 uncovered 1130 support (587, 574, 576)
+components 6 trial 5 uncovered 926 support (690, 680, 678)
+components 7 trial 6 uncovered 764 support (792, 775, 781)
+components 8 trial 7 uncovered 637 support (893, 864, 875)
+components 9 trial 8 uncovered 515 support (990, 958, 962)
+components 10 trial 9 uncovered 421 support (1076, 1048, 1048)
+components 11 trial 10 uncovered 321 support (1161, 1136, 1135)
+components 12 trial 11 uncovered 261 support (1246, 1211, 1217)
+components 13 trial 12 uncovered 211 support (1313, 1286, 1297)
+components 14 trial 13 uncovered 178 support (1384, 1364, 1374)
+components 15 trial 14 uncovered 147 support (1464, 1436, 1442)
+components 16 trial 15 uncovered 120 support (1536, 1502, 1508)
+components 17 trial 16 uncovered 102 support (1602, 1569, 1573)
+components 18 trial 17 uncovered 82 support (1661, 1636, 1638)
+components 19 trial 18 uncovered 69 support (1722, 1696, 1696)
+components 20 trial 19 uncovered 55 support (1767, 1757, 1749)
+components 21 trial 20 uncovered 42 support (1821, 1810, 1804)
+components 22 trial 21 uncovered 38 support (1868, 1866, 1856)
+components 23 trial 22 uncovered 30 support (1925, 1913, 1910)
+components 24 trial 23 uncovered 24 support (1968, 1963, 1966)
+components 25 trial 24 uncovered 20 support (2021, 2013, 2006)
+components 26 trial 25 uncovered 17 support (2059, 2056, 2049)
+components 27 trial 26 uncovered 15 support (2099, 2105, 2095)
+components 28 trial 27 uncovered 12 support (2139, 2154, 2135)
+components 29 trial 28 uncovered 11 support (2176, 2197, 2177)
+components 30 trial 29 uncovered 9 support (2217, 2232, 2216)
+components 31 trial 30 uncovered 7 support (2264, 2265, 2258)
+components 32 trial 32 uncovered 5 support (2298, 2303, 2292)
+components 33 trial 33 uncovered 4 support (2330, 2336, 2328)
+components 34 trial 34 uncovered 3 support (2356, 2376, 2358)
+components 35 trial 37 uncovered 2 support (2399, 2406, 2390)
+components 36 trial 38 uncovered 1 support (2428, 2429, 2420)
+components 37 trial 48 uncovered 0 support (2458, 2449, 2447)
+BUILD RESULT p 5 components 37 uncovered 0 union_supports (2458, 2449, 2447) N 3125
+core sizes [125, 125, 125] assigned-in-core [1260, 1280, 1272]
+TRIAL 0 multiplier 1 {'x_s': 1.401092801, 'x_u': 1.401931348, 'x_r': 1.402223789, 'q': 1.821661456, 'y': 1.598764874, 'z_r': 1.57936466, 'joint': 2.148786362, 'habc': 2.19697585, 'recoveries': 82717, 'w': 0.048189488, 'b_r': 0.550021488, 'a_y': 0.598210976, 'K': 0.832802087}
+core sizes [250, 250, 250] assigned-in-core [1764, 1785, 1785]
+TRIAL 1 multiplier 2 {'x_s': 1.394658014, 'x_u': 1.390672132, 'x_r': 1.38928304, 'q': 1.834386902, 'y': 1.608879875, 'z_r': 1.591376958, 'joint': 2.176517795, 'habc': 2.214669855, 'recoveries': 79069, 'w': 0.038152059, 'b_r': 0.567637921, 'a_y': 0.60578998, 'K': 0.804142203}
+core sizes [625, 625, 625] assigned-in-core [2594, 2582, 2614]
+TRIAL 2 multiplier 5 {'x_s': 1.393547457, 'x_u': 1.394596025, 'x_r': 1.388012388, 'q': 1.854549859, 'y': 1.62298232, 'z_r': 1.605166495, 'joint': 2.181978481, 'habc': 2.211856518, 'recoveries': 62152, 'w': 0.029878037, 'b_r': 0.558996161, 'a_y': 0.588874198, 'K': 0.811200402}
+core sizes [1250, 1250, 1250] assigned-in-core [3071, 3076, 3075]
+TRIAL 3 multiplier 10 {'x_s': 1.429847755, 'x_u': 1.433662984, 'x_r': 1.429704138, 'q': 1.823657038, 'y': 1.622917728, 'z_r': 1.606089952, 'joint': 2.107180687, 'habc': 2.13648926, 'recoveries': 39665, 'w': 0.029308573, 'b_r': 0.484262959, 'a_y': 0.513571532, 'K': 0.928613403}
+TARGET joint<=37/15=2.466666..., w>=8/15, K>=1/30 at q=2,y=5/3,x_s=x_u=x_v=1
+DIAGNOSTIC float64 entropies; fixed finite-field graph, not all-height rational extremality

@@ -29,6 +29,38 @@
       "reason": "run ended without a solution",
       "restart": false,
       "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": false,
+      "direction": "d11",
+      "files": [],
+      "member": "m9",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": false,
+      "artifact_root": ".ultramath/smy7q9lom/m1",
+      "direction": "d3",
+      "member": "m1",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q9lom",
+      "unsubmitted_artifacts": "present but not copied, reviewed or accepted"
+    },
+    {
+      "accepted": false,
+      "artifact_root": ".ultramath/smy7q9lom/m2",
+      "direction": "d1",
+      "member": "m2",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q9lom",
+      "unsubmitted_artifacts": "present but not copied, reviewed or accepted"
     }
   ],
   "schema": "green37/round-10-abandoned-directions-v1"

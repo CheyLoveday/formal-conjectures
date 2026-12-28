@@ -1,10 +1,23 @@
 {
   "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
-  "base_commit": "1b5fff7ccc672aaa7069c7dc00fb8915e431de25",
+  "base_commit": "1b4f900a9b8dfe2a36ef37ddfe937ead27bfd804",
   "canonical": {
     "path": "FormalConjectures/GreensOpenProblems/37.lean",
     "sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
     "status": "source-level check; green_37_lower_bound still contains sorry"
+  },
+  "closeout": {
+    "admission": "NOT_RUN",
+    "all_runs_complete": true,
+    "green_37": "OPEN",
+    "journal_write": "NOT_RUN",
+    "monitor_custody_acceptances": 1,
+    "normalization": "NOT_RUN",
+    "primary_scoped_acceptances": 7,
+    "primary_unsubmitted": 3,
+    "release": "NOT_RUN",
+    "shadow_scoped_acceptances": 2,
+    "shadow_unsubmitted": 3
   },
   "direction_gate": {
     "context_sha256": "e43a2b77a80c1f60b51da831580e4ac505ce887c54bf3f2f662c1e25842b5ac2",
@@ -14,12 +27,12 @@
   },
   "green_37": "OPEN; no uniform joint cap and no full-premise counterexample",
   "monitor": {
-    "accepted": false,
-    "running_members": [
-      "m1"
-    ],
-    "snapshot": "candidates/monitor-m1",
-    "submission": false,
+    "acceptance_scope": "CUSTODY_ONLY",
+    "accepted": true,
+    "running_members": [],
+    "snapshot": "candidates/monitor-final",
+    "state": "solved_custody_only",
+    "submission": true,
     "swarm": "smy7q9lt0"
   },
   "no_actions": [
@@ -32,46 +45,44 @@
     "owner acceptance",
     "automatic restart"
   ],
-  "observed_at_utc": "2026-12-28T21:31:44Z",
+  "observed_at_utc": "2026-12-28T23:28:33.640479+00:00",
   "primary": {
     "accepted_members": [
       "m1",
-      "m5",
-      "m6"
-    ],
-    "accepted_scoped_results": 3,
-    "ended_without_submission": [
-      "m7",
-      "m8"
-    ],
-    "running_members": [
       "m2",
       "m3",
       "m4",
-      "m9",
+      "m5",
+      "m6",
       "m10"
     ],
+    "accepted_scoped_results": 7,
+    "ended_without_submission": [
+      "m7",
+      "m8",
+      "m9"
+    ],
+    "running_members": [],
+    "state": "solved_scoped_reports_only",
     "swarm": "smy7q8r7q",
     "waiting_for_verdict": []
   },
-  "running_swarms": [
-    "smy7q8r7q",
-    "smy7q9lom",
-    "smy7q9lt0"
-  ],
-  "schema": "green37/round-10-live-checkpoint-v1",
+  "running_swarms": [],
+  "schema": "green37/round-10-closeout-v1",
   "shadow": {
-    "accepted_scoped_results": 0,
-    "ended_without_submission": [
-      "m4"
-    ],
-    "note": "active shadow artifacts are unreviewed and are not promoted as results",
-    "running_members": [
-      "m1",
-      "m2",
+    "accepted_members": [
       "m3",
       "m5"
     ],
+    "accepted_scoped_results": 2,
+    "ended_without_submission": [
+      "m1",
+      "m2",
+      "m4"
+    ],
+    "note": "active shadow artifacts are unreviewed and are not promoted as results",
+    "running_members": [],
+    "state": "solved_scoped_reviews_only",
     "swarm": "smy7q9lom",
     "waiting_for_verdict": []
   }

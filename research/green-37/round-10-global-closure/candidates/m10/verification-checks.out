@@ -1,0 +1,40 @@
+== Part A: exact budget identities on a genuine graph (Q=105) ==
+lines N=104  walks=1970  s=0 v=1 u=2 r=3 c=1
+exact recovery checks PASS: (U,Z_r)->A, (U,D)->(B,C), (A,Y)->walk, (Z,W)<->(Z,Y), (U,O_r), (D,O_r)
+exact A perp D | U product law PASS (1970 cells)
+exact Z_r perp W_r | U PASS (1970 cells, 23 U-values)
+  E1 H(Z,W)=H(Z,Y)                             residual +0.000e+00  OK
+  E2 H(Z,Y)=H(ABC)-H(U|Z,Y)                    residual +0.000e+00  OK
+  E3 H(ABC)=H(A)+H(D|U)                        residual -4.974e-14  OK
+  E4 H(U|Z,Y)=H(U|Z,W)                         residual +0.000e+00  OK
+  E5 I(U;W|Z)=I(U;Y|Z)                         residual +0.000e+00  OK
+  E6 I(Z;Y)=I(Z;W)+H(Y)-H(W)                   residual +1.776e-15  OK
+  E7 I(U;Y|Z)+I(Z;W)=I(A;Y)-H(Y)+H(W)          residual -1.776e-15  OK
+  E8 I(Z;W)=I(Z;U)-I(Z;U|W)                    residual +4.885e-14  OK
+  E9 H(Z|Y)=H(Z,W)-H(Y)                        residual +0.000e+00  OK
+  E10 H(Z,W)=H(A)+H(D|U)-H(U|Z,W)              residual -4.974e-14  OK
+ALL BUDGET IDENTITIES PASS on this graph (float entropy, |res|<=1e-9)
+  values (nats): H(Z,W)=7.194465 I(Z;W)=1.820601 H(U|Z,W)=0.187193 I(A;Y)=2.798172 I(U;Z)=2.453020
+
+== Part B: Green-Ruzsa squares graphs: all-slope projection sweep ==
+slopes tested: 2155 (integers |t|<=30, p/q lowest terms 1<=q<=12, |p|<=144)
+ r  Q         |G|     #sq   max_int  max_rat   h_eff(int)  h_eff(rat)
+ 1         3        2      1        2        2   1.000000     1.000000
+ 2        15       14      5       14       14   1.000000     1.000000
+ 3       105      104     23      104      104   1.000000     1.000000
+ 4      1155     1154    143     1149     1154   1.000616     1.000000
+ 5     15015    15014   1007    14565    14921   1.003167     1.000647
+ 6    255255   255254   9071   235089   247430   1.006654     1.002507
+bound check: |P_{p/q}(G)| <= (|p|+q)*2^floor(log_3 q)*#squares holds on every tested slope
+reference: a full-premise counterexample needs h_eff >= 3/2 at heights -> infinity
+and Katz-Tao gives h <= alpha = 1.6751 for every such sequence.
+
+== Part C: chain saturation diagnostics, Green-Ruzsa graph Q=3*5*7*11 ==
+ walks=82956  M(max projection over slope family)=1154  h=H(A)/logM=1.000000
+ x_s=0.6819 x_u=0.8075 x_v=0.7502  q=H(X,V)/logM=1.2986 (Sat needs 2)
+ y=H(Y)/logM=1.1266 (Sat needs h=1.0000); diff y-h=+0.1266; 2-q=+0.7014
+ x_r=0.8470 z_r=1.0171 H(Z,W)/logM=1.5147 I(Z;W)/logM=0.3493 I(Z;U)/logM=0.5289
+ NOTE: this finite graph is at h<3/2 and fails saturation; it is a diagnostic
+ of the only known all-slope family, not a counterexample candidate.
+
+ALL CHECKS DONE in 49.02s

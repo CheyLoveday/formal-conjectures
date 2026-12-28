@@ -1,0 +1,1306 @@
+{
+  "generated_at": "2026-12-28T23:22:45.877259+00:00",
+  "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
+  "submission_count": 9,
+  "submissions": [
+    {
+      "observed_at": "2026-12-28T21:05:48.391819Z",
+      "swarm": "smy7q8r7q",
+      "member": "m5",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m5.jsonl#L136#call_886c690f2bd94cd9ac743838",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m5.jsonl#L137",
+      "receipt": {
+        "direction": "d8",
+        "submitted": true
+      },
+      "report": "Scoped primary-source residual, not closure or a counterexample. I reconstructed Eriksson C3c Theorem 3.1 and transported it to the genuine chain: for O_nu=(Z,U+nu D), t_nu=H(O_nu), every rational nu and nonzero mu obeys 3H(A,D)+t_{nu-mu} <= 2t_nu+2H(D)+2t_{nu+mu}+t_{nu+2mu}. Under Sat(h) this is a mixed-page inequality, but its direct old-cap substitution gives 31/6 at h=5/3, worse than old 5/2 and target 37/15. The C3c support slack is o(1) unnormalized at power scale; direct Tao BSG fails its small-sum hypothesis by (h-1)/2. Davis lifting requires hb*=a, equivalent to the cubic: at h=5/3 the inner exponent is 8/5=h-1/15 and b*-a/h=1/30. Full premise audit includes outer caps, moving heights/q, CI, legal support, genuine posterior, r!=u, (W,Y)->Z, (S,Y)->T, shift sign, and the LARGE-entropy/collision caution. First missing implication: global premises => typical-output cross-U domination, or a direct uniform Shannon replacement. Checks: 6 exact identities, 2 PDF hashes, 4 mixed-page relations on 46,656 genuine walks, twice byte-identical; required 51-class recovery replay passed all 209,843 rows twice; empty stderr. No asymptotic/full-premise computation claimed.",
+      "artifacts": [
+        {
+          "submitted_path": "source_transfer_residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m5/source_transfer_residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:05:48.391819Z",
+            "sha256": "58ff5595a8b533399380f6ae9dcf395a060715ad587a6c69baa1642797e2c5f2",
+            "size": 16332,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "58ff5595a8b533399380f6ae9dcf395a060715ad587a6c69baa1642797e2c5f2",
+            "size": 16332,
+            "stable_during_read": true
+          },
+          "observation_count": 72,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:58:25.001991Z",
+              "sha256": "ec7b1277831a04d462f40f07aa7e39344b1165e823276147bac10780d99c046e",
+              "size": 15266,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T20:59:48.173795Z",
+              "sha256": "1db6dee87b7d19e7322a7c9886192a1573af8a03a1d9a703d594b0b8ec4f5237",
+              "size": 15331,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:01:48.244841Z",
+              "sha256": "da86ab38f0dd6671f19ba7a09ae995e4a2bb06e3bebae00ed59acef1ce5c9047",
+              "size": 15684,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:03:48.316930Z",
+              "sha256": "2b1ad500954fe09a87bb3cb7dd2bc2f03fb57e83c3bf6b912d542bcdf47b09c2",
+              "size": 16150,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:05:48.391819Z",
+              "sha256": "58ff5595a8b533399380f6ae9dcf395a060715ad587a6c69baa1642797e2c5f2",
+              "size": 16332,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "controls.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m5/controls.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:05:48.391819Z",
+            "sha256": "9a6c37461b1d8ab5e8a58a610abb979542a3cb37b55cd6ec6375ea98803e907d",
+            "size": 6079,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "9a6c37461b1d8ab5e8a58a610abb979542a3cb37b55cd6ec6375ea98803e907d",
+            "size": 6079,
+            "stable_during_read": true
+          },
+          "observation_count": 73,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:56:24.940078Z",
+              "sha256": "a1c3e3e3afcd5d348554385d02d39389bc65b080bfd560784d212628c2642bb0",
+              "size": 4119,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T20:59:48.173795Z",
+              "sha256": "9a6c37461b1d8ab5e8a58a610abb979542a3cb37b55cd6ec6375ea98803e907d",
+              "size": 6079,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "controls.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m5/controls.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:05:48.391819Z",
+            "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f",
+            "size": 1631,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f",
+            "size": 1631,
+            "stable_during_read": true
+          },
+          "observation_count": 72,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:58:25.001991Z",
+              "sha256": "107a78c40db64385d9e4828f6e87c614252a8085d47b0c150a61345e0b9c18f1",
+              "size": 1194,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T20:59:48.173795Z",
+              "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f",
+              "size": 1631,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "recovery_reclosed.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m5/recovery_reclosed.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:05:48.391819Z",
+            "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123",
+            "size": 839,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123",
+            "size": 839,
+            "stable_during_read": true
+          },
+          "observation_count": 69,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:03:48.316930Z",
+              "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123",
+              "size": 839,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:17:48.961613Z",
+      "swarm": "smy7q8r7q",
+      "member": "m6",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m6.jsonl#L152#call_44c7da8585654ae79bec04cd",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m6.jsonl#L153",
+      "receipt": {
+        "direction": "d9",
+        "submitted": true
+      },
+      "report": "No uniform cap or full-premise counterexample was obtained. I proved an exact bounded obstruction for the registered output-weighted BSG route: on every genuine O_r=(Z_r,Y) posterior fiber (r≠s,u), U,A,X,D are information-equivalent, so I(A;D|O)=I(X;D|O)=w_r. More generally, after any walk-measurable conditioning E, I(A;D|O,E)=H(A|O,E); restoring independence by such conditioning forces a trivial residual posterior. Legal same-(O,J) copies thus cannot inherit the original weak-dependence input on (X,cD). The report gives the full domain, all recovery maps including (W,Y)->Z and (S,Y)->T, legal posterior weights, r≠u/D≠D', shift sign, and the first missing mixed cross-U global implication. Final Python replay and py_compile pass, covering 46,656 genuine walks; stderr is empty and two earlier failures are preserved. No Sat(h) or asymptotic realization is claimed.",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_obstruction.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_obstruction.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:17:48.961613Z",
+            "sha256": "101c092a5916e3d293ef9098795190e3047bf3c17eaf9fdf19b5b8613f5b547d",
+            "size": 9344,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "101c092a5916e3d293ef9098795190e3047bf3c17eaf9fdf19b5b8613f5b547d",
+            "size": 9344,
+            "stable_during_read": true
+          },
+          "observation_count": 63,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:15:48.884618Z",
+              "sha256": "1d1144afd58dc4a8374ab41953f2b610a5ae4f68c95f65e5f61319187d4ca74a",
+              "size": 8784,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:17:48.961613Z",
+              "sha256": "101c092a5916e3d293ef9098795190e3047bf3c17eaf9fdf19b5b8613f5b547d",
+              "size": 9344,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:17:48.961613Z",
+            "sha256": "3e46ea08f4c02dddf8410e638edbf1d0f74ed903d8a4b3a58438be80a6ab55b2",
+            "size": 6840,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "3e46ea08f4c02dddf8410e638edbf1d0f74ed903d8a4b3a58438be80a6ab55b2",
+            "size": 6840,
+            "stable_during_read": true
+          },
+          "observation_count": 65,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:11:48.742509Z",
+              "sha256": "a4f5460b310e11b28a696ec4ab8f23d6673c8ed355873e0a8803cd3d5ed2a2f8",
+              "size": 6812,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:13:48.812226Z",
+              "sha256": "3e46ea08f4c02dddf8410e638edbf1d0f74ed903d8a4b3a58438be80a6ab55b2",
+              "size": 6840,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:17:48.961613Z",
+            "sha256": "c419b3eaad41c5006481bee0d493b54ebba19a91f304c781961b7748ad575b9a",
+            "size": 828,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "c419b3eaad41c5006481bee0d493b54ebba19a91f304c781961b7748ad575b9a",
+            "size": 828,
+            "stable_during_read": true
+          },
+          "observation_count": 64,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:13:48.812226Z",
+              "sha256": "c419b3eaad41c5006481bee0d493b54ebba19a91f304c781961b7748ad575b9a",
+              "size": 828,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.failures.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m6/posterior_bsg_controls.failures.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:17:48.961613Z",
+            "sha256": "b4bff67eae1ba554152b191597e0b96d71fd8261530fa72c08bb7139b60cee8e",
+            "size": 1334,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "b4bff67eae1ba554152b191597e0b96d71fd8261530fa72c08bb7139b60cee8e",
+            "size": 1334,
+            "stable_during_read": true
+          },
+          "observation_count": 64,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:13:48.812226Z",
+              "sha256": "b4bff67eae1ba554152b191597e0b96d71fd8261530fa72c08bb7139b60cee8e",
+              "size": 1334,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:23:49.194136Z",
+      "swarm": "smy7q8r7q",
+      "member": "m1",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m1.jsonl#L117#call_abc87e9645d24464adbce5ae",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m1.jsonl#L118",
+      "receipt": {
+        "direction": "d1",
+        "submitted": true
+      },
+      "report": "No uniform closure or full-premise counterexample. I proved a new necessary finite-chain obstruction: if w=H(U|O)<T, δ=T-w, then genuine output mass >=δ/(2T-δ) has conditional entropy <=T-δ/2, posterior collision and max legal atom >=2^(-T+δ/2). Selecting max atoms gives a legal O-transversal with explicit mass; adjoining J gives the same-J form. Under Sat, a deficit w_r<=R-ε forces mass >=ε/(2R-ε)-o(1) and collision exponent >=R-ε/2. At the old h=5/3 profile: mass>=1/31, exponent>=31/60. This is necessary, unlike prior sufficient cross-U criteria. The first missing global implication is to rule out these diagonal reservoirs using outer caps/moving heights/global q, or realize them fully. Replays cover 46,656 genuine walks, all 33,696/41,472 outputs, and 219,816 same-Y pairs. Independently replayed m4’s F2^18 linear old-cap law: all 256 subset entropies pass; every output has uniform 3-bit posterior and collision 1/8, so the obstruction survives every information inequality but lacks geometry/global premises. All checks exited 0, stderr empty; failed graph-restriction controls preserved.",
+      "artifacts": [
+        {
+          "submitted_path": "residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m1/residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:23:49.194136Z",
+            "sha256": "eb7187c3215c164fd265c72b8252a1ec2bd5a7ee3ec5e3a6b43bc2993b702136",
+            "size": 14966,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "eb7187c3215c164fd265c72b8252a1ec2bd5a7ee3ec5e3a6b43bc2993b702136",
+            "size": 14966,
+            "stable_during_read": true
+          },
+          "observation_count": 61,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:19:49.038013Z",
+              "sha256": "5bfcaa60cf72debb9fa0f4ba9884c534d16d059d8b8a513d90074df03dad2101",
+              "size": 14767,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:21:49.114943Z",
+              "sha256": "0bbccdffe8d11fd2ca792ccabc0828440a1e54255e42d5d6ef3175ee360522e6",
+              "size": 14778,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:23:49.194136Z",
+              "sha256": "eb7187c3215c164fd265c72b8252a1ec2bd5a7ee3ec5e3a6b43bc2993b702136",
+              "size": 14966,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "work/verification.txt",
+          "resolved_path": ".ultramath/smy7q8r7q/m1/work/verification.txt",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:23:49.194136Z",
+            "sha256": "7331785782d98a4e4c49ef9b72c1d5c502f95b3c0ab266050bfe1b0ddfa04eab",
+            "size": 609,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "7331785782d98a4e4c49ef9b72c1d5c502f95b3c0ab266050bfe1b0ddfa04eab",
+            "size": 609,
+            "stable_during_read": true
+          },
+          "observation_count": 60,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:21:49.114943Z",
+              "sha256": "7331785782d98a4e4c49ef9b72c1d5c502f95b3c0ab266050bfe1b0ddfa04eab",
+              "size": 609,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "work/necessary_diagonal_control.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m1/work/necessary_diagonal_control.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:23:49.194136Z",
+            "sha256": "3d04a4effad760c911b0d726af5c5856e6796cf56b4a6cf94cf0cf5b6b285c47",
+            "size": 3597,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "3d04a4effad760c911b0d726af5c5856e6796cf56b4a6cf94cf0cf5b6b285c47",
+            "size": 3597,
+            "stable_during_read": true
+          },
+          "observation_count": 67,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:07:48.517653Z",
+              "sha256": "d6b7dfff6231fe4381543771fe479fc1ad268599b56ada3e218a68093302af64",
+              "size": 3071,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:17:48.961613Z",
+              "sha256": "3d04a4effad760c911b0d726af5c5856e6796cf56b4a6cf94cf0cf5b6b285c47",
+              "size": 3597,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "work/linear_old_cap_diagonal_control.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m1/work/linear_old_cap_diagonal_control.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:23:49.194136Z",
+            "sha256": "84ef73a7f88e41bc3ddd70f42c726e46530b37df4986eff0cb8a5371ab063896",
+            "size": 2140,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "84ef73a7f88e41bc3ddd70f42c726e46530b37df4986eff0cb8a5371ab063896",
+            "size": 2140,
+            "stable_during_read": true
+          },
+          "observation_count": 63,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:15:48.884618Z",
+              "sha256": "84ef73a7f88e41bc3ddd70f42c726e46530b37df4986eff0cb8a5371ab063896",
+              "size": 2140,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:32:21.250610Z",
+      "swarm": "smy7q8r7q",
+      "member": "m4",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m4.jsonl#L151#call_b8778d36f83e4e3aa7cc90de",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m4.jsonl#L152",
+      "receipt": {
+        "direction": "d5",
+        "submitted": true
+      },
+      "report": "Scoped residual only: no uniform cap or full-premise counterexample. I constructed an explicit uniform F2^18 linear probability law realizing all 256 subset entropies of the corrected one-page old-cap table, then extended it to distinct (Z,W),(T,S) and B-projection E. Both bases have H(O)=15 bits, K=0, reverse entropy 3 bits; all recoveries (including (W,Y)->Z,(S,Y)->T), 62 Markov rows, outer/first-cut caps, and seven cross-q caps hold exactly. B=(U,V) gives independent uniform four-bit A/C residuals. Each output has eight uniform walks with distinct U; exhaustive replay checks 32768 outputs/base and U!=U',D!=D' on every off-diagonal pair. Cross-U=7/8 and E log L=3 vs 16/5, deficit 1/30 normalized. Thus every Shannon/non-Shannon inequality holds on the adverse interface; geometry, moving heights, global q and legal middle-line support remain the exact missing inputs. Both scripts pass byte-identical replays with empty stderr; JSON validates; failures are preserved.",
+      "artifacts": [
+        {
+          "submitted_path": "residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m4/residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:32:21.250610Z",
+            "sha256": "153c18be076a5a6e887df3fb6054ca4fa9d1549740c8957928b826302b016ad7",
+            "size": 11624,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "153c18be076a5a6e887df3fb6054ca4fa9d1549740c8957928b826302b016ad7",
+            "size": 11624,
+            "stable_during_read": true
+          },
+          "observation_count": 56,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "61676bf6dc8e2326ddfd9912ba1b10a126a442da7e405440eba3e95bc21c5d77",
+              "size": 11447,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:32:21.250610Z",
+              "sha256": "153c18be076a5a6e887df3fb6054ca4fa9d1549740c8957928b826302b016ad7",
+              "size": 11624,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "linear_old_cap_realization.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m4/linear_old_cap_realization.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:32:21.250610Z",
+            "sha256": "e3f8ca464997743482f347a8fba57103da316fb0dc47432a2cc1a0a678d42d3f",
+            "size": 8307,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "e3f8ca464997743482f347a8fba57103da316fb0dc47432a2cc1a0a678d42d3f",
+            "size": 8307,
+            "stable_during_read": true
+          },
+          "observation_count": 70,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:01:48.244841Z",
+              "sha256": "e3f8ca464997743482f347a8fba57103da316fb0dc47432a2cc1a0a678d42d3f",
+              "size": 8307,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "linear_two_base_realization.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m4/linear_two_base_realization.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:32:21.250610Z",
+            "sha256": "fd91956bb1271f8eb66b60fe339946b99aa19fd8674dc85853ed6536379a3938",
+            "size": 9190,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "fd91956bb1271f8eb66b60fe339946b99aa19fd8674dc85853ed6536379a3938",
+            "size": 9190,
+            "stable_during_read": true
+          },
+          "observation_count": 60,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:21:49.114943Z",
+              "sha256": "ec80f2779b277a6a47126f806ceba6782b474a2441247168ba2f3201b3afcc7b",
+              "size": 7317,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:23:49.194136Z",
+              "sha256": "51a9bded78a2caaa2bf1aaaaaeac17a7b9fb436b63e8332d417dcc763cabf3ea",
+              "size": 7364,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "fd91956bb1271f8eb66b60fe339946b99aa19fd8674dc85853ed6536379a3938",
+              "size": 9190,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": "failures.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m4/failures.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:32:21.250610Z",
+            "sha256": "ea0f8e6cb99ded9eafadda93f417aea1b7d5018d2b5d0af4fcbb7163de8d67b5",
+            "size": 3389,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "ea0f8e6cb99ded9eafadda93f417aea1b7d5018d2b5d0af4fcbb7163de8d67b5",
+            "size": 3389,
+            "stable_during_read": true
+          },
+          "observation_count": 56,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "ea0f8e6cb99ded9eafadda93f417aea1b7d5018d2b5d0af4fcbb7163de8d67b5",
+              "size": 3389,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:38:21.754579Z",
+      "swarm": "smy7q8r7q",
+      "member": "m3",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m3.jsonl#L128#call_251ef3c227eb491ab522950d",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m3.jsonl#L129",
+      "receipt": {
+        "direction": "d7",
+        "submitted": true
+      },
+      "report": "Scoped direction-5 residual, NOT uniform closure or a full-premise counterexample. Proved b_r=H(Z_r|Y), w_r=H(U|O_r) satisfy b_r+w_r=a and H(O_r)=h+b_r; every non-r projection has conditional entropy w_r, so conditioned graph transport degenerates to w<=γw. Proved output-only virtual lines lose the genuine U-posterior. New determinant theorem: for every fixed linear full-walk pencil Pτ=(E+τF)ξ with F injective, all but finitely many τ recover ξ (det(L+τI) monic); under Sat their entropy is J=3h-2, leaving no non-full available moving-q roster. First missing transport is a non-output-only direction-unique legal-posterior graph with unbounded non-full available projections and outer-q control; the exact global b_r<=a/h obligation remains. Genuine 36-walk/two-base control checks all recoveries incl. (W,Y)->Z,(S,Y)->T, CI, legal support, posterior, r!=u/D!=D', shift sign, 1/30 arithmetic, collision polarity, 81 determinants. Two runs byte-identical, stderr empty; initial shift failure preserved.",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m3/conditioned_q_residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m3/conditioned_q_residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:38:21.754579Z",
+            "sha256": "700b36068b664eb74ecd9ed9553ac05a20ddfaaf3028f614a2b12f50e4a71d6b",
+            "size": 15376,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "700b36068b664eb74ecd9ed9553ac05a20ddfaaf3028f614a2b12f50e4a71d6b",
+            "size": 15376,
+            "stable_during_read": true
+          },
+          "observation_count": 54,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:34:21.414244Z",
+              "sha256": "2f3cb43e42a731a04c7f8faaf7745e0d4e900dbddb1bfaa3388a405711576b63",
+              "size": 15263,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:36:21.588854Z",
+              "sha256": "700b36068b664eb74ecd9ed9553ac05a20ddfaaf3028f614a2b12f50e4a71d6b",
+              "size": 15376,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m3/controls.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m3/controls.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:38:21.754579Z",
+            "sha256": "45788cc1e9f5760ef6c547763b485d7b76cd2aa0f34357adef662d3922e8ef91",
+            "size": 9005,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "45788cc1e9f5760ef6c547763b485d7b76cd2aa0f34357adef662d3922e8ef91",
+            "size": 9005,
+            "stable_during_read": true
+          },
+          "observation_count": 56,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "546854a1256c4f2dd0fde857b294ae2d086ef7d1f6c4a1f2a4e43eea0ec7ec6e",
+              "size": 8551,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:34:21.414244Z",
+              "sha256": "537dd2146dfd9be730983df0c3d9da0660aa25bcaed392b0cdf78c3e2d402551",
+              "size": 8807,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:36:21.588854Z",
+              "sha256": "45788cc1e9f5760ef6c547763b485d7b76cd2aa0f34357adef662d3922e8ef91",
+              "size": 9005,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m3/controls.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m3/controls.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:38:21.754579Z",
+            "sha256": "f603c8baeaebd934b2cd4a2956c8264bbb55f9defe363d5a0bcc6ac182f8cf26",
+            "size": 1253,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "f603c8baeaebd934b2cd4a2956c8264bbb55f9defe363d5a0bcc6ac182f8cf26",
+            "size": 1253,
+            "stable_during_read": true
+          },
+          "observation_count": 56,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "9b80a1c941b07e7f4bbef197159a42c772d53c19c4e9da516c1268afa80f8260",
+              "size": 1160,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:34:21.414244Z",
+              "sha256": "fe11926e3608ea2d846d600de771b29493958f04fba1b6d839783d72a44360c5",
+              "size": 1247,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:38:21.754579Z",
+              "sha256": "f603c8baeaebd934b2cd4a2956c8264bbb55f9defe363d5a0bcc6ac182f8cf26",
+              "size": 1253,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m3/controls.initial-failure.err",
+          "resolved_path": ".ultramath/smy7q8r7q/m3/controls.initial-failure.err",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:38:21.754579Z",
+            "sha256": "5f35f16a34472de7ff262d57e931286d256a4c524853adb44274d772f4ecddea",
+            "size": 319,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "5f35f16a34472de7ff262d57e931286d256a4c524853adb44274d772f4ecddea",
+            "size": 319,
+            "stable_during_read": true
+          },
+          "observation_count": 56,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:30:21.157327Z",
+              "sha256": "5f35f16a34472de7ff262d57e931286d256a4c524853adb44274d772f4ecddea",
+              "size": 319,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:46:22.294102Z",
+      "swarm": "smy7q8r7q",
+      "member": "m2",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m2.jsonl#L135#call_b9a0cf8c4b5a4d39b055d51f",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m2.jsonl#L136",
+      "receipt": {
+        "direction": "d4",
+        "submitted": true
+      },
+      "report": "Scoped direction-9 adverse object, not closure/full-premise CE. New nonlinear F_p^5 graph: intercept (0,0,l,m,n), direction (a,b,-l/2+am+bn,-m,-n); N=p^5, unique directions, |P0|=|P1|=p^3 but |P2|=p^4. At s=0,u=v=1,r=2: exact q=2-1/(3p^2), x_s=x_u=x_v=1, all Y fibers between p^4-p^2 and p^4+p^3 (so y->5/3). Every O=(Z,Y) output has exactly p legal walks, hence H(O)=8log p, joint exponent 8/3, w=1/3, L=p in the unique J stratum: fixed joint excess/reverse deficit 1/5. All recoveries, CI, genuine posterior, r!=u and D!=D' addressed. FIRST MISSING LIFT: restore P_r exponent 1+o(1), rational growing-height extremality and global moving-q while preserving the legal p-fibers; none is claimed. Exact p=3 (19683 walks + CI) and p=5 (1953125 walks) checks passed twice byte-identically with empty stderr. Other failed constructions preserved in report.",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m2/adversary_residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m2/adversary_residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:46:22.294102Z",
+            "sha256": "93bfc8c11034f229fea73ffe000e835b2db206770b3032e4ebeb12336efad710",
+            "size": 14216,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "93bfc8c11034f229fea73ffe000e835b2db206770b3032e4ebeb12336efad710",
+            "size": 14216,
+            "stable_during_read": true
+          },
+          "observation_count": 49,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:44:22.199633Z",
+              "sha256": "93bfc8c11034f229fea73ffe000e835b2db206770b3032e4ebeb12336efad710",
+              "size": 14216,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_control.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_control.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:46:22.294102Z",
+            "sha256": "5e3f16dd6b4ac6083ee4377110bf4bc1f838e12101435ddfa84eb7b5581f31f4",
+            "size": 8073,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "5e3f16dd6b4ac6083ee4377110bf4bc1f838e12101435ddfa84eb7b5581f31f4",
+            "size": 8073,
+            "stable_during_read": true
+          },
+          "observation_count": 51,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:40:21.846454Z",
+              "sha256": "5e3f16dd6b4ac6083ee4377110bf4bc1f838e12101435ddfa84eb7b5581f31f4",
+              "size": 8073,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_p3.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_p3.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:46:22.294102Z",
+            "sha256": "5f19f9c70eedd56269b99ec9d8e7a11b8ee791c4ad7849a73de20a380be44035",
+            "size": 832,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "5f19f9c70eedd56269b99ec9d8e7a11b8ee791c4ad7849a73de20a380be44035",
+            "size": 832,
+            "stable_during_read": true
+          },
+          "observation_count": 51,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:40:21.846454Z",
+              "sha256": "5f19f9c70eedd56269b99ec9d8e7a11b8ee791c4ad7849a73de20a380be44035",
+              "size": 832,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_p5.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m2/quadratic_saturation_p5.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:46:22.294102Z",
+            "sha256": "6355110c4e53aa8033b2a037c3cb92dd8ea5814f1a1239e71563795ea0fb866c",
+            "size": 853,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "6355110c4e53aa8033b2a037c3cb92dd8ea5814f1a1239e71563795ea0fb866c",
+            "size": 853,
+            "stable_during_read": true
+          },
+          "observation_count": 51,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:40:21.846454Z",
+              "sha256": "6355110c4e53aa8033b2a037c3cb92dd8ea5814f1a1239e71563795ea0fb866c",
+              "size": 853,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T21:58:22.826657Z",
+      "swarm": "smy7q8r7q",
+      "member": "m10",
+      "role": "primary",
+      "attempt_source": ".ultramath/smy7q8r7q/transcripts/m10.jsonl#L92#call_ea5505531d0444609b91210c",
+      "receipt_source": ".ultramath/smy7q8r7q/transcripts/m10.jsonl#L93",
+      "receipt": {
+        "direction": "d3",
+        "submitted": true
+      },
+      "report": "d3 (adversary I): no counterexample, no proof of the cap. Exact residual, all claims proved and checked.\n(1) Thm 1: any extremal sequence at exponent h (Davis (3) only; no chain/Sat) refutes SD(R,beta) for every finite R and beta<h (translate the graph so R+c avoids F). With Katz-Tao SD(alpha) no extremal sequence has h>alpha. Prop 6 (Davis §1 detailed): extremal sequences exist at exactly h_SD. Hence a full-premise counterexample at 3/2<=h<alpha exists only if h_SD>=3/2, which refutes SD(1); the adversary route = (i) construct h_SD>=3/2, (ii) find a Sat(h) chain with the rigid profile. This is the first missing premise.\n(2) Prop 3: Green-Ruzsa squares graphs have effective height 1+O(1/log r); bound |P_{p/q}(G)|<=(|p|+q)2^floor(log_3 q)#squares verified on 2155 slopes x 6 graphs (h_eff<=1.0067).\n(3) Thm 4: ten exact identities for any direction-unique graph, r!=s,u; corrects my board note f10: I(Z;Y)=I(Z;W)+H(Y)-H(W), J+K=I(A;Y)-H(Y)+H(W).\n(4) Prop 5: under Sat(h) the cap fails iff K_r<x_r+z_r-(h+(2h-2)/h); forces x_r>1-delta, z_r>z0-delta, 0<=K_r<delta, delta=(4h-2-h^3)/(h(h-1))=1/30 at h=5/3.\nChecks: checks.py exit 0, empty stderr, 1970 walks Q=105 exact recoveries, A perp D|U, Z perp W|U, identities |res|<=5e-14. Not checked: (S,Y)->T, Lean, no asymptotic graph beyond Prop 3. Green 37 untouched (GR only prove 1'=>3=>2=>1).",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m10/residual.md",
+          "resolved_path": ".ultramath/smy7q8r7q/m10/residual.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:58:22.826657Z",
+            "sha256": "2c11f0a3f40f1886bad3abc981171c3c30c7f0608765269e6e55c3ca80ffa664",
+            "size": 18215,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "2c11f0a3f40f1886bad3abc981171c3c30c7f0608765269e6e55c3ca80ffa664",
+            "size": 18215,
+            "stable_during_read": true
+          },
+          "observation_count": 45,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:52:22.565383Z",
+              "sha256": "75cd585830f3694ab6a3307b670a3f0bbc483bc40ff1f722d21531109cb78326",
+              "size": 15828,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:54:22.653398Z",
+              "sha256": "e0ea61ee981ec041580c2a97475846d8301a3f96977e925a1fb3a10ebb83361b",
+              "size": 16026,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:56:22.739895Z",
+              "sha256": "2c11f0a3f40f1886bad3abc981171c3c30c7f0608765269e6e55c3ca80ffa664",
+              "size": 18215,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m10/checks.py",
+          "resolved_path": ".ultramath/smy7q8r7q/m10/checks.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:58:22.826657Z",
+            "sha256": "daaeb4f2183abc56d9e2da0c37df76969ead79cd1ca1fe7ffd81eed4dd6d6855",
+            "size": 10482,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "daaeb4f2183abc56d9e2da0c37df76969ead79cd1ca1fe7ffd81eed4dd6d6855",
+            "size": 10482,
+            "stable_during_read": true
+          },
+          "observation_count": 50,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:42:22.018845Z",
+              "sha256": "a8feaf5afcff7b32cbbf2c34a15d32b103220268e529971a25c2059287e9bd78",
+              "size": 10045,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:44:22.199633Z",
+              "sha256": "37e4fb78f27c3d2ea3176b31079440d93ddf8bf66b3ff9e350a7a1bf99ad24f8",
+              "size": 10108,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:46:22.294102Z",
+              "sha256": "fd5dbddc3932039bd4f807971c3d2d92376ba27111468e755f878301697725b3",
+              "size": 10108,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:50:22.479470Z",
+              "sha256": "daaeb4f2183abc56d9e2da0c37df76969ead79cd1ca1fe7ffd81eed4dd6d6855",
+              "size": 10482,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m10/checks.out",
+          "resolved_path": ".ultramath/smy7q8r7q/m10/checks.out",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:58:22.826657Z",
+            "sha256": "8f8bf722d624111d8eff470e87feb1c670eea3fb690ca24ac27fef1fef5d318e",
+            "size": 2618,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "8f8bf722d624111d8eff470e87feb1c670eea3fb690ca24ac27fef1fef5d318e",
+            "size": 2618,
+            "stable_during_read": true
+          },
+          "observation_count": 50,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:42:22.018845Z",
+              "sha256": "66f8aae9bde32376c775c7d1944e635849a39a3e74d6ceaeae019905aef777e5",
+              "size": 1028,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:44:22.199633Z",
+              "sha256": "827b7478fe0bc35bc85198ff2ae8d4647fdbbcdb37984f8dac2767146af0bdfb",
+              "size": 2528,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:46:22.294102Z",
+              "sha256": "dfbb752139c59701f0dfff73cfc07f6e28e2f58c8af8153e062b4a259d9e07d0",
+              "size": 2527,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:50:22.479470Z",
+              "sha256": "8f8bf722d624111d8eff470e87feb1c670eea3fb690ca24ac27fef1fef5d318e",
+              "size": 2618,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q8r7q/m10/MANIFEST.sha256",
+          "resolved_path": ".ultramath/smy7q8r7q/m10/MANIFEST.sha256",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T21:58:22.826657Z",
+            "sha256": "edbbd84605760c64e3c8da0464feaf1e0f2720ab4d017d4cf50e7ea23439ea54",
+            "size": 388,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "edbbd84605760c64e3c8da0464feaf1e0f2720ab4d017d4cf50e7ea23439ea54",
+            "size": 388,
+            "stable_during_read": true
+          },
+          "observation_count": 43,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:56:22.739895Z",
+              "sha256": "edbbd84605760c64e3c8da0464feaf1e0f2720ab4d017d4cf50e7ea23439ea54",
+              "size": 388,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T22:39:20.862494Z",
+      "swarm": "smy7q9lom",
+      "member": "m3",
+      "role": "shadow",
+      "attempt_source": ".ultramath/smy7q9lom/transcripts/m3.jsonl#L270#call_c33584c5cc5e46e19d0550ae",
+      "receipt_source": ".ultramath/smy7q9lom/transcripts/m3.jsonl#L271",
+      "receipt": {
+        "direction": "d4",
+        "submitted": true
+      },
+      "report": "Completed UTF-8 non-author adversarial review. Before any primary byte I froze the h=5/3 budget, recoveries, posterior route and hostile controls (derivation sha256 5d47bfa25e0db163ba4b313d0e532fa264e9192d2dcc175aaf2ca984fcbab8b2). At 22:32:50Z seven primary submissions were bounded residuals; none proves the cap or gives a full-premise counterexample; m7/m8/m9 had no artifacts/submissions. Exact hashes for all 28 submitted files are in primary-reviews.md. I independently replayed controls for m1,m2(p=3,5),m3,m4(both),m5,m6,m10: all exited 0 with empty stderr; outputs matched except m10 timing. Findings needing correction: m1 Section5 I(Z;U|W) is false (exact 2-vs-5-bit countercheck) and its diagonal/exponent wording reverses polarity; m4 auxiliary LP still has a wrong CMI coefficient and reduced monotonicity; m3 output-only lines retain, not lose, the posterior; m6 omits entropy normalization and should cite old w>=1/2; m10 Prop3(b) needs the supplied P0 lower-bound step. Main bounded theorems otherwise hold. The strongest adverse objects remain m4's abstract old-cap probability law and m2's genuine graph failing x_r=1 (it has 4/3). Precise global proof/adversary gaps, checks not run, source/independence limits and no-closure rationale are documented.",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m3/review.md",
+          "resolved_path": ".ultramath/smy7q9lom/m3/review.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:39:20.862494Z",
+            "sha256": "288f875edf1eae85512a4bb13ff564bff91ef14df281f23f9c46bf0d9d2549b3",
+            "size": 16196,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "288f875edf1eae85512a4bb13ff564bff91ef14df281f23f9c46bf0d9d2549b3",
+            "size": 16196,
+            "stable_during_read": true
+          },
+          "observation_count": 24,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T22:37:20.729252Z",
+              "sha256": "288f875edf1eae85512a4bb13ff564bff91ef14df281f23f9c46bf0d9d2549b3",
+              "size": 16196,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m3/primary-reviews.md",
+          "resolved_path": ".ultramath/smy7q9lom/m3/primary-reviews.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:39:20.862494Z",
+            "sha256": "a10acca4d6f977e1dba730fe0f151c5e069cd7782129f74825f21b3cfdac92a8",
+            "size": 29038,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "a10acca4d6f977e1dba730fe0f151c5e069cd7782129f74825f21b3cfdac92a8",
+            "size": 29038,
+            "stable_during_read": true
+          },
+          "observation_count": 64,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:13:48.812226Z",
+              "sha256": "9f17a65e278f399e349f9434af9accc8ad7cc9d285e7ecd752fb0ab8a802e602",
+              "size": 3854,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:27:49.369087Z",
+              "sha256": "7d520a8e1dd62aefc16562c73fe20a806f4cee108ebea7507506f6fe7a4fc920",
+              "size": 7953,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:44:22.199633Z",
+              "sha256": "ce2bae2d3b22af078eb60fc6c2ec7027f351675ab6070bd9b17bd426ed29a167",
+              "size": 12096,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:48:22.393448Z",
+              "sha256": "893945de62c0fe1e4bece973df82e669be6baf039e42cde240a60b33df00bba0",
+              "size": 16240,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:50:22.479470Z",
+              "sha256": "c125edb4a06f7945c23a9b60b63f1d6654dcca0a7a55ccbba680e25a488ba3d3",
+              "size": 19894,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:04:23.113606Z",
+              "sha256": "246738bfbe48e2e2179f8baa93c8792f1044ad0bdc8bef47a7a91c07aebf7175",
+              "size": 23303,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:13:19.303424Z",
+              "sha256": "7e4b0b38f10ea757d29f852b4fd9332d959d95f54f40e2730766c30d85d4ff81",
+              "size": 28188,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:17:19.476765Z",
+              "sha256": "a10acca4d6f977e1dba730fe0f151c5e069cd7782129f74825f21b3cfdac92a8",
+              "size": 29038,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m3/preprimary-derivation.md",
+          "resolved_path": ".ultramath/smy7q9lom/m3/preprimary-derivation.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:39:20.862494Z",
+            "sha256": "5d47bfa25e0db163ba4b313d0e532fa264e9192d2dcc175aaf2ca984fcbab8b2",
+            "size": 10401,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "5d47bfa25e0db163ba4b313d0e532fa264e9192d2dcc175aaf2ca984fcbab8b2",
+            "size": 10401,
+            "stable_during_read": true
+          },
+          "observation_count": 82,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:36:03.364515Z",
+              "sha256": "5d47bfa25e0db163ba4b313d0e532fa264e9192d2dcc175aaf2ca984fcbab8b2",
+              "size": 10401,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m3/hostile_controls.py",
+          "resolved_path": ".ultramath/smy7q9lom/m3/hostile_controls.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:39:20.862494Z",
+            "sha256": "15dc8c07d2bd05c9b60d4cb79685597e5f0f16b637eb2eb0f71bee6d1970e7ab",
+            "size": 6062,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "15dc8c07d2bd05c9b60d4cb79685597e5f0f16b637eb2eb0f71bee6d1970e7ab",
+            "size": 6062,
+            "stable_during_read": true
+          },
+          "observation_count": 80,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:42:24.510671Z",
+              "sha256": "3110a905c77af1a8ee3631931032711965e62ae53f1b8f879b5436bbbe4aadb4",
+              "size": 4714,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T20:44:24.561219Z",
+              "sha256": "15dc8c07d2bd05c9b60d4cb79685597e5f0f16b637eb2eb0f71bee6d1970e7ab",
+              "size": 6062,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    },
+    {
+      "observed_at": "2026-12-28T22:43:21.323713Z",
+      "swarm": "smy7q9lom",
+      "member": "m5",
+      "role": "shadow",
+      "attempt_source": ".ultramath/smy7q9lom/transcripts/m5.jsonl#L179#call_e772964785ad4dcaa3b13969",
+      "receipt_source": ".ultramath/smy7q9lom/transcripts/m5.jsonl#L180",
+      "receipt": {
+        "direction": "d5",
+        "submitted": true
+      },
+      "report": "m5/d5 referee review of um-1d3f50c.... VERDICT at cutoff 2026-12-28T22:42Z (primary silent since 21:56Z; 7/10 members wrote residuals, m7-m9 nothing): NO closure, NO full-premise counterexample; every artifact says so itself.\nIndependence: pre-contact derivation sha256 c79d3085... stamped 20:57:25Z before any primary byte; 37/15, R=8/15, old cap (z0=1/(h-1), b=5/6), delta=1/30 re-derived from Davis strict.md.\nChecks run: exact constants; Eriksson inequality + m5 transport on random Z_n laws and on my own 48-line/649-walk chain; m6 theorem on all 635 fibres; independent rank recomputation of m4's two-base law (33 ranks, 62 Markov rows); replays m1x2, m2 p=3, m3, m4x2, m5, m10 all byte-identical, exit 0.\nFindings: (1) m1 residual section 5 identity I(Z;U|W)=H(Z,W)-h is FALSE (correct: 2h-x_v-z_r-w_r; 2 vs 5 bits in m4's law); (2) m2's family has injective P_t, exponent 5/3, at every t not in {0,1,2}; (3) m10 Prop 3(b) lacks a lower bound on M_r (repairable); (4) m3 heading overstates Prop 3.1; (5) transcript identity H(Z_r,W_r)=h-1+Q(s;r,v) is false.\nChecklist C1-C8 for any later proof: bound at EVERY available r (Davis (2) gives only a roster max); must fail on m4's two-base law and use the outer cap at r (m2: x_r=4/3, w_r=1/3); uniform o(1); LARGE-Shannon caution; r!=u; (W,Y)->Z, (S,Y)->T. Counterexample needs an extremal sequence at h>=3/2 (m10 Thm 1).\nFiles: review.md (referee table, hashes), precontact_derivation.md, primary_hashes_at_cutoff.sha256, check_*.py/.out.",
+      "artifacts": [
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m5/review.md",
+          "resolved_path": ".ultramath/smy7q9lom/m5/review.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:43:21.323713Z",
+            "sha256": "286da55301398370cc3d934739cba03cdaabbb90038f1d64009f891116d0878e",
+            "size": 21854,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "286da55301398370cc3d934739cba03cdaabbb90038f1d64009f891116d0878e",
+            "size": 21854,
+            "stable_during_read": true
+          },
+          "observation_count": 58,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T21:25:49.286227Z",
+              "sha256": "411572c1319b641bd69440cd63a914685af9edea55012d07e4e95b1007551699",
+              "size": 7121,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T21:44:22.199633Z",
+              "sha256": "98f414fece91ce03e2cc16d23d1fa206a2a31e03d5a82eb0e65697aa6880df5c",
+              "size": 11313,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:02:23.019340Z",
+              "sha256": "bf5b3f2ecd7f296e82fdbb47b8aedfc96cc0e4101f4118460a962aba781b9e79",
+              "size": 14140,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:15:19.390766Z",
+              "sha256": "815b9a0665cf7c89a10af6398c8c3b3e473eb6b14491342e20bd5fe25fe72b9d",
+              "size": 14100,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:17:19.476765Z",
+              "sha256": "f5fb314a853bc00a92502a738638e8a0cf5a7bfe712fe06b8862d46fe8b5f130",
+              "size": 16362,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:33:20.330113Z",
+              "sha256": "7c2583173cf1228950fd34a3c2f663f23da0d1b150dfae41333bd01ec25571ea",
+              "size": 21803,
+              "stable_during_read": true
+            },
+            {
+              "observed_at": "2026-12-28T22:43:21.323713Z",
+              "sha256": "286da55301398370cc3d934739cba03cdaabbb90038f1d64009f891116d0878e",
+              "size": 21854,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m5/precontact_derivation.md",
+          "resolved_path": ".ultramath/smy7q9lom/m5/precontact_derivation.md",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:43:21.323713Z",
+            "sha256": "c79d3085ed0671fdc5cc29eec35af8f189b2032e48ec843d620e8281b5d81dd0",
+            "size": 7826,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "c79d3085ed0671fdc5cc29eec35af8f189b2032e48ec843d620e8281b5d81dd0",
+            "size": 7826,
+            "stable_during_read": true
+          },
+          "observation_count": 72,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:58:25.001991Z",
+              "sha256": "c79d3085ed0671fdc5cc29eec35af8f189b2032e48ec843d620e8281b5d81dd0",
+              "size": 7826,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m5/primary_hashes_at_cutoff.sha256",
+          "resolved_path": ".ultramath/smy7q9lom/m5/primary_hashes_at_cutoff.sha256",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:43:21.323713Z",
+            "sha256": "8cb172dfe2826caeeefa42b2560c20ce7d4871860e76b14e6f0fc5f74319022a",
+            "size": 1348,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "8cb172dfe2826caeeefa42b2560c20ce7d4871860e76b14e6f0fc5f74319022a",
+            "size": 1348,
+            "stable_during_read": true
+          },
+          "observation_count": 26,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T22:33:20.330113Z",
+              "sha256": "8cb172dfe2826caeeefa42b2560c20ce7d4871860e76b14e6f0fc5f74319022a",
+              "size": 1348,
+              "stable_during_read": true
+            }
+          ]
+        },
+        {
+          "submitted_path": ".ultramath/smy7q9lom/m5/precontact_check.py",
+          "resolved_path": ".ultramath/smy7q9lom/m5/precontact_check.py",
+          "hash_at_submission_observation": {
+            "observed_at": "2026-12-28T22:43:21.323713Z",
+            "sha256": "d505e3e62bf0100f5ec6672f53120e16a0fbcd30882b06f91b85ade2554e0a30",
+            "size": 1201,
+            "stable_during_read": true
+          },
+          "latest_observation": {
+            "observed_at": "2026-12-28T23:22:45.702785Z",
+            "sha256": "d505e3e62bf0100f5ec6672f53120e16a0fbcd30882b06f91b85ade2554e0a30",
+            "size": 1201,
+            "stable_during_read": true
+          },
+          "observation_count": 72,
+          "hash_transitions": [
+            {
+              "observed_at": "2026-12-28T20:58:25.001991Z",
+              "sha256": "d505e3e62bf0100f5ec6672f53120e16a0fbcd30882b06f91b85ade2554e0a30",
+              "size": 1201,
+              "stable_during_read": true
+            }
+          ]
+        }
+      ],
+      "lead_mathematical_verdict_reference": null,
+      "scope_note": "Custody resolution only. Receipts, artifact hashes, and member review claims are not lead mathematical adjudication."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy7q8r7q/m4/linear_two_base_realization.py", line 105, in <module>
+    recovers("D","D U V")  # C is identified with D in this abstract law.
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy7q8r7q/m4/linear_two_base_realization.py", line 57, in recovers
+    assert H(given+" "+recovered) == H(given),(given,recovered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('D', 'D U V')
+Command exited with non-zero status 1
+elapsed=0.45 exit=1

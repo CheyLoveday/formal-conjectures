@@ -9,17 +9,76 @@
     },
     {
       "accepted": true,
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
       "finish": false,
       "member": "m6",
-      "reason": "Scoped exact posterior-BSG obstruction only. On every genuine O_r fiber, U,A,X,D are information-equivalent, giving I(A;D|O)=I(X;D|O)=H(A|O)=w_r. Lead reconstructed all recoveries and the walk-measurable E extension, checked the J_r deficit arithmetic, and replayed all 46656 walks byte-identically with empty stderr. No uniform cap, asymptotic Sat realization, counterexample or closure.",
+      "reason": "Scoped exact posterior-BSG obstruction only. In unnormalized form I(A;D|O)=I(X;D|O)=H(A|O)=H(U|O); normalized w_r=H(U|O)/log M. Lead reconstructed recoveries and E extension, and replayed 46656 walks. Non-o(1) dependence must cite established old w_r>=1/2+o(1), not target 8/15; per-fiber numerical wording and normalization are corrected by R10-SHADOW-M3-01. No closure/counterexample.",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m1",
+      "reason": "Scoped necessary low-entropy posterior-reservoir theorem, asymptotic/same-J corollaries and abstract linear old-cap countercontrol only. Lead checked threshold, collision/atom/transversal and scaling proofs. Both intended-cwd replays passed byte-identically with empty stderr. Conventional collision exponent is AT MOST 31/60, not at least; Section 5 conditional-information identity is false and corrected by R10-SHADOW-M3-01. Main theorem is independent of that defect; no closure/counterexample.",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m4",
+      "reason": "Scoped abstract linear two-base old-cap law and information-inequality obstruction only. Clean replays verified every recovery, cap, Markov row, 32768 outputs/base and 917504 off-diagonal pairs/base. Geometric direction-unique legal support, moving heights and global q are absent; no closure/counterexample.",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m3",
+      "reason": "Scoped conditioned-q degeneration, output-only recoding observation and fixed-linear-pencil determinant obstruction only. Output-only lines RETAIN the full conditional walk law but add no new observation or full-walk direction-unique legal graph. Lead checked recovery/determinant arguments and fresh replay. Nonlinear/nonuniform observations and the global cap remain open.",
       "swarm": "smy7q8r7q"
     },
     {
       "accepted": true,
       "finish": false,
-      "member": "m1",
-      "reason": "Scoped necessary diagonal-domination theorem, asymptotic/same-J corollaries and abstract linear old-cap countercontrol only. Lead checked threshold, collision/atom/transversal and scaling proofs. Both intended-cwd replays passed byte-identically with empty stderr; all member hashes verify. Candidate-relative path failure preserved separately. Global geometry must exclude or realize diagonal reservoirs; no closure/counterexample.",
+      "member": "m2",
+      "reason": "Scoped nonlinear finite-field adverse family and exact outer-cap boundary only. q=2-1/(3p^2)->2, y->5/3, every output has p legal walks, joint exponent 8/3 and w=1/3 with fixed defect 1/5. Fresh p=3/p=5 replays passed. P2 has exponent 4/3, so available-r outer cap fails; rational growing-height/global-q lift absent. Not a counterexample or closure.",
       "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": true,
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m10",
+      "reason": "Scoped extremality/hardness transfer, Green-Ruzsa effective-height bound and rigid adversary budget only. Lead checked translate/scale and h_SD limiting arguments, projection bound and corrected identities. Full 49.02s replay passed with all substantive output byte-identical and empty stderr. A counterexample still needs an extremal sequence at h>=3/2 plus a Sat(h) rigid-profile chain; no closure or counterexample.",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": true,
+      "direction": "d4",
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m3",
+      "reason": "Independent adversarial review accepted with consolidated corrections; all seven primary hashes matched and hostile controls replayed. Main bounded results stand; no closure/counterexample.",
+      "swarm": "smy7q9lom"
+    },
+    {
+      "accepted": true,
+      "direction": "d5",
+      "erratum": "../issues/02-shadow-review-corrections/README.md",
+      "finish": false,
+      "member": "m5",
+      "reason": "Second independent referee review accepted with consolidated corrections and the stronger m2 outer-extremality failure. Seven support scripts completed with empty stderr; no closure/counterexample.",
+      "swarm": "smy7q9lom"
+    },
+    {
+      "accepted": true,
+      "direction": "d1",
+      "finish": true,
+      "member": "m1",
+      "reason": "Read-only final custody only; no mathematical acceptance, independence grant, normalization, admission or release. All nine SHA256SUMS entries, 2815 ledger, 82 inventory and 80 poll-history records and the nine-entry submission manifest validate. Monitor-visibility limitation: lead verdicts occurred separately. Roster file is stale; STATUS.json is final. Green 37 remains open.",
+      "swarm": "smy7q9lt0"
     }
   ],
   "schema": "green37/round-10-lead-verdicts-v1"

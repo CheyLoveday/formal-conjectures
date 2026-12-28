@@ -1,0 +1,9 @@
+tested 100 elapsed 1.5831015692092478
+tested 200 elapsed 3.111282631289214
+{
+  "tested": 210,
+  "mode": "closed",
+  "elapsed_seconds": 3.260748701170087,
+  "nonzero_statuses": [],
+  "scope": "fixed old-cap one-page polymatroid; LP feasibility only, no graph construction"
+}

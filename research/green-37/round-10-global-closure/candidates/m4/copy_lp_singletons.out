@@ -1,0 +1,17 @@
+tested 100 elapsed 1.3658606689423323
+tested 200 elapsed 2.6954713710583746
+tested 300 elapsed 4.006253805011511
+tested 400 elapsed 5.326048645190895
+tested 500 elapsed 6.636573238298297
+tested 600 elapsed 7.971959050279111
+tested 700 elapsed 9.30018033226952
+tested 800 elapsed 10.65198636893183
+tested 900 elapsed 12.006374729331583
+tested 1000 elapsed 13.346732723992318
+{
+  "tested": 1024,
+  "mode": "singletons",
+  "elapsed_seconds": 13.675888866186142,
+  "nonzero_statuses": [],
+  "scope": "fixed old-cap one-page polymatroid; LP feasibility only, no graph construction"
+}

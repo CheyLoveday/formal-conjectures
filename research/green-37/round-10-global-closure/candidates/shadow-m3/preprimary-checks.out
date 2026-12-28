@@ -1,0 +1,8 @@
+h=5/3 cap,R,Delta = 37/15 8/15 2/15
+all four signed 1/30 residuals and cap/R equivalence: PASS
+symbolic cap<->R and Delta=h-1-R identities: PASS
+aggregate countercontrol exact sums, n=2..100: PASS
+Gamma/C -> 1 while E posterior collision -> 1/2: exact limits verified
+sample exact affine recoveries (including (W,Y)->Z): PASS
+
+First failed run: invalid Delta identity assertion at line 22; corrected to Delta=h-1-R.

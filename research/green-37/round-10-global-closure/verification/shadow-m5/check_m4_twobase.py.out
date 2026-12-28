@@ -1,0 +1,6 @@
+rank mismatches vs report: []
+Markov rows checked: 31 mismatches: 0
+I(A;D|B) with B=(U,V): 0  H(B)= 10  H(A|B)= 4
+('Z', 'W') walks/output 2^ 3  H(U,O)= 18  K=I(Z;W) or I(T;S)= 0
+('T', 'S') walks/output 2^ 3  H(U,O)= 18  K=I(Z;W) or I(T;S)= 0
+W subset (U+D) cap (Z+Y) rank check: H(U,D,W)= 14  H(U,D)= 14  H(Z,Y,W)= 15  H(Z,Y)= 15

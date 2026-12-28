@@ -1,0 +1,16 @@
+p 5 N 3125 M 125 walks 1953125
+projection supports P0,P1,P2 125 125 625
+directions and all A/B recovery decoders 3125
+q multiplicity histogram {25: 125, 5: 15000}
+q normalized 1.986666666666667 expected 1.9866666666666666
+Y support 3125 fiber min/max 600 725
+y normalized 1.666028317635602 h 1.6666666666666667
+O support 390625 walks per output {5}
+H(Z,Y)/(log M) 2.666666666666667 w=H(A|Z,Y)/(log M) 0.3333333333333333
+target joint 2.466666666666667 fixed excess 0.19999999999999973
+target reverse 0.5333333333333333 fixed deficit 0.2
+legal L on every output 5 single J degree pair (25, 25)
+recoveries including (W,Y)->Z and (S,Y)->T 1953125
+conditional independence exhaustive False (universal proof used for larger p)
+EXACT INTEGER CHECKS PASS
+SCOPE: P2 has exponent 4/3, so the available-r outer cap FAILS; no growing-height/rational/global-q claim

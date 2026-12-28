@@ -1,0 +1,7 @@
+{
+  "tested": 210,
+  "mode": "closed",
+  "elapsed_seconds": 3.260748701170087,
+  "nonzero_statuses": [],
+  "scope": "fixed old-cap one-page polymatroid; LP feasibility only, no graph construction"
+}

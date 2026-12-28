@@ -1,0 +1,10 @@
+walks 649 H(A) 3.871201 H(D) 3.871201 H(A,D) 6.251593
+t_0 == H(A)? True  |supp O_0| == |supp A|? True
+min slack of m5 transport (3.1) on genuine chain: 9.16910393459451
+affine identity failures: 0
+(U,O) injective: True  distinct (U,O) = 649 of 649
+(D,O) injective: True  distinct = 649
+per-output p_o^2 = delta_o+Gamma_o on all 635 outputs: True
+E C_O = 1 - sum Gamma_o/p_o : True
+H(U|O) >= -log E C_O : 0.0389263656751207 >= 0.026810146629550634 True
+cross-U outputs: 13 of 635

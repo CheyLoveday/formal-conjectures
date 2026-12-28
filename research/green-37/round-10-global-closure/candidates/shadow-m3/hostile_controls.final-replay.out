@@ -1,0 +1,17 @@
+PASS exponent budget: cap=37/15 R=8/15 Delta=2/15; five residuals=1/30
+PASS aggregate control for n=2..1000: Gamma/C=(n-1)/(n+1)->1
+  but bad genuine mass=1/2, E C_o=(n+1)/(2n)->1/2, H(U|O)=log(n)/2
+  n=2 H=1.000000000 bits collision=1/2
+  n=3 H=1.500000000 bits collision=3/8
+  n=10 H=2.584962501 bits collision=5/18
+  n=100 H=4.314678310 bits collision=25/99
+  n=1000000 H=10.965783563 bits collision=250000/999999
+PASS large-Shannon control: H grows while collision->1/4
+PASS defect windows: eps<=1/30, 0<=K<=1/30-eps, near-saturated x,z
+  nonsharp scalar example eps=1/60,K=1/120 survives; only eps=delta forces K=0
+  g_A<h and uniform rho_B>=13/8; scalar feasibility is NOT graph realization
+PASS abstract moving-height control: fixed-r eventual defect=0 but sup_r defect=1/30
+PASS XOR control: I(Z;D)=0 but I(Z;D|Y)=1 bit
+PASS exact sampled recoveries: (W,Y)->Z and (S,Y)->T
+ALL ABSTRACT HOSTILE CONTROLS PASS
+SCOPE: no graph realization, saturation sequence, or full-premise counterexample is claimed

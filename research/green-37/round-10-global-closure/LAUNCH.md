@@ -26,11 +26,17 @@ match the checked request; raw returned allocations are in
 
 All 16 directions are registered. Full actual-roster `launch_preflight`
 passed with context `e43a2b77a80c1f60b51da831580e4ac505ce887c54bf3f2f662c1e25842b5ac2`;
-the five-event chain verifies. Three primary reports (m1/d1, m5/d8 and m6/d9) have scoped accepted
-residuals; five primary and four shadow directions continue, plus the monitor. No SnakeMath journal write, normalization,
+the five-event chain verifies. Seven primary reports (m1/d1, m2/d4, m3/d7, m4/d5, m5/d8, m6/d9 and
+m10/d3) have scoped accepted residuals; the primary cohort is closed with three
+additional abandoned, unsubmitted directions. Two shadow directions and the
+monitor continue. Administrative primary `solved` is not Green-37 closure. No SnakeMath journal write, normalization,
 dry-run, application, admission, release or owner acceptance has occurred.
 
 The primary task is closure-first: prove the uniform joint cap or construct an
 exact full-premise counterexample. The ten primary direction suggestions and
 five shadow review lanes are in `campaign/research-notes.md`. Bounded
 obstructions are fallback evidence only and are not Green-37 closure.
+
+Two independent shadow reviews (m3/d4 and m5/d5) are accepted with the
+consolidated corrections. The shadow cohort is closed with three additional
+unsubmitted directions. The final monitor custody report is accepted for custody only. All runs are complete.

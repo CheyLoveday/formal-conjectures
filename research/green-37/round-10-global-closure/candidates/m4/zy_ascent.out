@@ -1,0 +1,22 @@
+{
+  "family": "ZY",
+  "starts_completed": 20000,
+  "max_ascent_steps": 4,
+  "best": {
+    "value_over_6": 0,
+    "state_indices": [
+      3,
+      19,
+      3,
+      279
+    ],
+    "groups": [
+      "1U|1V",
+      "1U|1V|1D|1W",
+      "1U|1V",
+      "1V|1D|2X|2W"
+    ]
+  },
+  "hits": [],
+  "scope": "heuristic coordinate ascent; absence of hits is not exhaustive"
+}

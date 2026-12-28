@@ -1,0 +1,30 @@
+Genuine chain: 46656 walks, 216 unique directions, exact weights: PASS
+Direction uniqueness and every stated A/D/U/X/Z/Y/W recovery: PASS
+Uniform A|U and exact conditional product law A independent D | U: PASS
+base r: all 33696 output fibers; C=delta+Gamma and posterior collisions: PASS
+base t: all 41472 output fibers; C=delta+Gamma and posterior collisions: PASS
+  full-walk diagonal numerator = 46656; denominator = 46656^2
+  cross-U numerators (r,t) = 25920, 10368
+  genuine E posterior collision (r) = 0.722222222222
+  genuine E posterior collision (t) = 0.888888888889
+Complete same-Y partition: 219816 ordered pairs in 12654 Y-fibers: PASS
+  categories (weighted numerators): diagonal=46656, same-U/s=91368, no-finite-meeting=40320
+  finite meetings: 41472 pairs over 3 distinct slopes: [Fraction(-2, 1), Fraction(2, 5), Fraction(1, 1)]
+  r=1 and t=-2 meeting masses match Gamma_r and Gamma_t; their events are disjoint: PASS
+Genuine posterior/dyadic-J sandwich and Renyi-2 lower bound: PASS (H=0.555556, ElogL=0.555556)
+h=5/3 residuals: 37/15 vs 5/2, 8/15 vs 1/2, K target 1/30 vs 0: PASS
+ALL EXACT CROSS-FIBER CONTROLS PASS
+SCOPE: one finite genuine graph law and universal algebra; no asymptotic Sat(h), moving-q, outer-cap, or full-premise realization is claimed.
+NECESSARY DIAGONAL CONTROL base=r: outputs=33696
+  w=0.555555555556 bits, T=0.930555555556, delta=0.375
+  entropy<=0.743055555556 on genuine mass 0.444444444444 >= 0.252336448598
+  every selected posterior has collision >= 2^(-threshold)=0.597472594405
+  popular-witness transversal mass 0.444444444444 >= 0.150764112607
+NECESSARY DIAGONAL CONTROL base=t: outputs=41472
+  w=0.222222222222 bits, T=0.597222222222, delta=0.375
+  entropy<=0.409722222222 on genuine mass 0.777777777778 >= 0.457627118644
+  every selected posterior has collision >= 2^(-threshold)=0.752768298426
+  popular-witness transversal mass 0.777777777778 >= 0.344487187415
+SHARPEST OLD PROFILE CONSTANTS: mass >= 1/31; collision exponent >= 31/60
+ALL NECESSARY-DIAGONAL CONTROLS PASS
+SCOPE: exact finite legal-chain controls, not an asymptotic Sat(h) realization.
