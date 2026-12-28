@@ -1,0 +1,16 @@
+Verification run in /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy7q8r7q/m1
+
+[1] python3 -u work/necessary_diagonal_control.py
+exit=0 stdout_sha256=d271c6d10aca4c74873a3973d2fae18872cb1ba9be910b5226273166fd6e918b
+stderr_bytes=0
+
+[2] python3 work/linear_old_cap_diagonal_control.py
+exit=0 stdout_sha256=2a0ab820bfe6e60ece54d1f0d227f976c0ef904771ec53a40b93cccd7863a2fc
+stderr_bytes=0
+
+[3] python3 work/restrict_search.py 1 2 (exploratory floats)
+exit=0 stdout_sha256=8443d67051f19ef8d18316e2db82ffbf7511eb2f51a10a5513a02c2cbfc5eff3
+stderr_bytes=0
+
+[4] py_compile
+exit=0

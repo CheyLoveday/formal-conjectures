@@ -1,0 +1,20 @@
+{
+  "monitor": {
+    "member_steps": 90,
+    "members": 1,
+    "minutes": 180,
+    "model": "team"
+  },
+  "primary": {
+    "member_steps": 200,
+    "members": 10,
+    "minutes": 240,
+    "model": "team"
+  },
+  "shadow": {
+    "member_steps": 180,
+    "members": 5,
+    "minutes": 210,
+    "model": "team"
+  }
+}

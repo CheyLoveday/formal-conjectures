@@ -1,0 +1,59 @@
+{
+  "accepted": false,
+  "artifacts": [
+    {
+      "bytes": 18700,
+      "path": "custody-ledger.md",
+      "sha256": "28231273d3dab02de0d9d27a9e9a2d711950666302cb1dbbc013fafeed7adfcc"
+    },
+    {
+      "bytes": 2026182,
+      "path": "inventory.jsonl",
+      "sha256": "0ad5b950949bacb763e7c1cedffb1bcdbbe96a8a0c1c29bb9db9d7da2730c6ab"
+    },
+    {
+      "bytes": 2918,
+      "path": "latest-status.md",
+      "sha256": "18397427119d071a5a844718b505cac1f96a416f6bcb92cb077d290ced8d015d"
+    },
+    {
+      "bytes": 3706139,
+      "path": "ledger.jsonl",
+      "sha256": "a445e8b4933a64a335a0457666aad3fb2103ae7da8af967995097a8a27834777"
+    },
+    {
+      "bytes": 183604,
+      "path": "monitor-state.json",
+      "sha256": "43e43742320f75220e8674c675f7debc809c80194b357a4f4c2bc7ab89d7d4ca"
+    },
+    {
+      "bytes": 19012,
+      "path": "monitor.py",
+      "sha256": "4434d6769e8377b28688db0c9aab549652098249ead4a282c722c816a770c7ec"
+    },
+    {
+      "bytes": 103003,
+      "path": "poll-history.jsonl",
+      "sha256": "b4dedfc813e9b71ef8ce7cd2443c8e9cea65ab88f2c239a8030c0289d3885b63"
+    },
+    {
+      "bytes": 3191,
+      "path": "poll_loop.py",
+      "sha256": "480c9476bd1ddbfdf5f829e8f6a01cf4fca79ef40bc36a10f45dd7507fa43a01"
+    }
+  ],
+  "direction": "d1",
+  "limitations": [
+    "Monitor remains active; this is a per-file stable snapshot, not a final ledger or mathematical review.",
+    "custody-ledger.md narrative ends before the latest poll snapshots; inventory/ledger JSONL retain later raw observations.",
+    "No administrative acceptance or automatic restart occurred."
+  ],
+  "member": "m1",
+  "monitor_running_at_snapshot": true,
+  "observed_at_utc": "2026-12-28T21:31:44.214506+00:00",
+  "outcome": "PARTIAL_LIVE_CUSTODY_NO_SUBMISSION",
+  "schema": "green37/round-10-monitor-disposition-v1",
+  "submission": false,
+  "swarm": "smy7q9lt0",
+  "verdict": "NO_SUBMISSION_NO_VERDICT"
+}

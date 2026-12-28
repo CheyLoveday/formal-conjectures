@@ -1,0 +1,9 @@
+{
+  "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
+  "context_sha256": "e43a2b77a80c1f60b51da831580e4ac505ce887c54bf3f2f662c1e25842b5ac2",
+  "directions": 16,
+  "observed_at_utc": "2026-12-28T21:08:00.514901+00:00",
+  "pending_directions": 0,
+  "primary_d2": "abandoned before replacement by m4/d5; retained on swarm board",
+  "schema": "green37/round-10-direction-gate-v1"
+}

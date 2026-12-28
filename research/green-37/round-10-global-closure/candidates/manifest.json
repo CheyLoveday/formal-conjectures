@@ -1,0 +1,316 @@
+{
+  "candidates": [
+    {
+      "accepted_scope": "exact mixed-page transport theorem and scoped primary-source residual only; no closure or full-premise counterexample",
+      "artifacts": [
+        {
+          "bytes": 0,
+          "path": "controls.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1631,
+          "path": "controls.out",
+          "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f"
+        },
+        {
+          "bytes": 6079,
+          "path": "controls.py",
+          "sha256": "9a6c37461b1d8ab5e8a58a610abb979542a3cb37b55cd6ec6375ea98803e907d"
+        },
+        {
+          "bytes": 0,
+          "path": "controls.second.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1631,
+          "path": "controls.second.out",
+          "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f"
+        },
+        {
+          "bytes": 0,
+          "path": "recovery_reclosed.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 839,
+          "path": "recovery_reclosed.out",
+          "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123"
+        },
+        {
+          "bytes": 10118,
+          "path": "recovery_reclosed.py",
+          "sha256": "393fac9daece8b3b3253261926c24390866a8893691662cbfc6e2e025ae482af"
+        },
+        {
+          "bytes": 0,
+          "path": "recovery_reclosed.second.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 839,
+          "path": "recovery_reclosed.second.out",
+          "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123"
+        },
+        {
+          "bytes": 16332,
+          "path": "source_transfer_residual.md",
+          "sha256": "58ff5595a8b533399380f6ae9dcf395a060715ad587a6c69baa1642797e2c5f2"
+        },
+        {
+          "bytes": 0,
+          "path": "verification-controls.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1631,
+          "path": "verification-controls.out",
+          "sha256": "79d3a904a2cefe42c55afc1ad0ec46cb4493e96c3a1ddc797ef9be905a130d7f"
+        },
+        {
+          "bytes": 0,
+          "path": "verification-recovery.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 839,
+          "path": "verification-recovery.out",
+          "sha256": "f8ab2a67dd57438f5fe1fb9dfdec65a59596f53296a505b3b01e7a54f0e66123"
+        }
+      ],
+      "direction": "d8",
+      "member": "m5",
+      "source_root": ".ultramath/smy7q8r7q/m5",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted_scope": "exact posterior legal-support/conditional-independence tradeoff and BSG-route obstruction only; no closure or counterexample",
+      "artifacts": [
+        {
+          "bytes": 0,
+          "path": "posterior_bsg_controls.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1334,
+          "path": "posterior_bsg_controls.failures.md",
+          "sha256": "b4bff67eae1ba554152b191597e0b96d71fd8261530fa72c08bb7139b60cee8e"
+        },
+        {
+          "bytes": 828,
+          "path": "posterior_bsg_controls.out",
+          "sha256": "c419b3eaad41c5006481bee0d493b54ebba19a91f304c781961b7748ad575b9a"
+        },
+        {
+          "bytes": 6840,
+          "path": "posterior_bsg_controls.py",
+          "sha256": "3e46ea08f4c02dddf8410e638edbf1d0f74ed903d8a4b3a58438be80a6ab55b2"
+        },
+        {
+          "bytes": 9344,
+          "path": "posterior_bsg_obstruction.md",
+          "sha256": "101c092a5916e3d293ef9098795190e3047bf3c17eaf9fdf19b5b8613f5b547d"
+        },
+        {
+          "bytes": 0,
+          "path": "verification-controls.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 828,
+          "path": "verification-controls.out",
+          "sha256": "c419b3eaad41c5006481bee0d493b54ebba19a91f304c781961b7748ad575b9a"
+        }
+      ],
+      "direction": "d9",
+      "member": "m6",
+      "source_root": ".ultramath/smy7q8r7q/m6",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted_scope": "necessary finite-chain diagonal-domination law and abstract linear old-cap countercontrol only; no closure or full-premise counterexample",
+      "artifacts": [
+        {
+          "bytes": 1615,
+          "path": "LEAD_VERIFICATION.md",
+          "sha256": "65cf8dd504c7c8abeaba4934513c33aad22ba0f8ae217170a0875f11518ec24a"
+        },
+        {
+          "bytes": 1359,
+          "path": "MANIFEST.sha256",
+          "sha256": "38882a6f2142bf8efdb97f2be98058088e1122101d0de3f88eb9fcf5bbaf5871"
+        },
+        {
+          "bytes": 573,
+          "path": "linear_old_cap_realization.json",
+          "sha256": "efc2b3bfa0bef602d0b62bd6350a72509425313b0696e21b3e678a4f0b8b25bf"
+        },
+        {
+          "bytes": 14966,
+          "path": "residual.md",
+          "sha256": "eb7187c3215c164fd265c72b8252a1ec2bd5a7ee3ec5e3a6b43bc2993b702136"
+        },
+        {
+          "bytes": 69470,
+          "path": "work/graph.json",
+          "sha256": "d30ffa8b6c097f47959804561623e83a28a36855bd19d189a81065f45b503193"
+        },
+        {
+          "bytes": 0,
+          "path": "work/linear_old_cap_diagonal_control.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1331,
+          "path": "work/linear_old_cap_diagonal_control.out",
+          "sha256": "2a0ab820bfe6e60ece54d1f0d227f976c0ef904771ec53a40b93cccd7863a2fc"
+        },
+        {
+          "bytes": 2140,
+          "path": "work/linear_old_cap_diagonal_control.py",
+          "sha256": "84ef73a7f88e41bc3ddd70f42c726e46530b37df4986eff0cb8a5371ab063896"
+        },
+        {
+          "bytes": 573,
+          "path": "work/linear_old_cap_realization.json",
+          "sha256": "efc2b3bfa0bef602d0b62bd6350a72509425313b0696e21b3e678a4f0b8b25bf"
+        },
+        {
+          "bytes": 8307,
+          "path": "work/linear_old_cap_realization.py",
+          "sha256": "e3f8ca464997743482f347a8fba57103da316fb0dc47432a2cc1a0a678d42d3f"
+        },
+        {
+          "bytes": 0,
+          "path": "work/linear_old_cap_realization.replay.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 951,
+          "path": "work/linear_old_cap_realization.replay.out",
+          "sha256": "7c004037957e9d501283f2a745343f396fc707a83d4a6a24a46e65019de2e225"
+        },
+        {
+          "bytes": 0,
+          "path": "work/necessary_diagonal_control.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 2109,
+          "path": "work/necessary_diagonal_control.out",
+          "sha256": "d271c6d10aca4c74873a3973d2fae18872cb1ba9be910b5226273166fd6e918b"
+        },
+        {
+          "bytes": 3597,
+          "path": "work/necessary_diagonal_control.py",
+          "sha256": "3d04a4effad760c911b0d726af5c5856e6796cf56b4a6cf94cf0cf5b6b285c47"
+        },
+        {
+          "bytes": 3958,
+          "path": "work/restrict_search.py",
+          "sha256": "b9b9112c4bf49ef412ef2072c59f5f5d30e64dac5c37e787b98fd63df0c294df"
+        },
+        {
+          "bytes": 0,
+          "path": "work/restrict_search_1.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1243,
+          "path": "work/restrict_search_1.out",
+          "sha256": "8443d67051f19ef8d18316e2db82ffbf7511eb2f51a10a5513a02c2cbfc5eff3"
+        },
+        {
+          "bytes": 0,
+          "path": "work/verification-linear.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 1331,
+          "path": "work/verification-linear.out",
+          "sha256": "2a0ab820bfe6e60ece54d1f0d227f976c0ef904771ec53a40b93cccd7863a2fc"
+        },
+        {
+          "bytes": 0,
+          "path": "work/verification-necessary.err",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 693,
+          "path": "work/verification-necessary.failed-cwd.err",
+          "sha256": "c3585dcdc7e2048536d8de72d35a21e48dd7d00fd0e7d5f78b8d52293ff7c3b6"
+        },
+        {
+          "bytes": 0,
+          "path": "work/verification-necessary.failed-cwd.out",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 2109,
+          "path": "work/verification-necessary.out",
+          "sha256": "d271c6d10aca4c74873a3973d2fae18872cb1ba9be910b5226273166fd6e918b"
+        },
+        {
+          "bytes": 609,
+          "path": "work/verification.txt",
+          "sha256": "7331785782d98a4e4c49ef9b72c1d5c502f95b3c0ab266050bfe1b0ddfa04eab"
+        }
+      ],
+      "direction": "d1",
+      "member": "m1",
+      "source_root": ".ultramath/smy7q8r7q/m1",
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted_scope": "UNACCEPTED PARTIAL LIVE CUSTODY SNAPSHOT; monitor still running, no submission or verdict",
+      "artifacts": [
+        {
+          "bytes": 18700,
+          "path": "custody-ledger.md",
+          "sha256": "28231273d3dab02de0d9d27a9e9a2d711950666302cb1dbbc013fafeed7adfcc"
+        },
+        {
+          "bytes": 2026182,
+          "path": "inventory.jsonl",
+          "sha256": "0ad5b950949bacb763e7c1cedffb1bcdbbe96a8a0c1c29bb9db9d7da2730c6ab"
+        },
+        {
+          "bytes": 2918,
+          "path": "latest-status.md",
+          "sha256": "18397427119d071a5a844718b505cac1f96a416f6bcb92cb077d290ced8d015d"
+        },
+        {
+          "bytes": 3706139,
+          "path": "ledger.jsonl",
+          "sha256": "a445e8b4933a64a335a0457666aad3fb2103ae7da8af967995097a8a27834777"
+        },
+        {
+          "bytes": 183604,
+          "path": "monitor-state.json",
+          "sha256": "43e43742320f75220e8674c675f7debc809c80194b357a4f4c2bc7ab89d7d4ca"
+        },
+        {
+          "bytes": 19012,
+          "path": "monitor.py",
+          "sha256": "4434d6769e8377b28688db0c9aab549652098249ead4a282c722c816a770c7ec"
+        },
+        {
+          "bytes": 103003,
+          "path": "poll-history.jsonl",
+          "sha256": "b4dedfc813e9b71ef8ce7cd2443c8e9cea65ab88f2c239a8030c0289d3885b63"
+        },
+        {
+          "bytes": 3191,
+          "path": "poll_loop.py",
+          "sha256": "480c9476bd1ddbfdf5f829e8f6a01cf4fca79ef40bc36a10f45dd7507fa43a01"
+        }
+      ],
+      "direction": "d1",
+      "member": "m1",
+      "source_root": ".ultramath/smy7q9lt0/m1",
+      "swarm": "smy7q9lt0"
+    }
+  ],
+  "schema": "green37/round-10-candidate-copies-v1"
+}

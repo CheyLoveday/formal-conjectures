@@ -1,0 +1,14 @@
+residual.md: OK
+work/verification.txt: OK
+work/necessary_diagonal_control.py: OK
+work/necessary_diagonal_control.out: OK
+work/necessary_diagonal_control.err: OK
+work/linear_old_cap_diagonal_control.py: OK
+work/linear_old_cap_diagonal_control.out: OK
+work/linear_old_cap_diagonal_control.err: OK
+work/linear_old_cap_realization.py: OK
+work/linear_old_cap_realization.replay.out: OK
+work/restrict_search.py: OK
+work/restrict_search_1.out: OK
+work/restrict_search_1.err: OK
+work/graph.json: OK

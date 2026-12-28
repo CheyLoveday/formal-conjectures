@@ -1,0 +1,37 @@
+{
+  "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
+  "campaign_sha256": "bac493b860fbcd4227f5b35e40471a5516643b5a53165f869084d9c235684cba",
+  "checkpoint_sha256": "d42f874e91707f31b59e69f17b2e76d71e828bd07a3fd837da5b5d0e633d55bb",
+  "context_sha256": "0a1dfc62464e3813e0dd37fb5243d9e62488064892c862e6d97bad5415cecf28",
+  "requested_launches": [
+    {
+      "requested": {
+        "member_steps": 200,
+        "members": 10,
+        "minutes": 240,
+        "model": "team"
+      },
+      "role": "primary"
+    },
+    {
+      "requested": {
+        "member_steps": 180,
+        "members": 5,
+        "minutes": 210,
+        "model": "team"
+      },
+      "role": "shadow"
+    },
+    {
+      "requested": {
+        "member_steps": 90,
+        "members": 1,
+        "minutes": 180,
+        "model": "team"
+      },
+      "role": "monitor"
+    }
+  ],
+  "schedule_sha256": "0b5be3d105a4d46e8c16632753ef20a2743c769a3ecf2de85db0af4c0af642e9",
+  "schema": "green37/round-10-requested-preflight-v1"
+}

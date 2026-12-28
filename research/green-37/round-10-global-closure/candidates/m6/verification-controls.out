@@ -1,0 +1,11 @@
+PASS exact h=5/3 cap, reverse-exponent, and margin arithmetic
+PASS d(A_t)=d(A)-t/(r-s), Y/W invariance, and (W,Y)->Z
+PASS 46,656 legal walks, uniform weights, and 216 unique directions
+PASS (A,Y), (U,W), all Z/W/Y maps, and (S,Y)->T on every walk
+PASS every pair of distinct U/X/Z/T projections recovers A
+PASS exact integer-mass conditional independence A independent D | U
+PASS Z: every output fiber has I(A;D|O)=H(A|O)=H(U|O)=0.555555556 bits
+PASS T: every output fiber has I(A;D|O)=H(A|O)=H(U|O)=0.222222222 bits
+PASS legal off-diagonal posterior pairs exist at both bases; U and D differ
+PASS conditioning on (O,U) collapses each posterior to one legal walk
+SCOPE: exact universal algebra plus one finite genuine chain; no Sat(h), growing heights, outer-cap sequence, global moving-q supremum, or counterexample is claimed

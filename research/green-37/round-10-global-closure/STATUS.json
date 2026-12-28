@@ -1,0 +1,78 @@
+{
+  "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
+  "base_commit": "1b5fff7ccc672aaa7069c7dc00fb8915e431de25",
+  "canonical": {
+    "path": "FormalConjectures/GreensOpenProblems/37.lean",
+    "sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "status": "source-level check; green_37_lower_bound still contains sorry"
+  },
+  "direction_gate": {
+    "context_sha256": "e43a2b77a80c1f60b51da831580e4ac505ce887c54bf3f2f662c1e25842b5ac2",
+    "directions": 16,
+    "events": 5,
+    "pending_directions": 0
+  },
+  "green_37": "OPEN; no uniform joint cap and no full-premise counterexample",
+  "monitor": {
+    "accepted": false,
+    "running_members": [
+      "m1"
+    ],
+    "snapshot": "candidates/monitor-m1",
+    "submission": false,
+    "swarm": "smy7q9lt0"
+  },
+  "no_actions": [
+    "SnakeMath journal write",
+    "normalization",
+    "dry-run",
+    "application",
+    "admission",
+    "release",
+    "owner acceptance",
+    "automatic restart"
+  ],
+  "observed_at_utc": "2026-12-28T21:31:44Z",
+  "primary": {
+    "accepted_members": [
+      "m1",
+      "m5",
+      "m6"
+    ],
+    "accepted_scoped_results": 3,
+    "ended_without_submission": [
+      "m7",
+      "m8"
+    ],
+    "running_members": [
+      "m2",
+      "m3",
+      "m4",
+      "m9",
+      "m10"
+    ],
+    "swarm": "smy7q8r7q",
+    "waiting_for_verdict": []
+  },
+  "running_swarms": [
+    "smy7q8r7q",
+    "smy7q9lom",
+    "smy7q9lt0"
+  ],
+  "schema": "green37/round-10-live-checkpoint-v1",
+  "shadow": {
+    "accepted_scoped_results": 0,
+    "ended_without_submission": [
+      "m4"
+    ],
+    "note": "active shadow artifacts are unreviewed and are not promoted as results",
+    "running_members": [
+      "m1",
+      "m2",
+      "m3",
+      "m5"
+    ],
+    "swarm": "smy7q9lom",
+    "waiting_for_verdict": []
+  }
+}

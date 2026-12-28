@@ -1,0 +1,58 @@
+schema: snakemath/campaign-v2
+campaign: green37-global-closure-r10
+claims:
+- lane: main
+  claim: green37/mixed-global-joint-cap
+  revision: 678d70f3a1d9eec8dfd9310e2cef7dd066e4935ce8a5a1f2a7551de181826901
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 14400
+  total_seconds: 14400
+members:
+  statement.md:
+    bytes: 4166
+    sha256: 678d70f3a1d9eec8dfd9310e2cef7dd066e4935ce8a5a1f2a7551de181826901
+  research-notes.md:
+    bytes: 5350
+    sha256: 9f0bc5cd53a883539fba770d283a6406c9295bc8a9b5875ba421b7ee92ce819f
+research:
+  source:
+    owner: project-controlled-green37
+    commit: 1b5fff7ccc672aaa7069c7dc00fb8915e431de25
+    path: research/green-37/round-10-global-closure/campaign/statement.md
+    member: statement.md
+    sha256: 678d70f3a1d9eec8dfd9310e2cef7dd066e4935ce8a5a1f2a7551de181826901
+  allocation:
+    id: green37-global-closure-r10
+    authority_sha256: f2017dac3367bd4305e21a8918defb04accbb0464fd6015c3010544c9c4f13fd
+  cards:
+  - id: mixed-global-joint-cap
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: mixed cross-page scalar laws and global genuine-chain graph observations
+    preservation: all Sat(h) premises, moving heights/q, every recovery, legal support
+      and genuine posterior
+    method: Close the output-weighted cross-U or joint-cap inequality with a genuinely
+      mixed global mechanism, or construct an exact full-premise counterexample.
+    inputs:
+    - 678d70f3a1d9eec8dfd9310e2cef7dd066e4935ce8a5a1f2a7551de181826901
+    - 9f0bc5cd53a883539fba770d283a6406c9295bc8a9b5875ba421b7ee92ce819f
+    conclusions:
+    - main
+    adverse: Same-base/tensor/LP repackaging, unweighted collision budgets, exact
+      period-product shortcuts, entropy-only models and failed-saturation finite graphs
+      are not closure.
+    stop: Stop after 14400 seconds or after a checked proof/counterexample and independent
+      shadow review.
+    reentry: Do not duplicate an active attempt; resume only after roster/current-state
+      reconciliation.
+    return_contract: Uniform joint cap or exact full-premise counterexample; otherwise
+      only a checked bounded theorem/object with complete scope and the exact first
+      missing global implication.
+    seconds: 14400
+    parent: null

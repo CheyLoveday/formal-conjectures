@@ -1,0 +1,30 @@
+PASS target reverse exponent: residual 0
+PASS target joint cap: residual 0
+PASS target K gain: residual 0
+PASS old cap: residual 0
+PASS bstar-minus-a_over_h: residual 0
+PASS inner-extremality-residual: residual 0
+VALUE bstar(5/3) = 5/6
+VALUE a/h(5/3) = 4/5
+VALUE bstar-a/h(5/3) = 1/30
+VALUE h*bstar-a(5/3) = 1/18
+VALUE inner exponent a/bstar(5/3) = 8/5
+VALUE inner exponent defect h-a/bstar(5/3) = 1/15
+VALUE C3c direct old-cap bound(5/3) = 31/6
+SIGNED_MARGIN C3c bound minus old cap(5/3) = 8/3
+SIGNED_MARGIN C3c bound minus target(5/3) = 27/10
+EXPECTED_FAIL Tao-BSG small-sum shortfall (h-(h+1)/2): h/2 - 1/2
+VALUE Tao-BSG shortfall(5/3) = 1/3
+EXPECTED_FAIL uniform C3c support slack: second alternative is o(1) unnormalized
+SCOPE support lower exponent a(3/2) = 1
+PASS source sha256 c3c.pdf: 70d21515fb381131e38b3499d435a3ae087fec93ed38fa92c83327ba98ac2eea
+PASS source sha256 tao.pdf: e64249fbae096316a60e5e5b32041fbe9adbc7e7740ea34d0408dd996b3472c0
+CUSTODY Davis strict.md sha256: b377f4fc27d2a375cc39a17a09a5847b213f19841fd6cd4392dd1d93761a3f0c
+FINITE_CHAIN walks=46656 directions=216; t0=H(A) error=0
+FINITE_PAGE_RELATION nu=0 mu=1: signed slack 9.47903414915 >= 0
+FINITE_PAGE_RELATION nu=-1 mu=1: signed slack 8.47631588464 >= 0
+FINITE_PAGE_RELATION nu=-2 mu=1: signed slack 13.5827898906 >= 0
+FINITE_PAGE_RELATION nu=1 mu=-1: signed slack 8.47631588464 >= 0
+FINITE_CONTROL_SCOPE: exact chain law, but not Sat(h), growing heights, or an adverse sequence
+ALL 6 SYMBOLIC IDENTITIES, 2 SOURCE HASHES, AND 4 FINITE PAGE RELATIONS PASS
+SCOPE: no asymptotic graph, legal-walk posterior, or full-premise counterexample was computed

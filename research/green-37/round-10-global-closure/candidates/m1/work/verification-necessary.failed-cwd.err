@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/research/green-37/round-10-global-closure/candidates/m1/work/necessary_diagonal_control.py", line 17, in <module>
+    spec.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1132, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1190, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/research/green-37/research/green-37/round-09-cross-fiber/candidates/m1/controls.py'

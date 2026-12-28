@@ -1,0 +1,17 @@
+candidate artifact hashes: 55 PASS
+JSON STATUS.json PASS
+JSON direction-gate.json PASS
+JSON actual-limits.json PASS
+JSON requested-preflight.json PASS
+JSON candidates/lead-verdicts.json PASS
+JSON candidates/manifest.json PASS
+JSON candidates/abandoned-directions.json PASS
+JSON candidates/monitor-disposition.json PASS
+JSON roster-v2.json PASS
+JSON schedule-v1.json PASS
+JSON plan.json PASS
+JSONL inventory.jsonl 27 records PASS
+JSONL ledger.jsonl 2266 records PASS
+JSONL poll-history.jsonl 26 records PASS
+three scoped primary verdict records: PASS
+dated live roster record: PASS

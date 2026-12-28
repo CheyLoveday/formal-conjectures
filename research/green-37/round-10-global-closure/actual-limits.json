@@ -1,0 +1,15 @@
+{
+  "actual_active_members": 16,
+  "attempt": "um-1d3f50c14e016013b66de4f99333421af4acb02d59d936190738379cbc8fa4f8",
+  "contexts": {
+    "monitor": "2bbed067a743abe24d4285cc17a5215ccea912adaefae1e27a1e289cc6c2de1b",
+    "primary": "0a1dfc62464e3813e0dd37fb5243d9e62488064892c862e6d97bad5415cecf28",
+    "shadow": "a1750a058b09d1eb49562ee7456811afe568a452a4e95ec736f6287853bc7960"
+  },
+  "direction_gate": "PENDING_REGISTRATION",
+  "schema": "green37/round-10-actual-limits-v1",
+  "team_totals": {
+    "moonshotai/kimi-k3.1-pro": 10,
+    "z-ai/glm-5.4": 6
+  }
+}

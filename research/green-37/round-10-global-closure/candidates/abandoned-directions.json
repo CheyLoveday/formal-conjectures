@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "accepted": false,
+      "direction": "d6",
+      "files": [],
+      "member": "m8",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q8r7q"
+    },
+    {
+      "accepted": false,
+      "direction": "d2",
+      "files": [],
+      "member": "m4",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q9lom"
+    },
+    {
+      "accepted": false,
+      "direction": "d10",
+      "files": [],
+      "member": "m7",
+      "outcome": "ended without submission",
+      "reason": "run ended without a solution",
+      "restart": false,
+      "swarm": "smy7q8r7q"
+    }
+  ],
+  "schema": "green37/round-10-abandoned-directions-v1"
+}
