@@ -1,0 +1,10 @@
+{
+  "files": {
+    "member-artifact-inventory.json": "63c6ac1f610f47801f835f0972dc2b15679365249653e74f9d8a8e288ea17e79",
+    "supplied-manifest-checks.json": "32764c68cc47bc1a7528db7a1ecccdc165709e297211a5866b16cd21b4346e53"
+  },
+  "preserved_utc": "2026-12-29T09:45:22Z",
+  "reason": "PREVIOUS_LIVE_OBSERVATION_PRESERVED_BEFORE_ATOMIC_REPORT_REPLACEMENT",
+  "schema": "green37/m16-inventory-preservation-v1",
+  "sequence": 2
+}

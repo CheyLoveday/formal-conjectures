@@ -1,0 +1,8 @@
+{
+  "primary": {
+    "members": 16,
+    "minutes": 1440,
+    "member_steps": 500,
+    "model": "team"
+  }
+}

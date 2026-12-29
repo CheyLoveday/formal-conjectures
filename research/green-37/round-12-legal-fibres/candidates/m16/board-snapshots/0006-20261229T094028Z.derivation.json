@@ -1,0 +1,41 @@
+{
+  "changes": {
+    "d12": {
+      "new": {
+        "findings": 4,
+        "state": "succeeded"
+      },
+      "old": {
+        "findings": 4,
+        "state": "active"
+      }
+    },
+    "d13": {
+      "new": {
+        "findings": 1
+      },
+      "old": {
+        "findings": 0
+      }
+    },
+    "d3": {
+      "new": {
+        "findings": 4
+      },
+      "old": {
+        "findings": 2
+      }
+    }
+  },
+  "derivation": "NORMALIZED_DELTA_DERIVATIVE_NOT_RAW_HOST_BYTES",
+  "host_byte_proof": "NONE",
+  "new_direction": null,
+  "schema": "green37/m16-board-derivation-v1",
+  "semantic_source": "ultramath_board return observed by m16",
+  "source_path": "board-snapshots/0005-20261229T093445Z.derived.json",
+  "source_sha256": "a4d9e3514b615b14cc3a00d98429a9c40e20b79cf643645b69062fc24dc2df04",
+  "target_path": "board-snapshots/0006-20261229T094028Z.derived.json",
+  "target_sha256": "a872f178ffd1f92b030cef6dc6ba30ef70176f9fd0c286185a9878a0d7753d27",
+  "utc_sample": "2026-12-29T09:40:28Z",
+  "utc_sample_relation": "UTC_SAMPLED_IN_PARALLEL_WITH_OBSERVATION"
+}

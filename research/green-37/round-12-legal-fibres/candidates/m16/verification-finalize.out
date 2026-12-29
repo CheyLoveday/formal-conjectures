@@ -1,0 +1,19 @@
+monitor PASS [('round12_expected_hashes', 'PASS'), ('round12_initial_version_custody', 'PASS'), ('round12_gate_hash_chain', 'PASS'), ('round12_cross_links', 'PASS'), ('round12_actual_roster', 'PASS'), ('round12_version_observation', 'PASS'), ('mandatory_utf8', 'PASS'), ('round11_full_manifest', 'PASS')]
+roster COMPLETE_REGISTRATION_WITH_NONACTIVE_DIRECTIONS records 7 missing_observed [] nonactive ['d3', 'd8', 'd12']
+command_log PASS records 70 failed_commands_preserved 7 not_retained 16
+artifacts PASS utf8 367 json 89 jsonl 84 commands 70 roster 7
+{
+  "coverage": "EXACT_EXCLUDING_SHA256SUMS_SCRATCH_AND_PYCACHE",
+  "files_checked": 367,
+  "status": "PASS"
+}
+CUSTODY REPLAY PASS — byte/hash/replay evidence only, not mathematical approval
+e279b8e1638c9d5856e98faddcf593e240111e823417d81df09e47fe951fd133  SHA256SUMS
+8b5e30227693bfcd0f4957daa921a3a26aebd15b481e4b4d1f1e3620f97e622f  commands.jsonl
+a52d507a7698d9f8bff984467e403edd9993ca6220153a3f1c78c088c6e91a15  roster-chronology.jsonl
+7b6f56690856f3107c2497d6726a70bc69fdd30080955916c63891325b5575e2  check-results.json
+25376592b4ca01c98812ee37d86d7f0338868e7431e824b8f438109781cb7e55  source-snapshot.json
+85ecfd04f68ec7b175a365b6dac5836fba22fe918e96665715573b284d0852a5  roster-reconciliation.json
+82b04e7b3f0ee5bc3616cca46887e6014f080ed46166a22b6097dd094cfc64ed  artifact-validation.json
+16c8ddb18b2e160b25fc3b99507e035e92a0c3288f8736cf68fbf67ad77b07c9  member-artifact-inventory.json
+fa467242fd66fc1678a0400d1606271cc76d698086682217f4c980ca41552857  supplied-manifest-checks.json

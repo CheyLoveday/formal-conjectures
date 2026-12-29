@@ -1,0 +1,371 @@
+{
+  "active_board_model_counts": {
+    "deepseek/deepseek-v4.1-flash": 5,
+    "mistralai/mistral-5-flash": 3,
+    "moonshotai/kimi-k3.1-pro": 2,
+    "z-ai/glm-5.4": 5
+  },
+  "actual_launch_limits": {
+    "budget": 16000,
+    "member_steps": 500,
+    "members": 16,
+    "minutes": 1440,
+    "model": "team",
+    "reasoning_effort": "max",
+    "swarm": "smy8hzmhr"
+  },
+  "actual_model_counts": {
+    "deepseek/deepseek-v4.1-flash": 5,
+    "mistralai/mistral-5-flash": 4,
+    "moonshotai/kimi-k3.1-pro": 2,
+    "z-ai/glm-5.4": 5
+  },
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "board_roots": "NOT_RETURNED_BY_BOARD_ACTUAL_FILE_ROOTS_CHECKED_AGAINST_ASSIGNMENT_PATTERN",
+  "chronology_records": 5,
+  "direction": "d1",
+  "direction_text_assessment": "EXACT_DUPLICATES_ONLY_SEMANTIC_DISTINCTNESS_NOT_ASSESSED",
+  "exact_duplicate_direction_text_groups": [],
+  "failures": [],
+  "latest_chronology_sequence": 5,
+  "latest_event": "BOARD_SIXTEEN_OBSERVED_M9_D16_M14_SUCCEEDED",
+  "latest_raw_sha256": "a4d9e3514b615b14cc3a00d98429a9c40e20b79cf643645b69062fc24dc2df04",
+  "latest_raw_snapshot": "board-snapshots/0005-20261229T093445Z.derived.json",
+  "latest_utc_sample": "2026-12-29T09:34:45Z",
+  "limits_match": true,
+  "mathematical_assessment": "NOT_PERFORMED",
+  "member": "m16",
+  "members": [
+    {
+      "active_directions": [
+        "d9"
+      ],
+      "actual_model": "deepseek/deepseek-v4.1-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m1",
+      "logical_role_in_actual_file": "full-J minimum-bin legal-fibre count",
+      "member": "m1",
+      "observed_directions": [
+        "d9"
+      ],
+      "observed_models": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "observed_states": {
+        "d9": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d7"
+      ],
+      "actual_model": "deepseek/deepseek-v4.1-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m2",
+      "logical_role_in_actual_file": "quantitative near-kernel/pencil stability",
+      "member": "m2",
+      "observed_directions": [
+        "d7"
+      ],
+      "observed_models": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "observed_states": {
+        "d7": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d10"
+      ],
+      "actual_model": "deepseek/deepseek-v4.1-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m3",
+      "logical_role_in_actual_file": "middle-degree-bin regularity",
+      "member": "m3",
+      "observed_directions": [
+        "d10"
+      ],
+      "observed_models": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "observed_states": {
+        "d10": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d5"
+      ],
+      "actual_model": "deepseek/deepseek-v4.1-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m4",
+      "logical_role_in_actual_file": "nonlinear rational base maps beyond excluded classes",
+      "member": "m4",
+      "observed_directions": [
+        "d5"
+      ],
+      "observed_models": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "observed_states": {
+        "d5": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d2"
+      ],
+      "actual_model": "deepseek/deepseek-v4.1-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m5",
+      "logical_role_in_actual_file": "constructive finite-roster SD proof",
+      "member": "m5",
+      "observed_directions": [
+        "d2"
+      ],
+      "observed_models": [
+        "deepseek/deepseek-v4.1-flash"
+      ],
+      "observed_states": {
+        "d2": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d13"
+      ],
+      "actual_model": "moonshotai/kimi-k3.1-pro",
+      "actual_root": ".ultramath/smy8hzmhr/m6",
+      "logical_role_in_actual_file": "high-defect global incidence geometry",
+      "member": "m6",
+      "observed_directions": [
+        "d13"
+      ],
+      "observed_models": [
+        "moonshotai/kimi-k3.1-pro"
+      ],
+      "observed_states": {
+        "d13": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d6"
+      ],
+      "actual_model": "moonshotai/kimi-k3.1-pro",
+      "actual_root": ".ultramath/smy8hzmhr/m7",
+      "logical_role_in_actual_file": "full-premise adversary/global falsification",
+      "member": "m7",
+      "observed_directions": [
+        "d6"
+      ],
+      "observed_models": [
+        "moonshotai/kimi-k3.1-pro"
+      ],
+      "observed_states": {
+        "d6": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d11"
+      ],
+      "actual_model": "z-ai/glm-5.4",
+      "actual_root": ".ultramath/smy8hzmhr/m8",
+      "logical_role_in_actual_file": "lane-A legal transversal lead",
+      "member": "m8",
+      "observed_directions": [
+        "d11"
+      ],
+      "observed_models": [
+        "z-ai/glm-5.4"
+      ],
+      "observed_states": {
+        "d11": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d16"
+      ],
+      "actual_model": "z-ai/glm-5.4",
+      "actual_root": ".ultramath/smy8hzmhr/m9",
+      "logical_role_in_actual_file": "simultaneous rational cross-height projections",
+      "member": "m9",
+      "observed_directions": [
+        "d16"
+      ],
+      "observed_models": [
+        "z-ai/glm-5.4"
+      ],
+      "observed_states": {
+        "d16": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d14"
+      ],
+      "actual_model": "z-ai/glm-5.4",
+      "actual_root": ".ultramath/smy8hzmhr/m10",
+      "logical_role_in_actual_file": "old-cap/fresh-global-q stability",
+      "member": "m10",
+      "observed_directions": [
+        "d14"
+      ],
+      "observed_models": [
+        "z-ai/glm-5.4"
+      ],
+      "observed_states": {
+        "d14": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d15"
+      ],
+      "actual_model": "z-ai/glm-5.4",
+      "actual_root": ".ultramath/smy8hzmhr/m11",
+      "logical_role_in_actual_file": "legal extremal modification and second-cut transfer",
+      "member": "m11",
+      "observed_directions": [
+        "d15"
+      ],
+      "observed_models": [
+        "z-ai/glm-5.4"
+      ],
+      "observed_states": {
+        "d15": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d4"
+      ],
+      "actual_model": "z-ai/glm-5.4",
+      "actual_root": ".ultramath/smy8hzmhr/m12",
+      "logical_role_in_actual_file": "second-projection/reverse-exponent transfer",
+      "member": "m12",
+      "observed_directions": [
+        "d4"
+      ],
+      "observed_models": [
+        "z-ai/glm-5.4"
+      ],
+      "observed_states": {
+        "d4": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d3"
+      ],
+      "actual_model": "mistralai/mistral-5-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m13",
+      "logical_role_in_actual_file": "exact full-J computational oracle and hostile controls",
+      "member": "m13",
+      "observed_directions": [
+        "d3"
+      ],
+      "observed_models": [
+        "mistralai/mistral-5-flash"
+      ],
+      "observed_states": {
+        "d3": "active"
+      }
+    },
+    {
+      "active_directions": [],
+      "actual_model": "mistralai/mistral-5-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m14",
+      "logical_role_in_actual_file": "independent SD obstruction and four-slope adverse search",
+      "member": "m14",
+      "observed_directions": [
+        "d8"
+      ],
+      "observed_models": [
+        "mistralai/mistral-5-flash"
+      ],
+      "observed_states": {
+        "d8": "succeeded"
+      }
+    },
+    {
+      "active_directions": [
+        "d12"
+      ],
+      "actual_model": "mistralai/mistral-5-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m15",
+      "logical_role_in_actual_file": "independent shadow derivation then review",
+      "member": "m15",
+      "observed_directions": [
+        "d12"
+      ],
+      "observed_models": [
+        "mistralai/mistral-5-flash"
+      ],
+      "observed_states": {
+        "d12": "active"
+      }
+    },
+    {
+      "active_directions": [
+        "d1"
+      ],
+      "actual_model": "mistralai/mistral-5-flash",
+      "actual_root": ".ultramath/smy8hzmhr/m16",
+      "logical_role_in_actual_file": "deterministic custody/replay monitor",
+      "member": "m16",
+      "observed_directions": [
+        "d1"
+      ],
+      "observed_models": [
+        "mistralai/mistral-5-flash"
+      ],
+      "observed_states": {
+        "d1": "active"
+      }
+    }
+  ],
+  "missing_active_members": [
+    "m14"
+  ],
+  "missing_observed_members": [],
+  "model": "mistralai/mistral-5-flash",
+  "model_mismatches": [],
+  "nonactive_directions": [
+    {
+      "direction": "d8",
+      "findings": 1,
+      "member": "m14",
+      "reason": "",
+      "rejections": 0,
+      "state": "succeeded"
+    }
+  ],
+  "normalization": "NOT_PERFORMED",
+  "observed_board_model_counts": {
+    "deepseek/deepseek-v4.1-flash": 5,
+    "mistralai/mistral-5-flash": 4,
+    "moonshotai/kimi-k3.1-pro": 2,
+    "z-ai/glm-5.4": 5
+  },
+  "promotion_authority": "NONE",
+  "requested_limits": {
+    "member_steps": 500,
+    "members": 16,
+    "minutes": 1440,
+    "model": "team"
+  },
+  "requested_team": {
+    "deepseek/deepseek-v4.1-flash": 5,
+    "mistralai/mistral-5-flash": 4,
+    "moonshotai/kimi-k3.1-pro": 2,
+    "z-ai/glm-5.4": 5
+  },
+  "schema": "green37/m16-roster-reconciliation-v1",
+  "status": "COMPLETE_REGISTRATION_WITH_NONACTIVE_DIRECTIONS",
+  "swarm": "smy8hzmhr",
+  "task_message_limits": {
+    "approximate_minutes_remaining_at_task_start": 1439,
+    "member_steps_at_most": 500,
+    "status": "USER_TASK_REPORT_NOT_INDEPENDENT_HOST_MEASUREMENT"
+  },
+  "unexpected_members": []
+}

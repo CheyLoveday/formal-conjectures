@@ -1,0 +1,5 @@
+command: python3 verify.py > out/verify.out 2> out/verify.err
+exit_status: 0
+timestamp_utc: 2026-12-29T10:03:31Z
+stderr_bytes: 0
+ALL EXACT CHECKS PASSED

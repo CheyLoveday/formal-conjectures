@@ -1,0 +1,31 @@
+[G62] N=62; |P_t| on roster: -2:56, -1:61, 0:12, 1:12, 2:12, 3:61, 4:58, 5:60
+[G62] roster supremum q(G62;roster)/L = 2.336324 at (s;u,v) = ('0', '3', '-2')
+  chain ['0', '2', '1', '1', '3'] lam=3 walks=1858 h=1.6609 xs=0.9854 xu=0.9964 xv=0.9910 Qchain=1.9254 y=2.0766 xr=1.6519 zr=2.1929 K=0.8414 ay=0.9296 b_r=0.9269
+    Q*(R')=2.330722 q_sup=2.336324 localization gain h(q-Q*)/(h-1)=0.014078 chain attains: False  Q*<q strict: True
+    gamma*(B|W_r)=1.0000 vs h_eff=1.6609; z0(h,q,xv)=2.344800 z0(h,Q*,xv)=2.330722 z_r=2.192914; old cap on finite graph: True; exact localized identity: True (degenerate gamma*=1: True); y-h=+0.4157
+    generated: t=-2->11/2: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6069 z>=x:True; t=-1->7: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6519 z>=x:True; t=3->3: exact=True joint=True cond=True Q_t/L=2.3292 x_t/L=1.6519 z>=x:True; t=4->13/4: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6249 z>=x:True
+    second cut b_t/L=[('-1', 0.9276), ('3', 0.9269), ('4', 0.9236), ('5', 0.9256)] t*=-1 gamma*(A|Y)=1.0021 checks=True,True,True pinned budget at t* = -0.075363 identity=True
+  chain ['1', '2', '0', '1', '3'] lam=2 walks=1858 h=1.6609 xs=0.9910 xu=0.9964 xv=0.9854 Qchain=1.9303 y=2.0410 xr=1.6519 zr=2.1032 K=0.7505 ay=0.9652 b_r=0.9636
+    Q*(R')=2.336324 q_sup=2.336324 localization gain h(q-Q*)/(h-1)=0.000000 chain attains: False  Q*<q strict: False
+    gamma*(B|W_r)=1.0000 vs h_eff=1.6609; z0(h,q,xv)=2.336324 z0(h,Q*,xv)=2.336324 z_r=2.103161; old cap on finite graph: True; exact localized identity: True (degenerate gamma*=1: True); y-h=+0.3801
+    generated: t=-2->4/3: exact=True joint=True cond=True Q_t/L=2.3343 x_t/L=1.6069 z>=x:True; t=-1->1: exact=True joint=True cond=True Q_t/L=2.3343 x_t/L=1.6519 z>=x:True; t=3->3: exact=True joint=True cond=True Q_t/L=2.3348 x_t/L=1.6519 z>=x:True; t=4->8/3: exact=True joint=True cond=True Q_t/L=2.3363 x_t/L=1.6249 z>=x:True
+    second cut b_t/L=[('-1', 0.9625), ('3', 0.9636), ('4', 0.9539), ('5', 0.9611)] t*=3 gamma*(A|Y)=1.0016 checks=True,True,True pinned budget at t* = -0.111380 identity=True
+  chain ['0', '1', '2', '1', '4'] lam=4/3 walks=1819 h=1.6609 xs=0.9854 xu=0.9910 xv=0.9964 Qchain=1.9254 y=1.8715 xr=1.6249 zr=2.0921 K=0.7236 ay=1.1293 b_r=1.1219
+    Q*(R')=2.325381 q_sup=2.336324 localization gain h(q-Q*)/(h-1)=0.027500 chain attains: False  Q*<q strict: True
+    gamma*(B|W_r)=1.0000 vs h_eff=1.6609; z0(h,q,xv)=2.352882 z0(h,Q*,xv)=2.325381 z_r=2.092103; old cap on finite graph: True; exact localized identity: True (degenerate gamma*=1: True); y-h=+0.2106
+    generated: t=-2->14/3: exact=True joint=True cond=True Q_t/L=2.3254 x_t/L=1.6069 z>=x:True; t=-1->6: exact=True joint=True cond=True Q_t/L=2.3254 x_t/L=1.6519 z>=x:True; t=3->22/9: exact=True joint=True cond=True Q_t/L=2.3254 x_t/L=1.6519 z>=x:True; t=4->8/3: exact=True joint=True cond=True Q_t/L=2.3254 x_t/L=1.6249 z>=x:True
+    second cut b_t/L=[('-1', 1.1275), ('3', 1.1271), ('4', 1.1219), ('5', 1.1245)] t*=-1 gamma*(A|Y)=1.0016 checks=True,True,True pinned budget at t* = -0.275256 identity=True
+  chain ['2', '0', '1', '1', '-1'] lam=3 walks=1748 h=1.6609 xs=0.9964 xu=0.9854 xv=0.9910 Qchain=1.9191 y=2.0711 xr=1.6519 zr=2.1734 K=0.8324 ay=0.9241 b_r=0.9217
+    Q*(R')=2.330722 q_sup=2.336324 localization gain h(q-Q*)/(h-1)=0.014078 chain attains: False  Q*<q strict: True
+    gamma*(B|W_r)=1.0000 vs h_eff=1.6609; z0(h,q,xv)=2.344800 z0(h,Q*,xv)=2.330722 z_r=2.173369; old cap on finite graph: True; exact localized identity: True (degenerate gamma*=1: True); y-h=+0.4103
+    generated: t=-2->13/4: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6069 z>=x:True; t=-1->3: exact=True joint=True cond=True Q_t/L=2.3292 x_t/L=1.6519 z>=x:True; t=3->7: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6519 z>=x:True; t=4->11/2: exact=True joint=True cond=True Q_t/L=2.3307 x_t/L=1.6249 z>=x:True
+    second cut b_t/L=[('-1', 0.9217), ('3', 0.9223), ('4', 0.9185), ('5', 0.922)] t*=3 gamma*(A|Y)=1.0019 checks=True,True,True pinned budget at t* = -0.070073 identity=True
+[K2b] chain (0,2,1,1,4) R'=['2'] gamma*=6.41220 (h_eff=1.6609) Q*=1.91679 2h-x_v=2.33072 z_r=1.84030 z0(h,Q*,xv)=1.29045 exact identity=True degenerate=False h-form holds on finite graph=False
+[K2b] chain (0,2,1,1,4) R'=['2', '3'] gamma*=1.00933 (h_eff=1.6609) Q*=2.32619 2h-x_v=2.33072 z_r=1.84030 z0(h,Q*,xv)=2.31933 exact identity=True degenerate=False h-form holds on finite graph=True
+[Gsmall] N=9; |P_t|: 0:7, 1:6, 2:5, 3:6  q/L=1.497677 at ('2', '1', '0')
+  chain ['0', '2', '1', '1', '3'] walks=33 h=1.1292 Qchain=1.2745 qsup=1.4977 Q*=1.4458 zr=1.2108 K=0.5780 localized=True affine_exact=True
+  chain ['0', '1', '2', '1', '3'] walks=37 h=1.1292 Qchain=1.2745 qsup=1.4977 Q*=1.5249 zr=1.4260 K=0.6282 localized=True affine_exact=True
+[K5] t in {s,v} hostile control (identity must fail): [{'t': '0', 'tprime': None, 'affine_claim_holds': False, 'joint_equals_HW': False, 'zero_division': True}, {'t': '1', 'tprime': '1', 'affine_claim_holds': False, 'joint_equals_HW': False}]
+[K6] sumset lower bound (1.6) exact on all chains, and z_r>=2h-x_s-x_v>=x_t on every CAPPED generated slope: True; 1.3453<=2.1929, 1.3453<=2.1032, 1.3399<=2.0921, 1.3343<=2.1734
+     capped generated slopes on K2b singleton roster: 1 (t=2: x_t=0.9964); uncapped generated slopes elsewhere (G62 fails outside caps there): ['-1', '-2', '3', '4']
+ALL_CHECKS_PASS

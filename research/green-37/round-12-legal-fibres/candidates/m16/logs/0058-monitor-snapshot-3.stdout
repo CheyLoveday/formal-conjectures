@@ -1,0 +1,10 @@
+{
+  "outputs": [
+    "check-results.json",
+    "source-snapshot.json",
+    "source-manifest.sha256",
+    "round11-manifest-check.out"
+  ],
+  "previous_reports_preserved": "snapshot-history/0001",
+  "status": "PASS"
+}

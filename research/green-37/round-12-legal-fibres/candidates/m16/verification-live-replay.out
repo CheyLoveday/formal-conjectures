@@ -1,0 +1,10 @@
+monitor PASS [('round12_expected_hashes', 'PASS'), ('round12_initial_version_custody', 'PASS'), ('round12_gate_hash_chain', 'PASS'), ('round12_cross_links', 'PASS'), ('round12_actual_roster', 'PASS'), ('round12_version_observation', 'PASS'), ('mandatory_utf8', 'PASS'), ('round11_full_manifest', 'PASS')]
+roster COMPLETE_REGISTRATION_WITH_NONACTIVE_DIRECTIONS records 7 missing_observed [] nonactive ['d3', 'd8', 'd12']
+command_log PASS records 70 failed_commands_preserved 7 not_retained 16
+artifacts PASS utf8 362 json 86 jsonl 84 commands 70 roster 7
+{
+  "coverage": "EXACT_EXCLUDING_SHA256SUMS_SCRATCH_AND_PYCACHE",
+  "files_checked": 362,
+  "status": "PASS"
+}
+CUSTODY REPLAY PASS — byte/hash/replay evidence only, not mathematical approval

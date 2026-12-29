@@ -1,0 +1,211 @@
+{
+  "active_member_cap": 16,
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "external_allocations": [],
+  "externally_active_members": 0,
+  "launches": [
+    {
+      "role": "primary",
+      "requested": {
+        "member_steps": 500,
+        "members": 16,
+        "minutes": 1440,
+        "model": "team"
+      },
+      "actual": {
+        "members": 16,
+        "minutes": 1440,
+        "member_steps": 500,
+        "model": "team",
+        "swarm": "smy8hzmhr",
+        "budget": 16000,
+        "reasoning_effort": "max",
+        "members_detail": [
+          {
+            "member": "m1",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "direction": "d9",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m1",
+            "logical_role": "full-J minimum-bin legal-fibre count",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m2",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "direction": "d7",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m2",
+            "logical_role": "quantitative near-kernel/pencil stability",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m3",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "direction": "d10",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m3",
+            "logical_role": "middle-degree-bin regularity",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m4",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "direction": "d5",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m4",
+            "logical_role": "nonlinear rational base maps beyond excluded classes",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m5",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "direction": "d2",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m5",
+            "logical_role": "constructive finite-roster SD proof",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m6",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "direction": "d13",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m6",
+            "logical_role": "high-defect global incidence geometry",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m7",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "direction": "d6",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m7",
+            "logical_role": "full-premise adversary/global falsification",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m8",
+            "model": "z-ai/glm-5.4",
+            "direction": "d11",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m8",
+            "logical_role": "lane-A legal transversal lead",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m9",
+            "model": "z-ai/glm-5.4",
+            "direction": "d16",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m9",
+            "logical_role": "simultaneous rational cross-height projections",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m10",
+            "model": "z-ai/glm-5.4",
+            "direction": "d14",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m10",
+            "logical_role": "old-cap/fresh-global-q stability",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m11",
+            "model": "z-ai/glm-5.4",
+            "direction": "d15",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m11",
+            "logical_role": "legal extremal modification and second-cut transfer",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m12",
+            "model": "z-ai/glm-5.4",
+            "direction": "d4",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m12",
+            "logical_role": "second-projection/reverse-exponent transfer",
+            "accepted": false,
+            "direction_state": "active"
+          },
+          {
+            "member": "m13",
+            "model": "mistralai/mistral-5-flash",
+            "direction": "d3",
+            "status": "STOPPED",
+            "artifact_root": ".ultramath/smy8hzmhr/m13",
+            "logical_role": "exact full-J computational oracle and hostile controls",
+            "accepted": true,
+            "direction_state": "succeeded"
+          },
+          {
+            "member": "m14",
+            "model": "mistralai/mistral-5-flash",
+            "direction": "d8",
+            "status": "STOPPED",
+            "artifact_root": ".ultramath/smy8hzmhr/m14",
+            "logical_role": "independent SD obstruction and four-slope adverse search",
+            "accepted": true,
+            "direction_state": "succeeded"
+          },
+          {
+            "member": "m15",
+            "model": "mistralai/mistral-5-flash",
+            "direction": "d12",
+            "status": "STOPPED",
+            "artifact_root": ".ultramath/smy8hzmhr/m15",
+            "logical_role": "independent shadow derivation then review",
+            "accepted": true,
+            "direction_state": "succeeded"
+          },
+          {
+            "member": "m16",
+            "model": "mistralai/mistral-5-flash",
+            "direction": "d1",
+            "status": "RUNNING",
+            "artifact_root": ".ultramath/smy8hzmhr/m16",
+            "logical_role": "deterministic custody/replay monitor",
+            "accepted": false,
+            "direction_state": "active"
+          }
+        ]
+      }
+    }
+  ],
+  "schedule_sha256": "63785adc6501a54f45623da6820514db327487846d995b93d0ffaca91f53347c",
+  "schema": "snakemath-ultramath/launch-roster-v2",
+  "actual_roster_state": "all 16 directions registered; m13/d3, m14/d8 and m15/d12 accepted in scoped form; other lanes active; not normalized",
+  "accepted_members": [
+    "m13",
+    "m14",
+    "m15"
+  ],
+  "running_members": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m16"
+  ]
+}

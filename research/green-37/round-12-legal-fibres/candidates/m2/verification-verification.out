@@ -1,0 +1,14 @@
+M2 VERIFICATION BEGIN
+Have sympy high precision: True
+CONTROL matched-pencil k=6 n=4: N=24, K_nats=0.000000, kernel_dim=5, Q_r=0, max_balance_dev=0
+CONTROL 4-line covered example lines=[(6, 9), (8, 8), (2, 10), (-3, -2)] params=(s,v,u,r,c)=(0,1,2,3,1): N=4, kernel_dim=1, T_isometry_on_complement=True (sigma_+=1), Q_r=5/8 (exact), Q_r^log=0.693147181, K_nats=1.039720771, I(U;W)_nats=1.039720771, Lambda=Q/(2I)=0.300561467, log_Q_slack=0.693147181
+EXACT 4-line: N=4, independent_ZW=False, max_balance_dev=3, Lambda_u_size_identity=True
+  divergence controls: min(chi2-D)=3.068528e-01, min(D-(p_w/2)chi2)=4.431472e-01, min(D-(p_w log(1/p_w)/2)chi2)=5.198604e-01 (all >=0)
+EXACT 7-line-squares: N=7, independent_ZW=False, max_balance_dev=6, Lambda_u_size_identity=True
+  divergence controls: min(chi2-D)=4.054090e+00, min(D-(p_w/2)chi2)=1.517339e+00, min(D-(p_w log(1/p_w)/2)chi2)=1.111949e+00 (all >=0)
+QNS random controls: tested=220, nontrivial_kernel=36, nontrivial_kernel_with_Q>0=36, min_slack=5.056472e-01 (>=0), min_log_Q_slack=5.198604e-01 (>=0)
+CONTROL product counterexample G=matched(5,4) x 3-line rational: K=0.174416048, IUZ=0.636514168, IUW=1.105879805, HU=2.708050201, IUZ*IUW/HU=0.259931726, ratio=0.671007154<1
+T_HIERARCHY matched: T=11/36, T^(J)=11/36, EC=11/36, T^2<=EC<=T<=TJ=True, TJ/E[1/L]=1.000000
+T_HIERARCHY 4-line: T=3/4, T^(J)=3/4, EC=3/4, T^2<=EC<=T<=TJ=True, TJ/E[1/L]=1.000000
+LIKELIHOOD RATIO IDENTITY: E_{pi_U} r_w = 1 exactly for all occurring w
+ALL M2 CONTROLS PASS

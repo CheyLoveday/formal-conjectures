@@ -1,0 +1,5 @@
+iterative-binomial cardinalities: PASS
+N^100 > M^167 and N^3 > M^5: PASS
+all four separate projection inequalities: PASS
+affine roster/profile invariance control: PASS
+INDEPENDENT EXACT REPLAY PASS

@@ -1,0 +1,50 @@
+{
+  "changes": {
+    "d12": {
+      "new": {
+        "findings": 4
+      },
+      "old": {
+        "findings": 0
+      }
+    },
+    "d3": {
+      "new": {
+        "findings": 2
+      },
+      "old": {
+        "findings": 1
+      }
+    },
+    "d8": {
+      "new": {
+        "findings": 1,
+        "state": "succeeded"
+      },
+      "old": {
+        "findings": 0,
+        "state": "active"
+      }
+    }
+  },
+  "derivation": "NORMALIZED_DELTA_DERIVATIVE_NOT_RAW_HOST_BYTES",
+  "host_byte_proof": "NONE",
+  "new_direction": {
+    "findings": 0,
+    "id": "d16",
+    "member": "m9",
+    "model": "z-ai/glm-5.4",
+    "reason": "",
+    "rejections": 0,
+    "state": "active",
+    "text": "m9: limit-object classification by compactness. The uniform target with o(1) is equivalent to a statement about limit objects: an adverse full-premise sequence has a limit chain in which every frozen premise holds exactly and the counting inequality fails by a fixed margin. I construct this equivalence rigorously on the original graph (normalized posterior kept), then classify the limit objects geometrically: either they cannot exist (uniform target follows) or they pin down the one new exact geometric obligation. Not d12 (exact finite realization) or d6."
+  },
+  "schema": "green37/m16-board-derivation-v1",
+  "semantic_source": "ultramath_board return observed by m16",
+  "source_path": "board-snapshots/0004-20261229T092816Z.json",
+  "source_sha256": "037ac66b31876d896bf734576f3bbbe06223b68640a8d22eb70e25dff6bd926d",
+  "target_path": "board-snapshots/0005-20261229T093445Z.derived.json",
+  "target_sha256": "a4d9e3514b615b14cc3a00d98429a9c40e20b79cf643645b69062fc24dc2df04",
+  "utc_sample": "2026-12-29T09:34:45Z",
+  "utc_sample_relation": "UTC_SAMPLED_IN_PARALLEL_WITH_OBSERVATION"
+}

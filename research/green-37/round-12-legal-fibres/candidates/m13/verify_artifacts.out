@@ -1,0 +1,8 @@
+UTF-8 and strict JSON checks passed
+exact known answers, full-J signs, and 88620 pair/slope comparisons passed
+valid scaled controls accepted; all four tampered certificates rejected
+independent off-diagonal nonuniform cell and missing-middle witness passed
+five kernel cases passed with exact rank/log formulas; symbolic j-family retained
+c=r-u diagonal identity passed on 62 outputs; kernel negative control retained
+frozen source hashes recorded; campaign statement hash matched
+FINITE ARTIFACT VALIDATION PASSED; NO MATHEMATICAL ADMISSION CLAIMED

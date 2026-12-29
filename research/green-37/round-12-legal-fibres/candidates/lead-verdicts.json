@@ -1,0 +1,172 @@
+{
+  "schema": "green37/round-12-lead-verdicts-v1",
+  "records": [
+    {
+      "member": "m14",
+      "direction": "d8",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m14",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact graph-only four-slope SD obstruction for R0={0,1,2,4/3} and rational affine images; beta>=167/100; no Sat(h), cap or Green-37 claim",
+      "reason": "Lead checked symmetric-group type-class projection formula, direction uniqueness, exact N^100>M^167 certificate, Cartesian-power constant absorption and affine invariance. Both isolated replays were byte-identical with empty stderr; certificate.json SHA-256 54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97.",
+      "remaining_obligation": "other affine classes or larger rosters for an upper SD certificate; separate local-cap and transport obligations remain"
+    },
+    {
+      "member": "m15",
+      "direction": "d12",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m15",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/01-shadow-review/README.md",
+      "scope": "independent shadow derivation, genuine-rational asymptotic pencil countercontrol, MIN-degree control and selected-byte review; no cap or full-premise claim",
+      "reason": "Lead verified rank-k singleton pencil rows and exact K_r=log(k)/n, I(U;W_r)=log k formulas, yielding K_r/log N->0 with normalized gap 1/6 and zero kernel. Also verified T=17/18 versus erroneous max-degree 11/12 and the m14 endpoint scope. Three lead replays had empty stderr; substantive outputs matched, and the selected m13 literal check replayed byte-identically.",
+      "remaining_obligation": "full-premise quantitative pencil stability and the uniform joint cap remain open"
+    },
+    {
+      "member": "m13",
+      "direction": "d3",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m13",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/01-shadow-review/README.md",
+      "scope": "exact c=r-u diagonal legal-fibre reconstruction and deterministic finite full-J controls; no asymptotic cap or full-premise adverse claim",
+      "reason": "Lead checked Y-Z=c(d(C)-d(A)), hence diagonal outputs force A=B=C and reduce to outer-pencil data. Off-diagonal middle loss is nonredundant. Full run_all.sh replay passed byte-identically with empty stderr: 62 diagonal outputs/71 walks, 88,620 pair/slope checks, independent literal and kernel controls, and all tamper rejections.",
+      "remaining_obligation": "asymptotic diagonal mass and off-diagonal full-J entropy/counting bound under all Sat(h) premises"
+    },
+    {
+      "member": "m16",
+      "direction": "d1",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m16",
+      "accepted": true,
+      "custody_only": true,
+      "finish": false,
+      "scope": "deterministic custody/replay only; no other-member mathematical review or admission",
+      "reason": "Submitted 362-entry manifest cc8bff80...4cc4 verified. In-place replay passed 8 source gates, Round-11 413/413, 7 roster records, 70 command records, 362 UTF-8/86 JSON/84 JSONL and 14 hostile tests. Direct finalize also exited 0, adding snapshot-history/0003; current count 367/89 JSON with manifest e279b8e1...5133. Original and new receipts are separate.",
+      "remaining_obligation": "mathematical lanes and lead-led verdicts continue; monitor acceptance grants no mathematical approval"
+    },
+    {
+      "member": "m10",
+      "direction": "d14",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m10",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/02-m10-polarity/README.md",
+      "scope": "sharp old-cap/fresh-q premise ledger and witness-slope budget saturation; no cap or adverse sequence",
+      "reason": "Lead checked generated-pair interpolation, localized first cut, witness-roster pinning and corrected budget saturation. Margin-zero Round-05 (6.4) is open, not refuted. Each slack source is <=delta+o(1) at the witness slope; one-source cap forces the other two to vanish. verify.sh replay was byte-identical with empty stderr and all manifest entries passed.",
+      "remaining_obligation": "h(2-Q*_r)/(h-1)+(1-x_r)+K_r>=delta(h)-o(1) uniformly on the exact source"
+    },
+    {
+      "member": "m6",
+      "direction": "d13",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m6",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/03-st-constant/README.md",
+      "scope": "graph-only dual-pencil incidence capacity mN<=512M^2 and moving-roster/height exclusions; order sharp before chain premises",
+      "reason": "Lead checked scalarization, exact I=mN, edge cases and main ST substitution, plus order-sharp sheared grids and uniform asymptotics. At h=5/3 the roster/height exponents are 1/3 and 1/6. Lead replay passed byte-identically with empty stderr (78 capped checks, vector and full-J controls). Crossing derivation typo is corrected separately: 64, not 32; the used ST constant is correct.",
+      "remaining_obligation": "use genuine legal-chain and fresh-global-q information in the narrowed high-defect regime to prove the joint/reverse cap or construct a full-premise adverse sequence"
+    },
+    {
+      "member": "m1",
+      "direction": "d9",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m1",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact projection-degree KL/tail bounds, Sat degree concentration, degree-dispersed regime exclusion and central-window legal-fibre reconstruction",
+      "reason": "Lead checked Phi_t, inverse mean, tail/L1 bounds, central full-J concentration and central-window reservoir. The Q=105 r=4 certificate separates (MB) from the reverse exponent. verify.py replay was byte-identical with empty stderr and MANIFEST verified.",
+      "remaining_obligation": "prove the central-window legal-middle count (CW) on the exact source or construct a full-premise adverse sequence"
+    },
+    {
+      "member": "m3",
+      "direction": "d10",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m3",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/04-moment-bound/README.md",
+      "scope": "middle-degree incidence classification, exact full-J loss decomposition and genuine-rational irregular family with Theta(log N) bin loss; not Sat(h)",
+      "reason": "Lead checked arbitrary bipartite realization, exact nested losses and J~Bin(m,1/5), giving B_k/k->13/20 log2-1/4 log5 and total loss/log N_k->4/5 log_5 2-1/4>1/30. Exact direction/legal losses and T_k/EC_k guards pass. checks.py replay was byte-identical with empty stderr. Auxiliary (2.4) is corrected to an inequality using |P_s|<=N<=sum deg_v^2; the main theorem is unaffected.",
+      "remaining_obligation": "control middle-degree-bin multiplicity under the exact outer-capped Sat(h) regime (MBR)"
+    },
+    {
+      "member": "m4",
+      "direction": "d5",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m4",
+      "accepted": true,
+      "finish": false,
+      "scope": "algebraic-curve/interpolation degree exclusions, quantitative defect lower bound and exact three-slope records; ST height barrier concurrent with m6",
+      "reason": "Lead checked the curve-component and interpolation root bounds D>=M^{h-1-o(1)}, A.3 defect bound, and exact K=8,N=34 (log_8 34=1.695820947>5/3>alpha) and K=6,N=20 (1.671950016>5/3) constructions with failed outside caps. Both replays and generated JSON were byte-identical with empty stderr; all manifest entries and 26,775 hostile graph checks passed.",
+      "remaining_obligation": "use the full moving-height roster and genuine chain to rule out or realize the surviving high-degree nonlinear regime"
+    },
+    {
+      "member": "m5",
+      "direction": "d2",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m5",
+      "accepted": true,
+      "finish": false,
+      "scope": "constructive finite-roster SD dictionary, dual-pair 7/4 certificates, classification and one-step lifting to 1+1/sqrt2 from above; graph-only",
+      "reason": "Lead checked the exact SD dictionary, dual-pair count |E|<=2N^{7/4}, normalized classification and one-step exponent 2-1/(2beta). Iteration sizes 4,8,17,35,71 and beta sequence 7/4,12/7,41/24,70/41,239/140 are exact. R0={0,1,2,4/3} is bracketed by 1.67 and 1.75, with no beta<5/3 advance. Both replays and rosters.json were byte-identical with empty stderr and manifest verified.",
+      "remaining_obligation": "find a different roster/proof with beta<5/3 for the diagnostic, or return to the exact joint cap"
+    },
+    {
+      "member": "m7",
+      "direction": "d6",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m7",
+      "accepted": true,
+      "finish": false,
+      "scope": "fixed-atom coordinatewise/type-class P1 exclusion and varying-atom collision recurrence; m10 polarity countercontrol",
+      "reason": "Lead verified fixed finite collision rosters make all other projections injective on every fixed-atom word set, excluding P1 at h>1. m14 has 17 collision slopes; t=3,-1,1/2 are injective on every scaling. At most J slopes can be nonrecurrent and nonrecurrent slopes must eventually lie in F_n. Both replays were byte-identical with empty stderr and manifest passed.",
+      "remaining_obligation": "study growing-atom recurrent families or general nonlinear graphs; no uniform cap follows"
+    },
+    {
+      "member": "m2",
+      "direction": "d7",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m2",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact quantitative near-kernel/pencil stability and exactly covered spectral cap regime; residual h=5/3 alternative",
+      "reason": "Lead checked the likelihood-ratio and KL/chi-square proofs, singular-value bound, normalized atom bound and spectral threshold. The h=5/3 adverse alternative is sigma_+^2 Q_r<1/10 with I(U;W)>2/15 logM. The 4-line Lambda and formal 5/18 ratios were independently verified. Replay was byte-identical with empty stderr and manifest passed.",
+      "remaining_obligation": "exclude the residual small non-kernel chi-square defect from legal middle geometry or construct a full-premise adverse sequence"
+    },
+    {
+      "member": "m9",
+      "direction": "d16",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m9",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/05-m9-sign/README.md",
+      "scope": "exact Y-fibre slope partition, corrected spread decomposition and adverse limit-object reconstruction; no positive slack",
+      "reason": "Lead checked the exact slope identity and corrected necessary condition. The revised spread correction is log|R|-log2-Pr(n_y,J<|R|)log(1+|R|) on the left, giving only o(log M) on admissible ranges. checks.py replay passed with empty stderr and all six manifest entries verified; only one terminal newline differs. No cap or adverse sequence is accepted.",
+      "remaining_obligation": "prove the per-slope Y-fibre loss bound uniformly at every available slope, or construct a full-premise adverse sequence"
+    }
+  ],
+  "green_37": "OPEN",
+  "review_history": [
+    {
+      "member": "m10",
+      "direction": "d14",
+      "initially_accepted": false,
+      "gap": "D3(i) confused a lower bound with the upper-bound Round-05 strengthening",
+      "resolution": "member withdrew the false corollary and supplied the corrected budget-saturation statement; lead replayed and accepted"
+    },
+    {
+      "member": "m9",
+      "direction": "d16",
+      "initially_accepted": false,
+      "gap": "Theorem 4(2) replaced log|R|-log(1+|R|) by +log|R| on the right",
+      "resolution": "member supplied the corrected averaged spread inequality and marked admissible strength as no advance; lead replayed and accepted"
+    }
+  ]
+}

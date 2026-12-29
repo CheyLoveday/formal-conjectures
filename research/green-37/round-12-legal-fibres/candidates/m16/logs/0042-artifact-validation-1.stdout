@@ -1,0 +1,15 @@
+{
+  "command_records": 41,
+  "errors": [],
+  "incident_paths_checked": 28,
+  "intentional_invalid_controls": [
+    "board-snapshots/0004-20261229T092816Z.malformed-first.json"
+  ],
+  "meaning": "ARTIFACT_CUSTODY_ONLY_NOT_MATHEMATICAL_APPROVAL",
+  "roster_records": 5,
+  "schema": "green37/m16-artifact-validation-v1",
+  "status": "PASS",
+  "strict_json_files": 23,
+  "strict_jsonl_records": 49,
+  "utf8_files": 88
+}

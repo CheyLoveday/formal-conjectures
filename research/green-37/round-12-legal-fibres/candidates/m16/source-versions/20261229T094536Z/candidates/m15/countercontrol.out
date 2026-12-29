@@ -1,0 +1,13 @@
+graph lines: 6 genuine walks: 14
+exhibited output (Z,W)=(Z,Y)=(9,9)
+degree products: [2, 3]
+walk masses: ['1/12', '1/18']
+full-J bin: (1, 0) L: 2
+full-J posterior: ['3/5', '2/5']
+correct max-atom contribution (min degree): 1/12
+erroneous max-degree contribution: 1/18
+T_r exact: 17/18  T_r^(J) exact: 17/18  E[C] exact: 14/15
+erroneous all-output max-degree sum: 11/12
+guard checks: T_r^2 <= E[C] <= T_r and T_r <= T_r^(J): PASS
+full-J bracket (1/4,4) on every occurring cell: PASS
+EXACT SHADOW COUNTERCONTROL PASS (bounded finite control only)

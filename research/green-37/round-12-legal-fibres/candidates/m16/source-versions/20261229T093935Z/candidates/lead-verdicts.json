@@ -1,0 +1,29 @@
+{
+  "schema": "green37/round-12-lead-verdicts-v1",
+  "records": [
+    {
+      "member": "m14",
+      "direction": "d8",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m14",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact graph-only four-slope SD obstruction for R0={0,1,2,4/3} and rational affine images; beta>=167/100; no Sat(h), cap or Green-37 claim",
+      "reason": "Lead checked symmetric-group type-class projection formula, direction uniqueness, exact N^100>M^167 certificate, Cartesian-power constant absorption and affine invariance. Both isolated replays were byte-identical with empty stderr; certificate.json SHA-256 54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97.",
+      "remaining_obligation": "other affine classes or larger rosters for an upper SD certificate; separate local-cap and transport obligations remain"
+    },
+    {
+      "member": "m15",
+      "direction": "d12",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m15",
+      "accepted": true,
+      "finish": false,
+      "erratum": "../issues/01-shadow-review/README.md",
+      "scope": "independent shadow derivation, genuine-rational asymptotic pencil countercontrol, MIN-degree control and selected-byte review; no cap or full-premise claim",
+      "reason": "Lead verified rank-k singleton pencil rows and exact K_r=log(k)/n, I(U;W_r)=log k formulas, yielding K_r/log N->0 with normalized gap 1/6 and zero kernel. Also verified T=17/18 versus erroneous max-degree 11/12 and the m14 endpoint scope. Three lead replays had empty stderr; substantive outputs matched, and the selected m13 literal check replayed byte-identically.",
+      "remaining_obligation": "full-premise quantitative pencil stability and the uniform joint cap remain open"
+    }
+  ],
+  "green_37": "OPEN"
+}

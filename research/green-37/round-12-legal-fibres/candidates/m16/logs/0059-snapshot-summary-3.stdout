@@ -1,0 +1,4 @@
+status PASS previous snapshot-history/0001
+checks [('round12_expected_hashes', 'PASS'), ('round12_initial_version_custody', 'PASS'), ('round12_gate_hash_chain', 'PASS'), ('round12_cross_links', 'PASS'), ('round12_actual_roster', 'PASS'), ('round12_version_observation', 'PASS'), ('mandatory_utf8', 'PASS'), ('round11_full_manifest', 'PASS')]
+sources 534 failures 0 non_utf8 0
+source_manifest_lines 534

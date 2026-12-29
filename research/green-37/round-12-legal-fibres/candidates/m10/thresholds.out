@@ -1,0 +1,26 @@
+delta(h) = (4h-2-h^3)/(h(h-1)): residual 0 -> PASS
+1 + z0 - h - a/h = delta(h): residual 0 -> PASS
+1 - delta = a/h + h - z0: residual 0 -> PASS
+z0 - delta = a/h + h - 1: residual 0 -> PASS
+R(h) = a - a/h = 2(h-1)^2/h: residual 0 -> PASS
+eps(h) = delta(h)(h-1)/h = (4h-2-h^3)/h^2: residual 0 -> PASS
+z0 - z0(h,Q,xv) = (h(2-Q)+(1-xv))/(h-1): residual 0 -> PASS
+z0(h,2-eps,1) = z0 - delta: residual 0 -> PASS
+limit_{gamma->h} eps_gamma(h) = eps(h): residual 0 -> PASS
+h=5/3: a = 4/3 (expected 4/3) -> PASS
+h=5/3: T = 37/15 (expected 37/15) -> PASS
+h=5/3: R = 8/15 (expected 8/15) -> PASS
+h=5/3: z0 = 3/2 (expected 3/2) -> PASS
+h=5/3: delta = 1/30 (expected 1/30) -> PASS
+h=5/3: eps = 1/75 (expected 1/75) -> PASS
+h=5/3: 1-delta = 29/30 -> PASS
+h=5/3: z0-delta = 22/15 -> PASS
+h=5/3: a/h = 4/5 -> PASS
+h=5/3: delta(h-1) = 1/45 -> PASS
+h=5/3: h*eps/(h-1)=delta = 1/30 -> PASS
+h=5/3, gamma=h+1/1000: eps_gamma=1039036/75090027 (~0.013837) > eps(h)=1/75 (~0.013333) -> PASS
+h=5/3, gamma=h+1/100: eps_gamma=13936/759027 (~0.018360) > eps(h)=1/75 (~0.013333) -> PASS
+h=5/3, gamma=h+1/10: eps_gamma=526/8427 (~0.062418) > eps(h)=1/75 (~0.013333) -> PASS
+h=5/3: eps_gamma decreasing as gamma downarrow h: True -> PASS
+eps_gamma-eps(h) ~ coeff*d with coeff (3*h**2 - 6*h + 4)/h**3 ; samples [0.0005122352388305194, 0.0005078125, 0.000504, 0.0005038580016631373] -> PASS
+ALL_THRESHOLDS_PASS

@@ -1,0 +1,134 @@
+{
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "swarm": "smy8hzmhr",
+  "members": [
+    {
+      "member": "m1",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "direction": "d9",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m1",
+      "logical_role": "full-J minimum-bin legal-fibre count"
+    },
+    {
+      "member": "m2",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "direction": "d7",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m2",
+      "logical_role": "quantitative near-kernel/pencil stability"
+    },
+    {
+      "member": "m3",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "direction": "d10",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m3",
+      "logical_role": "middle-degree-bin regularity"
+    },
+    {
+      "member": "m4",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "direction": "d5",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m4",
+      "logical_role": "nonlinear rational base maps beyond excluded classes"
+    },
+    {
+      "member": "m5",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "direction": "d2",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m5",
+      "logical_role": "constructive finite-roster SD proof"
+    },
+    {
+      "member": "m6",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "direction": "d13",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m6",
+      "logical_role": "high-defect global incidence geometry"
+    },
+    {
+      "member": "m7",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "direction": "d6",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m7",
+      "logical_role": "full-premise adversary/global falsification"
+    },
+    {
+      "member": "m8",
+      "model": "z-ai/glm-5.4",
+      "direction": "d11",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m8",
+      "logical_role": "lane-A legal transversal lead"
+    },
+    {
+      "member": "m9",
+      "model": "z-ai/glm-5.4",
+      "direction": "d16",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m9",
+      "logical_role": "simultaneous rational cross-height projections"
+    },
+    {
+      "member": "m10",
+      "model": "z-ai/glm-5.4",
+      "direction": "d14",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m10",
+      "logical_role": "old-cap/fresh-global-q stability"
+    },
+    {
+      "member": "m11",
+      "model": "z-ai/glm-5.4",
+      "direction": "d15",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m11",
+      "logical_role": "legal extremal modification and second-cut transfer"
+    },
+    {
+      "member": "m12",
+      "model": "z-ai/glm-5.4",
+      "direction": "d4",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m12",
+      "logical_role": "second-projection/reverse-exponent transfer"
+    },
+    {
+      "member": "m13",
+      "model": "mistralai/mistral-5-flash",
+      "direction": "d3",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m13",
+      "logical_role": "exact full-J computational oracle and hostile controls"
+    },
+    {
+      "member": "m14",
+      "model": "mistralai/mistral-5-flash",
+      "direction": "d8",
+      "status": "STOPPED",
+      "artifact_root": ".ultramath/smy8hzmhr/m14",
+      "logical_role": "independent SD obstruction and four-slope adverse search"
+    },
+    {
+      "member": "m15",
+      "model": "mistralai/mistral-5-flash",
+      "direction": "d12",
+      "status": "STOPPED",
+      "artifact_root": ".ultramath/smy8hzmhr/m15",
+      "logical_role": "independent shadow derivation then review"
+    },
+    {
+      "member": "m16",
+      "model": "mistralai/mistral-5-flash",
+      "direction": "d1",
+      "status": "RUNNING",
+      "artifact_root": ".ultramath/smy8hzmhr/m16",
+      "logical_role": "deterministic custody/replay monitor"
+    }
+  ]
+}

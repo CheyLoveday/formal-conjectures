@@ -1,0 +1,20 @@
+EXACT HIGH-DEFECT INCIDENCE CONTROLS
+graph parabola: N=13, roster=23, capped checks=0
+graph six-line-chain: N=6, roster=14, capped checks=0
+graph deterministic-generic: N=12, roster=50, capped checks=0
+sheared-grid direct controls: 78; rows (L,K,N,m,M,M^2/N):
+  (5, 3, 25, 4, 13, Fraction(169, 25))
+  (7, 4, 49, 6, 25, Fraction(625, 49))
+vector scalarization: phi(x,y)=x+(-50)y, N=7, separated vectors=40
+genuine-chain/full-J control:
+  walks=14
+  outputs=13
+  strata=13
+  T=17/18
+  EC=14/15
+  TJ=17/18
+  target_post=[Fraction(3, 5), Fraction(2, 5)]
+polarity: R(5/3)=8/15, old reverse=1/2, gap=1/30
+new graph-only exponents at h=5/3: roster 1/3 (old 1), height 1/6 (old 1/2)
+total explicit capped-theorem checks: 78
+ALL EXACT HIGH-DEFECT INCIDENCE CONTROLS PASS

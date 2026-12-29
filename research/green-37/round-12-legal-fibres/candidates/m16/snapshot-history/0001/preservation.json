@@ -1,0 +1,12 @@
+{
+  "files": {
+    "check-results.json": "b76f0d386a2d3ad73607266842c68190bc0eb17117d9f7becdfa1430f4bf8721",
+    "round11-manifest-check.out": "119a9c3f94c7a89a32c480172b072964e34baf5a617e08a1ad2be24f2433e9d2",
+    "source-manifest.sha256": "2172ab1211548cc337475d0f8314743f24657ec18dda86feac0c0056e1334649",
+    "source-snapshot.json": "ebd74bfa7c28fbeaec28a14b5c4adf1a8b1e412966db660db25d83496639ac94"
+  },
+  "preserved_utc": "2026-12-29T09:43:48Z",
+  "reason": "PREVIOUS_SOURCE_SNAPSHOT_PRESERVED_BEFORE_ATOMIC_REPORT_REPLACEMENT",
+  "schema": "green37/m16-snapshot-preservation-v1",
+  "sequence": 1
+}

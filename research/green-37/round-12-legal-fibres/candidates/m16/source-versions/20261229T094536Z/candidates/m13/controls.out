@@ -1,0 +1,8 @@
+six-line: walks=14 T=17/18 min-product=17/18 max-product-hostile=11/12 EC=14/15
+nine-line: walks=32 T=97/108<TJ=53/54 EC=13/15 multi-bin=2 nonuniform-full-J=1
+25-line: walks=211 posterior=(3/4,1/8,1/16,1/16) H>1 bit C=75/128>1/2
+25-line: T=74/75<TJ=1 EC=2347/2400; four distinct special-output J cells
+rational scale=1/2: all masses/statistics unchanged; literal multi-height pair audit passed
+vector rational control: dimension=2, walks=11, direct/completion and recoveries passed
+c=r-u diagonal legal-fibre identity passed on every applicable output
+ALL DETERMINISTIC CONTROLS PASSED

@@ -1,0 +1,17 @@
+{
+  "command_records": 70,
+  "errors": [],
+  "incident_paths_checked": 55,
+  "intentional_invalid_controls": [
+    "board-snapshots/0004-20261229T092816Z.malformed-first.json"
+  ],
+  "json_policy": "UTF8_DUPLICATE_FREE_STANDARD_JSON; WIRE_INTEGER_RULES_ENFORCED_SEPARATELY",
+  "meaning": "ARTIFACT_CUSTODY_ONLY_NOT_MATHEMATICAL_APPROVAL",
+  "numeric_precision_assessment": "NONE; JSON_PARSING_IS_NOT_AN_EXACT_NUMERIC_CERTIFICATE",
+  "roster_records": 7,
+  "schema": "green37/m16-artifact-validation-v1",
+  "status": "PASS",
+  "strict_json_files": 86,
+  "strict_jsonl_records": 84,
+  "utf8_files": 362
+}

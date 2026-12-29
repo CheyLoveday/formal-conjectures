@@ -1,0 +1,82 @@
+{
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "checks": [
+    {
+      "error": "expected-file failures: events.jsonl: expected d184b903aea6562397248cdc6cb5b6ab4f7c164863b5581af0ac2d420bc238c5, got a3775d39c0b0774ca94f442b49dfc58a140ffff1adf679f8e48156f7ee0a1f30 | roster-v2.json: expected 54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f, got 5316d404ee83fd17b1a024494b1576492c202276d0c4a48211bb28f7fa4680d2",
+      "name": "round12_expected_hashes",
+      "status": "FAIL"
+    },
+    {
+      "detail": {
+        "event_count": 2,
+        "launch_hash_links": "PASS",
+        "launch_semantics": "NOT_ASSESSED",
+        "log_sha256": "a3775d39c0b0774ca94f442b49dfc58a140ffff1adf679f8e48156f7ee0a1f30",
+        "terminal_event_hash": "9b960d7db95ab0ca420cebe9b77830ec266d86bfc68355027263ab7db57f76eb"
+      },
+      "name": "round12_gate_hash_chain",
+      "status": "PASS"
+    },
+    {
+      "error": "attempt mismatch in plan",
+      "name": "round12_cross_links",
+      "status": "FAIL"
+    },
+    {
+      "detail": {
+        "count": 6,
+        "documents": [
+          {
+            "bytes": 15175,
+            "path": "research/green-37/round-12-legal-fibres/brief.md",
+            "sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c"
+          },
+          {
+            "bytes": 2993,
+            "path": "research/green-37/round-11-geometric-reconstruction/README.md",
+            "sha256": "e0231a2e2e3aa19cb1092f4cfeaa887339e7cb96634f8ca626840f2f75af9cea"
+          },
+          {
+            "bytes": 4861,
+            "path": "research/green-37/round-11-geometric-reconstruction/FRONTIER.md",
+            "sha256": "b60703b38943720750d48704b168896daba4e36048880a324e79e2256817ceb0"
+          },
+          {
+            "bytes": 7381,
+            "path": "research/green-37/round-11-geometric-reconstruction/THEOREMS.md",
+            "sha256": "e30cd8243ab119e054def1562c76c1de32727d4097d1499278b157cbec1db447"
+          },
+          {
+            "bytes": 3249,
+            "path": "research/green-37/round-11-geometric-reconstruction/NEXT_ROUND.md",
+            "sha256": "fcab397cd69369adccff22d5cfdc3d07ba628ee413b8bc0f692963252f916326"
+          },
+          {
+            "bytes": 3777,
+            "path": "research/green-37/round-11-geometric-reconstruction/issues/01-lead-review-corrections/README.md",
+            "sha256": "64820b1881a20bce5af12d59d685107f55c8f348c50cfe35494f946e83324d2e"
+          }
+        ],
+        "utf8": "PASS"
+      },
+      "name": "mandatory_utf8",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "failures": 0,
+        "files_checked": 413,
+        "manifest_sha256": "82eba633e6397aeffeba29413581add8f18da26f1396f1abd22dc9f57502d194"
+      },
+      "name": "round11_full_manifest",
+      "status": "PASS"
+    }
+  ],
+  "direction": "d1",
+  "meaning": "BYTE_AND_HASH_CUSTODY_ONLY_NOT_MATHEMATICAL_APPROVAL",
+  "member": "m16",
+  "model": "mistralai/mistral-5-flash",
+  "schema": "green37/m16-custody-check-v1",
+  "status": "FAIL",
+  "swarm": "smy8hzmhr"
+}

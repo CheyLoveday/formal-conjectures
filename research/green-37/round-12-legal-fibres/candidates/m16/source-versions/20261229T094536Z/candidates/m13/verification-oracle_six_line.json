@@ -1,0 +1,792 @@
+{
+  "engine_crosscheck": {
+    "direct_walks": 14,
+    "completion_walks": 14,
+    "triple_and_all_fields_equal": true,
+    "mass_total_exact": "1"
+  },
+  "recoveries": {
+    "U_output_recovers_walk": 14,
+    "D_output_recovers_walk": 14,
+    "A_Y_recovers_walk": 14,
+    "U_W_recovers_B_C": true,
+    "W_Y_recovers_Z": true,
+    "Z_W_iff_Z_Y": true,
+    "second_slope_S_Y_recovers_T": [
+      "-1",
+      "1/2"
+    ],
+    "scalar_shift_sign_checks": 42,
+    "shift_membership_asserted": false
+  },
+  "collisions": {
+    "roster": [
+      "3",
+      "-1",
+      "1/2"
+    ],
+    "joint_pairs": [
+      {
+        "r": "3",
+        "t": "-1",
+        "max_joint_fibre": 1
+      },
+      {
+        "r": "3",
+        "t": "1/2",
+        "max_joint_fibre": 1
+      },
+      {
+        "r": "-1",
+        "t": "1/2",
+        "max_joint_fibre": 1
+      }
+    ],
+    "joint_max": 1,
+    "common_line_exclusion": true,
+    "outputs_checked": 13
+  },
+  "stats": {
+    "N": 6,
+    "DEN": 36,
+    "walks": 14,
+    "outputs": 13,
+    "full_J_cells": 13,
+    "B": 3,
+    "max_output_fibre": 2,
+    "max_full_J_cell": 2,
+    "multi_bin_outputs": 0,
+    "nonuniform_full_J_cells": 1,
+    "mixed_degree_product_outputs": 1,
+    "max_within_cell_weight_ratio": "3/2",
+    "T": "17/18",
+    "T_min_product_formula": "17/18",
+    "T_max_product_formula_hostile": "11/12",
+    "TJ": "17/18",
+    "EC": "14/15",
+    "E_inv_L": "67/72",
+    "T2": "289/324",
+    "B2T": "17/2",
+    "H_walk": {
+      "prime_log_terms": [
+        [
+          "2",
+          "4/3"
+        ],
+        [
+          "3",
+          "3/2"
+        ]
+      ],
+      "diagnostic_nats": 2.572114673748758,
+      "diagnostic_bits": 3.7107770844150676
+    },
+    "H_O": {
+      "prime_log_terms": [
+        [
+          "2",
+          "25/18"
+        ],
+        [
+          "3",
+          "19/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 2.4786408311085837,
+      "diagnostic_bits": 3.5759228351852523
+    },
+    "H_OJ": {
+      "prime_log_terms": [
+        [
+          "2",
+          "25/18"
+        ],
+        [
+          "3",
+          "19/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 2.4786408311085837,
+      "diagnostic_bits": 3.5759228351852523
+    },
+    "H_walk_given_O": {
+      "prime_log_terms": [
+        [
+          "2",
+          "-1/18"
+        ],
+        [
+          "3",
+          "-1/12"
+        ],
+        [
+          "5",
+          "5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.0934738426401745,
+      "diagnostic_bits": 0.1348542492298151
+    },
+    "H_walk_given_OJ": {
+      "prime_log_terms": [
+        [
+          "2",
+          "-1/18"
+        ],
+        [
+          "3",
+          "-1/12"
+        ],
+        [
+          "5",
+          "5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.0934738426401745,
+      "diagnostic_bits": 0.1348542492298151
+    },
+    "E_log_L": {
+      "prime_log_terms": [
+        [
+          "2",
+          "5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.09627044174443684,
+      "diagnostic_bits": 0.1388888888888889
+    },
+    "E_DJ": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/36"
+        ],
+        [
+          "3",
+          "1/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.0027965991042623595,
+      "diagnostic_bits": 0.004034639659073823
+    },
+    "counting_sandwich_interval_signs": {
+      "E_DJ_nonnegative": 1,
+      "H_J_given_O_nonnegative": 0,
+      "two_bits_minus_E_DJ_positive": 1,
+      "counting_lower_bound_positive": 1
+    },
+    "E_log_nJ1": {
+      "prime_log_terms": [
+        [
+          "2",
+          "1/3"
+        ]
+      ],
+      "diagnostic_nats": 0.23104906018664842,
+      "diagnostic_bits": 0.3333333333333333
+    },
+    "E_full_J_loss": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/36"
+        ]
+      ],
+      "diagnostic_nats": 0.1347786184422116,
+      "diagnostic_bits": 0.19444444444444445
+    },
+    "I_A_WJv_given_ZJs": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/18"
+        ],
+        [
+          "3",
+          "1/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.13757521754647395,
+      "diagnostic_bits": 0.19847908410351828
+    },
+    "I_A_Y_given_Z": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/18"
+        ],
+        [
+          "3",
+          "1/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.13757521754647395,
+      "diagnostic_bits": 0.19847908410351828
+    },
+    "H_Z": {
+      "prime_log_terms": [
+        [
+          "2",
+          "2/3"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "diagnostic_nats": 1.5607104090414066,
+      "diagnostic_bits": 2.251629167387823
+    },
+    "H_W": {
+      "prime_log_terms": [
+        [
+          "2",
+          "2/3"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "diagnostic_nats": 1.5607104090414066,
+      "diagnostic_bits": 2.251629167387823
+    },
+    "H_Y": {
+      "prime_log_terms": [
+        [
+          "2",
+          "13/9"
+        ],
+        [
+          "3",
+          "4/3"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 2.2424959356393313,
+      "diagnostic_bits": 3.2352377655605196
+    },
+    "H_Z_W": {
+      "prime_log_terms": [
+        [
+          "2",
+          "25/18"
+        ],
+        [
+          "3",
+          "19/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 2.4786408311085837,
+      "diagnostic_bits": 3.5759228351852523
+    },
+    "H_U": {
+      "prime_log_terms": [
+        [
+          "2",
+          "2/3"
+        ],
+        [
+          "3",
+          "1/2"
+        ]
+      ],
+      "diagnostic_nats": 1.0114042647073518,
+      "diagnostic_bits": 1.459147917027245
+    },
+    "H_A": {
+      "prime_log_terms": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "diagnostic_nats": 1.791759469228055,
+      "diagnostic_bits": 2.584962500721156
+    },
+    "H_D": {
+      "prime_log_terms": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "diagnostic_nats": 1.791759469228055,
+      "diagnostic_bits": 2.584962500721156
+    },
+    "H_D_given_U": {
+      "prime_log_terms": [
+        [
+          "2",
+          "1/3"
+        ],
+        [
+          "3",
+          "1/2"
+        ]
+      ],
+      "diagnostic_nats": 0.7803552045207033,
+      "diagnostic_bits": 1.1258145836939115
+    },
+    "K": {
+      "prime_log_terms": [
+        [
+          "2",
+          "-1/18"
+        ],
+        [
+          "3",
+          "5/12"
+        ],
+        [
+          "5",
+          "5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.6427799869742294,
+      "diagnostic_bits": 0.9273354995903933
+    },
+    "J_info": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/18"
+        ],
+        [
+          "3",
+          "1/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.13757521754647395,
+      "diagnostic_bits": 0.19847908410351828
+    },
+    "I_UW": {
+      "prime_log_terms": [
+        [
+          "2",
+          "1/3"
+        ],
+        [
+          "3",
+          "1/2"
+        ]
+      ],
+      "diagnostic_nats": 0.7803552045207033,
+      "diagnostic_bits": 1.1258145836939115
+    },
+    "I_ZY": {
+      "prime_log_terms": [
+        [
+          "2",
+          "13/18"
+        ],
+        [
+          "3",
+          "3/4"
+        ]
+      ],
+      "diagnostic_nats": 1.324565513572154,
+      "diagnostic_bits": 1.9109440977630894
+    },
+    "I_ZU_given_W": {
+      "prime_log_terms": [
+        [
+          "2",
+          "7/18"
+        ],
+        [
+          "3",
+          "1/12"
+        ],
+        [
+          "5",
+          "-5/36"
+        ]
+      ],
+      "diagnostic_nats": 0.13757521754647395,
+      "diagnostic_bits": 0.19847908410351828
+    },
+    "H_J_given_O": {
+      "prime_log_terms": [],
+      "diagnostic_nats": 0.0,
+      "diagnostic_bits": 0.0
+    },
+    "checks": {
+      "walk_mass_sum_one": true,
+      "ABC_uniform": true,
+      "T_equals_min_degree_product_formula": true,
+      "T2_le_EC_le_T": true,
+      "T_le_TJ_le_B2T": true,
+      "quarter_EinvL_le_TJ_le_4EinvL": true,
+      "full_J_posterior_bracket_open_quarter_four": true,
+      "U_O_and_U_O_J_recover_walk": true,
+      "full_J_loss_identity": true,
+      "conditioning_J_exact_chain_rule": true,
+      "full_J_counting_sandwich_interval_signs": true,
+      "J_plus_K_eq_HW_minus_HD_given_U": true,
+      "I_ZY_corrected": true,
+      "I_ZU_given_W_corrected": true
+    }
+  },
+  "witnesses": {
+    "nonuniform_full_J": [
+      {
+        "output_Z_Y_J": [
+          [
+            "9"
+          ],
+          [
+            "9"
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "L": 2,
+        "cell_mass": "5/36",
+        "posterior_atoms": [
+          "2/5",
+          "3/5"
+        ],
+        "walks": [
+          {
+            "triple_indices": [
+              1,
+              1,
+              1
+            ],
+            "lines": [
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              },
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              },
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              }
+            ],
+            "U": [
+              "-3"
+            ],
+            "V": [
+              "1"
+            ],
+            "D": [
+              "4"
+            ],
+            "Z": [
+              "9"
+            ],
+            "W": [
+              "9"
+            ],
+            "Y": [
+              "9"
+            ],
+            "degrees": [
+              2,
+              1
+            ],
+            "J": [
+              1,
+              0
+            ],
+            "mass": "1/12"
+          },
+          {
+            "triple_indices": [
+              3,
+              3,
+              3
+            ],
+            "lines": [
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              },
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              },
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              }
+            ],
+            "U": [
+              "3"
+            ],
+            "V": [
+              "5"
+            ],
+            "D": [
+              "2"
+            ],
+            "Z": [
+              "9"
+            ],
+            "W": [
+              "9"
+            ],
+            "Y": [
+              "9"
+            ],
+            "degrees": [
+              3,
+              1
+            ],
+            "J": [
+              1,
+              0
+            ],
+            "mass": "1/18"
+          }
+        ]
+      }
+    ],
+    "multi_bin_outputs": [],
+    "mixed_degree_product_outputs": [
+      {
+        "output_Z_Y": [
+          [
+            "9"
+          ],
+          [
+            "9"
+          ]
+        ],
+        "degree_products": [
+          2,
+          3
+        ],
+        "walks": [
+          {
+            "triple_indices": [
+              1,
+              1,
+              1
+            ],
+            "lines": [
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              },
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              },
+              {
+                "a": [
+                  "-3"
+                ],
+                "d": [
+                  "4"
+                ]
+              }
+            ],
+            "U": [
+              "-3"
+            ],
+            "V": [
+              "1"
+            ],
+            "D": [
+              "4"
+            ],
+            "Z": [
+              "9"
+            ],
+            "W": [
+              "9"
+            ],
+            "Y": [
+              "9"
+            ],
+            "degrees": [
+              2,
+              1
+            ],
+            "J": [
+              1,
+              0
+            ],
+            "mass": "1/12"
+          },
+          {
+            "triple_indices": [
+              3,
+              3,
+              3
+            ],
+            "lines": [
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              },
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              },
+              {
+                "a": [
+                  "3"
+                ],
+                "d": [
+                  "2"
+                ]
+              }
+            ],
+            "U": [
+              "3"
+            ],
+            "V": [
+              "5"
+            ],
+            "D": [
+              "2"
+            ],
+            "Z": [
+              "9"
+            ],
+            "W": [
+              "9"
+            ],
+            "Y": [
+              "9"
+            ],
+            "degrees": [
+              3,
+              1
+            ],
+            "J": [
+              1,
+              0
+            ],
+            "mass": "1/18"
+          }
+        ]
+      }
+    ],
+    "outer_only_hostile": [
+      {
+        "A": {
+          "a": [
+            "-3"
+          ],
+          "d": [
+            "4"
+          ]
+        },
+        "C": {
+          "a": [
+            "3"
+          ],
+          "d": [
+            "5"
+          ]
+        },
+        "output_Z_Y": [
+          [
+            "9"
+          ],
+          [
+            "10"
+          ]
+        ],
+        "missing_middle_UV": [
+          [
+            "-3"
+          ],
+          [
+            "8"
+          ]
+        ],
+        "assigned_walk_mass": "0 (not a legal walk)"
+      }
+    ]
+  }
+}

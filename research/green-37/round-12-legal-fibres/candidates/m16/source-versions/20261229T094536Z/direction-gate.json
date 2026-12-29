@@ -1,0 +1,31 @@
+{
+  "schema": "green37/round-12-direction-gate-v1",
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "context_sha256": "571fda9d397292b722fe864e80154905ed9594606f52fef30aa5046464e5c8ea",
+  "registered_directions": 16,
+  "pending_directions": 0,
+  "accepted_members": [
+    "m13",
+    "m14",
+    "m15"
+  ],
+  "direction_map": {
+    "m16": "d1",
+    "m5": "d2",
+    "m13": "d3",
+    "m12": "d4",
+    "m4": "d5",
+    "m7": "d6",
+    "m2": "d7",
+    "m14": "d8",
+    "m1": "d9",
+    "m3": "d10",
+    "m8": "d11",
+    "m15": "d12",
+    "m6": "d13",
+    "m10": "d14",
+    "m11": "d15",
+    "m9": "d16"
+  },
+  "mathematical_closure": false
+}

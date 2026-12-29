@@ -1,0 +1,12 @@
+read-only source: /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.scratch/round12-review/m14/certificate.json
+atoms/direction uniqueness and all four affine projection identities: PASS
+successive-binomial N and every projection cardinality: PASS
+N bits: 53840 M bits: 32227
+N^100 > M^167 and N^3 > M^5: PASS
+exact exponent margin 167/100 - 5/3 = 1/300
+duplicate-direction and reversed-polarity hostile controls: PASS
+power consequence: for R={0,1,2,4/3}, SD(R,beta) is false for every beta<=167/100
+proof: G^k has N^k lines and maximum projection M^k; (N^100/M^167)^k is unbounded
+scope: fixed roster only; no other-roster SD bound, no Sat(h), no growing-height outer caps
+scope: no genuine sampled chain, legal middle support, full-J weights, or full-premise adversary
+ROUND-12 M14 MATHEMATICAL SCOPE AUDIT PASS

@@ -1,0 +1,14 @@
+{
+  "bytes": 710234,
+  "changed_during_read": 0,
+  "code_execution": "NONE",
+  "files": 146,
+  "inventory": "member-artifact-inventory.json",
+  "m13_sources_status": "PASS",
+  "m14_certificate_link_status": "PASS",
+  "manifest_hash_failures": 0,
+  "manifests": 1,
+  "manifests_with_coverage_gaps": 1,
+  "status": "OBSERVED",
+  "supplied_checks": "supplied-manifest-checks.json"
+}

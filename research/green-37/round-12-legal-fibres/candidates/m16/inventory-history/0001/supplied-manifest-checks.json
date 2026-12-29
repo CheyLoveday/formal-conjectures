@@ -1,0 +1,285 @@
+{
+  "captured_utc": "2026-12-29T09:37:18Z",
+  "code_execution": "NONE",
+  "m13_source_hashes": {
+    "artifact": ".ultramath/smy8hzmhr/m13/source_hashes.json",
+    "code_execution": "NONE",
+    "entries": [
+      {
+        "actual_bytes": 23669,
+        "actual_sha256": "b377f4fc27d2a375cc39a17a09a5847b213f19841fd6cd4392dd1d93761a3f0c",
+        "expected": {
+          "bytes": 23669,
+          "sha256": "b377f4fc27d2a375cc39a17a09a5847b213f19841fd6cd4392dd1d93761a3f0c"
+        },
+        "path": "reproductions/davis-arithmetic-kakeya-strict/source/strict.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 4861,
+        "actual_sha256": "b60703b38943720750d48704b168896daba4e36048880a324e79e2256817ceb0",
+        "expected": {
+          "bytes": 4861,
+          "sha256": "b60703b38943720750d48704b168896daba4e36048880a324e79e2256817ceb0"
+        },
+        "path": "research/green-37/round-11-geometric-reconstruction/FRONTIER.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 3249,
+        "actual_sha256": "fcab397cd69369adccff22d5cfdc3d07ba628ee413b8bc0f692963252f916326",
+        "expected": {
+          "bytes": 3249,
+          "sha256": "fcab397cd69369adccff22d5cfdc3d07ba628ee413b8bc0f692963252f916326"
+        },
+        "path": "research/green-37/round-11-geometric-reconstruction/NEXT_ROUND.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 2993,
+        "actual_sha256": "e0231a2e2e3aa19cb1092f4cfeaa887339e7cb96634f8ca626840f2f75af9cea",
+        "expected": {
+          "bytes": 2993,
+          "sha256": "e0231a2e2e3aa19cb1092f4cfeaa887339e7cb96634f8ca626840f2f75af9cea"
+        },
+        "path": "research/green-37/round-11-geometric-reconstruction/README.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 7381,
+        "actual_sha256": "e30cd8243ab119e054def1562c76c1de32727d4097d1499278b157cbec1db447",
+        "expected": {
+          "bytes": 7381,
+          "sha256": "e30cd8243ab119e054def1562c76c1de32727d4097d1499278b157cbec1db447"
+        },
+        "path": "research/green-37/round-11-geometric-reconstruction/THEOREMS.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 3777,
+        "actual_sha256": "64820b1881a20bce5af12d59d685107f55c8f348c50cfe35494f946e83324d2e",
+        "expected": {
+          "bytes": 3777,
+          "sha256": "64820b1881a20bce5af12d59d685107f55c8f348c50cfe35494f946e83324d2e"
+        },
+        "path": "research/green-37/round-11-geometric-reconstruction/issues/01-lead-review-corrections/README.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 15175,
+        "actual_sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c",
+        "expected": {
+          "bytes": 15175,
+          "sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c"
+        },
+        "path": "research/green-37/round-12-legal-fibres/brief.md",
+        "status": "PASS"
+      },
+      {
+        "actual_bytes": 6525,
+        "actual_sha256": "c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd",
+        "expected": {
+          "bytes": 6525,
+          "sha256": "c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd"
+        },
+        "path": "research/green-37/round-12-legal-fibres/campaign/statement.md",
+        "status": "PASS"
+      }
+    ],
+    "failures": [],
+    "status": "PASS"
+  },
+  "m14_certificate_hash_link": {
+    "actual_sha256": "54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97",
+    "artifact": ".ultramath/smy8hzmhr/m14/certificate.json",
+    "bytes": 67919,
+    "code_execution": "NONE",
+    "expected_from": ".ultramath/smy8hzmhr/m14/certificate-verify.out",
+    "expected_sha256": "54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97",
+    "meaning": "HASH_LINK_ONLY_NOT_REPLAY_OR_MATHEMATICAL_ADMISSION",
+    "read_status": "OBSERVED_STABLE",
+    "status": "PASS"
+  },
+  "manifests": [
+    {
+      "code_execution": "NONE",
+      "coverage_status": "INCOMPLETE",
+      "entries": [
+        {
+          "actual": "c84eaccfffb2513fae47463f10d968ddb49b630829e88989c14fb5e86e8c4781",
+          "expected": "c84eaccfffb2513fae47463f10d968ddb49b630829e88989c14fb5e86e8c4781",
+          "path": "oracle.py",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "14b31bf956113596e27bd84e06ba564cf647d923bc02313d480458182ea92728",
+          "expected": "14b31bf956113596e27bd84e06ba564cf647d923bc02313d480458182ea92728",
+          "path": "controls.py",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "eb1eceea382ce1b521350a6d0c26037e194c2ee578f8a3f142e338a1b13cc06a",
+          "expected": "eb1eceea382ce1b521350a6d0c26037e194c2ee578f8a3f142e338a1b13cc06a",
+          "path": "independent_check.py",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "f67e18bec63c3d35d01761f5ee231c21cd040bee067e3c620d8f111aa54e83df",
+          "expected": "f67e18bec63c3d35d01761f5ee231c21cd040bee067e3c620d8f111aa54e83df",
+          "path": "kernel_replay.py",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "44624cf55addea14edfb0816c6b28550093f4999ef166b718cb9849468f5a034",
+          "expected": "44624cf55addea14edfb0816c6b28550093f4999ef166b718cb9849468f5a034",
+          "path": "verify_artifacts.py",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "8db2b65c3c6e91ac354a99936a6b116523bb482cea8514a0ff80fec7147a592d",
+          "expected": "8db2b65c3c6e91ac354a99936a6b116523bb482cea8514a0ff80fec7147a592d",
+          "path": "run_all.sh",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "325cdcbfde37cdc94678bb3615da33654ef6c10bd2eaccfd8d0780889c5ba2e7",
+          "expected": "325cdcbfde37cdc94678bb3615da33654ef6c10bd2eaccfd8d0780889c5ba2e7",
+          "path": "REPORT.md",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "a29d9efd51623e877b0eb0739bd0baff1627d114d43405eca39531abbb3ebc21",
+          "expected": "a29d9efd51623e877b0eb0739bd0baff1627d114d43405eca39531abbb3ebc21",
+          "path": "DEVELOPMENT.md",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "0a358cd25d64af06df779bc07e6cd0485e87770f54470ccdf10e20f87822ba0d",
+          "expected": "0a358cd25d64af06df779bc07e6cd0485e87770f54470ccdf10e20f87822ba0d",
+          "path": "oracle_six_line.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "path": "oracle_six_line.err",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "289cd02594219f175eef6bf15c2a2e87e51d4cdec91d134602666b38db14f220",
+          "expected": "289cd02594219f175eef6bf15c2a2e87e51d4cdec91d134602666b38db14f220",
+          "path": "controls.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "fb830e4a033f5cbea1ba6c5858191e09968ee5e2324a48e8102c954bcc2181cf",
+          "expected": "fb830e4a033f5cbea1ba6c5858191e09968ee5e2324a48e8102c954bcc2181cf",
+          "path": "controls.out",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "path": "controls.err",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "5af3a10939bc05418ac0cbe591010f505531a40bdc545900188be9a2d5518fe7",
+          "expected": "5af3a10939bc05418ac0cbe591010f505531a40bdc545900188be9a2d5518fe7",
+          "path": "independent_check.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "10a9bc50b0cbe49a28293a2d7c42638c9c6e71031e87f333a96b1d5f6f9f8f40",
+          "expected": "10a9bc50b0cbe49a28293a2d7c42638c9c6e71031e87f333a96b1d5f6f9f8f40",
+          "path": "independent_check.out",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "path": "independent_check.err",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "b1c20b4f583589d77ba203c6fa9e3a3ab75b9cd5bf14997b6d361fdd18db5756",
+          "expected": "b1c20b4f583589d77ba203c6fa9e3a3ab75b9cd5bf14997b6d361fdd18db5756",
+          "path": "kernel_replay.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "a406fbb3d6ac4101caa879a233542dfa5433b7d5dd263d182a78543a629ea620",
+          "expected": "a406fbb3d6ac4101caa879a233542dfa5433b7d5dd263d182a78543a629ea620",
+          "path": "kernel_replay.out",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "path": "kernel_replay.err",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "8c3407d69e2f8e65d98fc83f57c88909166f1cd3cf07adf682af00fbbfa4123f",
+          "expected": "8c3407d69e2f8e65d98fc83f57c88909166f1cd3cf07adf682af00fbbfa4123f",
+          "path": "source_hashes.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "8f14d97f7adac9a694c238e56ec6a8b71d05aa9d1f5af8edd03a060a7ab5cb3d",
+          "expected": "8f14d97f7adac9a694c238e56ec6a8b71d05aa9d1f5af8edd03a060a7ab5cb3d",
+          "path": "verification.json",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "a0c9666383e22e7b316c0a77d76e946fdd36939166957edda46a2ff338d8314c",
+          "expected": "a0c9666383e22e7b316c0a77d76e946fdd36939166957edda46a2ff338d8314c",
+          "path": "verify_artifacts.out",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        },
+        {
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "path": "verify_artifacts.err",
+          "read": "OBSERVED_STABLE",
+          "status": "PASS"
+        }
+      ],
+      "hash_failures": [],
+      "hash_status": "PASS",
+      "listed": 23,
+      "listed_but_absent": [],
+      "manifest": ".ultramath/smy8hzmhr/m13/SHA256SUMS",
+      "manifest_sha256": "efbeef3a6a7f0194c16ec8d12db5099c68ccf03667017461d196bcb1f1c76569",
+      "meaning": "SUPPLIED_BYTE_CUSTODY_ONLY_NOT_MATHEMATICAL_OR_CODE_APPROVAL",
+      "root": ".ultramath/smy8hzmhr/m13",
+      "unlisted_files": [
+        "sha256_check.out"
+      ]
+    }
+  ],
+  "mathematical_admission": "NONE",
+  "schema": "green37/m16-supplied-manifest-checks-v1"
+}

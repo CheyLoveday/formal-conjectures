@@ -1,0 +1,683 @@
+{
+  "K8_N34": {
+    "name": "K8_N34",
+    "N": 34,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "3": 30,
+      "-1": 29,
+      "1/2": 31,
+      "2/3": 34,
+      "3/2": 29,
+      "-1/2": 34
+    },
+    "max_collinearity": 8,
+    "interpolation_degree": 33,
+    "logN_logK": 1.6958209470834467,
+    "exceeds_5_over_3": true,
+    "exceeds_alpha": true,
+    "witnesses": {
+      "-25": [
+        61,
+        36,
+        11
+      ],
+      "-23": [
+        61,
+        38,
+        15
+      ],
+      "-22": [
+        55,
+        33,
+        11
+      ],
+      "-20": [
+        55,
+        35,
+        15
+      ],
+      "-17": [
+        61,
+        44,
+        27
+      ],
+      "-16": [
+        43,
+        27,
+        11
+      ],
+      "-15": [
+        61,
+        46,
+        31
+      ],
+      "-14": [
+        39,
+        25,
+        11
+      ],
+      "-12": [
+        39,
+        27,
+        15
+      ],
+      "-11": [
+        55,
+        44,
+        33
+      ],
+      "-10": [
+        35,
+        25,
+        15
+      ],
+      "-9": [
+        55,
+        46,
+        37
+      ],
+      "-8": [
+        43,
+        35,
+        27
+      ],
+      "-6": [
+        39,
+        33,
+        27
+      ],
+      "-5": [
+        43,
+        38,
+        33
+      ],
+      "-4": [
+        39,
+        35,
+        31
+      ],
+      "-3": [
+        39,
+        36,
+        33
+      ],
+      "-2": [
+        35,
+        33,
+        31
+      ],
+      "-1": [
+        39,
+        38,
+        37
+      ],
+      "1": [
+        35,
+        36,
+        37
+      ],
+      "2": [
+        23,
+        25,
+        27
+      ],
+      "3": [
+        43,
+        46,
+        49
+      ],
+      "4": [
+        23,
+        27,
+        31
+      ],
+      "5": [
+        39,
+        44,
+        49
+      ],
+      "6": [
+        21,
+        27,
+        33
+      ],
+      "7": [
+        39,
+        46,
+        53
+      ],
+      "8": [
+        17,
+        25,
+        33
+      ],
+      "9": [
+        35,
+        44,
+        53
+      ],
+      "10": [
+        17,
+        27,
+        37
+      ],
+      "13": [
+        23,
+        36,
+        49
+      ],
+      "14": [
+        21,
+        35,
+        49
+      ],
+      "15": [
+        23,
+        38,
+        53
+      ],
+      "16": [
+        17,
+        33,
+        49
+      ],
+      "18": [
+        17,
+        35,
+        53
+      ]
+    }
+  },
+  "K6_N20": {
+    "name": "K6_N20",
+    "N": 20,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "0": 6,
+      "1": 6,
+      "2": 6,
+      "3": 20,
+      "-1": 20,
+      "1/2": 16,
+      "2/3": 20,
+      "3/2": 16,
+      "-1/2": 20
+    },
+    "max_collinearity": 4,
+    "interpolation_degree": 19,
+    "logN_logK": 1.6719500161730103,
+    "exceeds_5_over_3": true,
+    "witnesses": {
+      "-13": [
+        28,
+        15,
+        2
+      ],
+      "-10": [
+        28,
+        18,
+        8
+      ],
+      "-9": [
+        20,
+        11,
+        2
+      ],
+      "-7": [
+        16,
+        9,
+        2
+      ],
+      "-6": [
+        28,
+        22,
+        16
+      ],
+      "-4": [
+        28,
+        24,
+        20
+      ],
+      "-3": [
+        14,
+        11,
+        8
+      ],
+      "-2": [
+        20,
+        18,
+        16
+      ],
+      "-1": [
+        10,
+        9,
+        8
+      ],
+      "1": [
+        14,
+        15,
+        16
+      ],
+      "2": [
+        16,
+        18,
+        20
+      ],
+      "4": [
+        20,
+        24,
+        28
+      ],
+      "5": [
+        10,
+        15,
+        20
+      ],
+      "6": [
+        16,
+        22,
+        28
+      ],
+      "7": [
+        2,
+        9,
+        16
+      ],
+      "9": [
+        2,
+        11,
+        20
+      ],
+      "10": [
+        14,
+        24,
+        34
+      ],
+      "12": [
+        10,
+        22,
+        34
+      ],
+      "13": [
+        2,
+        15,
+        28
+      ],
+      "16": [
+        2,
+        18,
+        34
+      ]
+    }
+  },
+  "m7_62_12": {
+    "name": "m7_62_12",
+    "N": 62,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "0": 12,
+      "1": 12,
+      "2": 12,
+      "3": 61,
+      "-1": 61,
+      "1/2": 58,
+      "2/3": 59,
+      "3/2": 59,
+      "-1/2": 52
+    },
+    "max_collinearity": 9,
+    "interpolation_degree": 61,
+    "logN_logK": 1.660881057804404
+  },
+  "quadratic_x2": {
+    "name": "quadratic_x2",
+    "N": 12,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "0": 6,
+      "1": 7,
+      "2": 8,
+      "3": 8,
+      "-1": 7,
+      "1/2": 12,
+      "2/3": 12,
+      "3/2": 12,
+      "-1/2": 12
+    },
+    "max_collinearity": 2,
+    "interpolation_degree": 2,
+    "N_over_K_at_t0": "2"
+  },
+  "rational_quadratic": {
+    "name": "rational_quadratic",
+    "N": 8,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "0": 8,
+      "1": 8,
+      "2": 8,
+      "-1": 8,
+      "1/2": 8,
+      "3": 8,
+      "-2": 8,
+      "1/3": 8,
+      "4/5": 8
+    },
+    "max_collinearity": 2,
+    "interpolation_degree": 7
+  },
+  "rational_reciprocal_sharp": {
+    "name": "rational_reciprocal_sharp",
+    "N": 12,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "1/60": 6,
+      "0": 12,
+      "1": 12,
+      "-1": 12,
+      "1/2": 11,
+      "2/3": 12,
+      "3": 12
+    },
+    "max_collinearity": 2,
+    "interpolation_degree": 11,
+    "curve_degree": 2,
+    "N_over_D": "6"
+  },
+  "affine_line": {
+    "name": "affine_line",
+    "N": 10,
+    "direction_unique": true,
+    "zero_direction_present": false,
+    "projections": {
+      "2": 1,
+      "0": 10,
+      "1": 10,
+      "3": 10
+    },
+    "max_collinearity": 10,
+    "interpolation_degree": 1
+  },
+  "incidence_checks": {
+    "K8_N34": {
+      "N": 34,
+      "K": 8,
+      "L": 3,
+      "incidences_I": 102,
+      "M_lines": 24,
+      "st_holds_C4_exact_integer": true,
+      "L_le_K2_over_N_ratio": "51/32"
+    },
+    "K6_N20": {
+      "N": 20,
+      "K": 6,
+      "L": 3,
+      "incidences_I": 60,
+      "M_lines": 18,
+      "st_holds_C4_exact_integer": true,
+      "L_le_K2_over_N_ratio": "5/3"
+    },
+    "m7_62_12": {
+      "N": 62,
+      "K": 12,
+      "L": 3,
+      "incidences_I": 186,
+      "M_lines": 36,
+      "st_holds_C4_exact_integer": true,
+      "L_le_K2_over_N_ratio": "31/24"
+    }
+  },
+  "grid_drop_uniqueness": {
+    "m": 6,
+    "N_points": 36,
+    "L_slopes": 23,
+    "K_max": 30,
+    "I": 828,
+    "M_lines": 496,
+    "st_holds_C4_exact_integer": true,
+    "K2_over_N": "25"
+  },
+  "minimal_curve_degrees": {
+    "K8_N34": {
+      "minimal_degree_found": 6,
+      "num_terms_certificate": 25,
+      "row_checks": [
+        [
+          1,
+          3,
+          "full_rank_mod_1000003"
+        ],
+        [
+          2,
+          6,
+          "full_rank_mod_1000003"
+        ],
+        [
+          3,
+          10,
+          "full_rank_mod_1000003"
+        ],
+        [
+          4,
+          15,
+          "full_rank_mod_1000003"
+        ],
+        [
+          5,
+          21,
+          "full_rank_mod_1000003"
+        ],
+        [
+          6,
+          28,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 34,
+      "K_used": 8,
+      "N_over_K": "17/4",
+      "bound_holds_when_two_slopes_capped": true
+    },
+    "K6_N20": {
+      "minimal_degree_found": 5,
+      "num_terms_certificate": 20,
+      "row_checks": [
+        [
+          1,
+          3,
+          "full_rank_mod_1000003"
+        ],
+        [
+          2,
+          6,
+          "full_rank_mod_1000003"
+        ],
+        [
+          3,
+          10,
+          "full_rank_mod_1000003"
+        ],
+        [
+          4,
+          15,
+          "full_rank_mod_1000003"
+        ],
+        [
+          5,
+          21,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 20,
+      "K_used": 6,
+      "N_over_K": "10/3",
+      "bound_holds_when_two_slopes_capped": true
+    },
+    "m7_62_12": {
+      "minimal_degree_found": 10,
+      "num_terms_certificate": 63,
+      "row_checks": [
+        [
+          1,
+          3,
+          "full_rank_mod_1000003"
+        ],
+        [
+          2,
+          6,
+          "full_rank_mod_1000003"
+        ],
+        [
+          3,
+          10,
+          "full_rank_mod_1000003"
+        ],
+        [
+          4,
+          15,
+          "full_rank_mod_1000003"
+        ],
+        [
+          5,
+          21,
+          "full_rank_mod_1000003"
+        ],
+        [
+          6,
+          28,
+          "full_rank_mod_1000003"
+        ],
+        [
+          7,
+          36,
+          "full_rank_mod_1000003"
+        ],
+        [
+          8,
+          45,
+          "full_rank_mod_1000003"
+        ],
+        [
+          9,
+          55,
+          "full_rank_mod_1000003"
+        ],
+        [
+          10,
+          66,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 62,
+      "K_used": 12,
+      "N_over_K": "31/6",
+      "bound_holds_when_two_slopes_capped": true
+    },
+    "quadratic_x2": {
+      "minimal_degree_found": 2,
+      "num_terms_certificate": 2,
+      "row_checks": [
+        [
+          1,
+          3,
+          "full_rank_mod_1000003"
+        ],
+        [
+          2,
+          6,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 12,
+      "K_used": 6,
+      "N_over_K": "2",
+      "bound_holds_when_two_slopes_capped": true
+    },
+    "rational_reciprocal_sharp": {
+      "minimal_degree_found": 2,
+      "num_terms_certificate": 2,
+      "row_checks": [
+        [
+          1,
+          3,
+          "full_rank_mod_1000003"
+        ],
+        [
+          2,
+          6,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 12,
+      "K_used": 6,
+      "N_over_K": "2",
+      "bound_holds_when_two_slopes_capped": true
+    },
+    "affine_line": {
+      "minimal_degree_found": 1,
+      "num_terms_certificate": 3,
+      "row_checks": [
+        [
+          1,
+          3,
+          "polynomial_exists"
+        ]
+      ],
+      "N": 10,
+      "K_used": 1,
+      "N_over_K": "10",
+      "bound_holds_when_two_slopes_capped": true
+    }
+  },
+  "sheared_grid_m6_d13": {
+    "L4_K3_E8": {
+      "N": 16,
+      "m_slopes": 4,
+      "M_cap": 10,
+      "max_projection": 10,
+      "projection_sizes": [
+        4,
+        7,
+        10,
+        10
+      ],
+      "N_directions_distinct": true,
+      "M2_over_N": "25/4",
+      "mN_over_M2": "16/25"
+    },
+    "L8_K4_E13": {
+      "N": 64,
+      "m_slopes": 6,
+      "M_cap": 29,
+      "max_projection": 29,
+      "projection_sizes": [
+        8,
+        15,
+        22,
+        29,
+        22,
+        29
+      ],
+      "N_directions_distinct": true,
+      "M2_over_N": "841/64",
+      "mN_over_M2": "384/841"
+    }
+  },
+  "hostile_search_interpolation": {
+    "domain": "N in {2,3,4}, directions {-3..3}, intercepts {-2..2}, slopes {0,1,2,-1,1/2}",
+    "graphs_checked": 26775,
+    "degree_lower_bound_violations": 0,
+    "affine_two_slope_cap_violations": 0,
+    "st_C4_violations": 0
+  }
+}

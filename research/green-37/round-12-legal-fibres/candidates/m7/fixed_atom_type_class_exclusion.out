@@ -1,0 +1,6 @@
+m14 atoms: 16 collision slopes: 17
+collision slopes: 0, 2/3, 4/5, 8/9, 1, 12/11, 8/7, 6/5, 16/13, 4/3, 10/7, 16/11, 3/2, 8/5, 12/7, 2, 4
+good slopes: 3, -1, 1/2
+60-word exact projections: [60, 60, 60] negative control: 5
+bounded-exception finite good-roster controls: PASS
+FIXED-ATOM P1 EXCLUSION CONTROLS PASS

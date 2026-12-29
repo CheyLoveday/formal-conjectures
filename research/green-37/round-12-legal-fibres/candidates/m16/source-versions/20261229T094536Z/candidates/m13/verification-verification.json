@@ -1,0 +1,33 @@
+{
+  "Sat_h_realization": "not claimed",
+  "complete_finite_domains": {
+    "diagonal_outputs_checked": 62,
+    "diagonal_walks_checked": 71,
+    "kernel_replay_cases": 5,
+    "kernel_replay_walks": 2560,
+    "nine_line_walks": 32,
+    "polarity_walks": 211,
+    "rational_pair_slope_comparisons": 88620,
+    "rational_roster_slopes": 4,
+    "rational_walk_pairs": 22155,
+    "six_line_walks": 14,
+    "vector_walks": 11
+  },
+  "frozen_statement_sha256": "c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd",
+  "independent_referee_review": "not claimed",
+  "mathematical_admission": "not claimed",
+  "python": "3.12.14",
+  "status": "ALL FINITE ARTIFACT CHECKS PASSED",
+  "sympy": "1.14.0",
+  "tampered_certificates_rejected": [
+    "max_product",
+    "collision",
+    "entropy",
+    "middle_support"
+  ],
+  "uniform_asymptotic_result": "not claimed",
+  "valid_scaled_alternatives_accepted": [
+    "six_line",
+    "polarity_25_lines"
+  ]
+}

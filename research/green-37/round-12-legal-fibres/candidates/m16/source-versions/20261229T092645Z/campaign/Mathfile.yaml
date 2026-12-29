@@ -1,0 +1,54 @@
+schema: snakemath/campaign-v2
+campaign: green37-legal-fibres-r12
+claims:
+- lane: main
+  claim: green37/legal-fibre-geometric-closure
+  revision: c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 86400
+  total_seconds: 86400
+members:
+  statement.md:
+    bytes: 6525
+    sha256: c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd
+  research-notes.md:
+    bytes: 2987
+    sha256: 052f6e6af94d3ff8abdf5f8f2404db971b149198ffa7b66556fab24e93dd29cb
+  dependency-map.json:
+    bytes: 1852
+    sha256: 25353d8997865bc676d6d9a4bd55f3eab9700d43c52187337fe61a159a886459
+research:
+  source:
+    owner: project-controlled-green37
+    commit: c00bc02fe8c6352f38b527e4e6b9ca8bae021820
+    path: research/green-37/round-12-legal-fibres/campaign/statement.md
+    member: statement.md
+    sha256: c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd
+  allocation:
+    id: green37-legal-fibres-r12
+    authority_sha256: 77f4ef395db25060eb816c2446e21248fe970c9d4585deea87654c510a1fee24
+  cards:
+  - id: legal-fibre-geometric-closure
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: direction-unique rational graph and genuine sampled three-line legal chain
+    preservation: all Sat(h) premises, moving rational heights/q, every recovery, legal middle support, full-J weights and genuine posterior
+    method: Prove a new legal-fibre, quantitative pencil, high-defect or finite-slope inequality; independently test full-premise adversaries and all load-bearing reviews.
+    inputs:
+    - c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd
+    - 052f6e6af94d3ff8abdf5f8f2404db971b149198ffa7b66556fab24e93dd29cb
+    - 25353d8997865bc676d6d9a4bd55f3eab9700d43c52187337fe61a159a886459
+    conclusions:
+    - main
+    adverse: Entropy-only repackaging, finite trends, capped models, failed-saturation graphs, wrong collision polarity and excluded algebraic/product families are not closure.
+    stop: Stop after 86400 seconds or after checked closure and independent referee review.
+    reentry: Do not duplicate an active attempt; reconcile the actual roster before any continuation.
+    return_contract: One bankable geometric outcome on the exact source, or a precise new nonredundant geometric obligation with failed-premise and countermodel coverage.
+    seconds: 86400
+    parent: null

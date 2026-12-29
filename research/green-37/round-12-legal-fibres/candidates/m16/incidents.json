@@ -1,0 +1,164 @@
+{
+  "schema": "green37/m16-incident-register-v1",
+  "swarm": "smy8hzmhr",
+  "member": "m16",
+  "direction": "d1",
+  "authority": "CUSTODY_ONLY_NO_MATHEMATICAL_ADMISSION",
+  "permission_denials_observed": [],
+  "incidents": [
+    {
+      "id": "I01",
+      "type": "COMMAND_FAILURE",
+      "command_sequence": 2,
+      "exit_code": 1,
+      "summary": "Eleven relative source paths were unresolved because the shell starts in m16.",
+      "preserved": ["commands.jsonl", "logs/0002-sha256-cwd-failure.combined", "logs/0003-sha256-corrected.combined"]
+    },
+    {
+      "id": "I02",
+      "type": "COMMAND_FAILURE",
+      "command_sequence": 7,
+      "exit_code": 1,
+      "summary": "The second rg found no definition in adapter.py; the first rg had returned output. No mathematical inference was drawn."
+    },
+    {
+      "id": "I03",
+      "type": "COMMAND_FAILURE",
+      "command_sequence": 8,
+      "exit_code": 1,
+      "summary": "System python3 could not import snakemath. The existing project venv was located; nothing was installed.",
+      "preserved": ["logs/0008-python-import-failure.combined"]
+    },
+    {
+      "id": "I04",
+      "type": "CHECK_FAILURE_THEN_REPAIR",
+      "command_sequence": 12,
+      "exit_code": 1,
+      "summary": "The first integrated monitor check failed after live launch-file drift and because the draft wrongly required a top-level plan attempt.",
+      "preserved": ["initial-check.out", "initial-check.err", "second-check.out", "second-check.err"]
+    },
+    {
+      "id": "I05",
+      "type": "SOURCE_VERSION_DRIFT",
+      "summary": "Round-12 launch records changed from the initial one-event/requested-roster observation to a two-event/actual-roster observation.",
+      "initial": {
+        "events.jsonl": "d184b903aea6562397248cdc6cb5b6ab4f7c164863b5581af0ac2d420bc238c5",
+        "head.json": "9552b1154d0e2c18fd55690e4f8c18802ced03ca9d1292dbdd699ab5511c9ae2",
+        "roster-v2.json": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f"
+      },
+      "current_at_2026_12_29T09_26_45Z": {
+        "events.jsonl": "a3775d39c0b0774ca94f442b49dfc58a140ffff1adf679f8e48156f7ee0a1f30",
+        "head.json": "e94244e384d4a2ec4f0cd61871b5d424df8421563728b7faa675e3eb19b97d2a",
+        "roster-v2.json": "5316d404ee83fd17b1a024494b1576492c202276d0c4a48211bb28f7fa4680d2"
+      },
+      "preserved": ["source-versions/initial-observed", "source-versions/20261229T092645Z"]
+    },
+    {
+      "id": "I06",
+      "type": "MANUAL_TRANSCRIPTION_FAILURE",
+      "command_sequence": 18,
+      "exit_code": 2,
+      "summary": "The manually copied board snapshot omitted the board closing brace before you. The first chronology build rejected it at byte 9800 and wrote no chronology.",
+      "malformed_reconstructed_sha256": "bc3cec9791d56d5b4ae24a1645b7ba463f5068f26341294be91efbbaf00f2d2f",
+      "repaired_retained_sha256": "037ac66b31876d896bf734576f3bbbe06223b68640a8d22eb70e25dff6bd926d",
+      "preserved": ["roster-build.err", "board-snapshots/0004-20261229T092816Z.malformed-first.json", "board-snapshots/0004-20261229T092816Z.json", "roster-build-second.out"]
+    },
+    {
+      "id": "I07",
+      "type": "CUSTODY_LABEL_CORRECTION",
+      "summary": "Chronology sequences 1 and 4 were initially labelled RAW even though the files were manually constructed/transcribed; sequence 4 was also brace-repaired. They are not host-byte proof. Sequences 2 and 3 are normalized reconstructions. Sequence 5 is a documented delta derivative. Append-only chronology bytes were not rewritten.",
+      "preserved": ["roster-chronology.jsonl", "board-snapshots/0005-20261229T093445Z.derivation.json"]
+    },
+    {
+      "id": "I08",
+      "type": "COMMAND_HISTORY_DRAFT_DEFECT",
+      "command_sequences": [27, 28, 29, 30],
+      "summary": "Diagnostics exposed unwanted backslashes in the first command-history draft. That draft was removed through a compiled temporary file and atomic rename; it never built commands.jsonl. The reviewed command_history.py built the 30-record initial log.",
+      "preserved": ["command-log-compile.out", "command-log-compile.err", "command_history.py", "command_log.py", "commands.jsonl"]
+    },
+    {
+      "id": "I09",
+      "type": "READ_SIZE_LIMIT",
+      "summary": "fs_read could not return m14/certificate.json whole because the tool result would exceed its model-read limit. No truncated content was accepted. Streaming custody later hashed all 67919 bytes.",
+      "actual_sha256": "54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97",
+      "preserved": ["member-artifact-inventory.json", "supplied-manifest-checks.json"]
+    },
+    {
+      "id": "I10",
+      "type": "SUPPLIED_MANIFEST_DRIFT",
+      "summary": "m13 SHA256SUMS changed between reads. The earlier 19-line observation was manually reconstructed; the current direct copy has 23 entries. Current listed hashes pass and only sha256_check.out is unlisted at the recorded inventory time.",
+      "initial_reconstructed_sha256": "1f1bf159b4351642de1dc9a0195cb16c309acc07a618438009a6894f50475f77",
+      "current_copy_sha256": "efbeef3a6a7f0194c16ec8d12db5099c68ccf03667017461d196bcb1f1c76569",
+      "preserved": ["supplied-versions", "supplied-manifest-checks.json"]
+    },
+    {
+      "id": "I11",
+      "type": "EARLY_OUTPUT_RETENTION_LIMIT",
+      "summary": "The command-log check at sequence 31 reported 16 early records with output_capture=NOT_RETAINED. Later wrapper records have complete separate stdout/stderr. Missing early payloads are not reconstructed or claimed.",
+      "preserved": ["commands.jsonl", "logs/0031-command-log-check.stdout", "logs/0031-command-log-check.stderr"]
+    },
+    {
+      "id": "I12",
+      "type": "SNAPSHOT_CHECK_FAILURE",
+      "command_sequence": 43,
+      "exit_code": 1,
+      "summary": "The first snapshot wrote its reports but returned FAIL because current role assignments had mutable direction/status fields while the monitor incorrectly required whole-object equality with launch-time actual limits.",
+      "preserved": ["failed-snapshots/seq43/check-results.json", "failed-snapshots/seq43/source-snapshot.json", "logs/0043-monitor-snapshot-1.stdout", "logs/0043-monitor-snapshot-1.stderr", "logs/0045-monitor-check-direction-gate.stdout"]
+    },
+    {
+      "id": "I13",
+      "type": "DIRECTION_GATE_VERSION_DRIFT",
+      "summary": "At 09:39:35Z the current roster had all 16 directions, m14/d8 and m15/d12 stopped with scoped accepted=true, while launch-time actual limits retained null directions and RUNNING status. Direction-gate reported 16 registered, zero pending and mathematical_closure=false. The monitor now compares invariant identity fields and labels acceptance as lead-supplied.",
+      "roster_v2_sha256": "8855dfe703e4eb67eac515b6a66f5af8d00214b627b72dbf3e58de706d0f4d01",
+      "role_assignments_sha256": "3645ce1ec8ea671a1ecec27b48c16522e7278f76b7131488135c30c17e12f93b",
+      "direction_gate_sha256": "cdb76dfd80f0d3170d684d049d09d9498ea16f81fb651976f19634600f810bba",
+      "preserved": ["source-versions/20261229T093935Z", "board-snapshots/0006-20261229T094028Z.derivation.json", "roster-reconciliation.json"]
+    },
+    {
+      "id": "I14",
+      "type": "LIVE_INVENTORY_AND_SUPPLIED_VERSION_UPDATE",
+      "command_sequence": 55,
+      "summary": "The second live inventory preserved the first reports as inventory-history/0001, hashed 283 files totaling 1642238 bytes with zero mid-read changes and zero supplied-hash failures, and observed another m13 manifest version. All 23 currently listed hashes pass; only sha256_check.out is unlisted at 09:42:20Z.",
+      "second_direct_m13_manifest_sha256": "6664b1af5a50f51105f3ca4ef6d7f981fbf73e499f99afebd0891ee1e8e83ed3",
+      "preserved": ["inventory-history/0001", "member-artifact-inventory.json", "supplied-manifest-checks.json", "supplied-versions/m13-SHA256SUMS.20261229T094220Z", "supplied-versions/m13-SHA256SUMS.20261229T093718Z"]
+    },
+    {
+      "id": "I15",
+      "type": "APPEND_ONLY_SOURCE_SNAPSHOT_PRESERVATION",
+      "command_sequence": 58,
+      "summary": "The third source snapshot passed all eight gates with 534 readable UTF-8 source files and preserved the earlier 492-file sequence-52 reports as snapshot-history/0001 before replacement. The sequence-43 failure remains separately preserved in failed-snapshots/seq43.",
+      "preserved": ["snapshot-history/0001", "check-results.json", "source-snapshot.json", "source-manifest.sha256", "failed-snapshots/seq43"]
+    },
+    {
+      "id": "I16",
+      "type": "FINAL_BOARD_AND_DIRECTION_GATE_OBSERVATION",
+      "summary": "Board sequence 7 at 09:45:02Z added m13/d3 succeeded and d13 findings=2. The current direction-gate file reports scoped accepted members m13, m14 and m15, 16 registered, zero pending and mathematical_closure=false. These are board/lead observations, not monitor acceptance.",
+      "board_derivative_sha256": "bce5c50e1d211e6a1e185bcef6ff7d8eebe30d4d3e5715c2615df78932b8f3c5",
+      "direction_gate_sha256": "6d679c87fc65bfd91f3b585197d2e246806b85e33abe0d25b3fea26f61f23076",
+      "roster_v2_sha256": "6ab696dbe708bfc970b47aefe60e1d8cad334d7fa5f090d97f9dc30039a9f884",
+      "preserved": ["board-snapshots/0007-20261229T094502Z.derivation.json", "source-versions/20261229T094536Z", "roster-reconciliation.json"]
+    },
+    {
+      "id": "I17",
+      "type": "FINAL_LIVE_INVENTORY",
+      "command_sequence": 65,
+      "summary": "The final live inventory at 09:45:22Z preserved the prior reports as inventory-history/0002 and hashed 325 files totaling 2169165 bytes with zero mid-read changes and zero supplied-hash failures. All eight m13 source links and the m14 certificate hash link pass; 23 m13 manifest entries pass and only sha256_check.out is unlisted.",
+      "preserved": ["inventory-history/0002", "member-artifact-inventory.json", "supplied-manifest-checks.json"]
+    },
+    {
+      "id": "I18",
+      "type": "VALIDATOR_SCOPE_FAILURE_THEN_REPAIR",
+      "command_sequence": 67,
+      "exit_code": 1,
+      "summary": "Artifact validation incorrectly applied integer-only SnakeMath wire decoding to preserved lead-candidate JSON containing ordinary finite floats. The failed report was preserved at sequence 68. Generic duplicate-free JSON parsing is now separate from strict wire chronology checks, and numeric precision remains unassessed.",
+      "failed_report_sha256": "e92103ef9d4b6b47c78a930c7542d1894bb71875a8f9ec53488d3ffc79cb6e9a",
+      "preserved": ["failed-validation/seq67.json", "logs/0067-artifact-validation-final-logged.stdout", "logs/0068-preserve-validation-failure-67.stdout"]
+    }
+  ],
+  "reported_not_replayed": [
+    "Board findings and verdicts are untrusted reported evidence unless independently recomputed by m16.",
+    "m13, m14 and m15 board states succeeded and their scoped lead verdicts are recorded as board observations, not monitor admission.",
+    "m15 review_m14.initial-failure.err/out are inventoried as preserved reported failure bytes; m16 did not execute the review.",
+    "No other-member code was executed by the member inventory or supplied-manifest checks."
+  ]
+}

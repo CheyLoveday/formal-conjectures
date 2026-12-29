@@ -1,0 +1,12 @@
+utc=2026-12-29T09:23:51Z
+root=/workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo
+head=c00bc02fe8c6352f38b527e4e6b9ca8bae021820
+status:
+?? research/green-37/round-12-legal-fibres/
+round12 hashes:
+c746a3f2526cf5788ea507f72aff9d48332c55e6b0e847b376dfd2534a95545f  research/green-37/round-12-legal-fibres/launch-request.json
+54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f  research/green-37/round-12-legal-fibres/launch-requested.json
+e547173af5208627adfb5a90186d4064490f8855d7c5b0d38011efdbd99ef935  research/green-37/round-12-legal-fibres/plan.json
+54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f  research/green-37/round-12-legal-fibres/roster-v2.json
+9552b1154d0e2c18fd55690e4f8c18802ced03ca9d1292dbdd699ab5511c9ae2  research/green-37/round-12-legal-fibres/head.json
+3a699e2a547cf867fe26b4b61658a2a89eafb21592d3ce8e7003320fb6d853d5  research/green-37/round-12-legal-fibres/campaign/Mathfile.yaml

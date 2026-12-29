@@ -1,0 +1,584 @@
+{
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "checks": [
+    {
+      "detail": [
+        {
+          "actual_sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c",
+          "bytes": 15175,
+          "expected_sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c",
+          "path": "brief.md",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "25353d8997865bc676d6d9a4bd55f3eab9700d43c52187337fe61a159a886459",
+          "bytes": 1852,
+          "expected_sha256": "25353d8997865bc676d6d9a4bd55f3eab9700d43c52187337fe61a159a886459",
+          "path": "campaign/dependency-map.json",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "052f6e6af94d3ff8abdf5f8f2404db971b149198ffa7b66556fab24e93dd29cb",
+          "bytes": 2987,
+          "expected_sha256": "052f6e6af94d3ff8abdf5f8f2404db971b149198ffa7b66556fab24e93dd29cb",
+          "path": "campaign/research-notes.md",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd",
+          "bytes": 6525,
+          "expected_sha256": "c2a2e81ee6ad26de5c3a14a4a88d737f15f55b45c437f1835b4838239dd600cd",
+          "path": "campaign/statement.md",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "c746a3f2526cf5788ea507f72aff9d48332c55e6b0e847b376dfd2534a95545f",
+          "bytes": 796,
+          "expected_sha256": "c746a3f2526cf5788ea507f72aff9d48332c55e6b0e847b376dfd2534a95545f",
+          "path": "launch-request.json",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f",
+          "bytes": 402,
+          "expected_sha256": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f",
+          "path": "launch-requested.json",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "e547173af5208627adfb5a90186d4064490f8855d7c5b0d38011efdbd99ef935",
+          "bytes": 2301,
+          "expected_sha256": "e547173af5208627adfb5a90186d4064490f8855d7c5b0d38011efdbd99ef935",
+          "path": "plan.json",
+          "status": "PASS"
+        },
+        {
+          "actual_sha256": "63785adc6501a54f45623da6820514db327487846d995b93d0ffaca91f53347c",
+          "bytes": 2829,
+          "expected_sha256": "63785adc6501a54f45623da6820514db327487846d995b93d0ffaca91f53347c",
+          "path": "schedule-v1.json",
+          "status": "PASS"
+        }
+      ],
+      "name": "round12_expected_hashes",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "files": [
+          {
+            "actual_sha256": "d184b903aea6562397248cdc6cb5b6ab4f7c164863b5581af0ac2d420bc238c5",
+            "bytes": 711,
+            "expected_sha256": "d184b903aea6562397248cdc6cb5b6ab4f7c164863b5581af0ac2d420bc238c5",
+            "path": "source-versions/initial-observed/events.jsonl",
+            "status": "PASS"
+          },
+          {
+            "actual_sha256": "9552b1154d0e2c18fd55690e4f8c18802ced03ca9d1292dbdd699ab5511c9ae2",
+            "bytes": 219,
+            "expected_sha256": "9552b1154d0e2c18fd55690e4f8c18802ced03ca9d1292dbdd699ab5511c9ae2",
+            "path": "source-versions/initial-observed/head.json",
+            "status": "PASS"
+          },
+          {
+            "actual_sha256": "e547173af5208627adfb5a90186d4064490f8855d7c5b0d38011efdbd99ef935",
+            "bytes": 2301,
+            "expected_sha256": "e547173af5208627adfb5a90186d4064490f8855d7c5b0d38011efdbd99ef935",
+            "path": "source-versions/initial-observed/plan.json",
+            "status": "PASS"
+          },
+          {
+            "actual_sha256": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f",
+            "bytes": 402,
+            "expected_sha256": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f",
+            "path": "source-versions/initial-observed/roster-v2.json",
+            "status": "PASS"
+          }
+        ],
+        "initial_event_count": 1,
+        "reconstruction_hashes": "PASS"
+      },
+      "name": "round12_initial_version_custody",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "event_count": 2,
+        "launch_hash_links": "PASS",
+        "launch_semantics": "NOT_ASSESSED",
+        "log_sha256": "a3775d39c0b0774ca94f442b49dfc58a140ffff1adf679f8e48156f7ee0a1f30",
+        "terminal_event_hash": "9b960d7db95ab0ca420cebe9b77830ec266d86bfc68355027263ab7db57f76eb"
+      },
+      "name": "round12_gate_hash_chain",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "actual_host_limits": "SEE_ACTUAL_ROSTER_CHECK",
+        "actual_limits_file": "PRESENT",
+        "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+        "cross_links": "PASS",
+        "live_direction_registration": "NOT_ASSESSED_HERE",
+        "requested_limits": {
+          "member_steps": 500,
+          "members": 16,
+          "minutes": 1440,
+          "model": "team"
+        },
+        "requested_team": {
+          "deepseek/deepseek-v4.1-flash": 5,
+          "mistralai/mistral-5-flash": 4,
+          "moonshotai/kimi-k3.1-pro": 2,
+          "z-ai/glm-5.4": 5
+        }
+      },
+      "name": "round12_cross_links",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "acceptance_assessment": "LEAD_SUPPLIED_NOT_MONITOR_ADMISSION",
+        "accepted_members_in_current_file": [
+          "m13",
+          "m14",
+          "m15"
+        ],
+        "actual_limits": {
+          "budget": 16000,
+          "member_steps": 500,
+          "members": 16,
+          "minutes": 1440,
+          "model": "team",
+          "reasoning_effort": "max",
+          "swarm": "smy8hzmhr"
+        },
+        "availability": "PRESENT",
+        "direction_gate_in_files": "REGISTERED_IN_CURRENT_FILE",
+        "direction_gate_observation": {
+          "accepted_members_reported": [
+            "m13",
+            "m14",
+            "m15"
+          ],
+          "assessment": "LEAD_SUPPLIED_FIELDS_NOT_MONITOR_ADMISSION",
+          "availability": "PRESENT",
+          "context_link": "PASS",
+          "mathematical_closure_reported": false,
+          "pending_directions": 0,
+          "registered_directions": 16
+        },
+        "launch_file_direction_gate": "PENDING_REGISTRATION_IN_LAUNCH_FILE",
+        "launch_file_members_detail": [
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m1",
+            "direction": null,
+            "logical_role": "full-J minimum-bin legal-fibre count",
+            "member": "m1",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m2",
+            "direction": null,
+            "logical_role": "quantitative near-kernel/pencil stability",
+            "member": "m2",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m3",
+            "direction": null,
+            "logical_role": "middle-degree-bin regularity",
+            "member": "m3",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m4",
+            "direction": null,
+            "logical_role": "nonlinear rational base maps beyond excluded classes",
+            "member": "m4",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m5",
+            "direction": null,
+            "logical_role": "constructive finite-roster SD proof",
+            "member": "m5",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m6",
+            "direction": null,
+            "logical_role": "high-defect global incidence geometry",
+            "member": "m6",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m7",
+            "direction": null,
+            "logical_role": "full-premise adversary/global falsification",
+            "member": "m7",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m8",
+            "direction": null,
+            "logical_role": "lane-A legal transversal lead",
+            "member": "m8",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m9",
+            "direction": null,
+            "logical_role": "simultaneous rational cross-height projections",
+            "member": "m9",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m10",
+            "direction": null,
+            "logical_role": "old-cap/fresh-global-q stability",
+            "member": "m10",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m11",
+            "direction": null,
+            "logical_role": "legal extremal modification and second-cut transfer",
+            "member": "m11",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m12",
+            "direction": null,
+            "logical_role": "second-projection/reverse-exponent transfer",
+            "member": "m12",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m13",
+            "direction": null,
+            "logical_role": "exact full-J computational oracle and hostile controls",
+            "member": "m13",
+            "model": "mistralai/mistral-5-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m14",
+            "direction": null,
+            "logical_role": "independent SD obstruction and four-slope adverse search",
+            "member": "m14",
+            "model": "mistralai/mistral-5-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m15",
+            "direction": null,
+            "logical_role": "independent shadow derivation then review",
+            "member": "m15",
+            "model": "mistralai/mistral-5-flash",
+            "status": "RUNNING"
+          },
+          {
+            "artifact_root": ".ultramath/smy8hzmhr/m16",
+            "direction": null,
+            "logical_role": "deterministic custody/replay monitor",
+            "member": "m16",
+            "model": "mistralai/mistral-5-flash",
+            "status": "RUNNING"
+          }
+        ],
+        "limits_match": "PASS",
+        "linked_actual_roster_events": 1,
+        "live_board_reconciliation": "NOT_ASSESSED_HERE",
+        "members_detail": [
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m1",
+            "direction": "d9",
+            "direction_state": "active",
+            "logical_role": "full-J minimum-bin legal-fibre count",
+            "member": "m1",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m2",
+            "direction": "d7",
+            "direction_state": "active",
+            "logical_role": "quantitative near-kernel/pencil stability",
+            "member": "m2",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m3",
+            "direction": "d10",
+            "direction_state": "active",
+            "logical_role": "middle-degree-bin regularity",
+            "member": "m3",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m4",
+            "direction": "d5",
+            "direction_state": "active",
+            "logical_role": "nonlinear rational base maps beyond excluded classes",
+            "member": "m4",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m5",
+            "direction": "d2",
+            "direction_state": "active",
+            "logical_role": "constructive finite-roster SD proof",
+            "member": "m5",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m6",
+            "direction": "d13",
+            "direction_state": "active",
+            "logical_role": "high-defect global incidence geometry",
+            "member": "m6",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m7",
+            "direction": "d6",
+            "direction_state": "active",
+            "logical_role": "full-premise adversary/global falsification",
+            "member": "m7",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m8",
+            "direction": "d11",
+            "direction_state": "active",
+            "logical_role": "lane-A legal transversal lead",
+            "member": "m8",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m9",
+            "direction": "d16",
+            "direction_state": "active",
+            "logical_role": "simultaneous rational cross-height projections",
+            "member": "m9",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m10",
+            "direction": "d14",
+            "direction_state": "active",
+            "logical_role": "old-cap/fresh-global-q stability",
+            "member": "m10",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m11",
+            "direction": "d15",
+            "direction_state": "active",
+            "logical_role": "legal extremal modification and second-cut transfer",
+            "member": "m11",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m12",
+            "direction": "d4",
+            "direction_state": "active",
+            "logical_role": "second-projection/reverse-exponent transfer",
+            "member": "m12",
+            "model": "z-ai/glm-5.4",
+            "status": "RUNNING"
+          },
+          {
+            "accepted": true,
+            "artifact_root": ".ultramath/smy8hzmhr/m13",
+            "direction": "d3",
+            "direction_state": "succeeded",
+            "logical_role": "exact full-J computational oracle and hostile controls",
+            "member": "m13",
+            "model": "mistralai/mistral-5-flash",
+            "status": "STOPPED"
+          },
+          {
+            "accepted": true,
+            "artifact_root": ".ultramath/smy8hzmhr/m14",
+            "direction": "d8",
+            "direction_state": "succeeded",
+            "logical_role": "independent SD obstruction and four-slope adverse search",
+            "member": "m14",
+            "model": "mistralai/mistral-5-flash",
+            "status": "STOPPED"
+          },
+          {
+            "accepted": true,
+            "artifact_root": ".ultramath/smy8hzmhr/m15",
+            "direction": "d12",
+            "direction_state": "succeeded",
+            "logical_role": "independent shadow derivation then review",
+            "member": "m15",
+            "model": "mistralai/mistral-5-flash",
+            "status": "STOPPED"
+          },
+          {
+            "accepted": false,
+            "artifact_root": ".ultramath/smy8hzmhr/m16",
+            "direction": "d1",
+            "direction_state": "active",
+            "logical_role": "deterministic custody/replay monitor",
+            "member": "m16",
+            "model": "mistralai/mistral-5-flash",
+            "status": "RUNNING"
+          }
+        ],
+        "model_counts": {
+          "deepseek/deepseek-v4.1-flash": 5,
+          "mistralai/mistral-5-flash": 4,
+          "moonshotai/kimi-k3.1-pro": 2,
+          "z-ai/glm-5.4": 5
+        },
+        "normalization": "NOT_PERFORMED",
+        "requested_limits": {
+          "member_steps": 500,
+          "members": 16,
+          "minutes": 1440,
+          "model": "team"
+        },
+        "running_members_in_current_file": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10",
+          "m11",
+          "m12",
+          "m16"
+        ]
+      },
+      "name": "round12_actual_roster",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "files": [
+          {
+            "current_sha256": "a3775d39c0b0774ca94f442b49dfc58a140ffff1adf679f8e48156f7ee0a1f30",
+            "initial_sha256": "d184b903aea6562397248cdc6cb5b6ab4f7c164863b5581af0ac2d420bc238c5",
+            "path": "events.jsonl",
+            "status": "DRIFT_OBSERVED"
+          },
+          {
+            "current_sha256": "e94244e384d4a2ec4f0cd61871b5d424df8421563728b7faa675e3eb19b97d2a",
+            "initial_sha256": "9552b1154d0e2c18fd55690e4f8c18802ced03ca9d1292dbdd699ab5511c9ae2",
+            "path": "head.json",
+            "status": "DRIFT_OBSERVED"
+          },
+          {
+            "current_sha256": "6ab696dbe708bfc970b47aefe60e1d8cad334d7fa5f090d97f9dc30039a9f884",
+            "initial_sha256": "54edc4896f761cfd8330effa6cecea8d7468bac64f370f6071b40815850f777f",
+            "path": "roster-v2.json",
+            "status": "DRIFT_OBSERVED"
+          }
+        ],
+        "meaning": "Version observation only; current internal consistency is checked separately.",
+        "status": "DRIFT_OBSERVED"
+      },
+      "name": "round12_version_observation",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "count": 6,
+        "documents": [
+          {
+            "bytes": 15175,
+            "path": "research/green-37/round-12-legal-fibres/brief.md",
+            "sha256": "55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c"
+          },
+          {
+            "bytes": 2993,
+            "path": "research/green-37/round-11-geometric-reconstruction/README.md",
+            "sha256": "e0231a2e2e3aa19cb1092f4cfeaa887339e7cb96634f8ca626840f2f75af9cea"
+          },
+          {
+            "bytes": 4861,
+            "path": "research/green-37/round-11-geometric-reconstruction/FRONTIER.md",
+            "sha256": "b60703b38943720750d48704b168896daba4e36048880a324e79e2256817ceb0"
+          },
+          {
+            "bytes": 7381,
+            "path": "research/green-37/round-11-geometric-reconstruction/THEOREMS.md",
+            "sha256": "e30cd8243ab119e054def1562c76c1de32727d4097d1499278b157cbec1db447"
+          },
+          {
+            "bytes": 3249,
+            "path": "research/green-37/round-11-geometric-reconstruction/NEXT_ROUND.md",
+            "sha256": "fcab397cd69369adccff22d5cfdc3d07ba628ee413b8bc0f692963252f916326"
+          },
+          {
+            "bytes": 3777,
+            "path": "research/green-37/round-11-geometric-reconstruction/issues/01-lead-review-corrections/README.md",
+            "sha256": "64820b1881a20bce5af12d59d685107f55c8f348c50cfe35494f946e83324d2e"
+          }
+        ],
+        "utf8": "PASS"
+      },
+      "name": "mandatory_utf8",
+      "status": "PASS"
+    },
+    {
+      "detail": {
+        "failures": 0,
+        "files_checked": 413,
+        "manifest_sha256": "82eba633e6397aeffeba29413581add8f18da26f1396f1abd22dc9f57502d194"
+      },
+      "name": "round11_full_manifest",
+      "status": "PASS"
+    }
+  ],
+  "direction": "d1",
+  "meaning": "BYTE_AND_HASH_CUSTODY_ONLY_NOT_MATHEMATICAL_APPROVAL",
+  "member": "m16",
+  "model": "mistralai/mistral-5-flash",
+  "previous_reports_preserved": "snapshot-history/0001",
+  "schema": "green37/m16-custody-check-v1",
+  "status": "PASS",
+  "swarm": "smy8hzmhr"
+}

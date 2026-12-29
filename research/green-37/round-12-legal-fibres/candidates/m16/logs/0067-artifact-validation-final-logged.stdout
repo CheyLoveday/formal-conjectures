@@ -1,0 +1,22 @@
+{
+  "command_records": 66,
+  "errors": [
+    "source-versions/20261229T094536Z/candidates/m13/controls.json: non-integer JSON number: 1.186278124459133",
+    "source-versions/20261229T094536Z/candidates/m13/independent_check.json: non-integer JSON number: 1.186278124459133",
+    "source-versions/20261229T094536Z/candidates/m13/oracle_six_line.json: non-integer JSON number: 2.572114673748758",
+    "source-versions/20261229T094536Z/candidates/m13/verification-controls.json: non-integer JSON number: 1.186278124459133",
+    "source-versions/20261229T094536Z/candidates/m13/verification-independent_check.json: non-integer JSON number: 1.186278124459133",
+    "source-versions/20261229T094536Z/candidates/m13/verification-oracle_six_line.json: non-integer JSON number: 2.572114673748758"
+  ],
+  "incident_paths_checked": 52,
+  "intentional_invalid_controls": [
+    "board-snapshots/0004-20261229T092816Z.malformed-first.json"
+  ],
+  "meaning": "ARTIFACT_CUSTODY_ONLY_NOT_MATHEMATICAL_APPROVAL",
+  "roster_records": 7,
+  "schema": "green37/m16-artifact-validation-v1",
+  "status": "FAIL",
+  "strict_json_files": 76,
+  "strict_jsonl_records": 80,
+  "utf8_files": 348
+}

@@ -1,0 +1,36 @@
+{
+  "failed_commands": 5,
+  "failures": [
+    {
+      "command": "sha256sum research/green-37/round-12-legal-fibres/brief.md research/green-37/round-12-legal-fibres/campaign/statement.md research/green-37/round-12-legal-fibres/campaign/research-notes.md research/green-37/round-12-legal-fibres/campaign/dependency-map.json research/green-37/round-12-legal-fibres/schedule-v1.json research/green-37/round-12-legal-fibres/events.jsonl research/green-37/round-11-geometric-reconstruction/README.md research/green-37/round-11-geometric-reconstruction/FRONTIER.md research/green-37/round-11-geometric-reconstruction/THEOREMS.md research/green-37/round-11-geometric-reconstruction/NEXT_ROUND.md research/green-37/round-11-geometric-reconstruction/issues/01-lead-review-corrections/README.md",
+      "exit_code": 1,
+      "sequence": 2
+    },
+    {
+      "command": "cd ../../.. && rg -n \"^(from|import) |def encode|def sha256|encode =|sha256 =\" results/snakemath-ultramath/adapter_v2.py | head -60 && rg -n -A 8 -B 2 '^def (encode|sha256|decode)' results/snakemath-ultramath/adapter.py",
+      "exit_code": 1,
+      "sequence": 7
+    },
+    {
+      "command": "cd ../../.. && python3 -c 'import snakemath.core.wire as w; print(w.__file__)'",
+      "exit_code": 1,
+      "sequence": 8
+    },
+    {
+      "command": "set +e; PYTHONDONTWRITEBYTECODE=1 python3 monitor.py check > initial-check.out 2> initial-check.err; status=$?; set -e; printf 'exit_code=%s\\n' \"$status\"; printf 'stdout_bytes='; wc -c < initial-check.out; printf 'stderr_bytes='; wc -c < initial-check.err; if [ -s initial-check.err ]; then cat initial-check.err; fi; exit \"$status\"",
+      "exit_code": 1,
+      "sequence": 12
+    },
+    {
+      "command": "set +e; PYTHONDONTWRITEBYTECODE=1 python3 roster_tool.py build-initial > roster-build.out 2> roster-build.err; status=$?; set -e; printf 'exit_code=%s\\n' \"$status\"; cat roster-build.out; if [ -s roster-build.err ]; then cat roster-build.err; fi; exit \"$status\"",
+      "exit_code": 2,
+      "sequence": 18
+    }
+  ],
+  "hashed_output_artifacts": 19,
+  "meaning": "COMMAND_LOG_INTEGRITY_ONLY_NOT_ALL_COMMANDS_SUCCEEDED",
+  "not_retained_output_records": 16,
+  "records": 30,
+  "status": "PASS",
+  "successful_commands": 25
+}

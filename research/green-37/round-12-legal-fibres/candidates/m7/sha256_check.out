@@ -1,0 +1,9 @@
+REPORT.md: OK
+M10_POLARITY_AUDIT.md: OK
+audit_m10_polarity.py: OK
+audit_m10_polarity.out: OK
+audit_m10_polarity.err: OK
+FIXED_ATOM_TYPE_CLASS_EXCLUSION.md: OK
+fixed_atom_type_class_exclusion.py: OK
+fixed_atom_type_class_exclusion.out: OK
+fixed_atom_type_class_exclusion.err: OK

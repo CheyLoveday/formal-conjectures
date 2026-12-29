@@ -1,0 +1,325 @@
+{
+  "scope": "exact genuine-rational kernel countercontrol; no Sat(h) or full-premise adverse claim",
+  "provenance": "m15 d12/f2 construction independently re-derived and replayed by m13",
+  "cases": [
+    {
+      "k": 2,
+      "m": 2,
+      "mp": 2,
+      "N": 8,
+      "n": 4,
+      "walks": 32,
+      "mass": "1/32",
+      "P2_injective_failed_outer_cap": true,
+      "pencil": {
+        "rows": 5,
+        "columns": 2,
+        "rank": 2,
+        "nullity": 0,
+        "modified_singleton_rows": 2
+      },
+      "engines": {
+        "direct_walks": 32,
+        "completion_walks": 32,
+        "triple_and_all_fields_equal": true,
+        "mass_total_exact": "1"
+      },
+      "recoveries": {
+        "U_output_recovers_walk": 32,
+        "D_output_recovers_walk": 32,
+        "A_Y_recovers_walk": 32,
+        "U_W_recovers_B_C": true,
+        "W_Y_recovers_Z": true,
+        "Z_W_iff_Z_Y": true,
+        "second_slope_S_Y_recovers_T": [
+          "4",
+          "-1"
+        ],
+        "scalar_shift_sign_checks": 0,
+        "shift_membership_asserted": false
+      },
+      "collision_joint_max": 1,
+      "diagonal_identity": {
+        "applicable": false
+      },
+      "T": "1",
+      "TJ": "1",
+      "EC": "1",
+      "full_J_cells": 32,
+      "exact_entropy_identities": {
+        "H_U": "log(k)",
+        "H_D": "log(N)",
+        "H_W": "log(N)",
+        "H_D_given_U": "log(n)",
+        "H_Z": "log(n)+log(k)/n",
+        "K": "log(k)/n",
+        "I_UW": "log(k)",
+        "z_minus_a": "log(k) = I_UW",
+        "J_info": "(1-1/n)log(k)",
+        "reverse": "0",
+        "all_prime_log_equalities": true
+      },
+      "normalized": null
+    },
+    {
+      "k": 3,
+      "m": 2,
+      "mp": 2,
+      "N": 12,
+      "n": 4,
+      "walks": 48,
+      "mass": "1/48",
+      "P2_injective_failed_outer_cap": true,
+      "pencil": {
+        "rows": 6,
+        "columns": 3,
+        "rank": 3,
+        "nullity": 0,
+        "modified_singleton_rows": 3
+      },
+      "engines": {
+        "direct_walks": 48,
+        "completion_walks": 48,
+        "triple_and_all_fields_equal": true,
+        "mass_total_exact": "1"
+      },
+      "recoveries": {
+        "U_output_recovers_walk": 48,
+        "D_output_recovers_walk": 48,
+        "A_Y_recovers_walk": 48,
+        "U_W_recovers_B_C": true,
+        "W_Y_recovers_Z": true,
+        "Z_W_iff_Z_Y": true,
+        "second_slope_S_Y_recovers_T": [
+          "4",
+          "-1"
+        ],
+        "scalar_shift_sign_checks": 0,
+        "shift_membership_asserted": false
+      },
+      "collision_joint_max": 1,
+      "diagonal_identity": {
+        "applicable": false
+      },
+      "T": "1",
+      "TJ": "1",
+      "EC": "1",
+      "full_J_cells": 48,
+      "exact_entropy_identities": {
+        "H_U": "log(k)",
+        "H_D": "log(N)",
+        "H_W": "log(N)",
+        "H_D_given_U": "log(n)",
+        "H_Z": "log(n)+log(k)/n",
+        "K": "log(k)/n",
+        "I_UW": "log(k)",
+        "z_minus_a": "log(k) = I_UW",
+        "J_info": "(1-1/n)log(k)",
+        "reverse": "0",
+        "all_prime_log_equalities": true
+      },
+      "normalized": null
+    },
+    {
+      "k": 3,
+      "m": 3,
+      "mp": 2,
+      "N": 18,
+      "n": 6,
+      "walks": 108,
+      "mass": "1/108",
+      "P2_injective_failed_outer_cap": true,
+      "pencil": {
+        "rows": 8,
+        "columns": 3,
+        "rank": 3,
+        "nullity": 0,
+        "modified_singleton_rows": 3
+      },
+      "engines": {
+        "direct_walks": 108,
+        "completion_walks": 108,
+        "triple_and_all_fields_equal": true,
+        "mass_total_exact": "1"
+      },
+      "recoveries": {
+        "U_output_recovers_walk": 108,
+        "D_output_recovers_walk": 108,
+        "A_Y_recovers_walk": 108,
+        "U_W_recovers_B_C": true,
+        "W_Y_recovers_Z": true,
+        "Z_W_iff_Z_Y": true,
+        "second_slope_S_Y_recovers_T": [
+          "4",
+          "-1"
+        ],
+        "scalar_shift_sign_checks": 0,
+        "shift_membership_asserted": false
+      },
+      "collision_joint_max": 1,
+      "diagonal_identity": {
+        "applicable": false
+      },
+      "T": "1",
+      "TJ": "1",
+      "EC": "1",
+      "full_J_cells": 108,
+      "exact_entropy_identities": {
+        "H_U": "log(k)",
+        "H_D": "log(N)",
+        "H_W": "log(N)",
+        "H_D_given_U": "log(n)",
+        "H_Z": "log(n)+log(k)/n",
+        "K": "log(k)/n",
+        "I_UW": "log(k)",
+        "z_minus_a": "log(k) = I_UW",
+        "J_info": "(1-1/n)log(k)",
+        "reverse": "0",
+        "all_prime_log_equalities": true
+      },
+      "normalized": null
+    },
+    {
+      "k": 4,
+      "m": 3,
+      "mp": 3,
+      "N": 36,
+      "n": 9,
+      "walks": 324,
+      "mass": "1/324",
+      "P2_injective_failed_outer_cap": true,
+      "pencil": {
+        "rows": 12,
+        "columns": 4,
+        "rank": 4,
+        "nullity": 0,
+        "modified_singleton_rows": 4
+      },
+      "engines": {
+        "direct_walks": 324,
+        "completion_walks": 324,
+        "triple_and_all_fields_equal": true,
+        "mass_total_exact": "1"
+      },
+      "recoveries": {
+        "U_output_recovers_walk": 324,
+        "D_output_recovers_walk": 324,
+        "A_Y_recovers_walk": 324,
+        "U_W_recovers_B_C": true,
+        "W_Y_recovers_Z": true,
+        "Z_W_iff_Z_Y": true,
+        "second_slope_S_Y_recovers_T": [
+          "4",
+          "-1"
+        ],
+        "scalar_shift_sign_checks": 0,
+        "shift_membership_asserted": false
+      },
+      "collision_joint_max": 1,
+      "diagonal_identity": {
+        "applicable": false
+      },
+      "T": "1",
+      "TJ": "1",
+      "EC": "1",
+      "full_J_cells": 324,
+      "exact_entropy_identities": {
+        "H_U": "log(k)",
+        "H_D": "log(N)",
+        "H_W": "log(N)",
+        "H_D_given_U": "log(n)",
+        "H_Z": "log(n)+log(k)/n",
+        "K": "log(k)/n",
+        "I_UW": "log(k)",
+        "z_minus_a": "log(k) = I_UW",
+        "J_info": "(1-1/n)log(k)",
+        "reverse": "0",
+        "all_prime_log_equalities": true
+      },
+      "normalized": null
+    },
+    {
+      "k": 2,
+      "m": 4,
+      "mp": 8,
+      "N": 64,
+      "n": 32,
+      "walks": 2048,
+      "mass": "1/2048",
+      "P2_injective_failed_outer_cap": true,
+      "pencil": {
+        "rows": 33,
+        "columns": 2,
+        "rank": 2,
+        "nullity": 0,
+        "modified_singleton_rows": 2
+      },
+      "engines": {
+        "direct_walks": 2048,
+        "completion_walks": 2048,
+        "triple_and_all_fields_equal": true,
+        "mass_total_exact": "1"
+      },
+      "recoveries": {
+        "U_output_recovers_walk": 2048,
+        "D_output_recovers_walk": 2048,
+        "A_Y_recovers_walk": 2048,
+        "U_W_recovers_B_C": true,
+        "W_Y_recovers_Z": true,
+        "Z_W_iff_Z_Y": true,
+        "second_slope_S_Y_recovers_T": [
+          "4",
+          "-1"
+        ],
+        "scalar_shift_sign_checks": 0,
+        "shift_membership_asserted": false
+      },
+      "collision_joint_max": 1,
+      "diagonal_identity": {
+        "applicable": false
+      },
+      "T": "1",
+      "TJ": "1",
+      "EC": "1",
+      "full_J_cells": 2048,
+      "exact_entropy_identities": {
+        "H_U": "log(k)",
+        "H_D": "log(N)",
+        "H_W": "log(N)",
+        "H_D_given_U": "log(n)",
+        "H_Z": "log(n)+log(k)/n",
+        "K": "log(k)/n",
+        "I_UW": "log(k)",
+        "z_minus_a": "log(k) = I_UW",
+        "J_info": "(1-1/n)log(k)",
+        "reverse": "0",
+        "all_prime_log_equalities": true
+      },
+      "normalized": {
+        "normalization": "log N (not log M)",
+        "K": "log(2)/32",
+        "K_over_logN": "1/192",
+        "I_UW_over_logN": "1/6",
+        "reason": "log N=6 log 2 and n=32 exactly"
+      }
+    }
+  ],
+  "asymptotic_family_proved_from_exact_formulas": {
+    "parameters": "k=j, m=j^2, mp=j^3 (j>=2)",
+    "n": "j^5",
+    "N": "j^6",
+    "K": "log(j)/j^5 -> 0",
+    "K_over_logN": "1/(6j^5) -> 0",
+    "I_UW_over_logN": "1/6 for every j",
+    "z_minus_a_over_logN": "1/6 for every j",
+    "pencil_kernel": "zero for every j",
+    "inference": "symbolic formulas, not a finite-trend extrapolation"
+  },
+  "failed_premises": [
+    "P_2 outer cap (injective)",
+    "positive reverse residual",
+    "Sat(h)",
+    "growing outer roster",
+    "fresh global q"
+  ]
+}

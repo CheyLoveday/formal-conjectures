@@ -1,0 +1,8 @@
+k=2,m=2,mp=2: N=8, walks=32, rank=2, nullity=0, T=TJ=EC=1, exact entropy formulas PASS
+k=3,m=2,mp=2: N=12, walks=48, rank=3, nullity=0, T=TJ=EC=1, exact entropy formulas PASS
+k=3,m=3,mp=2: N=18, walks=108, rank=3, nullity=0, T=TJ=EC=1, exact entropy formulas PASS
+k=4,m=3,mp=3: N=36, walks=324, rank=4, nullity=0, T=TJ=EC=1, exact entropy formulas PASS
+k=2,m=4,mp=8: N=64, walks=2048, rank=2, nullity=0, T=TJ=EC=1, exact entropy formulas PASS
+j=2 asymptotic member: K/logN=1/192 and I(U;W)/logN=1/6 exactly
+symbolic family: K/logN=1/(6j^5)->0, gap/logN=1/6, kernel=0 for every j
+KERNEL REPLAY PASSED; P_2 injective, reverse=0, no Sat(h)/full-premise claim

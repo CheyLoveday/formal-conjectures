@@ -1,0 +1,13 @@
+=== m3 Round-12 checks: middle-degree-bin regularity and exact loss decomposition ===
+[1] PASS middle-degree partition/intersection classification on G_1 (5 lines)
+[2] PASS arbitrary simple-bipartite realization non-monotone degrees: [(3, 2), (3, 1), (3, 1), (1, 2)]
+[3] PASS all genuine-chain recoveries, genuine masses, both bins on G_1 (17 walks, 16 outputs)
+[4] PASS exact guard inequalities on G_1: T=19/20, TJ=1, EC=23/25, T^2=361/400 <= EC <= T, T <= TJ <= 9T
+[5.1] PASS product G_1: N=5, walks=17, outputs=16; T=19/20 (0.950000), TJ=1 (1.000000), EC=23/25 (0.920000); exact direction/legal losses = 1/20, 1/10 bits; bin loss in [0.250000000,0.250000000] bits; formula matches; guards pass
+[5.2] PASS product G_2: N=25, walks=289, outputs=256; T=361/400 (0.902500), TJ=99/100 (0.990000), EC=529/625 (0.846400); exact direction/legal losses = 2/20, 2/10 bits; bin loss in [0.480000000,0.480000000] bits; formula matches; guards pass
+[5.3] PASS product G_3: N=125, walks=4913, outputs=4096; T=6859/8000 (0.857375), TJ=389/400 (0.972500), EC=12167/15625 (0.778688); exact direction/legal losses = 3/20, 3/10 bits; bin loss in [0.693112781,0.693112781] bits; formula matches; guards pass
+[6] PASS hostile control: on G_1, bin loss lower bound 0.173287 nats > H(J|O) upper bound 0.125101 nats
+[7] PASS hostile control: constant s-degree 1 and binary v-degree {1,4} do not force o(log N) bin loss
+[8] PASS finite growth control: B_3 in [0.480429,0.480429] nats and the analytic limit B_k/k -> theta > 0
+[9] PASS non-Sat control: G_1 has exactly 5 collision slopes; at generic t (e.g. 7/3) |P_t|=5=|G|, so G_1^k has effective height 1 and fails outer caps
+ALL EXACT CHECKS PASSED

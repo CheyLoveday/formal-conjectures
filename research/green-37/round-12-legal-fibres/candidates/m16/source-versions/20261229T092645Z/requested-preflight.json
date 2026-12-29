@@ -1,0 +1,17 @@
+{
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "campaign_sha256": "de793c2621c4bbb5d663538d443836355470fd262f704ef8188d1a7957124c53",
+  "checkpoint_sha256": "243c91fa6dfeb2a0ca8a4764d1ed59c50e5b8a352f6a0994fab66f3bc0650a36",
+  "context_sha256": "12f5c469b713e0ab2f4cb4168cba201bf740d1680c5a5e533b644bd60a9b14e3",
+  "requested_launch": {
+    "requested": {
+      "member_steps": 500,
+      "members": 16,
+      "minutes": 1440,
+      "model": "team"
+    },
+    "role": "primary"
+  },
+  "schedule_sha256": "63785adc6501a54f45623da6820514db327487846d995b93d0ffaca91f53347c",
+  "schema": "green37/round-12-requested-preflight-v1"
+}

@@ -1,0 +1,14 @@
+wrote /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/.ultramath/smy8hzmhr/m14/certificate.json
+K 20000 atoms 16 N bits 53840
+N sha256 d0597292efb126293e1ecde991bcfc50ca26c1ba289e75bcfe4383a6be1fa2de
+P_0 bits 32227 sha256 eea4300faa756092b9f554a0c08e1edec0f3778d4fced5178881412c672589bb
+P_1 bits 32219 sha256 ea066450f1e07802a8773220f552c7fb774853cf782d7a4b31e0b57c0817a6e4
+P_2 bits 32209 sha256 5a23213bb2906c1d22edea6ab9890e1a9d50882dc4e1ff601574664744a8089a
+P_4/3 bits 32227 sha256 4add5dec1aa9fa670abe30f20d4ead7f4a7b0ed02487c9ba4ba6c61becad0624
+maximum projection P_4/3
+N^100 > every N_r^167: PASS
+N^3 > every N_r^5: PASS
+toy type-class/roster/Cartesian-power controls: PASS
+duplicate-direction/bad-count/sign/polarity controls: PASS
+certificate.json sha256 54435129cedeada27fdc4de4c983d9cabad26ac8e8657c0ea921ea77803f2c97
+ALL EXACT FOUR-SLOPE CHECKS PASS

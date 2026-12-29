@@ -1,0 +1,27 @@
+{
+  "member": "m1",
+  "swarm": "smy8hzmhr",
+  "direction": "d9",
+  "round": 12,
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "status": "scoped_exact_theorem_exclusion_reconstruction",
+  "outcomes": {
+    "outcome_3_regime_exclusion": {
+      "statement": "Under Sat(h), for t in {s,u,v}, no fixed epsilon>0 positive-probability mass of lines has |log2 d_t - (h-1) log2 M| > epsilon log2 M; degree logs concentrate in probability and L1 at h-1. The sampled walk dyadic bin is asymptotically central.",
+      "proved": true
+    },
+    "outcome_5_sharp_reconstruction": {
+      "statement": "Target reduces to central-window same-J legal-fibre count obligation (CW); any fixed violation forces a positive-mass central-window adverse reservoir with an occurring central-window bin count exponent at most (R(h)-eps/2)/(1-eta)+o(1). (MB) is strictly stronger and certified to fail on Q=105 r=4 while reverse exponent holds.",
+      "proved": true,
+      "remaining_obligation": "CW: central-window legal middle-completion lower bound on the exact Sat(h) source."
+    },
+    "uniform_joint_cap": false,
+    "exact_full_premise_adverse_sequence": false,
+    "full_green37_closure": false
+  },
+  "verified_by": "verify.py",
+  "verification_exit_status": 0,
+  "verification_stdout": "out/verify.out",
+  "verification_stderr": "out/verify.err",
+  "no_canonical_or_external_edits": true
+}

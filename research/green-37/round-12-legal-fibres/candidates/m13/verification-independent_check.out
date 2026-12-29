@@ -1,0 +1,7 @@
+independent six-line literal sampler: 14 walks, T=17/18, hostile max-product=11/12
+independent 25-line literal sampler: 211 walks, four distinct J cells
+posterior=(3/4,1/8,1/16,1/16), H>1 bit by 2048>729, collision=75/128
+T=74/75<TJ=1, EC=2347/2400; scaled valid alternatives accepted
+independent nine-line off-diagonal cell and missing-middle witness passed
+tampered max-product, collision, entropy and middle-support certificates rejected
+ALL INDEPENDENT LITERAL CHECKS PASSED

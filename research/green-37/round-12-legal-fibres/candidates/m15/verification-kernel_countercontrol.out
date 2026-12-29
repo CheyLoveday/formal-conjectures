@@ -1,0 +1,35 @@
+case k=2, m=2, mp=2: N=8, n=4, walks=32
+  pencil matrix 5x2, rank=2, kernel=0
+  K=log(k)/n=0.17328679514; I(U;W)=log(k)=0.69314718056
+  H(D|U)=log(n)=1.38629436112; reverse=0
+  normalized by log N: K/logN=0.0833333333333; gap/logN=0.333333333333
+  genuine mass, both degree bins, recoveries, T/EC/T_J guards: PASS
+case k=3, m=2, mp=2: N=12, n=4, walks=48
+  pencil matrix 6x3, rank=3, kernel=0
+  K=log(k)/n=0.274653072167; I(U;W)=log(k)=1.09861228867
+  H(D|U)=log(n)=1.38629436112; reverse=0
+  normalized by log N: K/logN=0.110528527174; gap/logN=0.442114108698
+  genuine mass, both degree bins, recoveries, T/EC/T_J guards: PASS
+case k=3, m=3, mp=2: N=18, n=6, walks=108
+  pencil matrix 8x3, rank=3, kernel=0
+  K=log(k)/n=0.183102048111; I(U;W)=log(k)=1.09861228867
+  H(D|U)=log(n)=1.79175946923; reverse=0
+  normalized by log N: K/logN=0.0633489611193; gap/logN=0.380093766716
+  genuine mass, both degree bins, recoveries, T/EC/T_J guards: PASS
+case k=4, m=3, mp=3: N=36, n=9, walks=324
+  pencil matrix 12x4, rank=4, kernel=0
+  K=log(k)/n=0.154032706791; I(U;W)=log(k)=1.38629436112
+  H(D|U)=log(n)=2.19722457734; reverse=0
+  normalized by log N: K/logN=0.0429836452483; gap/logN=0.386852807235
+  genuine mass, both degree bins, recoveries, T/EC/T_J guards: PASS
+case k=2, m=4, mp=8: N=64, n=32, walks=2048
+  pencil matrix 33x2, rank=2, kernel=0
+  K=log(k)/n=0.0216608493925; I(U;W)=log(k)=0.69314718056
+  H(D|U)=log(n)=3.4657359028; reverse=0
+  normalized by log N: K/logN=0.00520833333333; gap/logN=0.166666666667
+  genuine mass, both degree bins, recoveries, T/EC/T_J guards: PASS
+asymptotic family: k=j, m=j^2, mp=j^3, hence n=j^5 and N=j^6
+proved formulas: K=log(j)/j^5 -> 0; K/logN=1/(6*j^5) -> 0
+proved formulas: I(U;W)/logN=1/6 for every j; pencil kernel=0 for every j
+scope: genuine rational chains, but P_2 injective, reverse=0, no Sat(h)/outer caps
+EXACT KERNEL COUNTERCONTROL PASS; no full-premise adverse claim

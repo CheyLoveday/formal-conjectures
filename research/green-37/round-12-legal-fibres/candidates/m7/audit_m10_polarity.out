@@ -1,0 +1,6 @@
+h,a,z0,target,delta,z_star = 5/3 4/3 3/2 37/15 1/30 22/15
+D1/Round-05 common z = 439/300
+Q* = 149/75 premium = 1/30
+x+z-K = 37/15 Theorem-E sum = 1/30
+D3(i) and 'premium < delta' do not follow from D1
+M10 D3 POLARITY COUNTERCONTROL PASS

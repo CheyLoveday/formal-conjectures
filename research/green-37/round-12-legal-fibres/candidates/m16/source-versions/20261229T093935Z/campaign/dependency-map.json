@@ -1,0 +1,45 @@
+{
+  "schema": "green37/round-12-and-or-v1",
+  "bankable_outcomes": {
+    "type": "OR",
+    "any_of": [
+      "strict_positive_uniform_geometric_inequality",
+      "uniform_joint_cap",
+      "rigorous_exclusion_of_surviving_adverse_regime",
+      "exact_full_premise_adverse_construction",
+      "sharp_reconstruction_with_new_nonredundant_geometric_obligation"
+    ],
+    "warning": "Entropy restatements, bounded searches and finite trends alone are not bankable."
+  },
+  "local_cap": {
+    "type": "OR",
+    "any_of": ["lane_A_full_J_count", "lane_B_quantitative_rigidity", "lane_C_high_defect_stability"],
+    "requires_all": [
+      "original_direction_unique_rational_graph",
+      "genuine_sampled_chain_and_legal_middle_support",
+      "outer_caps_and_moving_heights",
+      "fresh_global_q_maximality",
+      "all_recoveries_weights_and_uniform_errors"
+    ]
+  },
+  "adversarial_branch": {
+    "type": "ALTERNATIVE",
+    "route": "exact full-premise adverse sequence or a scoped falsifier of every proposed insufficient lemma"
+  },
+  "alternative_SD": {
+    "type": "ALTERNATIVE",
+    "constructive": "finite R with |R|>=4 and beta<3/2 (or beta<5/3 diagnostic)",
+    "falsification": "independent adverse search and exact premise audit",
+    "full_green37_boundary": "requires beta_j downarrow 1 with |R_j| growing"
+  },
+  "review": {
+    "type": "AND",
+    "requires_all": ["lead_nonauthor_verdict", "independent_shadow_derivation_review", "deterministic_replay_custody"],
+    "warning": "Monitor replay is not mathematical approval; no admission or release is authorized."
+  },
+  "canonical_green37": {
+    "type": "AND",
+    "requires_all": ["local_cap", "Davis_transport", "Green_Ruzsa_transport", "fixed_k_exponents_tending_to_1", "formal_acceptance"],
+    "warning": "A local cap or fixed finite-slope improvement is not Green 37."
+  }
+}
