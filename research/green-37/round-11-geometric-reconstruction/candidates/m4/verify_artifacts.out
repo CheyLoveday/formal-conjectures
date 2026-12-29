@@ -1,0 +1,35 @@
+
+### Old-cap algebra (sympy exact)
+  h = 5/3  (1.6666666667)
+  R(h) = 8/15  (0.5333333333)
+  a=2h-2 = 4/3  (1.3333333333)
+  z0=1/(h-1) = 3/2  (1.5000000000)
+  b_old=1+z0-h = 5/6  (0.8333333333)
+  a/h = 4/5  (0.8000000000)
+  delta = 1/30  (0.0333333333)
+  target_h+a/h = 37/15  (2.4666666667)
+  old_cap_1+z0 = 5/2  (2.5000000000)
+  a/h - R = 4/15  (0.2666666667)
+  b_old - a/h = 1/30  (0.0333333333)
+
+### Minimal witness verification
+  W3a (3 lines): off-diagonal O_3 collision with D!=D', U!=U'  [pairs=1] PASS
+  W3b (3 lines): off-diagonal O_u collisions all with D=D', U!=U'  [pairs=2] PASS
+  W5 (5 lines, both s/v fiber max=2): all corrected identities and false-identity refutations PASS
+     H(Z,W)=2.721928; I(Z;U|W)=0.000000; false H(Z,W)-H(A)=0.400000; diff=H(U)-H(W)=-0.400000
+     H(Y)-H(W)=-0.037744 (refutes f10 forms K=I(Z;Y), J+K=I(A;Y))
+
+### Scalar integer-functional embedding of the 216-line control
+  L(x,y)=-97x+1y injective on all direction/projection value vectors; scalar graph has 216 lines, 46656 walks and identical exact entropy profiles. PASS
+  chord determinant a(alpha)-a(alpha') = -rho(alpha-alpha') and D-shift hold on all 12960 colliding pairs at rho=1. PASS
+  vector chord identity A(alpha)-A(alpha')=-rho(alpha-alpha') in Q^2 holds on all 12960 colliding pairs at rho=1. PASS
+
+### G3 (216-line) corrected vs false identity values
+  H(A)=7.754887502, H(U)=1.584962501, H(W_r)=8.784294447, H(Y)=13.440059032, H(Z_r,W_r)=14.954219449
+  K_r=I(Z_r;W_r)=0.000000000 (=0 exactly)
+  I(Z_r;U|W_r)=0.000000000 = I(Z_r;U)-K_r = 0.000000000
+  false H(Z_r,W_r)-H(A)=7.199331947; difference H(U)-H(W_r)=-7.199331947
+  I(Z_r;Y)=4.655764585 != K_r; I(A;Y)=5.685171530 != J_r+K_r
+  (m9-style test with M=|G|: H(Z,W)/logM=1.928361 vs h-1+Q/logM=1.591235; difference 0.337125 != 0)
+
+ARTIFACT VERIFIER: ALL PASS

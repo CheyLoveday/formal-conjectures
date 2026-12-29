@@ -1,0 +1,191 @@
+[
+  {
+    "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+    "disposition": "STOPPED_AND_EXCLUDED",
+    "primary_smy7zdvbv": "unaffected; returned 240 minutes as requested",
+    "reason": "Actual minutes differed from checked launch request; no artifact from either unintended cohort may be normalized or accepted.",
+    "requested": [
+      {
+        "member_steps": 200,
+        "members": 1,
+        "minutes": 240,
+        "role": "shadow"
+      },
+      {
+        "member_steps": 100,
+        "members": 1,
+        "minutes": 240,
+        "role": "monitor"
+      }
+    ],
+    "retry_policy": "Retry only after stop receipts and this incident are persisted; no blind duplicate attempt.",
+    "returned": [
+      {
+        "member_steps": 100,
+        "members": 1,
+        "minutes": 1440,
+        "role": "shadow",
+        "swarm": "smy7zeqd1"
+      },
+      {
+        "member_steps": 100,
+        "members": 1,
+        "minutes": 1440,
+        "role": "monitor",
+        "swarm": "smy7zeqft"
+      }
+    ],
+    "schema": "green37/round-11-launch-incident-v1",
+    "stop_receipts": [
+      {
+        "members": [
+          "m1"
+        ],
+        "outcome": "stopped",
+        "swarm": "smy7zeqd1"
+      },
+      {
+        "members": [
+          "m1"
+        ],
+        "outcome": "stopped",
+        "swarm": "smy7zeqft"
+      }
+    ]
+  },
+  {
+    "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+    "disposition": "STOPPED_AND_EXCLUDED",
+    "reason": "Direct-model retry returned default 8/1440/100 instead of checked 1/240/200; no artifact may be normalized or accepted.",
+    "requested": [
+      {
+        "member_steps": 200,
+        "members": 1,
+        "minutes": 240,
+        "model": "z-ai/glm-5.4",
+        "role": "shadow_direct_model"
+      }
+    ],
+    "retry_policy": "Use one documented two-person review/custody cohort after a fresh requested-only preflight; no blind duplicate.",
+    "returned": [
+      {
+        "member_steps": 100,
+        "members": 8,
+        "minutes": 1440,
+        "model": "z-ai/glm-5.4",
+        "role": "shadow_direct_model",
+        "swarm": "smy7zgqzk"
+      }
+    ],
+    "schema": "green37/round-11-launch-incident-v1",
+    "stop_receipts": [
+      {
+        "members": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8"
+        ],
+        "outcome": "stopped",
+        "swarm": "smy7zgqzk"
+      }
+    ]
+  },
+  {
+    "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+    "disposition": "STOPPED_AND_EXCLUDED",
+    "reason": "Custom-allocation review/custody cohort returned default 1440/100 instead of checked 240/200; no artifact may be normalized or accepted.",
+    "requested": [
+      {
+        "member_steps": 200,
+        "members": 2,
+        "minutes": 240,
+        "role": "review_custody",
+        "team": [
+          {
+            "members": 1,
+            "model": "z-ai/glm-5.4"
+          },
+          {
+            "members": 1,
+            "model": "deepseek/deepseek-v4.1-flash"
+          }
+        ]
+      }
+    ],
+    "retry_policy": "One final default-team-fitting attempt; if it fails, stop retrying and use lead-led review/custody.",
+    "returned": [
+      {
+        "member_steps": 100,
+        "members": 2,
+        "minutes": 1440,
+        "role": "review_custody",
+        "swarm": "smy7zlqmo"
+      }
+    ],
+    "schema": "green37/round-11-launch-incident-v1",
+    "stop_receipts": [
+      {
+        "members": [
+          "m1",
+          "m2"
+        ],
+        "outcome": "stopped",
+        "swarm": "smy7zlqmo"
+      }
+    ]
+  },
+  {
+    "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+    "disposition": "STOPPED_AND_EXCLUDED",
+    "reason": "Default-team review/custody retry returned full default 16/1440/100 instead of checked 2/240/200; no artifact may be normalized or accepted.",
+    "requested": [
+      {
+        "member_steps": 200,
+        "members": 2,
+        "minutes": 240,
+        "model": "team",
+        "role": "review_custody_default_team"
+      }
+    ],
+    "retry_policy": "NO FURTHER RETRIES. Continue the correctly bounded 14-worker primary and use lead-led non-author refereeing/custody.",
+    "returned": [
+      {
+        "member_steps": 100,
+        "members": 16,
+        "minutes": 1440,
+        "role": "review_custody_default_team",
+        "swarm": "smy7znmv4"
+      }
+    ],
+    "schema": "green37/round-11-launch-incident-v1",
+    "stop_receipts": [
+      {
+        "members": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5",
+          "m6",
+          "m7",
+          "m8",
+          "m9",
+          "m10",
+          "m11",
+          "m12",
+          "m13",
+          "m14",
+          "m15",
+          "m16"
+        ],
+        "outcome": "stopped",
+        "swarm": "smy7znmv4"
+      }
+    ]
+  }
+]

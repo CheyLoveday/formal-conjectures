@@ -1,0 +1,20 @@
+--- N=1 ---
+--- N=2 ---
+  H(W)!=H(U) example ((-3, -2), (-2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  H(Y)!=H(W) example ((-3, -2), (-2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  coll_r example ((-3, -2), (1, -2), {'pr': 1, 'pu': 0, 'hw': True, 'hy': False})
+--- N=3 ---
+  H(W)!=H(U) example ((-3, -2, -1), (-2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  H(Y)!=H(W) example ((-3, -2, -1), (-2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  coll_r example ((-3, -2, -1), (-2, 1, -2), {'pr': 1, 'pu': 0, 'hw': False, 'hy': True})
+  coll_u example ((-3, -2, -1), (0, -2, -2), {'pr': 0, 'pu': 2, 'hw': True, 'hy': True})
+--- N=4 ---
+  H(W)!=H(U) example ((-3, -2, -1, 0), (-2, -2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  H(Y)!=H(W) example ((-3, -2, -1, 0), (-2, -2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  coll_r example ((-3, -2, -1, 0), (-2, -2, 1, -2), {'pr': 1, 'pu': 0, 'hw': True, 'hy': True})
+  coll_u example ((-3, -2, -1, 0), (-2, 0, -2, -2), {'pr': 0, 'pu': 2, 'hw': True, 'hy': True})
+--- N=5 ---
+  H(W)!=H(U) example ((-3, -2, -1, 0, 1), (-2, -2, -2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  H(Y)!=H(W) example ((-3, -2, -1, 0, 1), (-2, -2, -2, -2, -2), {'pr': 0, 'pu': 0, 'hw': True, 'hy': True})
+  coll_r example ((-3, -2, -1, 0, 1), (-2, -2, -2, 1, -2), {'pr': 1, 'pu': 0, 'hw': True, 'hy': True})
+  coll_u example ((-3, -2, -1, 0, 1), (-2, -2, 0, -2, -2), {'pr': 0, 'pu': 2, 'hw': True, 'hy': True})

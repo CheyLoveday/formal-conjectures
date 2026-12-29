@@ -1,0 +1,19 @@
+{
+  "scope": "research/green-37/round-11-geometric-reconstruction",
+  "command": "python3 .skill/link-management/scripts/check_links.py --root . research/green-37/round-11-geometric-reconstruction",
+  "documents": 47,
+  "local_links": 28,
+  "external_links_skipped": 0,
+  "issues": 0,
+  "external_reachability": "NOT_RUN",
+  "visual_rendering": "NOT_RUN",
+  "positive_control": {
+    "result": "PASS",
+    "output": "2 documents; 1 local links; 0 external links skipped; 0 issues\n"
+  },
+  "negative_control": {
+    "result": "REJECTED_AS_EXPECTED",
+    "exit_nonzero": true,
+    "output": "bad.md:1: missing-target: missing.md\nbad.md:3: missing-anchor: target.md#missing\n2 documents; 2 local links; 0 external links skipped; 2 issues\n"
+  }
+}

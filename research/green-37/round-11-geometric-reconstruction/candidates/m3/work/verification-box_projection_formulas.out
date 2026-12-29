@@ -1,0 +1,24 @@
+=== balanced box H=L^2, exact projection cardinality formulas ===
+L=2 H=4 N=405 |P0|=45 |P1|=117 |P2|=81 generic=405
+L=3 H=9 N=2560 |P0|=160 |P1|=448 |P2|=256 generic=2560
+L=4 H=16 N=10625 |P0|=425 |P1|=1225 |P2|=625 generic=10625
+L=5 H=25 N=33696 |P0|=936 |P1|=2736 |P2|=1296 generic=33696
+L=6 H=36 N=88837 |P0|=1813 |P1|=5341 |P2|=2401 generic=88837
+=== rectangular boxes: bounds and equality when H>=2L ===
+H=1 L=1 N=32 |P1|=16 bounds=[8,16] eq=False
+H=2 L=2 N=243 |P1|=91 bounds=[27,99] eq=False
+H=4 L=2 N=405 |P1|=117 bounds=[45,117] eq=True
+H=5 L=3 N=1536 |P1|=384 bounds=[96,384] eq=False
+H=6 L=3 N=1792 |P1|=400 bounds=[112,400] eq=True
+H=9 L=4 N=6250 |P1|=1050 bounds=[250,1050] eq=True
+H=20 L=3 N=5376 |P1|=624 bounds=[336,624] eq=True
+H=8 L=3 N=2304 |P1|=432 bounds=[144,432] eq=True
+=== raw box H=L exact values (Corollary 2.3) ===
+raw L=H=2: N=243 |P0|=27 |P1|=91 |P2|=81 generic=243
+raw L=H=3: N=1024 |P0|=64 |P1|=328 |P2|=256 generic=1024
+raw L=H=4: N=3125 |P0|=125 |P1|=857 |P2|=625 generic=3125
+raw L=H=5: N=7776 |P0|=216 |P1|=1888 |P2|=1296 generic=7776
+raw L=H=6: N=16807 |P0|=343 |P1|=3631 |P2|=2401 generic=16807
+=== gap lemma for the P_1 formula ===
+gap <= L verified for all 1<=L<=39 and 0<=a,b<=L
+ALL BOX PROJECTION FORMULA CHECKS PASSED

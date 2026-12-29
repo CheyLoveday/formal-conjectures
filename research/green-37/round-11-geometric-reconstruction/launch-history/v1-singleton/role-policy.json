@@ -1,0 +1,14 @@
+{
+  "primary": {"members": 14, "minutes": 240, "member_steps": 200, "model": "team"},
+  "shadow": {"members": 1, "minutes": 240, "member_steps": 200, "model": "team"},
+  "monitor": {"members": 1, "minutes": 240, "member_steps": 100, "model": "team"},
+  "team_allocations": {
+    "primary": [
+      {"model": "deepseek/deepseek-v4.1-flash", "members": 8},
+      {"model": "moonshotai/kimi-k3.1-pro", "members": 2},
+      {"model": "z-ai/glm-5.4", "members": 4}
+    ],
+    "shadow": [{"model": "z-ai/glm-5.4", "members": 1}],
+    "monitor": [{"model": "deepseek/deepseek-v4.1-flash", "members": 1}]
+  }
+}

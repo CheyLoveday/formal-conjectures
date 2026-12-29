@@ -1,0 +1,14 @@
+=== L=4 ===
+outputs (Z,Y): 381925
+H(Z,W)/logM: 1.903729532809009
+E log L_o /logM (unweighted legal count): 0.3829684745784604
+w_r=H(U|Z,Y)/logM: 0.3764334239741298
+-log T_r /logM: 0.30769920645494536
+max/min walk mass within an output (max over outputs): 25.0
+=== L=5 ===
+outputs (Z,Y): 1646064
+H(Z,W)/logM: 1.8960267690971953
+E log L_o /logM (unweighted legal count): 0.3986983348900209
+w_r=H(U|Z,Y)/logM: 0.3925367844228103
+-log T_r /logM: 0.32399097933667836
+max/min walk mass within an output (max over outputs): 36.0

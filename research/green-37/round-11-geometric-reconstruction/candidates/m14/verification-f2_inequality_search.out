@@ -1,0 +1,13 @@
+exhaustive 1-dim W: tested 262143 violations: 0
+W=U  k= 6 I(A;W)= 6 maxH(P_t|W)= 4 H(A|W)= 4.00 (5/3)*maxH= 6.67 ok
+W=X  k= 6 I(A;W)= 6 maxH(P_t|W)= 4 H(A|W)= 4.00 (5/3)*maxH= 6.67 ok
+W=Z  k= 6 I(A;W)= 6 maxH(P_t|W)= 4 H(A|W)= 4.00 (5/3)*maxH= 6.67 ok
+W=T  k= 6 I(A;W)= 6 maxH(P_t|W)= 4 H(A|W)= 4.00 (5/3)*maxH= 6.67 ok
+W=D  k=10 I(A;W)= 2 maxH(P_t|W)= 6 H(A|W)= 8.00 (5/3)*maxH=10.00 ok
+W=V  k= 6 I(A;W)= 2 maxH(P_t|W)= 6 H(A|W)= 8.00 (5/3)*maxH=10.00 ok
+W=Y  k=10 I(A;W)= 2 maxH(P_t|W)= 6 H(A|W)= 8.00 (5/3)*maxH=10.00 ok
+W=W  k= 9 I(A;W)= 1 maxH(P_t|W)= 6 H(A|W)= 9.00 (5/3)*maxH=10.00 ok
+W=S  k= 9 I(A;W)= 1 maxH(P_t|W)= 6 H(A|W)= 9.00 (5/3)*maxH=10.00 ok
+W=E  k= 4 I(A;W)= 0 maxH(P_t|W)= 6 H(A|W)=10.00 (5/3)*maxH=10.00 ok
+pairwise structured violations: []
+random subspace trials: 20000, violations: 0

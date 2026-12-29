@@ -1,0 +1,8 @@
+m6/d5 transport results. Files: TRANSPORT_SD_ROUTE.md, SMALL_SLOPE_COUNTERMODELS.md, LEDGER.md.
+A. Finite R in Q, |R|>=2, beta<h: SD(R,beta) excludes strict.md (3) extremal sequences of exponent h. So SD(R,beta<3/2) empties the Sat(h) adverse range [3/2,alpha); for h=5/3 alone beta<5/3 suffices. Davis beta_D=alpha-10^-24000 gives endpoint [3/2,beta_D].
+B. SD(R,1) false for every finite R: constant absorption + Green-Ruzsa transport gives m(N,k)>=N, contradicting GR Thm 1.2/§5 alpha_k<1. The SD(1) route means inf_R beta(R)=1 (beta_j->1), not one finite R.
+C. SD(R,beta>=1), |R|>=2 => m(N,k)>=N^{1/(beta+tau)} for all tau>0, k>=K(R) (K independent of tau). Green 37 <=> every eps>0 has finite R_eps,C_eps with SD(R_eps,1+eps) <=> inf_R beta(R)=1. Fixed beta<3/2 gives only fixed exponent >2/3, not Green 37.
+D. Rational graphs prove SD(R,beta) => beta>=m/(m-1), m=|R|>=2. So beta<3/2 needs |R|>=4; SD(R,1+eps) needs m>=1+1/eps; beta_j->1 needs |R_j|->infty.
+E. h=5/3: b_old=5/6, target a/h=4/5; saving s<1/30 leaves g=a/(b_old-s)<h; full 1/30 restores a=bh. Tensor products multiply projections, add entropies (powers preserve h); q-maximality not automatic; restriction changes chain law.
+Checks exit 0, empty stderr (SHA256SUMS): transport_checks.py; small_slope_controls.py+verify_small_slope_instances.py (5 rational graphs; p=3,5,7 finite-field non-rational); tensor_control.py.
+Missing: finite R |R|>=4, SD(R,beta<3/2) (or beta<5/3 for h=5/3; beta_j->1 for Green 37), or cap h=5/3.

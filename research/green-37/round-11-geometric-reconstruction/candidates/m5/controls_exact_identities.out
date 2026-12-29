@@ -1,0 +1,22 @@
+[46,656-walk rational graph] walks=46656 L=7.754888 logN=7.754888 h=1.000000
+  x_s=0.204382 x_u=1.000000 x_v=0.795618 q=1.795618 y=1.733108 x_r=0.795618 z_r=1.132743 K=0.000000 J=0.132743 w=0.071639
+  Hzw=x+z-K: residual=+0.000e+00 PASS
+  Hzw=3logN-HU-HV-w: residual=+0.000e+00 PASS
+  w=logN-HZ-J: residual=+8.882e-16 PASS
+  J+K=HW+HU+HV-2logN: residual=-1.776e-15 PASS
+  I(X;D)=HX+HV-q: residual=+1.776e-15 PASS
+  I(X;Y)=I(X;D)+HY-HD: residual=-8.882e-16 PASS
+  HY=logN+q-HX-HV+I(X;Y): residual=+0.000e+00 PASS
+[p=3 nonlinear finite-field legal chain] walks=19683 L=4.754888 logN=7.924813 h=1.666667
+  x_s=1.000000 x_u=1.000000 x_v=1.000000 q=1.962963 y=1.663039 x_r=1.333333 z_r=1.333333 K=0.000000 J=0.000000 w=0.333333
+  Hzw=x+z-K: residual=+0.000e+00 PASS
+  Hzw=3logN-HU-HV-w: residual=+0.000e+00 PASS
+  w=logN-HZ-J: residual=+1.776e-15 PASS
+  J+K=HW+HU+HV-2logN: residual=+3.553e-15 PASS
+  I(X;D)=HX+HV-q: residual=+0.000e+00 PASS
+  I(X;Y)=I(X;D)+HY-HD: residual=+2.665e-15 PASS
+  HY=logN+q-HX-HV+I(X;Y): residual=-2.665e-15 PASS
+[m4 abstract F2^18 two-base law] ranks in bits (logM=6):
+  x_s=x_u=x_v=x_r=1, q=2, y=5/3, z_r=3/2, K=0, J=1/6, w=1/2, I(X;D)=I(X;Y)=0
+  all exact identities PASS; target 37/15=74/30 vs 5/2=75/30 deficit 1/30
+ALL EXACT IDENTITY CONTROLS: PASS

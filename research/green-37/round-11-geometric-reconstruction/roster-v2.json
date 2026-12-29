@@ -1,0 +1,215 @@
+{
+  "schema": "snakemath-ultramath/launch-roster-v2",
+  "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+  "active_member_cap": 16,
+  "external_allocations": [],
+  "externally_active_members": 0,
+  "launches": [
+    {
+      "role": "primary",
+      "requested": {
+        "member_steps": 200,
+        "members": 14,
+        "minutes": 240,
+        "model": "team"
+      },
+      "actual": {
+        "member_steps": 200,
+        "members": 14,
+        "minutes": 240,
+        "model": "team",
+        "started_at_ms": 1798504906510,
+        "swarm": "smy7zdvbv",
+        "members_detail": [
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m1",
+            "direction": "d16",
+            "member": "m1",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 2
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m2",
+            "direction": "d6",
+            "member": "m2",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 2
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m3",
+            "direction": "d4",
+            "member": "m3",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m4",
+            "direction": "d9",
+            "member": "m4",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m5",
+            "direction": "d3",
+            "member": "m5",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m6",
+            "direction": "d5",
+            "member": "m6",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m7",
+            "direction": "d8",
+            "member": "m7",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 2
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m8",
+            "direction": "d1",
+            "member": "m8",
+            "model": "deepseek/deepseek-v4.1-flash",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m9",
+            "direction": "d14",
+            "member": "m9",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m10",
+            "direction": "d10",
+            "member": "m10",
+            "model": "moonshotai/kimi-k3.1-pro",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m11",
+            "direction": "d2",
+            "member": "m11",
+            "model": "z-ai/glm-5.4",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 2
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m12",
+            "direction": "d11",
+            "member": "m12",
+            "model": "z-ai/glm-5.4",
+            "status": "ENDED",
+            "direction_state": "abandoned",
+            "accepted": false,
+            "submission": false,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m13",
+            "direction": "d7",
+            "member": "m13",
+            "model": "z-ai/glm-5.4",
+            "status": "ENDED",
+            "direction_state": "abandoned",
+            "accepted": false,
+            "submission": false,
+            "runs": 1
+          },
+          {
+            "artifact_root": ".ultramath/smy7zdvbv/m14",
+            "direction": "d13",
+            "member": "m14",
+            "model": "z-ai/glm-5.4",
+            "status": "STOPPED",
+            "direction_state": "succeeded",
+            "accepted": true,
+            "submission": true,
+            "runs": 2
+          }
+        ]
+      }
+    }
+  ],
+  "schedule_sha256": "1b8f022e2c0dd7425a4e401382727db4b74d18c7b94e653c7d226f802f556265",
+  "final": {
+    "observed_at_utc": "2026-12-29T02:18:43.047640+00:00",
+    "observation_source": "lead final ultramath_status",
+    "swarm_state": "solved_scoped_reports_only",
+    "accepted_members": [
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9",
+      "m10",
+      "m11",
+      "m14"
+    ],
+    "unsubmitted_members": [
+      "m12",
+      "m13"
+    ],
+    "running_members": [],
+    "waiting_for_verdict": [],
+    "running_swarms": [],
+    "mathematical_closure": false,
+    "m1_direction_history": {
+      "d12": "abandoned spectral-chain misreading",
+      "d15": "abandoned primary-source frontier",
+      "d16": "succeeded nonlinear algebraic projection-rank budget"
+    }
+  }
+}

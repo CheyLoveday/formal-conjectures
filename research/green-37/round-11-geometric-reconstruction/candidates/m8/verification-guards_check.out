@@ -1,0 +1,4 @@
+guard r=u: {'r_equals_u_repeat_C_fibres': 2, 'example_output': '((Fraction(20, 1), Fraction(0, 1)), (Fraction(20, 1), Fraction(0, 1)))', 'walk1': [1, 0, 0], 'walk2': [4, 4, 0], 'same_C': True, 'same_D': True}
+guard polarity: {'fibre': 'O_3=((30,0),(30,0))', 'posterior': ['1/9', '4/9', '4/9'], 'collision': '11/27', 'max_atom': '4/9', 'M': 7, 'exponent_lower': 0.46145069629339514, 'note': 'C at most max_atom; C>=M^{-e} is exponent<=e'}
+guard f10: {'H_Z': 6.169925001442312, 'H_Y': 13.440059031984521, 'H_W': 8.784294447329069, 'H_ZY': 14.954219448771381, 'H_ZW': 14.954219448771381, 'I_ZY': 4.6557645846554525, 'K': 0.0, 'I_ZY_minus_K': 4.6557645846554525, 'H_Y_minus_H_W': 4.6557645846554525}
+GUARDS CHECK PASS

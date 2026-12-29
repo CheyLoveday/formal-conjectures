@@ -1,0 +1,30 @@
+|G|: 2560
+|P0|: 160
+|P1|: 304
+|P2|: 256
+M: 304
+|P1| lower bound sum(L+a(Pm-1)+b(Pn-1)): 304
+h_eff=log|G|/logM: 1.372699757173345
+x0: 0.8877294426937063
+x1: 0.9675815110582324
+x2: 0.9699406289592774
+walks: 458688
+q=H(P1(A),P1(B))/logM: 1.7164330622828494
+x_r=H(Z)/logM: 0.9693072175787918
+|Y support|: 8708
+|W support|: 21988
+outputs (Z,Y): 63744
+L_o min/max: (1, 10)
+E log L_o /logM (unweighted legal count): 0.35777282156606066
+H(L_o)/logM: 1.9224549821486363
+H(Z,W)/logM: 1.911925889925622
+y=H(Y)/logM: 1.5010270069067249
+z=H(W)/logM: 1.7169525440106017
+w_r=H(U|Z,Y)/logM: 0.35086242784253047
+-log T_r /logM: 0.28225451767377435
+U distinct on every output: True
+max/min walk mass within an output (max over outputs): 16.0
+H(A,B,C)/logM: 2.2627883177680963
+K_r: 0.7743338716637715
+identity residual H(Z,W)-(H(A,B,C)-w_r): 5.617728504603292e-14
+H(D|U)=E_B log(deg0 deg1)/logM: 0.8900885605947513

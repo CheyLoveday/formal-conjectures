@@ -1,0 +1,280 @@
+=== weighted box sizes (2,3,4) ===
+lines |G| = 24
+  |P_0(G)| = 12
+  |P_1(G)| = 8
+  |P_2(G)| = 6
+  |P_3(G)| = 24
+  |P_4(G)| = 24
+  |P_5(G)| = 24
+  |P_-1(G)| = 24
+  P_s fiber-size histogram: {2: 12}
+  P_v fiber-size histogram: {3: 8}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 144
+  exhaustive recovery checks: PASS
+  H(U) = 2.484906649788   support 12
+  H(V) = 2.079441541680   support 8
+  H(X) = 1.791759469228   support 6
+  H(D) = 3.178053830348   support 24
+  H(Z) = 2.079441541680   support 8
+  H(Y) = 4.295543789771   support 80
+  H(W) = 3.602396609211   support 40
+  H(T3) = 3.178053830348   support 24
+  H(S3) = 4.276666119016   support 72
+  H(X,V) = 3.871201010908
+  H(Z,W) = 4.295543789771
+  H(Z,Y) = 4.295543789771
+  H(T3,S3) = 4.969813299576
+  h_est = log|G|/logM = 1.773705614469
+  x_s=H(U)/logM = 1.386852807235
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.160558421704
+  q=H(X,V)/logM = 2.160558421704   predicted 2h-x_s = 2.160558421704
+  y=H(Y)/logM = 2.397388635887
+  H(Z,W)/logM = 2.397388635887
+  H(Z,Y)/logM = 2.397388635887
+  H(T3,S3)/logM = 2.773705614469
+
+=== weighted box sizes (3,4,5) ===
+lines |G| = 60
+  |P_0(G)| = 20
+  |P_1(G)| = 15
+  |P_2(G)| = 12
+  |P_3(G)| = 60
+  |P_4(G)| = 60
+  |P_5(G)| = 60
+  |P_-1(G)| = 60
+  P_s fiber-size histogram: {3: 20}
+  P_v fiber-size histogram: {4: 15}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 720
+  exhaustive recovery checks: PASS
+  H(U) = 2.995732273554   support 20
+  H(V) = 2.708050201102   support 15
+  H(X) = 2.484906649788   support 12
+  H(D) = 4.094344562222   support 60
+  H(Z) = 2.708050201102   support 15
+  H(Y) = 5.339345804757   support 245
+  H(W) = 4.548798929671   support 105
+  H(T3) = 4.094344562222   support 60
+  H(S3) = 5.220708730632   support 195
+  H(X,V) = 5.192956850890
+  H(Z,W) = 5.647411218340
+  H(Z,Y) = 5.647411218340
+  H(T3,S3) = 6.579251212010
+  h_est = log|G|/logM = 1.647685462378
+  x_s=H(U)/logM = 1.205571353680
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.089799571076
+  q=H(X,V)/logM = 2.089799571076   predicted 2h-x_s = 2.089799571076
+  y=H(Y)/logM = 2.148710819866
+  H(Z,W)/logM = 2.272685462378
+  H(Z,Y)/logM = 2.272685462378
+  H(T3,S3)/logM = 2.647685462378
+
+=== equal L=3 box sizes (3,3,3) ===
+lines |G| = 27
+  |P_0(G)| = 9
+  |P_1(G)| = 9
+  |P_2(G)| = 9
+  |P_3(G)| = 27
+  |P_4(G)| = 27
+  |P_5(G)| = 27
+  |P_-1(G)| = 27
+  P_s fiber-size histogram: {3: 9}
+  P_v fiber-size histogram: {3: 9}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 243
+  exhaustive recovery checks: PASS
+  H(U) = 2.197224577336   support 9
+  H(V) = 2.197224577336   support 9
+  H(X) = 2.197224577336   support 9
+  H(D) = 3.295836866004   support 27
+  H(Z) = 2.197224577336   support 9
+  H(Y) = 4.510726519953   support 105
+  H(W) = 3.720179644868   support 45
+  H(T3) = 3.295836866004   support 27
+  H(S3) = 4.394449154672   support 81
+  H(X,V) = 4.394449154672
+  H(Z,W) = 4.818791933536
+  H(Z,Y) = 4.818791933536
+  H(T3,S3) = 5.493061443341
+  h_est = log|G|/logM = 1.500000000000
+  x_s=H(U)/logM = 1.000000000000
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.000000000000
+  q=H(X,V)/logM = 2.000000000000   predicted 2h-x_s = 2.000000000000
+  y=H(Y)/logM = 2.052920109524
+  H(Z,W)/logM = 2.193126721429
+  H(Z,Y)/logM = 2.193126721429
+  H(T3,S3)/logM = 2.500000000000
+  h=3/2 cap = 13/6 = 2.166666666667; cap*logM - H(Z,W) = -0.058138682641
+  Hwalk/logM = 2.500000000000;  w=H(U|O_r)/logM = 0.306873278571; R(3/2)=1/3
+  off-diagonal D!=D' on O_r fibers: PASS
+  output fiber size histogram: {1: 54, 2: 54, 3: 27}
+
+=== equal L=5 box sizes (5,5,5) ===
+lines |G| = 125
+  |P_0(G)| = 25
+  |P_1(G)| = 25
+  |P_2(G)| = 25
+  |P_3(G)| = 125
+  |P_4(G)| = 125
+  |P_5(G)| = 125
+  |P_-1(G)| = 125
+  P_s fiber-size histogram: {5: 25}
+  P_v fiber-size histogram: {5: 25}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 3125
+  exhaustive recovery checks: PASS
+  H(U) = 3.218875824868   support 25
+  H(V) = 3.218875824868   support 25
+  H(X) = 3.218875824868   support 25
+  H(D) = 4.828313737302   support 125
+  H(Z) = 3.218875824868   support 25
+  H(Y) = 6.178906215366   support 585
+  H(W) = 5.297679373521   support 225
+  H(T3) = 4.828313737302   support 125
+  H(S3) = 5.994137454178   support 425
+  H(X,V) = 6.437751649736
+  H(Z,W) = 6.907117285955
+  H(Z,Y) = 6.907117285955
+  H(T3,S3) = 8.047189562171
+  h_est = log|G|/logM = 1.500000000000
+  x_s=H(U)/logM = 1.000000000000
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.000000000000
+  q=H(X,V)/logM = 2.000000000000   predicted 2h-x_s = 2.000000000000
+  y=H(Y)/logM = 1.919585144487
+  H(Z,W)/logM = 2.145816633432
+  H(Z,Y)/logM = 2.145816633432
+  H(T3,S3)/logM = 2.500000000000
+  h=3/2 cap = 13/6 = 2.166666666667; cap*logM - H(Z,W) = 0.067113667926
+  Hwalk/logM = 2.500000000000;  w=H(U|O_r)/logM = 0.354183366568; R(3/2)=1/3
+  off-diagonal D!=D' on O_r fibers: PASS
+  output fiber size histogram: {1: 250, 2: 250, 3: 250, 4: 250, 5: 125}
+
+=== equal L=7 box sizes (7,7,7) ===
+lines |G| = 343
+  |P_0(G)| = 49
+  |P_1(G)| = 49
+  |P_2(G)| = 49
+  |P_3(G)| = 343
+  |P_4(G)| = 343
+  |P_5(G)| = 343
+  |P_-1(G)| = 343
+  P_s fiber-size histogram: {7: 49}
+  P_v fiber-size histogram: {7: 49}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 16807
+  exhaustive recovery checks: PASS
+  H(U) = 3.891820298111   support 49
+  H(V) = 3.891820298111   support 49
+  H(X) = 3.891820298111   support 49
+  H(D) = 5.837730447166   support 343
+  H(Z) = 3.891820298111   support 49
+  H(Y) = 7.230199185560   support 1729
+  H(W) = 6.320957307616   support 637
+  H(T3) = 5.837730447166   support 343
+  H(S3) = 7.051246608758   support 1225
+  H(X,V) = 7.783640596221
+  H(Z,W) = 8.266867456671
+  H(Z,Y) = 8.266867456671
+  H(T3,S3) = 9.729550745277
+  h_est = log|G|/logM = 1.500000000000
+  x_s=H(U)/logM = 1.000000000000
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.000000000000
+  q=H(X,V)/logM = 2.000000000000   predicted 2h-x_s = 2.000000000000
+  y=H(Y)/logM = 1.857793688231
+  H(Z,W)/logM = 2.124164741287
+  H(Z,Y)/logM = 2.124164741287
+  H(T3,S3)/logM = 2.500000000000
+  h=3/2 cap = 13/6 = 2.166666666667; cap*logM - H(Z,W) = 0.165409855902
+  Hwalk/logM = 2.500000000000;  w=H(U|O_r)/logM = 0.375835258713; R(3/2)=1/3
+  off-diagonal D!=D' on O_r fibers: PASS
+  output fiber size histogram: {1: 686, 2: 686, 3: 686, 4: 686, 5: 686, 6: 686, 7: 343}
+
+=== equal L=9 box sizes (9,9,9) ===
+lines |G| = 729
+  |P_0(G)| = 81
+  |P_1(G)| = 81
+  |P_2(G)| = 81
+  |P_3(G)| = 729
+  |P_4(G)| = 729
+  |P_5(G)| = 729
+  |P_-1(G)| = 729
+  P_s fiber-size histogram: {9: 81}
+  P_v fiber-size histogram: {9: 81}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 59049
+  exhaustive recovery checks: PASS
+  H(U) = 4.394449154672   support 81
+  H(V) = 4.394449154672   support 81
+  H(X) = 4.394449154672   support 81
+  H(D) = 6.591673732009   support 729
+  H(Z) = 4.394449154672   support 81
+  H(Y) = 8.002606462939   support 3825
+  H(W) = 7.081010185296   support 1377
+  H(T3) = 6.591673732009   support 729
+  H(S3) = 7.831733613631   support 2673
+  H(X,V) = 8.788898309345
+  H(Z,W) = 9.278234762632
+  H(Z,Y) = 9.278234762632
+  H(T3,S3) = 10.986122886681
+  h_est = log|G|/logM = 1.500000000000
+  x_s=H(U)/logM = 1.000000000000
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.000000000000
+  q=H(X,V)/logM = 2.000000000000   predicted 2h-x_s = 2.000000000000
+  y=H(Y)/logM = 1.821071579456
+  H(Z,W)/logM = 2.111353308700
+  H(Z,Y)/logM = 2.111353308700
+  H(T3,S3)/logM = 2.500000000000
+  h=3/2 cap = 13/6 = 2.166666666667; cap*logM - H(Z,W) = 0.243071739158
+  Hwalk/logM = 2.500000000000;  w=H(U|O_r)/logM = 0.388646691300; R(3/2)=1/3
+  off-diagonal D!=D' on O_r fibers: PASS
+  output fiber size histogram: {1: 1458, 2: 1458, 3: 1458, 4: 1458, 5: 1458, 6: 1458, 7: 1458, 8: 1458, 9: 729}
+
+=== equal L=11 box sizes (11,11,11) ===
+lines |G| = 1331
+  |P_0(G)| = 121
+  |P_1(G)| = 121
+  |P_2(G)| = 121
+  |P_3(G)| = 1331
+  |P_4(G)| = 1331
+  |P_5(G)| = 1331
+  |P_-1(G)| = 1331
+  P_s fiber-size histogram: {11: 121}
+  P_v fiber-size histogram: {11: 121}
+  lambda_r = -1  lambda_3 = 3
+  genuine walks = 161051
+  exhaustive recovery checks: PASS
+  H(U) = 4.795790545597   support 121
+  H(V) = 4.795790545597   support 121
+  H(X) = 4.795790545597   support 121
+  H(D) = 7.193685818395   support 1331
+  H(Z) = 4.795790545597   support 121
+  H(Y) = 8.614436771076   support 7161
+  H(W) = 7.686271098593   support 2541
+  H(T3) = 7.193685818395   support 1331
+  H(S3) = 8.435494442132   support 4961
+  H(X,V) = 9.591581091193
+  H(Z,W) = 10.084166371391
+  H(Z,Y) = 10.084166371391
+  H(T3,S3) = 11.989476363992
+  h_est = log|G|/logM = 1.500000000000
+  x_s=H(U)/logM = 1.000000000000
+  x_u=H(X)/logM = 1.000000000000
+  x_v=H(V)/logM = 1.000000000000
+  q=H(X,V)/logM = 2.000000000000   predicted 2h-x_s = 2.000000000000
+  y=H(Y)/logM = 1.796249583707
+  H(Z,W)/logM = 2.102712008691
+  H(Z,Y)/logM = 2.102712008691
+  H(T3,S3)/logM = 2.500000000000
+  h=3/2 cap = 13/6 = 2.166666666667; cap*logM - H(Z,W) = 0.306713144068
+  Hwalk/logM = 2.500000000000;  w=H(U|O_r)/logM = 0.397287991309; R(3/2)=1/3
+  off-diagonal D!=D' on O_r fibers: PASS
+  output fiber size histogram: {1: 2662, 2: 2662, 3: 2662, 4: 2662, 5: 2662, 6: 2662, 7: 2662, 8: 2662, 9: 2662, 10: 2662, 11: 1331}
+
+ALL CHECKS DONE

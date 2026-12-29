@@ -1,0 +1,17 @@
+oracle.py: OK
+checks.py: OK
+incidence.py: OK
+run_checks.py: OK
+run_incidence.py: OK
+run_samej.py: OK
+verify_artifacts.py: OK
+verify_board_lemmas.py: OK
+witness_details.py: OK
+minimal_search.py: OK
+run_checks.out: OK
+run_incidence.out: OK
+run_samej.out: OK
+verify_artifacts.out: OK
+verify_board_lemmas.out: OK
+witness_details.out: OK
+minimal_search.out: OK

@@ -1,0 +1,8 @@
+round-07 common-shift family exact checks:
+   {'t': '1', 'A_t': '(Fraction(1, 1), Fraction(29, 3))', 'B_t': '(Fraction(1, 1), Fraction(56, 3))', 'C_t': '(Fraction(0, 1), Fraction(59, 3))', 'Z': '30', 'Y': '40', 'W': '60', 'B_in_G': False}
+   {'t': '2', 'A_t': '(Fraction(2, 1), Fraction(28, 3))', 'B_t': '(Fraction(2, 1), Fraction(52, 3))', 'C_t': '(Fraction(0, 1), Fraction(58, 3))', 'Z': '30', 'Y': '40', 'W': '60', 'B_in_G': False}
+G size 7 directions unique; original chain legal;
+prescribed shifts preserve Z,Y,W and outer A,C; all reconstructed
+middle lines lie outside G, so A_t not in legal support S_Y.
+Legal support size: 2 contains A_0, excludes A_t for t in T
+ROUND07 SHIFT CHECK PASS

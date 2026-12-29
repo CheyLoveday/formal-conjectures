@@ -1,0 +1,11 @@
+RATIONAL CONTROLS
+{'m': 2, 'slopes': ['0', '1'], 'M': 512, 'N': 262144, 'num_lines': 25943, 'max_projection': 387, 'log_ratio': 1.7057624500274915, 'beta_test': '8/5', 'exact_violation_constant_one': True, 'exact_check': '25943^5 > 387^8: True'}
+{'m': 3, 'slopes': ['0', '1', '2'], 'M': 1024, 'N': 32768, 'num_lines': 1515, 'max_projection': 577, 'log_ratio': 1.1518327147750322, 'beta_test': '11/10', 'exact_violation_constant_one': True, 'exact_check': '1515^10 > 577^11: True'}
+{'m': 3, 'slopes': ['0', '1/2', '1'], 'M': 1024, 'N': 32768, 'num_lines': 1530, 'max_projection': 589, 'log_ratio': 1.149660245842713, 'beta_test': '11/10', 'exact_violation_constant_one': True, 'exact_check': '1530^10 > 589^11: True'}
+{'m': 3, 'slopes': ['-1', '0', '1'], 'M': 1024, 'N': 32768, 'num_lines': 3064, 'max_projection': 686, 'log_ratio': 1.229157394831746, 'beta_test': '11/10', 'exact_violation_constant_one': True, 'exact_check': '3064^10 > 686^11: True'}
+{'m': 4, 'slopes': ['0', '1', '2', '3'], 'M': 256, 'N': 1625, 'num_lines': 62, 'max_projection': 55, 'log_ratio': 1.029895492656838, 'beta_test': '1/1', 'exact_violation_constant_one': True, 'exact_check': '62^1 > 55^1: True'}
+FINITE FIELD CONTROLS (NOT RATIONAL)
+{'p': 3, 'num_lines': 27, 'num_distinct_directions': 27, 'projection_sizes': [9, 9, 9], 'log_ratio': 1.5}
+{'p': 5, 'num_lines': 125, 'num_distinct_directions': 125, 'projection_sizes': [25, 25, 25], 'log_ratio': 1.5000000000000002}
+{'p': 7, 'num_lines': 343, 'num_distinct_directions': 343, 'projection_sizes': [49, 49, 49], 'log_ratio': 1.5}
+ALL SMALL-SLOPE CONTROLS DONE

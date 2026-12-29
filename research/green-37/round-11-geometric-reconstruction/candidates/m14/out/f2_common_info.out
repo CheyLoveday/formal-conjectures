@@ -1,0 +1,13 @@
+U rank 6 masks ['0b1', '0b10', '0b100', '0b1000', '0b1000000', '0b10000000']
+X rank 6 masks ['0b100', '0b1000', '0b10000', '0b100000', '0b101000000', '0b1010000000']
+Z rank 6 masks ['0b1', '0b10', '0b10000', '0b100000', '0b100000000', '0b1000000000']
+T rank 6 masks ['0b10111', '0b1101011001', '0b111011', '0b1110001100', '0b1111100010', '0b1010000111']
+U ∩ X: dim 0
+U ∩ Z: dim 0
+U ∩ T: dim 0
+X ∩ Z: dim 0
+X ∩ T: dim 0
+Z ∩ T: dim 0
+U∩X∩Z∩T: dim 0 []
+U∩X∩Z dim 0
+genuine-graph inequality with W common to all available projections: H(A) <= h*max H(P_t|W) + H(W) ... i.e. 10 <= (5/3)*6 - (2/3)*k requires k=0

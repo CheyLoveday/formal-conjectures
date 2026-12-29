@@ -1,0 +1,242 @@
+== round09 r=1 (matched s-pencils, k=3)
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': True, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.0
+   N: 216
+   walks: 46656
+   outputs: 33696
+   T_r_exact: 13/18
+   T_r: 0.7222222222222222
+   two_minus_H: 0.680395000087224
+   T_over_2minusH: 1.0614749110878772
+   E_invL_J: 0.7222222222222222
+   E_collision_given_O: 0.7222222222222222
+   Q_eps: {'1/4': 0.9116091195853384, '1/2': 0.8372815451033189, '1': 0.7222222222222222}
+   L_histogram: {1: 20736, 2: 12960}
+   H_U_given_O: 0.5555555555554802
+   E_log_LJ: 0.5555555555555555
+   pencil_matrix_shape: (72, 3)
+   pencil_matrix_nullity: 2
+   x_r: 0.7956176024115139
+   z_r: 1.1327429888413487
+   a_norm: 1.0
+   z_r_minus_a: 0.13274298884134872
+   I_UW_norm: 0.13274298884134883
+   K_norm: 0.0
+   J_norm: 0.13274298884134883
+   w_r: 0.07163940874712761
+   h: 0.9999999999999999
+   I_ZU_given_W: 1.7763568394002505e-15
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: 0.20438239758848614
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 0.9283605912528626
+   T_J: 0.7222222222222222
+   fullJ_loss: 1.0294069451654702
+   I_A_Y_given_Z: 1.0294069451656749
+   window: (-4.100681695387662, 7.289584226272348)
+   posteriors_uniform: True
+   H_o_values: 2
+   T_equals_2^-H: False
+== varying-degree graph (ker N_r = 0)
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': False, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.24242424242424243
+   N: 11
+   walks: 95
+   outputs: 95
+   T_r_exact: 1/1
+   T_r: 1.0
+   two_minus_H: 1.0
+   T_over_2minusH: 1.0
+   E_invL_J: 1.0
+   E_collision_given_O: 1.0
+   Q_eps: {'1/4': 0.9999999999999999, '1/2': 0.9999999999999999, '1': 1.0}
+   L_histogram: {1: 95}
+   H_U_given_O: 0.0
+   E_log_LJ: 0.0
+   pencil_matrix_shape: (11, 3)
+   pencil_matrix_nullity: 0
+   x_r: 1.0
+   z_r: 1.302461010234885
+   a_norm: 0.8574501163534446
+   z_r_minus_a: 0.44501089388144044
+   I_UW_norm: 0.4450108938814402
+   K_norm: 0.4450108938814405
+   J_norm: -2.7755575615628914e-16
+   w_r: 0.0
+   h: 1.0
+   I_ZU_given_W: -8.881784197001252e-16
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: 0.4450108938814404
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 0.8574501163534447
+   T_J: 1.0
+   fullJ_loss: 0.0
+   I_A_Y_given_Z: 0.0
+   window: (-4.156859841708783, 4.313719683417568)
+   posteriors_uniform: True
+   H_o_values: 1
+   T_equals_2^-H: True
+== single pencil (ker N_r = 0, A ⟂ W_r)
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': True, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.0
+   N: 9
+   walks: 81
+   outputs: 81
+   T_r_exact: 1/1
+   T_r: 1.0
+   two_minus_H: 1.0
+   T_over_2minusH: 1.0
+   E_invL_J: 1.0
+   E_collision_given_O: 1.0
+   Q_eps: {'1/4': 1.0000000000000022, '1/2': 1.0000000000000022, '1': 1.0}
+   L_histogram: {1: 81}
+   H_U_given_O: 0.0
+   E_log_LJ: 0.0
+   pencil_matrix_shape: (9, 1)
+   pencil_matrix_nullity: 0
+   x_r: 1.0
+   z_r: 1.0
+   a_norm: 1.0
+   z_r_minus_a: 0.0
+   I_UW_norm: 0.0
+   K_norm: -2.801890957344433e-16
+   J_norm: 2.801890957344433e-16
+   w_r: 0.0
+   h: 1.0
+   I_ZU_given_W: -8.881784197001252e-16
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: -0.0
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 1.0000000000000007
+   T_J: 1.0
+   fullJ_loss: 0.0
+   I_A_Y_given_Z: 0.0
+   window: (-4.060021436183065, 4.120042872366129)
+   posteriors_uniform: True
+   H_o_values: 1
+   T_equals_2^-H: True
+== m2 nonlinear family p=3 (finite-field control)
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': True, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.0
+   N: 243
+   walks: 19683
+   outputs: 6561
+   T_r_exact: 1/3
+   T_r: 0.3333333333333333
+   two_minus_H: 0.3333333333333074
+   T_over_2minusH: 1.0000000000000777
+   E_invL_J: 0.3333333333333333
+   E_collision_given_O: 0.3333333333333333
+   Q_eps: {'1/4': 0.7598356856515731, '1/2': 0.5773502691896709, '1': 0.3333333333333333}
+   L_histogram: {3: 6561}
+   H_U_given_O: 1.5849625007212684
+   E_log_LJ: 1.5849625007211559
+   pencil_matrix_shape: (81, 27)
+   pencil_matrix_nullity: 18
+   x_r: 1.3333333333333335
+   z_r: 1.3333333333333335
+   a_norm: 1.3333333333333333
+   z_r_minus_a: 2.220446049250313e-16
+   I_UW_norm: 3.735854609792577e-16
+   K_norm: 3.735854609792577e-16
+   J_norm: 0.0
+   w_r: 0.33333333333335696
+   h: 1.666666666666667
+   I_ZU_given_W: 3.169925001442313
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: 1.0
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 0.3333333333333327
+   T_J: 0.3333333333333333
+   fullJ_loss: 0.0
+   I_A_Y_given_Z: -1.1235457009206584e-13
+   window: (-5.1578218606870045, 6.315643721373672)
+   posteriors_uniform: True
+   H_o_values: 1
+   T_equals_2^-H: True
+== matched v=r lambda=1 k=6
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': True, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.0
+   N: 24
+   walks: 576
+   outputs: 176
+   T_r_exact: 11/36
+   T_r: 0.3055555555555556
+   two_minus_H: 0.26877612899977377
+   T_over_2minusH: 1.1368403760134993
+   E_invL_J: 0.3055555555555556
+   E_collision_given_O: 0.3055555555555556
+   Q_eps: {'1/4': 0.7250143249905184, '1/2': 0.5337265121574086, '1': 0.3055555555555556}
+   L_histogram: {1: 32, 2: 32, 3: 32, 4: 32, 5: 32, 6: 16}
+   H_U_given_O: 1.895523082153541
+   E_log_LJ: 1.8955230821535414
+   pencil_matrix_shape: (4, 6)
+   pencil_matrix_nullity: 5
+   x_r: 1.0
+   z_r: 2.6372009596443853
+   a_norm: 2.2924812503605776
+   z_r_minus_a: 0.3447197092838077
+   I_UW_norm: 0.3447197092838077
+   K_norm: 0.0
+   J_norm: 0.3447197092838077
+   w_r: 0.9477615410767705
+   h: 2.292481250360578
+   I_ZU_given_W: 0.0
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: 1.292481250360578
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 1.3447197092838072
+   T_J: 0.3055555555555556
+   fullJ_loss: 0.689439418567612
+   I_A_Y_given_Z: 0.6894394185676151
+   window: (-3.792108175443527, 5.652534606589899)
+   posteriors_uniform: True
+   H_o_values: 6
+   T_equals_2^-H: False
+== matched v=r lambda=1 k=16
+   exact checks: {'walk_mass': True, 'fibre_formula_matches_walks': True, 'T_formula_exact': True, 'U_determines_walk_given_o': True, 'balance_iff_independence': True, 'Z_indep_W': True, 'max_atom>=2^{-H_o}': True, 'T<=T^(J)': True, 'T^(J)<=4E[1/L_J]': True, 'T<=4E[1/L_J]': True, 'T^2<=Q1<=T': True, 'loss_in_window': True, 'T=2^-H implies uniform&constH': True, 'T>=2^{-H(U|O)}': True, 'ElogLJ-log4<=H<=ElogLJ+2log(1+log2N)': True} | worst balance deviation 0.0
+   N: 64
+   walks: 4096
+   outputs: 496
+   T_r_exact: 31/256
+   T_r: 0.12109375
+   two_minus_H: 0.10265953722143946
+   T_over_2minusH: 1.1795664901430194
+   E_invL_J: 0.12109375
+   E_collision_given_O: 0.12109375
+   Q_eps: {'1/4': 0.5706286229146009, '1/2': 0.3317905984386139, '1': 0.12109375}
+   L_histogram: {1: 32, 2: 32, 3: 32, 4: 32, 5: 32, 6: 32, 7: 32, 8: 32, 9: 32, 10: 32, 11: 32, 12: 32, 13: 32, 14: 32, 15: 32, 16: 16}
+   H_U_given_O: 3.2840604327313967
+   E_log_LJ: 3.2840604327313865
+   pencil_matrix_shape: (4, 16)
+   pencil_matrix_nullity: 15
+   x_r: 1.0
+   z_r: 3.357969783634307
+   a_norm: 3.0
+   z_r_minus_a: 0.357969783634307
+   I_UW_norm: 0.35796978363430654
+   K_norm: 0.0
+   J_norm: 0.35796978363430654
+   w_r: 1.6420302163656983
+   h: 3.0
+   I_ZU_given_W: -8.881784197001252e-16
+   check_z=a+I(U;W)/logM: True
+   check_w=h-x-J: True
+   x_s: 2.0
+   check_I(Z;U)=x+x_s-h: True
+   check_I(Z;U|W)=x+x_s-h-K: True
+   H(Z,W)-h_minus_true: 1.357969783634307
+   T_J: 0.12109375
+   fullJ_loss: 0.7159395672686045
+   I_A_Y_given_Z: 0.7159395672686033
+   window: (-4.091415354789001, 6.330649411383812)
+   posteriors_uniform: True
+   H_o_values: 16
+   T_equals_2^-H: False
+ALL EXACT ASSERTIONS PASSED
+observed independence Z_r ⟂ W_r per graph: [True, False, True, True, True, True]

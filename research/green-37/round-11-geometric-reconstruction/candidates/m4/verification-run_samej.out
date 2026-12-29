@@ -1,0 +1,18 @@
+  [G1_witness5] rho=3: J bins=[(0, 0), (0, 1), (1, 0), (1, 1)] (o,J) fibers=9 uniform-on-(o,J)=True
+     L histogram (mass numerators): {1: '3/5', 2: '2/5'}
+     E log L_(o,J)=0.400000000  H(Xi|O_r,J)=0.400000000  equal=True
+     H(U|O_r,J)=0.400000000  H(J)=1.921928095 H(J|O_r)=1.921928095
+  [G1_witness5] rho=2: J bins=[(0, 0), (0, 1), (1, 0), (1, 1)] (o,J) fibers=10 uniform-on-(o,J)=True
+     L histogram (mass numerators): {1: '1'}
+     E log L_(o,J)=0.000000000  H(Xi|O_r,J)=0.000000000  equal=True
+     H(U|O_r,J)=0.000000000  H(J)=1.921928095 H(J|O_r)=1.646439345
+  [G2_squares7] rho=3: J bins=[(0, 1), (1, 0), (1, 1)] (o,J) fibers=22 uniform-on-(o,J)=True
+     L histogram (mass numerators): {1: '6/7', 2: '1/7'}
+     E log L_(o,J)=0.142857143  H(Xi|O_r,J)=0.142857143  equal=True
+     H(U|O_r,J)=0.142857143  H(J)=1.148834854 H(J|O_r)=1.050446015
+  [G3_round09_216] rho=1: J bins=[(6, 1)] (o,J) fibers=33696 uniform-on-(o,J)=True
+     L histogram (mass numerators): {1: '4/9', 2: '5/9'}
+     E log L_(o,J)=0.555555556  H(Xi|O_r,J)=0.555555556  equal=True
+     H(U|O_r,J)=0.555555556  H(J)=0.000000000 H(J|O_r)=0.000000000
+
+SAME-J SUMMARY: ALL PASS

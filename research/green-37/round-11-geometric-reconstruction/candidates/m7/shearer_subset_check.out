@@ -1,0 +1,5 @@
+D=3 lambdas=(0, -1, -2) slopes=(0, 2, 1) random_trials=500 max_|S|^2/prod=1.000000 full_box |S|=27 imgs=[9, 9, 9] ratio=1.000000000000
+D=4 lambdas=(0, -1, -2, -5) slopes=(0, 2, 1) random_trials=500 max_|S|^2/prod=1.000000 full_box |S|=81 imgs=[27, 27, 27] ratio=0.333333333333
+D=4 lambdas=(0, -1, -2, -5) slopes=(0, 2, -5) random_trials=500 max_|S|^2/prod=1.000000 full_box |S|=81 imgs=[27, 27, 81] ratio=0.111111111111
+D=3 lambdas=(0, -1, -2) slopes=(0, 1, 2) random_trials=500 max_|S|^2/prod=1.000000 full_box |S|=27 imgs=[9, 9, 9] ratio=1.000000000000
+SHEARER SUBSET CHECKS PASS

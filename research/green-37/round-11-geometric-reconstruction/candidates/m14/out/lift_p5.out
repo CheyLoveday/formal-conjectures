@@ -1,0 +1,27 @@
+|G|: 3125
+|P0|: 125
+|P1|: 525
+|P2|: 625
+M: 625
+|P1| lower bound sum(L+a(Pm-1)+b(Pn-1)): 525
+h_eff=log|G|/logM: 1.25
+x0: 0.7500000000000002
+x1: 0.9391995881294537
+x2: 1.0
+walks: 693675
+q=H(P1(A),P1(B))/logM: 1.6707909425581104
+y=H(Y)/logM: 1.5127008298433517
+z=H(W)/logM: 1.5422786396228552
+x_r=H(Z)/logM: 0.9984281743886487
+|Y support|: 28743
+|W support|: 22330
+outputs (Z,Y): 225175
+L_o min/max: (1, 5)
+H(Z,W)/logM: 1.8943133401847714
+w_r=H(U|Z,Y)/logM: 0.1913815777826131
+-log T_r /logM: 0.15021972024201521
+U distinct on every output: True
+max/min walk mass within an output (max over outputs): 15.0
+H(A,B,C)/logM: 2.0608004118705465
+K_r: 0.6463934738267323
+H(D|U)=E_B log(deg0 deg1)/logM: 0.8108004118705465

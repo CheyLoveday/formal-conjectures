@@ -1,0 +1,17 @@
+{
+  "candidate_member_files_compared": 256,
+  "errors": [],
+  "note": "lead-added verification receipts excluded at any directory depth; every other candidate file compared byte-for-byte with source_root; original .ultramath caches were not modified",
+  "generated_caches_removed_from_candidate_copies": [
+    "candidates/m14/__pycache__/lift_family.cpython-312.pyc",
+    "candidates/m2/work/__pycache__/compute_stats.cpython-312.pyc",
+    "candidates/m2/work/__pycache__/search_small.cpython-312.pyc",
+    "candidates/m2/work/__pycache__/dyadic_controls.cpython-312.pyc",
+    "candidates/m4/__pycache__/witness_details.cpython-312.pyc",
+    "candidates/m4/__pycache__/checks.cpython-312.pyc",
+    "candidates/m4/__pycache__/incidence.cpython-312.pyc",
+    "candidates/m4/__pycache__/oracle.cpython-312.pyc",
+    "candidates/m5/__pycache__/controls_exact_identities.cpython-312.pyc",
+    "candidates/m7/__pycache__/int_search_save.cpython-312.pyc"
+  ]
+}

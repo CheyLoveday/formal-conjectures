@@ -1,0 +1,6 @@
+walks 11223 mass total 1
+H(Z) from genuine walk mass = H(Z) from uniform A = 4.394449154672438 4.394449154672438
+H(Z) from unweighted walk counts = 4.3900139714558355
+absolute defect = 0.004435183216602745
+mass histogram equals uniform-A histogram: True
+count histogram equals uniform-A histogram: False

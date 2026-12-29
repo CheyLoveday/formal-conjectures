@@ -1,0 +1,87 @@
+{
+  "alpha": {
+    "F(2)": "2",
+    "F(3/2)": "-5/8",
+    "alpha_approx_30": "1.67513087056664611296241673699",
+    "alpha_approx_default_precision": "1.67513087056665",
+    "alpha_minus_3_2": "0.175130870566646",
+    "alpha_minus_5_3": "0.00846420389997944629575007032441"
+  },
+  "constant_absorption": "sample exact inequalities verified",
+  "davis_lifting_gap": {
+    "g_at_s=0": "8/5",
+    "g_at_s=1/30": "5/3",
+    "identity": "5/3 - g(s) = (5/3)*(1/30 - s)/(5/6 - s)"
+  },
+  "green_ruzsa_upper_exponents": {
+    "all_k_2_to_60_lt_1": true,
+    "samples": {
+      "2": {
+        "Q_digits": 7,
+        "R_k": 0.07482300980752991,
+        "alpha_k": 0.8315867995589828,
+        "r": 7
+      },
+      "3": {
+        "Q_digits": 13,
+        "R_k": 0.012041331950637257,
+        "alpha_k": 0.8473019509112885,
+        "r": 11
+      },
+      "5": {
+        "Q_digits": 23,
+        "R_k": 0.0005892018092351564,
+        "alpha_k": 0.8581472236566468,
+        "r": 17
+      },
+      "10": {
+        "Q_digits": 37,
+        "R_k": 2.0114171296786506e-05,
+        "alpha_k": 0.8697651077720701,
+        "r": 24
+      },
+      "20": {
+        "Q_digits": 49,
+        "R_k": 1.3276875898422656e-06,
+        "alpha_k": 0.8783315136399316,
+        "r": 30
+      },
+      "60": {
+        "Q_digits": 73,
+        "R_k": 6.261471319503105e-09,
+        "alpha_k": 0.88674315440547,
+        "r": 41
+      }
+    }
+  },
+  "h_5_3_values": {
+    "F(5/3)": "-1/27",
+    "R_target": "8/15",
+    "a": "4/3",
+    "b_old": "5/6",
+    "delta": "1/30",
+    "g_old=a/b_old": "8/5",
+    "g_target=h": "5/3",
+    "gap_h_minus_g_old": "1/15",
+    "old_joint": "5/2",
+    "target_b": "4/5",
+    "target_joint": "37/15"
+  },
+  "sd_R_1_disproof": "uses alpha_k<1 for every fixed k>=2; checked k=2..60 and asymptotic bound k^2(2/3)^r<1",
+  "slope_count_bounds": {
+    "2": "2",
+    "3": "3/2",
+    "4": "4/3",
+    "5": "5/4",
+    "10": "10/9"
+  },
+  "theorem_A_exponent": {
+    "beta": "149/100",
+    "eta": "1/100",
+    "h": "5/3",
+    "ratio": "497/303",
+    "ratio_gt_beta": true
+  },
+  "translate_height": "checked 200 exact rational instances of ht(t+c)<=(1+c)ht(t)"
+}
+ALL TRANSPORT CHECKS PASS

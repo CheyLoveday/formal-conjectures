@@ -1,0 +1,44 @@
+=== Projection cardinalities: raw rational box and balanced box ===
+L=2 H=2 N=243 |P0|=27 |P1|=91 |P2|=81 |P_-1|=243 |P_3|=243 |P_{1/2}|=243 M012=91
+L=3 H=3 N=1024 |P0|=64 |P1|=328 |P2|=256 |P_-1|=1024 |P_3|=1024 |P_{1/2}|=1024 M012=328
+L=2 H=4 N=405 |P0|=45 |P1|=117 |P2|=81 |P_-1|=405 |P_3|=405 |P_{1/2}|=405 M012=117
+L=3 H=9 N=2560 |P0|=160 |P1|=448 |P2|=256 |P_-1|=2560 |P_3|=2560 |P_{1/2}|=2560 M012=448
+L=4 H=16 N=10625 |P0|=425 |P1|=1225 |P2|=625 |P_-1|=10625 |P_3|=10625 |P_{1/2}|=10625 M012=1225
+
+=== Genuine sampled-chain entropy diagnostics (s=0,v=1,u=1,r=2,c=1) ===
+    (floating diagnostics; exact law/cardinalities checked; M012=max_{i=0,1,2}|P_i|)
+L=2 H=2: N=243 M012=91 logN/logM=1.217742
+   x0=0.730645 x1=1.000000 x2=0.974193
+   q=H(X,V)/logM=1.612538  y=H(Y)/logM=1.421677 (h=1.217742)
+   H(Z,W)/logM=1.754852 (target h+(2h-2)/h=1.575357)  w=H(U|O)/logM=0.526103
+   K=I(Z;W)/logM=0.397218  H(ABC)/logM=1.959393  (3h-2=1.653225)
+   exact identity checks: H(ABC)=H(U,O) diff=-7.00e-13; H(Z,W)=H(O) diff=0.00e+00
+   supports: U=27 V=91 X=91 Z=81 D=243 XV=1627 Y=925 W=257 ZW=3573 O=3573
+L=3 H=3: N=1024 M012=328 logN/logM=1.196523
+   x0=0.717914 x1=1.000000 x2=0.957218
+   q=H(X,V)/logM=1.614890  y=H(Y)/logM=1.394239 (h=1.196523)
+   H(Z,W)/logM=1.692305 (target h+(2h-2)/h=1.525012)  w=H(U|O)/logM=0.507890
+   K=I(Z;W)/logM=0.378056  H(ABC)/logM=1.902328  (3h-2=1.589568)
+   exact identity checks: H(ABC)=H(U,O) diff=1.05e-12; H(Z,W)=H(O) diff=0.00e+00
+   supports: U=64 V=328 X=328 Z=256 D=1024 XV=13004 Y=5470 W=742 ZW=22720 O=22720
+L=2 H=4: N=405 M012=117 logN/logM=1.260745
+   x0=0.799354 x1=1.000000 x2=0.922782
+   q=H(X,V)/logM=1.608255  y=H(Y)/logM=1.376830 (h=1.260745)
+   H(Z,W)/logM=1.739514 (target h+(2h-2)/h=1.674381)  w=H(U|O)/logM=0.521446
+   K=I(Z;W)/logM=0.342626  H(ABC)/logM=2.017422  (3h-2=1.782235)
+   exact identity checks: H(ABC)=H(U,O) diff=7.82e-13; H(Z,W)=H(O) diff=0.00e+00
+   supports: U=45 V=117 X=117 Z=81 D=405 XV=2437 Y=1097 W=359 ZW=5373 O=5373
+L=3 H=9: N=2560 M012=448 logN/logM=1.285508
+   x0=0.831342 x1=1.000000 x2=0.908332
+   q=H(X,V)/logM=1.637915  y=H(Y)/logM=1.377006 (h=1.285508)
+   H(Z,W)/logM=1.736436 (target h+(2h-2)/h=1.729704)  w=H(U|O)/logM=0.510579
+   K=I(Z;W)/logM=0.288492  H(ABC)/logM=2.057200  (3h-2=1.856525)
+   exact identity checks: H(ABC)=H(U,O) diff=-1.68e-11; H(Z,W)=H(O) diff=0.00e+00
+   supports: U=160 V=448 X=448 Z=256 D=2560 XV=26088 Y=7404 W=1212 ZW=49344 O=49344
+L=4 H=16: N=10625 M012=1225 logN/logM=1.303806
+   x0=0.851125 x1=1.000000 x2=0.905362
+   q=H(X,V)/logM=1.660626  y=H(Y)/logM=1.377559 (h=1.303806)
+   H(Z,W)/logM=1.744886 (target h+(2h-2)/h=1.769834)  w=H(U|O)/logM=0.505135
+   K=I(Z;W)/logM=0.250590  H(ABC)/logM=2.090876  (3h-2=1.911417)
+   exact identity checks: H(ABC)=H(U,O) diff=3.07e-10; H(Z,W)=H(O) diff=0.00e+00
+   supports: U=425 V=1225 X=1225 Z=625 D=10625 XV=162881 Y=32771 W=3373 ZW=312275 O=312275

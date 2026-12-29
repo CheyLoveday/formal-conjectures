@@ -1,0 +1,21 @@
+{
+  "base_commit": "de124aa3597eddf2dd3c86b90d27473167aed139",
+  "staged_file_count_including_this_receipt": 414,
+  "path_list_sha256": "75481409eb79e0a8443b75be84c304853f011ddb6c0ef9a2590031ed597f2877",
+  "outside_round_11": [],
+  "canonical_or_round_10_staged": [],
+  "non_addition_entries_before_this_receipt": [],
+  "diff_check": {
+    "exit_code": 2,
+    "trailing_whitespace_warnings": 4,
+    "locations": [
+      "research/green-37/round-11-geometric-reconstruction/candidates/m11/G1_legal_transversal.md:274: trailing whitespace.",
+      "research/green-37/round-11-geometric-reconstruction/candidates/m7/eval_f5.py:49: trailing whitespace.",
+      "research/green-37/round-11-geometric-reconstruction/candidates/m7/int_search_opt2.py:8: trailing whitespace.",
+      "research/green-37/round-11-geometric-reconstruction/candidates/m7/three_slope_counterexample.py:45: trailing whitespace."
+    ],
+    "policy": "preserved member bytes; no formatting rewrite"
+  },
+  "exclude_file_sha256": "90e64d3650549aa33d488796b0fed95d8143fdae4dae3d3c15b913f9b4dbffd2",
+  "all_staged_paths_within_round_11": true
+}

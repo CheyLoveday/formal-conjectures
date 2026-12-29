@@ -1,0 +1,23 @@
+p=3: N=p^5=243, projection sizes:
+   t=0: |P_t(G)|=27, fiber sizes=[9]
+   t=1: |P_t(G)|=27, fiber sizes=[9]
+   t=2: |P_t(G)|=81, fiber sizes=[3]
+p=5: N=p^5=3125, projection sizes:
+   t=0: |P_t(G)|=125, fiber sizes=[25]
+   t=1: |P_t(G)|=125, fiber sizes=[25]
+   t=2: |P_t(G)|=625, fiber sizes=[5]
+   t=3: |P_t(G)|=3125, fiber sizes=[1]
+   t=4: |P_t(G)|=3125, fiber sizes=[1]
+p=7: N=p^5=16807, projection sizes:
+   t=0: |P_t(G)|=343, fiber sizes=[49]
+   t=1: |P_t(G)|=343, fiber sizes=[49]
+   t=2: |P_t(G)|=2401, fiber sizes=[7]
+   t=3: |P_t(G)|=16807, fiber sizes=[1]
+   t=4: |P_t(G)|=16807, fiber sizes=[1]
+   t=5: |P_t(G)|=16807, fiber sizes=[1]
+   t=6: |P_t(G)|=16807, fiber sizes=[1]
+All p=3,5,7 line-level all-slope formulas verified.
+p=3: (X,V) distinct pairs=675 (offdiag 648 vs 648, diag 27 vs 27); mult hist={'27': 648, '81': 27}
+p=5: (X,V) distinct pairs=15125 (offdiag 15000 vs 15000, diag 125 vs 125); mult hist={'125': 15000, '625': 125}
+p=3 chain: walks=19683 outputs=6561 fibre=3 H(Z,Y)=12.679700 bits q=1.962962963
+NONLINEAR ALL-SLOPE CHECKS PASS

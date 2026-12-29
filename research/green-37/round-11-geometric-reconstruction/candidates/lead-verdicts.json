@@ -1,0 +1,182 @@
+{
+  "schema": "green37/round-11-lead-verdicts-v1",
+  "records": [
+    {
+      "member": "m1",
+      "direction": "d16",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m1",
+      "accepted": true,
+      "finish": false,
+      "scope": "bounded-degree finite-field projection-rank budget and sharp 4/3 exclusion only; no rational transfer",
+      "reason": "Accepted after repair of the closed-fibre value-set proof. Lead checked the eigenspace corank budget, component-union point count and scoped corollaries; controls replayed byte-identically with empty stderr.",
+      "erratum": "../issues/01-lead-review-corrections/README.md"
+    },
+    {
+      "member": "m2",
+      "direction": "d6",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m2",
+      "accepted": true,
+      "finish": false,
+      "scope": "sharp dyadic-fibre reconstruction, normalized left-tail and reservoir controls only; no cap",
+      "reason": "Accepted after repair of the normalized left-tail lemma. Lead checked effective-fibre, same-J, entropy, dispersion and (MB) statements; the 37-second replay was byte-identical with empty stderr.",
+      "erratum": "../issues/01-lead-review-corrections/README.md"
+    },
+    {
+      "member": "m3",
+      "direction": "d4",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m3",
+      "accepted": true,
+      "finish": false,
+      "scope": "characteristic-free m2-locus exclusion, sharp rational-box boundary and collision-fibre rigidity only",
+      "reason": "Accepted as sharp admissibility/rigidity results. Five preserved lead replays passed byte-identically with empty stderr and every work checksum verifies. No entropy gain or cap proof."
+    },
+    {
+      "member": "m4",
+      "direction": "d9",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m4",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact finite-chain collision/projection atlas and minimal countercontrols only",
+      "reason": "Lead checked recoveries, conditional independences, corrected identities, collision guards and normalized arithmetic. Seven lead replays were byte-identical with empty stderr and SHA256SUMS verified."
+    },
+    {
+      "member": "m5",
+      "direction": "d3",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m5",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact slack dictionary, first-cut stability thresholds and literal linear-interface rank budget only",
+      "reason": "Lead checked the entropy identities, q/x_v premium, h=5/3 constants and direct-sum rank proof. Three replays were byte-identical with empty stderr. No exact-Sat rate or cap."
+    },
+    {
+      "member": "m6",
+      "direction": "d5",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m6",
+      "accepted": true,
+      "finish": false,
+      "scope": "Davis/Green-Ruzsa/SD transport equivalence and slope-count lower bounds only",
+      "reason": "Accepted for SD exclusion, impossibility of one finite R at exponent 1, exact beta_j transport and beta>=m/(m-1). Four preserved lead replays passed byte-identically with empty stderr and all SHA256SUMS entries verify. Davis beta_D remains imported."
+    },
+    {
+      "member": "m7",
+      "direction": "d8",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m7",
+      "accepted": true,
+      "finish": false,
+      "scope": "affine-linear diagonalizable exclusion, product-box scalar-Sat rigidity and exact rational three-slope counterexamples only",
+      "reason": "Accepted after correction of eigenvalue signs and the additional-eigenspace scope. Six lead replays were byte-identical with empty stderr and MANIFEST verified. The full outer roster fails.",
+      "erratum": "../issues/01-lead-review-corrections/README.md"
+    },
+    {
+      "member": "m8",
+      "direction": "d1",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m8",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact weighted-incidence, legal-middle-completion and all-slope controls only",
+      "reason": "Lead checked the unique (U,V) reconstruction, genuine mass, corrected same-J direction, collision polarity, all-slope exponents and height budget. Seven preserved lead replays were byte-identical with empty stderr."
+    },
+    {
+      "member": "m9",
+      "direction": "d14",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m9",
+      "accepted": true,
+      "finish": false,
+      "scope": "constructive genuine-posterior calculus and exact entropy/residual identities only",
+      "reason": "Lead checked the legal posterior, nonuniform dyadic weights, recoveries, entropy ledger and four residual forms. Two replays were byte-identical with empty stderr; old-profile -1/30 prevents an entropy-only gain."
+    },
+    {
+      "member": "m10",
+      "direction": "d10",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m10",
+      "accepted": true,
+      "finish": false,
+      "scope": "global projection-defect obstruction and bounded-defect/product exclusions only",
+      "reason": "Lead checked finite-roster averaging, product additivity, common-roster restrictions and fixed-roster P1 divergence. Replay was byte-identical with empty stderr; MANIFEST verified (941 roster inequalities plus product/class checks)."
+    },
+    {
+      "member": "m11",
+      "direction": "d2",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m11",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact finite legal-fibre and K=0 pencil-balance theorems plus corrected full-J incidence identity, with listed exclusions",
+      "reason": "Accepted after three repairs. Four lead replays were byte-identical with empty stderr and SHA256SUMS verified. Exact K=0 rigidity only: no asymptotic K->0 singularity claim, posterior bracket is (1/4,4), and the popular-sumset paragraph is heuristic.",
+      "erratum": "../issues/01-lead-review-corrections/README.md"
+    },
+    {
+      "member": "m14",
+      "direction": "d13",
+      "swarm": "smy7zdvbv",
+      "source_root": ".ultramath/smy7zdvbv/m14",
+      "accepted": true,
+      "finish": false,
+      "scope": "exact posterior/product algebra and deterministic finite controls, with p-box and weighting exclusions",
+      "reason": "Accepted with explicit exclusions. Lead replayed lift p=3,5, balanced L=3,4,5 (30.9M walks), pairs L=3..6 and both F2 scripts byte-identically with empty mathematical stderr. Correct p-box |P1|=p^2(p^2-p+1); x_r/K_r and unweighted E log L excluded; all q,x_1,y limits undetermined.",
+      "erratum": "../issues/01-lead-review-corrections/README.md"
+    }
+  ],
+  "review_history": [
+    {
+      "member": "m1",
+      "direction": "d16",
+      "initially_accepted": false,
+      "gap": "open-fibre to closed-fibre gap in the rank-to-cardinality proof and a missing o(1)",
+      "resolution": "member supplied the closed-component proof; lead replayed and accepted"
+    },
+    {
+      "member": "m2",
+      "direction": "d6",
+      "initially_accepted": false,
+      "gap": "normalized and bit-scale thresholds mixed in the left-tail lemma",
+      "resolution": "member rewrote the lemma in M-scale; lead replayed and accepted"
+    },
+    {
+      "member": "m7",
+      "direction": "d8",
+      "initially_accepted": false,
+      "gap": "wrong eigenvalue sign and missing exclusion of additional killed eigenspaces",
+      "resolution": "member corrected both guards; lead replayed six scripts and accepted"
+    },
+    {
+      "member": "m14",
+      "direction": "d13",
+      "initially_accepted": false,
+      "gap": "finite values overclaimed as asymptotic q/y limits and the product corollary lacked scale/height hypotheses",
+      "resolution": "member marked limits undetermined and added hypotheses; lead later excluded a new p-box typo and x_r/K_r weighting diagnostics before scoped acceptance"
+    },
+    {
+      "member": "m11",
+      "direction": "d2",
+      "initially_accepted": false,
+      "gap": "reversed collision inequality, incomplete Jensen equality condition and J_s/full-J fibre mismatch",
+      "resolution": "member corrected all three; lead retained exact-only pencil rigidity and two further reading exclusions before acceptance"
+    }
+  ],
+  "unsubmitted": [
+    {
+      "member": "m12",
+      "direction": "d11",
+      "state": "abandoned_without_submission"
+    },
+    {
+      "member": "m13",
+      "direction": "d7",
+      "state": "abandoned_without_submission"
+    }
+  ],
+  "mathematical_closure": false,
+  "green_37": "OPEN",
+  "review_independence": "lead-led non-author review; no separate fresh-context referee or monitor evidence"
+}

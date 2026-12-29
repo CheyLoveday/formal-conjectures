@@ -1,0 +1,106 @@
+m2 dyadic/adverse-fibre exact controls; rigorous log intervals (atanh series)
+=== 216-line rational graph, r=1 ===
+  lines N=216, walks=46656, outputs=33696, fibre sizes=[(1, 20736), (2, 12960)]
+  exact T_r=13/18 (0.722222222222), T_r^(J)=13/18 (0.722222222222), T_r^(J)/T_r=1
+  exact E[C_O]=13/18 (0.722222222222); T^2=0.521604938272 <= EC <= T
+  exact E[1/N_O]=39/32 (1.21875); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=13/18 (0.722222222222), TJ/E1L=1
+  multi-bin outputs=0/33696, max bins per output=1, max per-output T^J_o/T_o=1
+  H(U|O) certified interval [0.555555555556, 0.555555555556] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0, 0] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.555555555556, 0.555555555556] bits; H(J) <= 0 bits
+  dyadic sandwich: Ebranch-log4=-1.44444444444 <= H, H <= ElogL+H(J)=0.555555555556
+  -log2 T in [0.469485282527, 0.469485283311] bits; H interval [0.555555555556, 0.555555555556]
+=== 216-line rational graph, r=-2 ===
+  lines N=216, walks=46656, outputs=41472, fibre sizes=[(1, 36288), (2, 5184)]
+  exact T_r=8/9 (0.888888888889), T_r^(J)=8/9 (0.888888888889), T_r^(J)/T_r=1
+  exact E[C_O]=8/9 (0.888888888889); T^2=0.79012345679 <= EC <= T
+  exact E[1/N_O]=3/2 (1.5); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=8/9 (0.888888888889), TJ/E1L=1
+  multi-bin outputs=0/41472, max bins per output=1, max per-output T^J_o/T_o=1
+  H(U|O) certified interval [0.222222222222, 0.222222222222] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0, 0] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.222222222222, 0.222222222222] bits; H(J) <= 0 bits
+  dyadic sandwich: Ebranch-log4=-1.77777777778 <= H, H <= ElogL+H(J)=0.222222222222
+  -log2 T in [0.16992500023, 0.169925001531] bits; H interval [0.222222222222, 0.222222222222]
+Q=105 exact projection sizes: {0: 23, 1: 42, 2: 57, 3: 67, 4: 71, -1: 42}
+=== Q=105 squares graph, r=3 ===
+  lines N=104, walks=1970, outputs=1708, fibre sizes=[(1, 1480), (2, 198), (3, 26), (4, 4)]
+  exact T_r=104603/116480 (0.898033997253), T_r^(J)=4307/4480 (0.961383928571), T_r^(J)/T_r=1.07054
+  exact E[C_O]=1036880694198975929350811/1184109758072584562419200 (0.875662654691); T^2=0.806465060222 <= EC <= T
+  exact E[1/N_O]=1997/1664 (1.20012019231); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=2007667/2096640 (0.957564007173), TJ/E1L=1.00399
+  multi-bin outputs=140/1708, max bins per output=3, max per-output T^J_o/T_o=11/4
+  sample multi-bin output (o, bin counts, max atom, Z_o, p_o): ({(2, 1): 1, (3, 1): 1}, Fraction(4, 7), Fraction(7, 48), Fraction(7, 4992))
+  H(U|O) certified interval [0.270061824861, 0.270061825038] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0.811346590776, 0.811346591426] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.087652183917, 0.0876521844834] bits; H(J) <= 2.7956250734 bits
+  dyadic sandwich: Ebranch-log4=-1.91234781608 <= H, H <= ElogL+H(J)=2.88327725788
+  -log2 T in [0.155158030937, 0.155158032284] bits; H interval [0.270061824861, 0.270061825038]
+=== Q=105 squares graph, r=4 ===
+  lines N=104, walks=1970, outputs=1869, fibre sizes=[(1, 1775), (2, 87), (3, 7)]
+  exact T_r=8321/8736 (0.952495421245), T_r^(J)=14403/14560 (0.989217032967), T_r^(J)/T_r=1.03855
+  exact E[C_O]=409706119343/433350908640 (0.945437314598); T^2=0.907247527493 <= EC <= T
+  exact E[1/N_O]=4237/3328 (1.27313701923); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=13291/13440 (0.988913690476), TJ/E1L=1.00031
+  multi-bin outputs=75/1869, max bins per output=3, max per-output T^J_o/T_o=5/2
+  sample multi-bin output (o, bin counts, max atom, Z_o, p_o): ({(2, 1): 1, (3, 1): 1}, Fraction(2, 3), Fraction(1, 8), Fraction(1, 832))
+  H(U|O) certified interval [0.114034740601, 0.114034740661] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0.595765160543, 0.595765161541] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.0221726190476, 0.0221726190476] bits; H(J) <= 2.7956250734 bits
+  dyadic sandwich: Ebranch-log4=-1.97782738095 <= H, H <= ElogL+H(J)=2.81779769244
+  -log2 T in [0.0702159361028, 0.0702159379385] bits; H interval [0.114034740601, 0.114034740661]
+=== Q=105 squares graph, r=-1 ===
+  lines N=104, walks=1970, outputs=1868, fibre sizes=[(1, 1774), (2, 86), (3, 8)]
+  exact T_r=337289/349440 (0.965227220696), T_r^(J)=2063/2080 (0.991826923077), T_r^(J)/T_r=1.02756
+  exact E[C_O]=403932887253543128101/423066793729970033280 (0.954773320053); T^2=0.931663587572 <= EC <= T
+  exact E[1/N_O]=1071/832 (1.28725961538); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=24721/24960 (0.990424679487), TJ/E1L=1.00142
+  multi-bin outputs=80/1868, max bins per output=3, max per-output T^J_o/T_o=151/70
+  sample multi-bin output (o, bin counts, max atom, Z_o, p_o): ({(2, 0): 1, (3, 1): 1}, Fraction(6, 7), Fraction(7, 24), Fraction(7, 2496))
+  H(U|O) certified interval [0.0978508433759, 0.0978508434593] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0.666691573237, 0.666691574519] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.0191506410256, 0.0191506410256] bits; H(J) <= 2.7956250734 bits
+  dyadic sandwich: Ebranch-log4=-1.98084935897 <= H, H <= ElogL+H(J)=2.81477571442
+  -log2 T in [0.0510594914417, 0.0510594934843] bits; H interval [0.0978508433759, 0.0978508434593]
+=== nonlinear F_3 family, s=0,u=v=1,r=2,c=1 ===
+  lines N=243, walks=19683, outputs=6561, fibre sizes=[(3, 6561)]
+  exact T_r=1/3 (0.333333333333), T_r^(J)=1/3 (0.333333333333), T_r^(J)/T_r=1
+  exact E[C_O]=1/3 (0.333333333333); T^2=0.111111111111 <= EC <= T
+  exact E[1/N_O]=27/64 (0.421875); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=1/3 (0.333333333333), TJ/E1L=1
+  multi-bin outputs=0/6561, max bins per output=1, max per-output T^J_o/T_o=1
+  nonlinear p=3: every output has exactly 3 legal walks; T=1/p=1/3, all degrees p^2=9, single dyadic bin.
+=== union 216 graph + 216-line s-bush, r=1 ===
+  lines N=432, walks=93312, outputs=80352, fibre sizes=[(1, 67392), (2, 12960)]
+  exact T_r=31/36 (0.861111111111), T_r^(J)=31/36 (0.861111111111), T_r^(J)/T_r=1
+  exact E[C_O]=31/36 (0.861111111111); T^2=0.741512345679 <= EC <= T
+  exact E[1/N_O]=93/64 (1.453125); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=31/36 (0.861111111111), TJ/E1L=1
+  multi-bin outputs=0/80352, max bins per output=1, max per-output T^J_o/T_o=1
+  H(U|O) certified interval [0.277777777778, 0.277777777778] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0, 0] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.277777777778, 0.277777777778] bits; H(J) <= 1 bits
+  dyadic sandwich: Ebranch-log4=-1.72222222222 <= H, H <= ElogL+H(J)=1.27777777778
+  -log2 T in [0.215728689911, 0.215728691099] bits; H interval [0.277777777778, 0.277777777778]
+  union: log2 T in [-0.215728691099,-0.215728689911], -H in [-0.277777777778,-0.277777777778] -> T > 2^{-H} strictly
+=== Q=105 r=4 strictness candidate ===
+  lines N=104, walks=1970, outputs=1869, fibre sizes=[(1, 1775), (2, 87), (3, 7)]
+  exact T_r=8321/8736 (0.952495421245), T_r^(J)=14403/14560 (0.989217032967), T_r^(J)/T_r=1.03855
+  exact E[C_O]=409706119343/433350908640 (0.945437314598); T^2=0.907247527493 <= EC <= T
+  exact E[1/N_O]=4237/3328 (1.27313701923); T <= E[1/N] < 4T
+  exact E[1/L_(O,J)]=13291/13440 (0.988913690476), TJ/E1L=1.00031
+  multi-bin outputs=75/1869, max bins per output=3, max per-output T^J_o/T_o=5/2
+  sample multi-bin output (o, bin counts, max atom, Z_o, p_o): ({(2, 1): 1, (3, 1): 1}, Fraction(2, 3), Fraction(1, 8), Fraction(1, 832))
+  H(U|O) certified interval [0.114034740601, 0.114034740661] bits
+  max single-output entropy excess H_o-log2(1/a_o) in [0.595765160543, 0.595765161541] bits (dyadic spread S_o+R_o)
+  E log2 L_(O,J) certified interval [0.0221726190476, 0.0221726190476] bits; H(J) <= 2.7956250734 bits
+  dyadic sandwich: Ebranch-log4=-1.97782738095 <= H, H <= ElogL+H(J)=2.81779769244
+  -log2 T in [0.0702159361028, 0.0702159379385] bits; H interval [0.114034740601, 0.114034740661]
+  certified h in [1.08954719404, 1.08954719404], R(h) in [0.0147193256155, 0.0147193256155]
+  certified w_norm in [0.0185429967095, 0.0185429967192]
+  log2 T in [-0.0702159374651, -0.0702159374649], log2 E[C] in [-0.0809462886608, -0.0809462886607], -R log2 M in [-0.0905201303049, -0.0905201303048]
+  NOTE: on this witness both E[C] and T_r exceed M^{-R} while w_norm >= R.
+  CERTIFIED: w_norm >= R(h) while T_r > M^{-R(h)} on this genuine rational chain.
+h=5/3 exact: R=8/15, joint target 37/15, old 5/2, reverse gap 1/30
+ALL EXACT DYADIC/ADVERSE-FIBRE CONTROLS PASS

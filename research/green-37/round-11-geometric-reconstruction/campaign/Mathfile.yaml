@@ -1,0 +1,64 @@
+schema: snakemath/campaign-v2
+campaign: green37-geometric-reconstruction-r11
+claims:
+- lane: main
+  claim: green37/global-geometric-reconstruction
+  revision: a41256ca5da0ef91445839107f6b69c89ddce2aab1ada9d56b9b4bf10ce82a9e
+  scope: universal
+derivations: []
+budget:
+  per_lane: 1
+  total_attempts: 1
+  seconds_per_attempt: 14400
+  total_seconds: 14400
+members:
+  statement.md:
+    bytes: 8471
+    sha256: a41256ca5da0ef91445839107f6b69c89ddce2aab1ada9d56b9b4bf10ce82a9e
+  research-notes.md:
+    bytes: 5563
+    sha256: 3ae53f626f3173f8baaa6088df446205980001131cb2c49c040c0c267e005008
+  dependency-map.json:
+    bytes: 3825
+    sha256: 657e25ca90d9369e0fdb4b56f0529dddb67840134aef650d3bb12074f5aa942f
+research:
+  source:
+    owner: project-controlled-green37
+    commit: de124aa3597eddf2dd3c86b90d27473167aed139
+    path: research/green-37/round-11-geometric-reconstruction/campaign/statement.md
+    member: statement.md
+    sha256: a41256ca5da0ef91445839107f6b69c89ddce2aab1ada9d56b9b4bf10ce82a9e
+  allocation:
+    id: green37-geometric-reconstruction-r11
+    authority_sha256: 61c78fa436d07340e03211eba64a3c96b0b0d4cceea5dc2f270252f104fecba4
+  cards:
+  - id: global-geometric-reconstruction
+    round: r1
+    obligation: main
+    gap: open_premise
+    route: missing_lemma
+    representation: direction-unique rational graph and genuine sampled three-line
+      legal chain
+    preservation: all Sat(h) premises, moving rational heights/q, every recovery,
+      legal middle support and genuine posterior
+    method: Use legal transversals, simultaneous rational projections, old-cap stability
+      and admissible adversaries to discover new global geometric information; independently
+      test the alternative SD route.
+    inputs:
+    - a41256ca5da0ef91445839107f6b69c89ddce2aab1ada9d56b9b4bf10ce82a9e
+    - 3ae53f626f3173f8baaa6088df446205980001131cb2c49c040c0c267e005008
+    - 657e25ca90d9369e0fdb4b56f0529dddb67840134aef650d3bb12074f5aa942f
+    conclusions:
+    - main
+    adverse: Entropy-only repackaging, false Round-10 identities, capped models, failed-saturation
+      finite graphs, unweighted collision budgets and invented conditional graphs
+      are not new geometric closure.
+    stop: Stop after 14400 seconds or after checked closure and independent referee
+      review.
+    reentry: Do not duplicate an active attempt; resume only after roster/current-state
+      reconciliation.
+    return_contract: One of the five bankable outcomes on the exact source population,
+      or a precise first missing geometric implication with complete failed-premise
+      and countermodel coverage.
+    seconds: 14400
+    parent: null

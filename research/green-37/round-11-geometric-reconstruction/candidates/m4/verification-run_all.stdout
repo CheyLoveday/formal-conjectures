@@ -1,0 +1,15 @@
+=== RUN run_checks: python3 run_checks.py ===
+exit=0 stderr_bytes=0
+=== RUN run_incidence: python3 run_incidence.py ===
+exit=0 stderr_bytes=0
+=== RUN run_samej: python3 run_samej.py ===
+exit=0 stderr_bytes=0
+=== RUN verify_artifacts: python3 verify_artifacts.py ===
+exit=0 stderr_bytes=0
+=== RUN verify_board_lemmas: python3 verify_board_lemmas.py ===
+exit=0 stderr_bytes=0
+=== RUN witness_details: python3 witness_details.py ===
+exit=0 stderr_bytes=0
+=== RUN minimal_search: python3 minimal_search.py ===
+exit=0 stderr_bytes=0
+=== FINAL STATUS: 0 ===

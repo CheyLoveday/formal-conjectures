@@ -1,0 +1,34 @@
+{
+  "schema": "green37/round-11-final-roster-gate-v1",
+  "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+  "context_sha256": "ad459ca6076938d8889d3dd14263a1a1fcce80378d741e859b6892be14111319",
+  "floating_roles": "lead-led",
+  "pending_directions": 0,
+  "primary_members": 14,
+  "secondary_cohorts": "stopped and excluded",
+  "final_observed_at_utc": "2026-12-29T02:18:43.047640+00:00",
+  "final_observation_source": "lead final ultramath_status",
+  "accepted_members": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m14"
+  ],
+  "unsubmitted_members": [
+    "m12",
+    "m13"
+  ],
+  "running_members": [],
+  "waiting_for_verdict": [],
+  "running_swarms": [],
+  "m1_current_direction": "d16",
+  "mathematical_closure": false
+}

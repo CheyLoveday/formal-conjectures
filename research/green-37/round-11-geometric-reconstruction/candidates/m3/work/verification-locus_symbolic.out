@@ -1,0 +1,7 @@
+P_t = [a*t, b*t, a*m*t + b*n*t - l*t/2 + l, -m*t + m, -n*t + n]
+direction uniqueness: l = [2*a*m + 2*b*n - 2*d3]
+generic inverse: {'a': A/t, 'b': B/t, 'l': -2*(A*C2 + B*C3 + C1*t - C1)/((t - 2)*(t - 1)), 'm': -C2/(t - 1), 'n': -C3/(t - 1)}
+special-slope formulas verified at t=0,1,2
+four collision linear relations verified; coefficient rank = 2
+M = Matrix([[-r, 1, -r - s*(r - s)/(-s + v) + s, (r - s)/(-s + v), -v*(r - u)/c, (r - u)/c], [0, 0, -s/(-s + v), 1/(-s + v), 1, 0]])
+ALL SYMBOLIC CHECKS PASSED

@@ -1,0 +1,41 @@
+{
+  "logical_role_note": "shadow m1 is independent GLM referee; shadow m2 is Flash custody monitor in the same two-person review/custody cohort after singleton launch-limit failures",
+  "primary": {
+    "member_steps": 200,
+    "members": 14,
+    "minutes": 240,
+    "model": "team"
+  },
+  "shadow": {
+    "member_steps": 200,
+    "members": 2,
+    "minutes": 240,
+    "model": "team"
+  },
+  "team_allocations": {
+    "primary": [
+      {
+        "members": 8,
+        "model": "deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "members": 2,
+        "model": "moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "members": 4,
+        "model": "z-ai/glm-5.4"
+      }
+    ],
+    "shadow": [
+      {
+        "members": 1,
+        "model": "z-ai/glm-5.4"
+      },
+      {
+        "members": 1,
+        "model": "deepseek/deepseek-v4.1-flash"
+      }
+    ]
+  }
+}

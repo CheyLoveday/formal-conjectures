@@ -1,0 +1,10 @@
+216-line graph:
+  r=1: {'outputs': 33696, 'legal_u_entries': 46656, 'max_abs_mass_error': 0.0}
+  r=-2: {'outputs': 41472, 'legal_u_entries': 46656, 'max_abs_mass_error': 0.0}
+  r=3: {'outputs': 46656, 'legal_u_entries': 46656, 'max_abs_mass_error': 0.0}
+  r=1/2: {'outputs': 46656, 'legal_u_entries': 46656, 'max_abs_mass_error': 0.0}
+round-07 outer-only family:
+  r=3: {'outputs': 22, 'legal_u_entries': 24, 'max_abs_mass_error': 0.0}
+  r=-2: {'outputs': 24, 'legal_u_entries': 24, 'max_abs_mass_error': 0.0}
+  r=1/2: {'outputs': 24, 'legal_u_entries': 24, 'max_abs_mass_error': 0.0}
+UV WEIGHTED-INCIDENCE CHECK PASS

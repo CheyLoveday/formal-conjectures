@@ -1,0 +1,78 @@
+
+================ G1_witness5 ================
+graph lines=5 dim=1 walks=10 common_D=20
+[G1_witness5] checks=96 PASS
+  exact entropies (LogVec, bits approx):
+    H(A)    = 2.3219280949 bits   [(1)*log2(5)]
+    H(U)    = 1.9219280949 bits   [(-2/5)*log2(2) + (1)*log2(5)]
+    H(D)    = 2.3219280949 bits   [(1)*log2(5)]
+    H(Y)    = 2.2841837198 bits   [(1/5)*log2(2) + (-3/20)*log2(3) + (1)*log2(5)]
+    H(Z_r)  = 1.9219280949 bits   [(-2/5)*log2(2) + (1)*log2(5)]
+    H(W_r)  = 2.3219280949 bits   [(1)*log2(5)]
+    H(Z_t)  = 2.3219280949 bits   [(1)*log2(5)]
+    H(W_t)  = 2.7219280949 bits   [(2/5)*log2(2) + (1)*log2(5)]
+    H(X)    = 1.9219280949 bits   [(-2/5)*log2(2) + (1)*log2(5)]
+    H(V)    = 1.9219280949 bits   [(-2/5)*log2(2) + (1)*log2(5)]
+    H(Z_r,W_r) = 2.7219280949
+    H(Z_r,Y)   = 2.7219280949
+    K_r = I(Z_r;W_r) = 1.5219280949
+    J_r = I(U;Y|Z_r) = 0.0000000000
+    I(Z_r;U|W_r) = 0.0000000000   (false H(Z,W)-H(A) = 0.4000000000)
+    I(Z_r;U) = 1.5219280949
+    H(U)-H(W_r) = -0.4000000000
+    H(Y)-H(W_r) = -0.0377443751
+
+================ G2_squares7 ================
+graph lines=7 dim=1 walks=24 common_D=28
+[G2_squares7] checks=96 PASS
+  exact entropies (LogVec, bits approx):
+    H(A)    = 2.8073549221 bits   [(1)*log2(7)]
+    H(U)    = 1.9502120649 bits   [(-6/7)*log2(2) + (1)*log2(7)]
+    H(D)    = 2.8073549221 bits   [(1)*log2(7)]
+    H(Y)    = 3.7534343862 bits   [(9/7)*log2(2) + (-3/14)*log2(3) + (1)*log2(7)]
+    H(Z_r)  = 2.2359263506 bits   [(-4/7)*log2(2) + (1)*log2(7)]
+    H(W_r)  = 3.2359263506 bits   [(3/7)*log2(2) + (1)*log2(7)]
+    H(Z_t)  = 1.9502120649 bits   [(-6/7)*log2(2) + (1)*log2(7)]
+    H(W_t)  = 3.6644977792 bits   [(6/7)*log2(2) + (1)*log2(7)]
+    H(X)    = 2.2359263506 bits   [(-4/7)*log2(2) + (1)*log2(7)]
+    H(V)    = 1.9502120649 bits   [(-6/7)*log2(2) + (1)*log2(7)]
+    H(Z_r,W_r) = 4.2803946541
+    H(Z_r,Y)   = 4.2803946541
+    K_r = I(Z_r;W_r) = 1.1914580471
+    J_r = I(U;Y|Z_r) = 0.3301825892
+    I(Z_r;U|W_r) = 0.1873254464   (false H(Z,W)-H(A) = 1.4730397321)
+    I(Z_r;U) = 1.3787834935
+    H(U)-H(W_r) = -1.2857142857
+    H(Y)-H(W_r) = 0.5175080356
+
+================ G3_round09_216 ================
+graph lines=216 dim=2 walks=46656 common_D=46656
+[G3_round09_216] checks=96 PASS
+  exact entropies (LogVec, bits approx):
+    H(A)    = 7.7548875022 bits   [(3)*log2(2) + (3)*log2(3)]
+    H(U)    = 1.5849625007 bits   [(1)*log2(3)]
+    H(D)    = 7.7548875022 bits   [(3)*log2(2) + (3)*log2(3)]
+    H(Y)    = 13.4400590320 bits   [(151/36)*log2(2) + (35/6)*log2(3)]
+    H(Z_r)  = 6.1699250014 bits   [(3)*log2(2) + (2)*log2(3)]
+    H(W_r)  = 8.7842944473 bits   [(22/9)*log2(2) + (4)*log2(3)]
+    H(Z_t)  = 7.4215541688 bits   [(8/3)*log2(2) + (3)*log2(3)]
+    H(W_t)  = 8.0609861135 bits   [(25/9)*log2(2) + (10/3)*log2(3)]
+    H(X)    = 7.7548875022 bits   [(3)*log2(2) + (3)*log2(3)]
+    H(V)    = 6.1699250014 bits   [(3)*log2(2) + (2)*log2(3)]
+    H(Z_r,W_r) = 14.9542194488
+    H(Z_r,Y)   = 14.9542194488
+    K_r = I(Z_r;W_r) = 0.0000000000
+    J_r = I(U;Y|Z_r) = 1.0294069452
+    I(Z_r;U|W_r) = 0.0000000000   (false H(Z,W)-H(A) = 7.1993319466)
+    I(Z_r;U) = 0.0000000000
+    H(U)-H(W_r) = -7.1993319466
+    H(Y)-H(W_r) = 4.6557645847
+G3 wall time 58.64s
+[shift_convention] checks=8 PASS
+
+================ SUMMARY ================
+G1_witness5: checks=96 fails=0
+G2_squares7: checks=96 fails=0
+G3_round09_216: checks=96 fails=0
+shift_convention: checks=8 fails=0
+ALL EXACT ORACLE CHECKS PASS

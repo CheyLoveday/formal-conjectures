@@ -1,0 +1,5 @@
+projection multiplicativity OK
+exact product walk-weight factorisation OK; walks: 16
+entropy additivity OK for U,V,X,Y,Z,W,O
+Q_product = Q1+Q2 OK: 2.772588722239781 2.772588722239781
+ALL TENSOR CONTROLS PASS

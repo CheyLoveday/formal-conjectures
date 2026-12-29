@@ -1,0 +1,23 @@
+exhaustive 1-dim W: tested 262143 violations: 262143
+W=U  k= 6 I(A;W)= 6 maxI= 6 H(A|W)= 4.00 (5/3)*best=10.00 ok
+W=X  k= 6 I(A;W)= 6 maxI= 6 H(A|W)= 4.00 (5/3)*best=10.00 ok
+W=Z  k= 6 I(A;W)= 6 maxI= 6 H(A|W)= 4.00 (5/3)*best=10.00 ok
+W=T  k= 6 I(A;W)= 6 maxI= 6 H(A|W)= 4.00 (5/3)*best=10.00 ok
+W=D  k=10 I(A;W)= 2 maxI= 2 H(A|W)= 8.00 (5/3)*best= 3.33 VIOLATION
+W=V  k= 6 I(A;W)= 2 maxI= 2 H(A|W)= 8.00 (5/3)*best= 3.33 VIOLATION
+W=Y  k=10 I(A;W)= 2 maxI= 1 H(A|W)= 8.00 (5/3)*best= 1.67 VIOLATION
+W=W  k= 9 I(A;W)= 1 maxI= 1 H(A|W)= 9.00 (5/3)*best= 1.67 VIOLATION
+W=S  k= 9 I(A;W)= 1 maxI= 1 H(A|W)= 9.00 (5/3)*best= 1.67 VIOLATION
+W=E  k= 4 I(A;W)= 0 maxI= 0 H(A|W)=10.00 (5/3)*best= 0.00 VIOLATION
+pairwise structured violations: [('pair', 'D', 'V', 10, 2, 2, 8, 3.3333333333333335), ('pair', 'V', 'Y', 12, 4, 3, 6, 5.0)]
+random subspace trials: 20000, violations: 19984
+('1dim', '0b1', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b10', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b11', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b100', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b101', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b110', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b111', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b1000', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b1001', 1, 1, 1, 9, 1.6666666666666667)
+('1dim', '0b1010', 1, 1, 1, 9, 1.6666666666666667)

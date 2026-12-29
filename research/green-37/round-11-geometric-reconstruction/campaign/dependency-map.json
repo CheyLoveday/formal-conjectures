@@ -1,0 +1,137 @@
+{
+  "alternative_SD": {
+    "consequence": "excludes the proposed adverse range through the m10 hardness transfer",
+    "input": "finite rational slope set R and a proof of SD(R,beta) with beta<3/2",
+    "nonclaim": "does not by itself prove Green 37 or the local cap",
+    "type": "ALTERNATIVE"
+  },
+  "bankable_outcomes": {
+    "any_of": [
+      "uniform_joint_cap_proof",
+      "strict_positive_uniform_geometric_inequality_on_exact_source_or_covered_regime",
+      "rigorous_exclusion_of_surviving_adverse_regime",
+      "exact_full_premise_adverse_construction",
+      "sharp_reconstruction_with_strictly_narrower_nonredundant_obligation"
+    ],
+    "type": "OR",
+    "warning": "Finite experiments and equivalent restatements are not bankable mathematical progress by themselves."
+  },
+  "canonical_green37": {
+    "requires_all": [
+      "local_cap",
+      "valid_Davis_lifting_and_interpolation",
+      "valid_Green_Ruzsa_AP_cover_transport",
+      "fixed_k_lower_exponents_tending_to_1",
+      "formal_correspondence_and_acceptance_gates"
+    ],
+    "type": "AND",
+    "warning": "A fixed improvement below alpha or any local_cap is NOT full Green 37."
+  },
+  "lane_roles": {
+    "G1": {
+      "flash": [
+        1,
+        2
+      ],
+      "owner": "lead A1 (GLM)",
+      "priority": "highest"
+    },
+    "G2": {
+      "flash": [
+        3,
+        4
+      ],
+      "owner": "lead A2 (GLM)",
+      "priority": "high"
+    },
+    "G3": {
+      "flash": [
+        5,
+        6
+      ],
+      "owner": "lead B1 (GLM)",
+      "priority": "stability"
+    },
+    "G4": {
+      "flash": [
+        7,
+        8
+      ],
+      "owner": "lead B2 (GLM)",
+      "priority": "adversarial independence"
+    },
+    "monitor": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "role": "custody/replay/source hashes"
+    },
+    "referee": {
+      "model": "z-ai/glm-5.4",
+      "role": "independent source/budget referee"
+    },
+    "sergeant_A": {
+      "model": "moonshotai/kimi-k3.1-pro",
+      "role": "constructive mathematics"
+    },
+    "sergeant_B": {
+      "model": "moonshotai/kimi-k3.1-pro",
+      "role": "global extremality and falsification"
+    }
+  },
+  "local_cap": {
+    "any_of": [
+      "G1_legal_transversal",
+      "G2_simultaneous_projection_rigidity",
+      "G3_old_cap_stability"
+    ],
+    "diagnostic": "H(Z_r,W_r)/log M <= h+(2h-2)/h+o(1), first h=5/3 target 37/15 and w_r>=8/15",
+    "requires_all": [
+      "original_direction_unique_rational_graph",
+      "genuine_sampled_chain",
+      "outer_projection_caps",
+      "moving_rational_heights",
+      "fresh_global_q_maximality",
+      "every_recovery_and_legal_middle_support",
+      "uniform_h_and_moving_parameter_errors"
+    ],
+    "type": "OR"
+  },
+  "native_attempt_policy": "ONE shared four-hour attempt; this operational map is not a native SnakeMath admission or five independent reservations",
+  "observation_capture": "ordinary files; this installation has no snakemath work command",
+  "phase_minutes": {
+    "0_freeze": 20,
+    "1_develop": 80,
+    "2_join": 80,
+    "3_review": 60
+  },
+  "repair_policy": "3-5 bounded repair attempts; stop after the same failure repeats twice; never weaken the test",
+  "requested_allocations": {
+    "monitor": [
+      {
+        "members": 1,
+        "model": "deepseek/deepseek-v4.1-flash"
+      }
+    ],
+    "primary": [
+      {
+        "members": 8,
+        "model": "deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "members": 2,
+        "model": "moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "members": 4,
+        "model": "z-ai/glm-5.4"
+      }
+    ],
+    "shadow": [
+      {
+        "members": 1,
+        "model": "z-ai/glm-5.4"
+      }
+    ]
+  },
+  "schema": "green37/round-11-and-or-v1",
+  "target_revision": "a41256ca5da0ef91445839107f6b69c89ddce2aab1ada9d56b9b4bf10ce82a9e"
+}

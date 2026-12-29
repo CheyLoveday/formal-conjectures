@@ -1,0 +1,9 @@
+Q=7: N=6, slopes=13, ordered=30=30 PASS
+Q=15: N=14, slopes=41, ordered=182=182 PASS
+Q=35: N=34, slopes=273, ordered=1122=1122 PASS
+Q=105: N=104, slopes=2255, ordered=10712=10712 PASS
+generic: {'N': 6, 'distinct_collision_slopes': 15, 'total_ordered_collisions': 30, 'expected': 30}
+height bound: (#available t)*(N^2/M - N) <= N(N-1) <= N^2;
+with N=M^{h+o(1)}, h>1, and #available t ~ T^2:
+  T^2 <= M^{1+o(1)}  =>  T <= M^{1/2+o(1)}.
+ALL-SLOPE COLLISION BUDGET PASS

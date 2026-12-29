@@ -1,0 +1,12 @@
+g1_exact.py: OK
+run_all.py: OK
+run_all.out: OK
+run_all.err: OK
+search_matched.py: OK
+search_matched.out: OK
+matched_scaling.py: OK
+matched_scaling.out: OK
+glued_mixture.py: OK
+glued_mixture.out: OK
+G1_legal_transversal.md: OK
+G1_checks.md: OK

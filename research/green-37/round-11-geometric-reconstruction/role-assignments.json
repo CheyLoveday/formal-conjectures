@@ -1,0 +1,59 @@
+{
+  "schema": "green37/round-11-role-assignments-v1",
+  "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+  "primary": {
+    "swarm": "smy7zdvbv",
+    "actual_directions": {
+      "m1": "d16 nonlinear algebraic-family projection-rank budget; prior d12/d15 abandoned",
+      "m2": "d6 dyadic/adverse-fibre entropy increments",
+      "m3": "d4 rational lifting/height and determinant bounds",
+      "m4": "d9 independent collision/projection oracle",
+      "m5": "d3 exact slack/boundary and dual feasibility",
+      "m6": "d5 Davis/Green\u2013Ruzsa/SD transport falsification",
+      "m7": "d8 constrained exact rational construction",
+      "m8": "d1 common-witness/direction/all-slope checks",
+      "m9": "d14 posterior calculus and exact identities",
+      "m10": "d10 global extremality/falsification",
+      "m11": "d2 G1 legal transversal and pencil rigidity",
+      "m12": "d11 G2 simultaneous projection rigidity; abandoned without submission",
+      "m13": "d7 G3 old-cap stability; abandoned without submission",
+      "m14": "d13 G4 admissible adversaries"
+    },
+    "model_mapping": {
+      "m1-m8": "deepseek/deepseek-v4.1-flash",
+      "m9-m10": "moonshotai/kimi-k3.1-pro",
+      "m11-m14": "z-ai/glm-5.4"
+    },
+    "accepted_members": [
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m8",
+      "m9",
+      "m10",
+      "m11",
+      "m14"
+    ],
+    "unsubmitted_members": [
+      "m12",
+      "m13"
+    ],
+    "running_members": []
+  },
+  "shadow_referee": {
+    "owner": "lead controller",
+    "independence": "non-author of primary mathematics; not a separate fresh-context agent",
+    "reason": "secondary cohort launch-limit failures",
+    "accepted_results": 0
+  },
+  "monitor": {
+    "owner": "lead controller",
+    "role": "deterministic custody, replay and source hashes; no mathematical admission",
+    "separate_monitor_acceptances": 0
+  },
+  "final_observed_at_utc": "2026-12-29T02:18:43.047640+00:00"
+}

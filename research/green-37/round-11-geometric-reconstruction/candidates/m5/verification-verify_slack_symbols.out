@@ -1,0 +1,18 @@
+T = h + 2 - 2/h
+delta = -(h**3 - 4*h + 2)/(h*(h - 1))
+delta formula check = 0
+w_old = 3*h - 3 - 1/(h - 1)  R-w_old = (-h**3 + 4*h - 2)/(h*(h - 1))  equals delta? True
+w = K + 3*h - xr - xs - xv - zr
+J = h - w - xr
+J+K-(z+xs+xv-2h) = K + 3*h - w - xr - xs - xv - zr
+w boundary = 3*h - 3 - 1/(h - 1)  R-w_b = (-h**3 + 4*h - 2)/(h*(h - 1))  target deficit T-(1+z0) = (h**3 - 4*h + 2)/(h*(h - 1))
+T - H(Z,W)/L = (av*h + bx*h**2 - bx*h + bz*h**2 - bz*h + h**3 + h**2*kappa + h**2*rho - h*kappa - 4*h + 2)/(h*(h - 1))
+check expr - (S-delta+(h*rho+av)/(h-1)) = 0
+y_upper - h = (-as*h + as - 2*av*h + av - h**3 - h**2*rho + 4*h - 2)/(h**2 - 2*h + 1)
+y_upper - (h + delta*z0) at zero errors and rho=0 = (-h**3 + 4*h - 2)/(h**2 - 2*h + 1) delta*z0= (-h**3 + 4*h - 2)/(h*(h - 1)**2)
+lower eta >= -rho+au+av
+violation requires bx+bz+kappa < delta = (-h**3 + 4*h - 2)/(h*(h - 1))
+at h=5/3 delta,num = 1/30 delta*(h-1)= 1/45 delta*(h-1)/h= 1/75
+z0 at 5/3 = 3/2 1-delta= 29/30 z0-delta= 22/15
+b_old = 1+z0-h at 5/3 = 5/6 a/h= 4/5
+delta numerator roots: [-4/((-1/2 - sqrt(3)*I/2)*(27 + 3*sqrt(111)*I)**(1/3)) - (-1/2 - sqrt(3)*I/2)*(27 + 3*sqrt(111)*I)**(1/3)/3, -(-1/2 + sqrt(3)*I/2)*(27 + 3*sqrt(111)*I)**(1/3)/3 - 4/((-1/2 + sqrt(3)*I/2)*(27 + 3*sqrt(111)*I)**(1/3)), -(27 + 3*sqrt(111)*I)**(1/3)/3 - 4/(27 + 3*sqrt(111)*I)**(1/3)]

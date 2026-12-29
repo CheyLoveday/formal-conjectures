@@ -1,0 +1,15 @@
+Preserved first failed assertion (before correcting the divisibility claim).
+
+The initial version of collision_rigidity_checks.py asserted, for all pairs in a
+posterior fiber, q_eta | (D-D') where eta=(r-u)/c=p_eta/q_eta in lowest terms.
+The genuine collision test at s=0, v=1, u=1/2, r=5/2, c=3/4 (eta=8/3,
+q_eta=3, p_eta=8) produced the assertion failure:
+
+  FAILED: C congruence mod q_eta fails 4 20 3
+
+i.e. two C-directions in the same output fiber were 4 and 20, whose difference
+16 is divisible by p_eta=8 but not by q_eta=3, exactly as the algebra requires:
+D-D' = (p_eta/q_eta) * Delta_d_A with q_eta | Delta_d_A, so p_eta | (D-D'),
+while q_eta need not divide (D-D').  The corrected assertion is
+p_eta | (D-D') and all controls passed.  No theorem text retained the wrong
+claim; it is recorded here for provenance.

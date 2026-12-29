@@ -1,0 +1,9 @@
+rational m=2 R=['0', '1']: 25943 lines, 387 max projection, ratio=1.705762450027, beta 8/5 exact violation OK
+rational m=3 R=['0', '1', '2']: 1515 lines, 577 max projection, ratio=1.151832714775, beta 11/10 exact violation OK
+rational m=3 R=['0', '1/2', '1']: 1530 lines, 589 max projection, ratio=1.149660245843, beta 11/10 exact violation OK
+rational m=3 R=['-1', '0', '1']: 3064 lines, 686 max projection, ratio=1.229157394832, beta 11/10 exact violation OK
+rational m=4 R=['0', '1', '2', '3']: 62 lines, 55 max projection, ratio=1.029895492657, beta 1/1 exact violation OK
+finite-field p=3: 27 lines, 27 directions, projections 9 each, ratio=1.500000000000 (NOT rational)
+finite-field p=5: 125 lines, 125 directions, projections 25 each, ratio=1.500000000000 (NOT rational)
+finite-field p=7: 343 lines, 343 directions, projections 49 each, ratio=1.500000000000 (NOT rational)
+ALL SMALL-SLOPE INSTANCE RE-CHECKS PASS

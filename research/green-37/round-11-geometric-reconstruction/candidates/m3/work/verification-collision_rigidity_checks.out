@@ -1,0 +1,25 @@
+=== (A) rational slope / denominator control ===
+graph N=14, walks=110, s=0, v=1, u=1/2, r=5/2, c=3/4
+  eta=8/3, q_r=2, q_eta=3, p_eta=8, Q=lcm(q_r,q_eta)=6
+  outputs=106, nontrivial fibers=4, max fiber=2, colliding pairs=4
+  ALL FIBER-RIGIDITY CHECKS PASSED
+  collision budget: N=14, distinct collision slopes=44, sum n(n-1)=182=N(N-1) OK; sum(N/|P_t|-1)=6.719814<=N-1, log budget=5.613162<=N-1 OK
+=== (B) integer-slope control ===
+graph N=14, walks=110, s=0, v=1, u=1, r=2, c=1
+  eta=1, q_r=1, q_eta=1, p_eta=1, Q=lcm(q_r,q_eta)=1
+  outputs=108, nontrivial fibers=2, max fiber=2, colliding pairs=2
+  ALL FIBER-RIGIDITY CHECKS PASSED
+=== (C) second rational family ===
+graph N=5, walks=18, s=0, v=2, u=1/3, r=7/3, c=4/5
+  eta=5/2, q_r=3, q_eta=2, p_eta=5, Q=lcm(q_r,q_eta)=6
+  outputs=17, nontrivial fibers=1, max fiber=2, colliding pairs=1
+  ALL FIBER-RIGIDITY CHECKS PASSED
+  collision budget: N=5, distinct collision slopes=7, sum n(n-1)=20=N(N-1) OK; sum(N/|P_t|-1)=3.000000<=N-1, log budget=2.255152<=N-1 OK
+=== (D) budget on larger deterministic graph ===
+  collision budget: N=30, distinct collision slopes=150, sum n(n-1)=870=N(N-1) OK; sum(N/|P_t|-1)=18.908604<=N-1, log budget=15.073231<=N-1 OK
+ALL CONTROL GROUPS PASSED
+=== (E) two-slope interpolation/determinant controls ===
+  interpolation determinants: 110 walks, r=5/2, t=7/3, lambda diff=-3/176 OK
+  interpolation determinants: 110 walks, r=2, t=3, lambda diff=1/2 OK
+  interpolation determinants: 18 walks, r=7/3, t=-1/2, lambda diff=34/75 OK
+ALL INTERPOLATION CONTROLS PASSED

@@ -1,0 +1,4 @@
+pencil with true rank drop at t=1: r=3, m=5, rowset=(0, 1, 2), det poly deg=3, rational roots of chosen minor=[0, 1], true rank-drops=[1]; injective outside roots on box 3^3 OK
+generic random pencil: r=3, m=5, rowset=(0, 1, 2), det poly deg=3, rational roots of chosen minor=[], true rank-drops=[]; injective outside roots on box 3^3 OK
+r=2 pencil: r=2, m=3, rowset=(0, 1), det poly deg=2, rational roots of chosen minor=[0, 1], true rank-drops=[0]; injective outside roots on box 3^2 OK
+ALL LINEAR-PENCIL CHECKS PASSED

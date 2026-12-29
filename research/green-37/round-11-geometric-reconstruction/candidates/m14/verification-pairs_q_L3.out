@@ -1,0 +1,1 @@
+L=3 N=2560 pairs=40960 distinct(X,V)=22268 H(X,V)/log(L+1)=7.0785 q=H/logM=1.7164 logM/log(L+1)=4.1240 maxmult=16

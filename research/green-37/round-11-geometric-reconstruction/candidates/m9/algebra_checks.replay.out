@@ -1,0 +1,3 @@
+EXACT SYMBOLIC RESIDUAL CHECKS PASS
+h=5/3: a=4/3, target=37/15, R=8/15, z0=3/2, delta=1/30, Delta=2/15, old cap=5/2
+Omega = w-R = (1-x)+(z0-z)+K-delta = (1-x)+Delta-J = 1+a/h-z-L

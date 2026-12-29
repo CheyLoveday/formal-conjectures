@@ -1,0 +1,21 @@
+G2: N=2 collision_slopes=1 exp(B)=2 roster_checks=16
+H2: N=2 collision_slopes=1 exp(B)=2 roster_checks=16
+G3: N=3 collision_slopes=3 exp(B)=27/8 roster_checks=57
+H3: N=3 collision_slopes=1 exp(B)=3 roster_checks=16
+G4: N=4 collision_slopes=6 exp(B)=4096/729 roster_checks=256
+H4: N=4 collision_slopes=5 exp(B)=512/81 roster_checks=163
+G2xH2: N=4 collision_slopes=2 exp(B)=4 roster_checks=31
+  product additivity and 15 common-roster restrictions verified
+G2xG3: N=6 collision_slopes=3 exp(B)=27/4 roster_checks=57
+  product additivity and 56 common-roster restrictions verified
+H2xH3: N=6 collision_slopes=1 exp(B)=6 roster_checks=16
+  product additivity and 56 common-roster restrictions verified
+G3xH3: N=9 collision_slopes=3 exp(B)=81/8 roster_checks=57
+  product additivity and 255 common-roster restrictions verified
+G4xH2: N=8 collision_slopes=6 exp(B)=8192/729 roster_checks=256
+  product additivity and 162 common-roster restrictions verified
+bounded-factor class N*=2: b=1 exact exponential bounds verified
+bounded-factor class N*=3: b=3 exact exponential bounds verified
+bounded-factor class N*=4: b=6 exact exponential bounds verified
+h=5/3 kappa=2/5; N*=3 gives b=3, L=8, beta=8/5<h; h and 3/2 equivalence sweeps passed
+ALL EXACT GLOBAL-DEFECT CONTROLS PASS (941 roster inequalities plus product/class checks)

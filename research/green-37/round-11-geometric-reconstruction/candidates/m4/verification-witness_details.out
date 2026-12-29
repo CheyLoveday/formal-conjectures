@@ -1,0 +1,56 @@
+
+### W3a_coll_r: dirs=[-3, -2, -1], a=[-2, 1, -2], s=0,v=1,u=2,c=1,rho=3
+  |G|=3, walks=5, deg_s=[1, 2], deg_v=[1, 1, 1]
+  outputs at rho=3: nontrivial fibers=1
+   o=((Fraction(-5, 1),), (Fraction(-5, 1),)) L=2 p_o=1/2 C_o=5/9 maxatom=2/3
+     pair: A=((Fraction(1, 1),), (Fraction(-2, 1),)) vs ((Fraction(-2, 1),), (Fraction(-1, 1),)); D=(Fraction(-2, 1),) vs (Fraction(-1, 1),); U=(Fraction(1, 1),) vs (Fraction(-2, 1),)
+   total off-diagonal pairs=1
+  outputs at rho=2: nontrivial fibers=0
+   total off-diagonal pairs=0
+  H(U)=0.918296 H(W_r)=0.918296 H(Y)=1.792481 H(A)=1.584963
+  H(Z_r,W_r)=1.792481; I(Z_r;U|W_r)=0.207519; I(Z_r;U)=0.251629; K_r=0.044110
+  H(U)-H(W_r)=0.000000; H(Y)-H(W_r)=0.874185
+  exact identity I(Z;U|W)=I(Z;U)-K_r: PASS
+
+### W3b_coll_u: dirs=[-3, -2, -1], a=[0, -2, -2], s=0,v=1,u=2,c=1,rho=3
+  |G|=3, walks=8, deg_s=[1, 2], deg_v=[1, 2]
+  outputs at rho=3: nontrivial fibers=0
+   total off-diagonal pairs=0
+  outputs at rho=2: nontrivial fibers=2
+   o=((Fraction(-6, 1),), (Fraction(-9, 1),)) L=2 p_o=1/4 C_o=5/9 maxatom=2/3
+     pair: A=((Fraction(0, 1),), (Fraction(-3, 1),)) vs ((Fraction(-2, 1),), (Fraction(-2, 1),)); D=(Fraction(-3, 1),) vs (Fraction(-3, 1),); U=(Fraction(0, 1),) vs (Fraction(-2, 1),)
+   o=((Fraction(-6, 1),), (Fraction(-7, 1),)) L=2 p_o=1/4 C_o=5/9 maxatom=2/3
+     pair: A=((Fraction(0, 1),), (Fraction(-3, 1),)) vs ((Fraction(-2, 1),), (Fraction(-2, 1),)); D=(Fraction(-1, 1),) vs (Fraction(-1, 1),); U=(Fraction(0, 1),) vs (Fraction(-2, 1),)
+   total off-diagonal pairs=2
+  H(U)=0.918296 H(W_r)=2.251629 H(Y)=2.188722 H(A)=1.584963
+  H(Z_r,W_r)=2.918296; I(Z_r;U|W_r)=0.000000; I(Z_r;U)=0.918296; K_r=0.918296
+  H(U)-H(W_r)=-1.333333; H(Y)-H(W_r)=-0.062907
+  exact identity I(Z;U|W)=I(Z;U)-K_r: PASS
+
+### W3c_entropy: dirs=[-3, -2, -1], a=[-2, -2, -2], s=0,v=1,u=2,c=1,rho=3
+  |G|=3, walks=9, deg_s=[3], deg_v=[1, 1, 1]
+  outputs at rho=3: nontrivial fibers=0
+   total off-diagonal pairs=0
+  outputs at rho=2: nontrivial fibers=0
+   total off-diagonal pairs=0
+  H(U)=0.000000 H(W_r)=1.584963 H(Y)=2.725481 H(A)=1.584963
+  H(Z_r,W_r)=3.169925; I(Z_r;U|W_r)=0.000000; I(Z_r;U)=0.000000; K_r=0.000000
+  H(U)-H(W_r)=-1.584963; H(Y)-H(W_r)=1.140518
+  exact identity I(Z;U|W)=I(Z;U)-K_r: PASS
+
+### W5_combined: dirs=[-2, -1, 0, 1, 2], a=[0, -2, -2, 2, -1], s=0,v=1,u=2,c=1,rho=3
+  |G|=5, walks=10, deg_s=[1, 1, 1, 2], deg_v=[1, 1, 1, 2]
+  outputs at rho=3: nontrivial fibers=1
+   o=((Fraction(5, 1),), (Fraction(5, 1),)) L=2 p_o=2/5 C_o=1/2 maxatom=1/2
+     pair: A=((Fraction(2, 1),), (Fraction(1, 1),)) vs ((Fraction(-1, 1),), (Fraction(2, 1),)); D=(Fraction(1, 1),) vs (Fraction(2, 1),); U=(Fraction(2, 1),) vs (Fraction(-1, 1),)
+   total off-diagonal pairs=1
+  outputs at rho=2: nontrivial fibers=2
+   o=((Fraction(-4, 1),), (Fraction(-6, 1),)) L=2 p_o=3/20 C_o=5/9 maxatom=2/3
+     pair: A=((Fraction(0, 1),), (Fraction(-2, 1),)) vs ((Fraction(-2, 1),), (Fraction(-1, 1),)); D=(Fraction(-2, 1),) vs (Fraction(-2, 1),); U=(Fraction(0, 1),) vs (Fraction(-2, 1),)
+   o=((Fraction(-4, 1),), (Fraction(-4, 1),)) L=2 p_o=3/20 C_o=5/9 maxatom=2/3
+     pair: A=((Fraction(0, 1),), (Fraction(-2, 1),)) vs ((Fraction(-2, 1),), (Fraction(-1, 1),)); D=(Fraction(0, 1),) vs (Fraction(0, 1),); U=(Fraction(0, 1),) vs (Fraction(-2, 1),)
+   total off-diagonal pairs=2
+  H(U)=1.921928 H(W_r)=2.321928 H(Y)=2.284184 H(A)=2.321928
+  H(Z_r,W_r)=2.721928; I(Z_r;U|W_r)=0.000000; I(Z_r;U)=1.521928; K_r=1.521928
+  H(U)-H(W_r)=-0.400000; H(Y)-H(W_r)=-0.037744
+  exact identity I(Z;U|W)=I(Z;U)-K_r: PASS

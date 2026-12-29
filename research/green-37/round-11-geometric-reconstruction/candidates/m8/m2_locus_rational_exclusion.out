@@ -1,0 +1,10 @@
+symbolic inverse of P_t for t not in {0,1,2}: PASS
+direction injectivity l=2(am+bn-d3): PASS
+exact rational subset injectivity on 48 points at t=3,-1,1/2,5/3: PASS
+p=3: no non-exceptional slope in F_p
+p=5: slopes [3, 4] injective on all 3125 points: PASS
+p=7: slopes [3, 4, 5, 6] injective on all 16807 points: PASS
+Height consequence: for any subset S of the Q-locus, |P_t(S)|=|S|
+for every t not in {0,1,2}; choosing an integer t_i in [3,T_i]\F_i
+contradicts |S_i|=M_i^{h-o(1)}, h>1 with |P_t(S_i)|<=M_i^{1+o(1)}.
+M2-LOCUS RATIONAL-LIFT EXCLUSION AUDIT PASS

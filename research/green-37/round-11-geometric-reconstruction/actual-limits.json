@@ -1,0 +1,12 @@
+{
+  "actual_active_members": 14,
+  "attempt": "um-f70fa042aee60627e699037b7de4afe45374bad28528d0437dde78a48cb59941",
+  "context_sha256": "ad459ca6076938d8889d3dd14263a1a1fcce80378d741e859b6892be14111319",
+  "schema": "green37/round-11-actual-limits-v1",
+  "secondary_cohorts": "stopped and excluded",
+  "team_totals": {
+    "deepseek/deepseek-v4.1-flash": 8,
+    "moonshotai/kimi-k3.1-pro": 2,
+    "z-ai/glm-5.4": 4
+  }
+}
