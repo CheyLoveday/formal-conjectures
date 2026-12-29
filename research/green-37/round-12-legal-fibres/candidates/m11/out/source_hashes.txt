@@ -1,0 +1,3 @@
+42a3600eb2e55c9246272bc19a8e2b2e5c0c2fdcb0ceb8ae99583a319be1a6cb  /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/research/green-37/round-11-geometric-reconstruction/candidates/m11/g1_exact.py
+55ba5649d47fb9cde391f7baccf3b54a5c9e10f3298ca36a48bfa53c93e6cb4c  /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/research/green-37/round-12-legal-fibres/brief.md
+b377f4fc27d2a375cc39a17a09a5847b213f19841fd6cd4392dd1d93761a3f0c  /workspace/nucleus/work/projects/p-3518da958f1f49cea9a66daae728c73e/repo/research/green-37/round-02-non-averaging/m2-strict-improvement/sources/strict.md

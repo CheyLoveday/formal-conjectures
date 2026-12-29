@@ -1,0 +1,102 @@
+{
+  "schema": "green37/round-12-closeout-v1",
+  "attempt": "um-08eb616cf6a257f6666da53811ca2f42894607cfe4821def0cfdb8db08287cde",
+  "base_commit": "c00bc02fe8c6352f38b527e4e6b9ca8bae021820",
+  "pre_closeout_checkpoint": "827acd63a6244e226043e24790264f7d3ead1537",
+  "observed_at_utc": "2026-12-29T11:34:36Z",
+  "canonical": {
+    "path": "FormalConjectures/GreensOpenProblems/37.lean",
+    "sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "status": "source-level check; green_37_lower_bound still contains sorry at line 104",
+    "lean_build": "NOT_RUN"
+  },
+  "green_37": "OPEN; no uniform joint cap, no positive 1/30 gain and no full-premise counterexample",
+  "primary": {
+    "swarm": "smy8hzmhr",
+    "state": "solved_scoped_reports_only",
+    "accepted_members": [
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5",
+      "m6",
+      "m7",
+      "m9",
+      "m10",
+      "m11",
+      "m13",
+      "m14",
+      "m15",
+      "m16"
+    ],
+    "accepted_scoped_results": 14,
+    "mathematical_acceptances": 13,
+    "custody_only_acceptances": 1,
+    "ended_without_submission": [
+      "m8",
+      "m12"
+    ],
+    "running_members": [],
+    "waiting_for_verdict": []
+  },
+  "closeout": {
+    "all_runs_complete": true,
+    "green_37": "OPEN",
+    "primary_scoped_acceptances": 14,
+    "primary_unsubmitted": 2,
+    "repaired_rejections": 2,
+    "m11_lead_executed_checks": 3,
+    "fresh_context_review": "in-swarm independent shadow only; external review NOT_RUN",
+    "journal_write": "NOT_RUN",
+    "normalization": "NOT_RUN",
+    "dry_run": "NOT_RUN",
+    "application": "NOT_RUN",
+    "admission": "NOT_RUN",
+    "release": "NOT_RUN",
+    "owner_acceptance": "NOT_RUN"
+  },
+  "review": {
+    "mode": "lead-led non-author mathematical review, independent in-swarm shadow, deterministic custody",
+    "verdicts": "candidates/lead-verdicts.json",
+    "mandatory_corrections": [
+      "issues/01-",
+      "issues/02-",
+      "issues/03-",
+      "issues/04-",
+      "issues/05-",
+      "issues/06-"
+    ]
+  },
+  "custody_boundary": {
+    "current_original_m16_manifest_entries": 362,
+    "current_original_m16_manifest_status": "PASS",
+    "later_finalize_receipt_entries": 367,
+    "later_finalize_receipt_current_differences": [
+      "artifact-validation.json",
+      "check-results.json"
+    ],
+    "meaning": "historical receipt differences preserved; not a clean current 367-entry manifest PASS"
+  },
+  "running_swarms": [],
+  "verification": {
+    "status": "see verification/FINAL_RESULTS.json",
+    "candidate_manifest": "candidates/manifest.json",
+    "root_manifest": "MANIFEST.sha256"
+  },
+  "excluded_workspace_state": "untracked Round-13 files and root scratch outputs not reviewed, modified or staged",
+  "no_actions": [
+    "Lean build",
+    "canonical edit",
+    "SnakeMath journal write",
+    "normalization",
+    "dry-run",
+    "application",
+    "admission",
+    "release",
+    "owner acceptance",
+    "public PR",
+    "upstream submission",
+    "automatic restart"
+  ]
+}

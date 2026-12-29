@@ -1,0 +1,143 @@
+{
+  "schema": "green37/round-12-final-verification-v1",
+  "observed_at_utc": "2026-12-29T11:39:55Z",
+  "structural_validation": {
+    "byte_identical_replay_comparisons": 27,
+    "candidate_artifacts": 224,
+    "candidate_records": 13,
+    "canonical_sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "empty_verification_stderr_files": 25,
+    "errors": [],
+    "historical_finalize_receipt_differences": [
+      {
+        "current_sha256": "1cfbdf61a663093af6bbdc7682089c38a266deba1c2ec88fab28685ea992deb5",
+        "path": "artifact-validation.json",
+        "receipt_sha256": "82b04e7b3f0ee5bc3616cca46887e6014f080ed46166a22b6097dd094cfc64ed"
+      },
+      {
+        "current_sha256": "beed4c948d94fe82264b5621af88e0a278831ccc420a8b7ba6690112494f00e7",
+        "path": "check-results.json",
+        "receipt_sha256": "7b6f56690856f3107c2497d6726a70bc69fdd30080955916c63891325b5575e2"
+      }
+    ],
+    "historical_finalize_receipt_entries": 367,
+    "ignored_cache_files_excluded": [
+      "candidates/m5/.scratch/check_conditions2.py",
+      "candidates/m5/.scratch/explore.py",
+      "candidates/m5/.scratch/check_conditions.py",
+      "candidates/m5/.scratch/check_conditions3.py",
+      "candidates/m11/src/__pycache__/pencil_modification.cpython-312.pyc",
+      "candidates/m11/src/__pycache__/chain_core.cpython-312.pyc",
+      "candidates/m10/.scratch/explore_m12.py",
+      "candidates/m10/.scratch/explore.py",
+      "candidates/m10/.scratch/__pycache__/explore.cpython-312.pyc",
+      "candidates/m1/work/__pycache__/explore.cpython-312.pyc"
+    ],
+    "intentional_malformed_json_files": [
+      "candidates/m16/board-snapshots/0004-20261229T092816Z.malformed-first.json"
+    ],
+    "json_stream_files": 5,
+    "json_stream_values": 24,
+    "jsonl_records": 86,
+    "lead_only_execution_outputs": 3,
+    "normalized_path_review_comparisons": 1,
+    "original_manifest_entries": 491,
+    "original_manifest_files": 13,
+    "root_manifest_coverage": 660,
+    "root_manifest_entries": 660,
+    "scoped_acceptances": 14,
+    "standalone_json_files": 133,
+    "status": "PASS",
+    "timing_only_stderr_files": [
+      "candidates/m11/verification-e2.err",
+      "candidates/m11/verification-quick.err"
+    ]
+  },
+  "link_controls": {
+    "positive": {
+      "documents": 16,
+      "external_links_skipped": 0,
+      "issues": [],
+      "local_links": 49,
+      "ok": true
+    },
+    "negative_control": {
+      "documents": 1,
+      "external_links_skipped": 0,
+      "issues": [
+        {
+          "file": ".scratch/round12-link-control/bad.md",
+          "line": 1,
+          "reason": "missing-target",
+          "target": "definitely-not-a-round12-file.md"
+        }
+      ],
+      "local_links": 1,
+      "ok": false
+    },
+    "negative_control_expected_rejection": true
+  },
+  "m16_custody_rechecks": {
+    "original_manifest": {
+      "command": "sha256sum -c SHA256SUMS",
+      "exit_status": 0,
+      "ok_entries": 362,
+      "stderr_bytes": 0
+    },
+    "later_finalize_receipt": {
+      "command": "sha256sum -c verification-finalize-SHA256SUMS",
+      "exit_status": 1,
+      "ok_entries": 365,
+      "failed_entries": 2,
+      "differences": [
+        {
+          "current_sha256": "1cfbdf61a663093af6bbdc7682089c38a266deba1c2ec88fab28685ea992deb5",
+          "path": "artifact-validation.json",
+          "receipt_sha256": "82b04e7b3f0ee5bc3616cca46887e6014f080ed46166a22b6097dd094cfc64ed"
+        },
+        {
+          "current_sha256": "beed4c948d94fe82264b5621af88e0a278831ccc420a8b7ba6690112494f00e7",
+          "path": "check-results.json",
+          "receipt_sha256": "7b6f56690856f3107c2497d6726a70bc69fdd30080955916c63891325b5575e2"
+        }
+      ],
+      "classification": "HISTORICAL_RECEIPT_NOT_CURRENT_MANIFEST_PASS"
+    },
+    "meaning": "custody boundary only; no mathematical verdict changed"
+  },
+  "preservation": {
+    "canonical_and_round10_round11_diff_against_base": "EMPTY",
+    "canonical_sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "canonical_green_37_lower_bound": "sorry at line 104"
+  },
+  "operational_failures_preserved": [
+    "verification/VALIDATION.self-overwrite-failure.json",
+    "verification/M16_FINALIZE_RECEIPT_CHECK.out (exit 1; 365/367)",
+    "m11 initial replay redirection failure recorded in REVIEW.md",
+    "verification/STAGED_PATH_CHECK_ATTEMPTS.json (initial NUL-parser harness error)",
+    "staged git diff --check reports one intentional byte-preserved m11 EOF blank-line warning"
+  ],
+  "staged_path_checks": {
+    "status": "PASS",
+    "staged_file_count": 67,
+    "staged_added": 62,
+    "staged_modified": 5,
+    "staged_paths_sha256": "256e37e6b0ccb647b68574fcc147f5a5dd6b6b24a335cf1f3f59f03399068643",
+    "canonical_sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+    "protected_diff_against_round12_base": "EMPTY",
+    "preserved_source_whitespace_warnings": [
+      "research/green-37/round-12-legal-fibres/candidates/m11/src/chain_core.py:397: new blank line at EOF."
+    ],
+    "unrelated_workspace_records_excluded_count": 1,
+    "errors": []
+  },
+  "cache_policy": {
+    "excluded": [
+      "**/.scratch/**",
+      "**/__pycache__/",
+      "*.pyc"
+    ],
+    "ignored_files_excluded_count": 10,
+    "reason": "commit manifest must not reference Git-ignored cache files; member scratch left untouched"
+  }
+}

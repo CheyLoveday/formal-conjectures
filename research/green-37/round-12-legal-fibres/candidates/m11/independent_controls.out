@@ -1,0 +1,67 @@
+{
+  "corrected_whole_pencil": {
+    "N_prime": 20,
+    "deleted": 4,
+    "independence_preserved": true,
+    "note": "The submitted E1(c) reused S and reported N_prime=18; this control actually deletes S3.",
+    "worst_balance_deviation": 0.0
+  },
+  "stale_header_control": {
+    "I_X_D_given_Z": 1.5219280948873624,
+    "chain": "matched",
+    "correct_identity_holds": true,
+    "stale_H_Z_minus_H_V": -1.5219280948873624,
+    "stale_identity_discrepancy": 3.0438561897747247
+  },
+  "status": "ALL LEAD CONTROLS PASSED",
+  "unchanged_support_reweighted_posterior": {
+    "H_new_bits": 0.9999647242701452,
+    "H_old_bits": 1.0,
+    "L_new": 2,
+    "L_old": 2,
+    "chain": "round09",
+    "deleted_direction": "(Fraction(0, 1), Fraction(1, 1))",
+    "output": "((Fraction(0, 1), Fraction(1073741824, 1)), (Fraction(-6, 1), Fraction(10737418240, 1)))",
+    "posterior_new": [
+      "71/143",
+      "72/143"
+    ],
+    "posterior_old": [
+      "1/2",
+      "1/2"
+    ],
+    "scope": "A finite missing-case control, not an asymptotic counterexample."
+  },
+  "usage_controls": [
+    {
+      "chain": "matched",
+      "ok": true,
+      "usage_totals": [
+        144,
+        144,
+        144
+      ],
+      "walks": 144
+    },
+    {
+      "chain": "varying",
+      "ok": true,
+      "usage_totals": [
+        95,
+        95,
+        95
+      ],
+      "walks": 95
+    },
+    {
+      "chain": "pencil",
+      "ok": true,
+      "usage_totals": [
+        81,
+        81,
+        81
+      ],
+      "walks": 81
+    }
+  ]
+}

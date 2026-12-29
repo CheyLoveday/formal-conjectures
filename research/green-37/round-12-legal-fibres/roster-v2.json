@@ -125,11 +125,11 @@
             "member": "m11",
             "model": "z-ai/glm-5.4",
             "direction": "d15",
-            "status": "RUNNING",
+            "status": "STOPPED",
             "artifact_root": ".ultramath/smy8hzmhr/m11",
             "logical_role": "legal extremal modification and second-cut transfer",
-            "accepted": false,
-            "direction_state": "active"
+            "accepted": true,
+            "direction_state": "succeeded"
           },
           {
             "member": "m12",
@@ -187,7 +187,7 @@
   ],
   "schedule_sha256": "63785adc6501a54f45623da6820514db327487846d995b93d0ffaca91f53347c",
   "schema": "snakemath-ultramath/launch-roster-v2",
-  "actual_roster_state": "all 16 directions registered; thirteen scoped acceptances; m11/d15 active; m8/d11 and m12/d4 abandoned without submission; not normalized",
+  "actual_roster_state": "all 16 directions registered; swarm finished with fourteen scoped acceptances; m8/d11 and m12/d4 abandoned without submission; not normalized",
   "accepted_members": [
     "m1",
     "m2",
@@ -199,13 +199,12 @@
     "m9",
     "m10",
     "m13",
+    "m11",
     "m14",
     "m15",
     "m16"
   ],
-  "running_members": [
-    "m11"
-  ],
+  "running_members": [],
   "unsubmitted_members": [
     "m8",
     "m12"

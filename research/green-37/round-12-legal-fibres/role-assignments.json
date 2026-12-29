@@ -86,7 +86,7 @@
       "member": "m11",
       "model": "z-ai/glm-5.4",
       "direction": "d15",
-      "status": "RUNNING",
+      "status": "STOPPED",
       "artifact_root": ".ultramath/smy8hzmhr/m11",
       "logical_role": "legal extremal modification and second-cut transfer"
     },

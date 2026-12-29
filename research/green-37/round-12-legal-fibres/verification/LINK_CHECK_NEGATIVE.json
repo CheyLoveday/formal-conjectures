@@ -1,0 +1,1 @@
+{"documents": 1, "external_links_skipped": 0, "issues": [{"file": ".scratch/round12-link-control/bad.md", "line": 1, "reason": "missing-target", "target": "definitely-not-a-round12-file.md"}], "local_links": 1, "ok": false}

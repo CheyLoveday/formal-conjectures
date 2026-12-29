@@ -1,0 +1,22 @@
+{
+ "label": "round09 r=1 (v=1,u=2,c=2)",
+ "N": 216,
+ "k": 43,
+ "frac_negative_dU": 1.0,
+ "min_dU": -0.01054894194656231,
+ "max_dU": -0.0029549718561188553,
+ "sum_dU": -1.4625659201915828,
+ "actual_topk": -0.4241098830532874,
+ "predicted_topk": -0.45360450370217936,
+ "ratio_topk": 0.9349772314688986,
+ "actual_random": -0.29179118662020403,
+ "predicted_random": -0.291427498987344,
+ "ratio_random": 1.0012479523522104,
+ "corr_dU_uC": NaN,
+ "corr_dU_uB": NaN,
+ "corr_dU_uA": NaN,
+ "corr_dU_dy": -0.9999253997137758,
+ "frac_dQ_negative": 1.0,
+ "frac_dy_negative": 1.0,
+ "base_w": 0.5555555555555556
+}

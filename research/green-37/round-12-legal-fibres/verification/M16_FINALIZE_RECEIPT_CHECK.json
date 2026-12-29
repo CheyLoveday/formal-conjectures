@@ -1,0 +1,28 @@
+{
+  "original_manifest": {
+    "command": "sha256sum -c SHA256SUMS",
+    "exit_status": 0,
+    "ok_entries": 362,
+    "stderr_bytes": 0
+  },
+  "later_finalize_receipt": {
+    "command": "sha256sum -c verification-finalize-SHA256SUMS",
+    "exit_status": 1,
+    "ok_entries": 365,
+    "failed_entries": 2,
+    "differences": [
+      {
+        "current_sha256": "1cfbdf61a663093af6bbdc7682089c38a266deba1c2ec88fab28685ea992deb5",
+        "path": "artifact-validation.json",
+        "receipt_sha256": "82b04e7b3f0ee5bc3616cca46887e6014f080ed46166a22b6097dd094cfc64ed"
+      },
+      {
+        "current_sha256": "beed4c948d94fe82264b5621af88e0a278831ccc420a8b7ba6690112494f00e7",
+        "path": "check-results.json",
+        "receipt_sha256": "7b6f56690856f3107c2497d6726a70bc69fdd30080955916c63891325b5575e2"
+      }
+    ],
+    "classification": "HISTORICAL_RECEIPT_NOT_CURRENT_MANIFEST_PASS"
+  },
+  "meaning": "custody boundary only; no mathematical verdict changed"
+}

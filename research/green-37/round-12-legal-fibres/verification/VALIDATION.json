@@ -1,0 +1,52 @@
+{
+  "byte_identical_replay_comparisons": 27,
+  "candidate_artifacts": 224,
+  "candidate_records": 13,
+  "canonical_sha256": "e1c00591fae8d2aaf70fa5e18289f9af69a0524d4a9b63a19c68dc8953223e9f",
+  "empty_verification_stderr_files": 25,
+  "errors": [],
+  "historical_finalize_receipt_differences": [
+    {
+      "current_sha256": "1cfbdf61a663093af6bbdc7682089c38a266deba1c2ec88fab28685ea992deb5",
+      "path": "artifact-validation.json",
+      "receipt_sha256": "82b04e7b3f0ee5bc3616cca46887e6014f080ed46166a22b6097dd094cfc64ed"
+    },
+    {
+      "current_sha256": "beed4c948d94fe82264b5621af88e0a278831ccc420a8b7ba6690112494f00e7",
+      "path": "check-results.json",
+      "receipt_sha256": "7b6f56690856f3107c2497d6726a70bc69fdd30080955916c63891325b5575e2"
+    }
+  ],
+  "historical_finalize_receipt_entries": 367,
+  "ignored_cache_files_excluded": [
+    "candidates/m5/.scratch/check_conditions2.py",
+    "candidates/m5/.scratch/explore.py",
+    "candidates/m5/.scratch/check_conditions.py",
+    "candidates/m5/.scratch/check_conditions3.py",
+    "candidates/m11/src/__pycache__/pencil_modification.cpython-312.pyc",
+    "candidates/m11/src/__pycache__/chain_core.cpython-312.pyc",
+    "candidates/m10/.scratch/explore_m12.py",
+    "candidates/m10/.scratch/explore.py",
+    "candidates/m10/.scratch/__pycache__/explore.cpython-312.pyc",
+    "candidates/m1/work/__pycache__/explore.cpython-312.pyc"
+  ],
+  "intentional_malformed_json_files": [
+    "candidates/m16/board-snapshots/0004-20261229T092816Z.malformed-first.json"
+  ],
+  "json_stream_files": 5,
+  "json_stream_values": 24,
+  "jsonl_records": 86,
+  "lead_only_execution_outputs": 3,
+  "normalized_path_review_comparisons": 1,
+  "original_manifest_entries": 491,
+  "original_manifest_files": 13,
+  "root_manifest_coverage": 660,
+  "root_manifest_entries": 660,
+  "scoped_acceptances": 14,
+  "standalone_json_files": 133,
+  "status": "PASS",
+  "timing_only_stderr_files": [
+    "candidates/m11/verification-e2.err",
+    "candidates/m11/verification-quick.err"
+  ]
+}

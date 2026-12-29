@@ -1,0 +1,567 @@
+{
+ "label": "round09 r=1 (v=1,u=2,c=2)",
+ "N": 216,
+ "walks": 46656,
+ "log2N": 7.754887502163468,
+ "P1_pencil_intersection": {
+  "outputs": 33696,
+  "bad_sets": 0,
+  "bad_mass": 0,
+  "bad_posterior": 0,
+  "bad_Sw": 0,
+  "H_B_given_W": 0.5555555555555556,
+  "H_U_given_W": 0.5555555555555556,
+  "H_B_given_W_eq_H_U_given_W": true
+ },
+ "P2_identity": {
+  "I_XD_given_Z": -2.0615e-55,
+  "H_D_given_Z_minus_H_D_given_U": -4.336e-56,
+  "H_D_plus_H_Z_given_V_minus_H_Z_minus_H_D_given_U": 4.14e-57,
+  "identity_holds": true,
+  "I_nonneg": true,
+  "nontrivial_r_ne_v": false,
+  "H_Z": 6.169925001442312,
+  "H_V": 6.169925001442312,
+  "I_B_Z_given_V": 4.745e-56,
+  "H_B_given_V": 1.584962500721156,
+  "I_B_Z_given_V_ge_I_XD_given_Z": true
+ },
+ "usage_closed_forms": true,
+ "base_normalized": {
+  "H_U_given_O": 0.07163940874713733,
+  "x_s": 0.20438239758848614,
+  "x_v": 0.7956176024115139,
+  "x_u": 1.0,
+  "x_r": 0.7956176024115139,
+  "Q": 1.7956176024115138,
+  "y": 1.7331081886403894,
+  "z_r": 1.1327429888413487,
+  "K": -3.1464028321742715e-57,
+  "I_UW": 0.1327429888413488,
+  "J": 0.1327429888413488
+ },
+ "independence_exact": [
+  true,
+  0.0
+ ],
+ "P3_modification": {
+  "del1": {
+   "tv": {
+    "k": 1,
+    "q": 0.012281378600823045,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.012281378600823045,
+    "tv_total_bound": 0.037302258967515135,
+    "total_ok": true,
+    "tv_cond_exact": 0.010233103162191172,
+    "tv_cond_bound": 0.02486817264501009,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.01054894194656231,
+   "delta": 0.037302258967515135,
+   "bound_bits": 1.2619299659233203
+  },
+  "add1": {
+   "k": 1,
+   "q_add": 0.004608294930875576,
+   "q_add_le_3k_over_Nprime": true,
+   "tv": 0.004608294930875576,
+   "tv_eq_q_add": true
+  },
+  "del10": {
+   "tv": {
+    "k": 10,
+    "q": 0.11934156378600823,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.11934156378600823,
+    "tv_total_bound": 0.40654205607476634,
+    "total_ok": true,
+    "tv_cond_exact": 0.06363986934035024,
+    "tv_cond_bound": 0.27102803738317754,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.06489840491932708,
+   "delta": 0.40654205607476634,
+   "bound_bits": 10.693926246908063
+  },
+  "del43": {
+   "tv": {
+    "k": 43,
+    "q": 0.44746656378600824,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.44746656378600824,
+    "tv_total_bound": 2.4295356685674387,
+    "total_ok": true,
+    "tv_cond_exact": 0.19541379628128555,
+    "tv_cond_bound": 1.6196904457116257,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.25453125766544094,
+   "delta": 1.0,
+   "bound_bits": 23.509775004326936
+  }
+ },
+ "P4_sat_stability_half_deletion": {
+  "P_s(B)": {
+   "old": 1.584962500721156,
+   "cond": 14.509775004326936,
+   "bound": 1.584962500721156,
+   "theta": 0.5,
+   "ok": true
+  },
+  "P_v(B)": {
+   "old": 6.169925001442312,
+   "cond": 14.509775004326936,
+   "bound": 6.169925001442312,
+   "theta": 0.5,
+   "ok": true
+  }
+ }
+}
+{
+ "label": "matched k=5 (v=4/5,u=3,r=1)",
+ "N": 20,
+ "walks": 144,
+ "log2N": 4.321928094887363,
+ "P1_pencil_intersection": {
+  "outputs": 144,
+  "bad_sets": 0,
+  "bad_mass": 0,
+  "bad_posterior": 0,
+  "bad_Sw": 0,
+  "H_B_given_W": 0.0,
+  "H_U_given_W": 0.0,
+  "H_B_given_W_eq_H_U_given_W": true
+ },
+ "P2_identity": {
+  "I_XD_given_Z": 1.5219280948873624,
+  "H_D_given_Z_minus_H_D_given_U": 1.5219280948873624,
+  "H_D_plus_H_Z_given_V_minus_H_Z_minus_H_D_given_U": 1.5219280948873624,
+  "identity_holds": true,
+  "I_nonneg": true,
+  "nontrivial_r_ne_v": true,
+  "H_Z": 2.0,
+  "H_V": 3.5219280948873624,
+  "I_B_Z_given_V": 2.8e-58,
+  "H_B_given_V": 0.8,
+  "I_B_Z_given_V_ge_I_XD_given_Z": false
+ },
+ "usage_closed_forms": true,
+ "base_normalized": {
+  "H_U_given_O": 0.0,
+  "x_s": 0.5372435736804817,
+  "x_v": 0.8148974294721927,
+  "x_u": 1.0,
+  "x_r": 0.46275642631951835,
+  "Q": 1.4627564263195183,
+  "y": 1.601583354215374,
+  "z_r": 1.1851025705278073,
+  "K": -1.4576827429064828e-58,
+  "I_UW": 0.5372435736804817,
+  "J": 0.5372435736804817
+ },
+ "independence_exact": [
+  true,
+  0.0
+ ],
+ "P3_modification": {
+  "del1": {
+   "tv": {
+    "k": 1,
+    "q": 0.1125,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.1125,
+    "tv_total_bound": 0.38028169014084506,
+    "total_ok": true,
+    "tv_cond_exact": 0.1111934766493699,
+    "tv_cond_bound": 0.2535211267605634,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.0,
+   "delta": 0.38028169014084506,
+   "bound_bits": 7.48527183854469
+  },
+  "add1": {
+   "k": 1,
+   "q_add": 0.047619047619047616,
+   "q_add_le_3k_over_Nprime": true,
+   "tv": 0.047619047619047616,
+   "tv_eq_q_add": true
+  },
+  "del4": {
+   "tv": {
+    "k": 4,
+    "q": 0.38125,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.38125,
+    "tv_total_bound": 1.8484848484848484,
+    "total_ok": true,
+    "tv_cond_exact": 0.2563131313131313,
+    "tv_cond_bound": 1.2323232323232323,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.0,
+   "delta": 1.0,
+   "bound_bits": 16.643856189774723
+  }
+ },
+ "P4_sat_stability_half_deletion": {
+  "P_s(B)": {
+   "old": 2.321928094887362,
+   "cond": 6.221928094887362,
+   "bound": 2.321928094887362,
+   "theta": 0.5,
+   "ok": true
+  },
+  "P_v(B)": {
+   "old": 3.5219280948873624,
+   "cond": 6.221928094887362,
+   "bound": 3.4588936890535686,
+   "theta": 0.5,
+   "ok": true
+  }
+ }
+}
+{
+ "label": "varying degrees (v=1,u=2,c=3,r=3)",
+ "N": 11,
+ "walks": 95,
+ "log2N": 3.4594316186372973,
+ "P1_pencil_intersection": {
+  "outputs": 95,
+  "bad_sets": 0,
+  "bad_mass": 0,
+  "bad_posterior": 0,
+  "bad_Sw": 0,
+  "H_B_given_W": 0.0,
+  "H_U_given_W": 0.0,
+  "H_B_given_W_eq_H_U_given_W": true
+ },
+ "P2_identity": {
+  "I_XD_given_Z": 0.0,
+  "H_D_given_Z_minus_H_D_given_U": -2.7e-58,
+  "H_D_plus_H_Z_given_V_minus_H_Z_minus_H_D_given_U": -2e-59,
+  "identity_holds": true,
+  "I_nonneg": true,
+  "nontrivial_r_ne_v": true,
+  "H_Z": 3.4594316186372973,
+  "H_V": 2.4130884364257574,
+  "I_B_Z_given_V": 1.0463431822115397,
+  "H_B_given_V": 1.0463431822115397,
+  "I_B_Z_given_V_ge_I_XD_given_Z": true
+ },
+ "usage_closed_forms": true,
+ "base_normalized": {
+  "H_U_given_O": 0.0,
+  "x_s": 0.4450108938814404,
+  "x_v": 0.6975389897651152,
+  "x_u": 1.0,
+  "x_r": 1.0,
+  "Q": 1.5549891061185597,
+  "y": 1.7465958452396237,
+  "z_r": 1.3024610102348848,
+  "K": 0.4450108938814404,
+  "I_UW": 0.4450108938814404,
+  "J": -7.804750310582972e-59
+ },
+ "independence_exact": [
+  false,
+  0.02203856749311295
+ ],
+ "P3_modification": {
+  "del1": {
+   "tv": {
+    "k": 1,
+    "q": 0.22424242424242424,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.22424242424242424,
+    "tv_total_bound": 0.8671875,
+    "total_ok": true,
+    "tv_cond_exact": 0.1375,
+    "tv_cond_bound": 0.578125,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.0,
+   "delta": 0.8671875,
+   "bound_bits": 12.333279378165976
+  },
+  "add1": {
+   "k": 1,
+   "q_add": 0.08333333333333333,
+   "q_add_le_3k_over_Nprime": true,
+   "tv": 0.08333333333333333,
+   "tv_eq_q_add": true
+  },
+  "del2": {
+   "tv": {
+    "k": 2,
+    "q": 0.37575757575757573,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.37575757575757573,
+    "tv_total_bound": 1.8058252427184467,
+    "total_ok": true,
+    "tv_cond_exact": 0.18122977346278318,
+    "tv_cond_bound": 1.203883495145631,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.0,
+   "delta": 1.0,
+   "bound_bits": 14.918863237274595
+  },
+  "add2": {
+   "k": 2,
+   "q_add": 0.15384615384615385,
+   "q_add_le_3k_over_Nprime": true,
+   "tv": 0.15384615384615385,
+   "tv_eq_q_add": true
+  }
+ },
+ "P4_sat_stability_half_deletion": {
+  "P_s(B)": {
+   "old": 1.539484756931502,
+   "cond": 5.479050496821203,
+   "bound": 1.50158663710679,
+   "theta": 0.5454545454545454,
+   "ok": true
+  },
+  "P_v(B)": {
+   "old": 2.4130884364257574,
+   "cond": 5.479050496821203,
+   "bound": 2.2698600495129253,
+   "theta": 0.5454545454545454,
+   "ok": true
+  }
+ }
+}
+{
+ "label": "single pencil",
+ "N": 9,
+ "walks": 81,
+ "log2N": 3.169925001442312,
+ "P1_pencil_intersection": {
+  "outputs": 81,
+  "bad_sets": 0,
+  "bad_mass": 0,
+  "bad_posterior": 0,
+  "bad_Sw": 0,
+  "H_B_given_W": 0.0,
+  "H_U_given_W": 0.0,
+  "H_B_given_W_eq_H_U_given_W": true
+ },
+ "P2_identity": {
+  "I_XD_given_Z": 0.0,
+  "H_D_given_Z_minus_H_D_given_U": 3.8e-58,
+  "H_D_plus_H_Z_given_V_minus_H_Z_minus_H_D_given_U": 3.8e-58,
+  "identity_holds": true,
+  "I_nonneg": true,
+  "nontrivial_r_ne_v": false,
+  "H_Z": 3.169925001442312,
+  "H_V": 3.169925001442312,
+  "I_B_Z_given_V": 0.0,
+  "H_B_given_V": 0.0,
+  "I_B_Z_given_V_ge_I_XD_given_Z": true
+ },
+ "usage_closed_forms": true,
+ "base_normalized": {
+  "H_U_given_O": 0.0,
+  "x_s": 0.0,
+  "x_v": 1.0,
+  "x_u": 1.0,
+  "x_r": 1.0,
+  "Q": 2.0,
+  "y": 1.7195867761904633,
+  "z_r": 1.0,
+  "K": -1.1987665317857692e-58,
+  "I_UW": 0.0,
+  "J": 1.1987665317857692e-58
+ },
+ "independence_exact": [
+  true,
+  0.0
+ ],
+ "P3_modification": {
+  "del1": {
+   "tv": {
+    "k": 1,
+    "q": 0.20987654320987653,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.20987654320987653,
+    "tv_total_bound": 0.796875,
+    "total_ok": true,
+    "tv_cond_exact": 0.0,
+    "tv_cond_bound": 0.53125,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.0,
+   "delta": 0.796875,
+   "bound_bits": 11.289586446786796
+  },
+  "add1": {
+   "k": 1,
+   "q_add": 0.1,
+   "q_add_le_3k_over_Nprime": true,
+   "tv": 0.1,
+   "tv_eq_q_add": true
+  }
+ },
+ "P4_sat_stability_half_deletion": {
+  "P_s(B)": {
+   "old": 0.0,
+   "cond": 5.491853096329675,
+   "bound": 0.0,
+   "theta": 0.5555555555555556,
+   "ok": true
+  },
+  "P_v(B)": {
+   "old": 3.169925001442312,
+   "cond": 5.491853096329675,
+   "bound": 3.169925001442312,
+   "theta": 0.5555555555555556,
+   "ok": true
+  }
+ }
+}
+{
+ "label": "m2 nonlinear p=3 (finite-field control, v=1,u=1,c=1,r=2)",
+ "N": 243,
+ "walks": 19683,
+ "log2N": 7.924812503605781,
+ "P1_pencil_intersection": {
+  "outputs": 6561,
+  "bad_sets": 0,
+  "bad_mass": 0,
+  "bad_posterior": 0,
+  "bad_Sw": 0,
+  "H_B_given_W": 4.754887502163468,
+  "H_U_given_W": 4.754887502163468,
+  "H_B_given_W_eq_H_U_given_W": true
+ },
+ "P2_identity": {
+  "I_XD_given_Z": 1.584962500721156,
+  "H_D_given_Z_minus_H_D_given_U": 1.584962500721156,
+  "H_D_plus_H_Z_given_V_minus_H_Z_minus_H_D_given_U": 1.584962500721156,
+  "identity_holds": true,
+  "I_nonneg": true,
+  "nontrivial_r_ne_v": true,
+  "H_Z": 6.339850002884624,
+  "H_V": 4.754887502163468,
+  "I_B_Z_given_V": 3.169925001442312,
+  "H_B_given_V": 3.169925001442312,
+  "I_B_Z_given_V_ge_I_XD_given_Z": true
+ },
+ "usage_closed_forms": true,
+ "base_normalized": {
+  "H_U_given_O": 0.2,
+  "x_s": 0.6,
+  "x_v": 0.6,
+  "x_u": 0.6,
+  "x_r": 0.8,
+  "Q": 1.1777777777777778,
+  "y": 0.9978231859517372,
+  "z_r": 0.8,
+  "K": -3.306071908714437e-57,
+  "I_UW": 1.0486052504357623e-57,
+  "J": 4.3546771591501994e-57
+ },
+ "independence_exact": [
+  true,
+  0.0
+ ],
+ "P3_modification": {
+  "del1": {
+   "tv": {
+    "k": 1,
+    "q": 0.011431184270690443,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.011431184270690443,
+    "tv_total_bound": 0.03469010175763182,
+    "total_ok": true,
+    "tv_cond_exact": 0.013822524292627732,
+    "tv_cond_bound": 0.02312673450508788,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.013847497530910644,
+   "delta": 0.03469010175763182,
+   "bound_bits": 1.1927512645485483
+  },
+  "del12": {
+   "tv": {
+    "k": 12,
+    "q": 0.13300817964741146,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.13300817964741146,
+    "tv_total_bound": 0.46024025783767947,
+    "total_ok": true,
+    "tv_cond_exact": 0.0743244254524653,
+    "tv_cond_bound": 0.306826838558453,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.15274371170080686,
+   "delta": 0.46024025783767947,
+   "bound_bits": 12.046944744918587
+  },
+  "del48": {
+   "tv": {
+    "k": 48,
+    "q": 0.45882233399380173,
+    "q_le_3k_over_N": true,
+    "tv_exact_total": 0.45882233399380173,
+    "tv_total_bound": 2.543466015771686,
+    "total_ok": true,
+    "tv_cond_exact": 0.167772032698807,
+    "tv_cond_bound": 1.6956440105144575,
+    "cond_ok": true
+   },
+   "entropy_change_ok": true,
+   "d_H_U_given_O": 0.6143392308451849,
+   "delta": 1.0,
+   "bound_bits": 23.84962500721156
+  }
+ },
+ "P4_sat_stability_half_deletion": {
+  "P_s(B)": {
+   "old": 4.754887502163468,
+   "cond": 13.270587340447511,
+   "bound": 4.754887502163468,
+   "theta": 0.5020576131687243,
+   "ok": true
+  },
+  "P_v(B)": {
+   "old": 4.754887502163468,
+   "cond": 13.270587340447511,
+   "bound": 4.754887502163468,
+   "theta": 0.5020576131687243,
+   "ok": true
+  }
+ }
+}
+{
+ "label": "E1_matched_independence_controls",
+ "N": 24,
+ "indep_original": true,
+ "matched_deletion": {
+  "deleted": 6,
+  "N_prime": 18,
+  "indep_preserved": true
+ },
+ "unmatched_deletion": {
+  "deleted": 2,
+  "N_prime": 22,
+  "indep_preserved": false
+ },
+ "whole_pencil_deletion": {
+  "deleted": 4,
+  "indep_preserved": true,
+  "N_prime": 18
+ }
+}

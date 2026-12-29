@@ -1,0 +1,18 @@
+[
+  {
+    "attempt": 1,
+    "command": "python3 scripts/check_staged_paths.py",
+    "status": "HARNESS_ERROR",
+    "error": "ValueError: not enough values to unpack (expected 2, got 1)",
+    "cause": "git diff --cached --name-status -z separates status and path with NUL bytes",
+    "repair": "parse alternating NUL-separated status/path fields; no staged path was changed by the failed checker"
+  },
+  {
+    "attempt": 2,
+    "command": "python3 scripts/check_staged_paths.py",
+    "status": "PRESERVED_SOURCE_WARNING",
+    "staged_file_count": 67,
+    "error": "git diff --cached --check: candidates/m11/src/chain_core.py:397: new blank line at EOF",
+    "resolution": "retain byte-identical member source (SHA-256 981354c0807464df468f4357f82f6cf7b2eab1ef0d32a9c931c8d59edc3450bc); allow only this exact warning in the staged guard"
+  }
+]

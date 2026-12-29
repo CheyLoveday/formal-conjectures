@@ -45,7 +45,7 @@
       "custody_only": true,
       "finish": false,
       "scope": "deterministic custody/replay only; no other-member mathematical review or admission",
-      "reason": "Submitted 362-entry manifest cc8bff80...4cc4 verified. In-place replay passed 8 source gates, Round-11 413/413, 7 roster records, 70 command records, 362 UTF-8/86 JSON/84 JSONL and 14 hostile tests. Direct finalize also exited 0, adding snapshot-history/0003; current count 367/89 JSON with manifest e279b8e1...5133. Original and new receipts are separate.",
+      "reason": "Submitted 362-entry manifest cc8bff80...4cc4 verified. In-place replay passed 8 source gates, Round-11 413/413, 7 roster records, 70 command records, 362 UTF-8/86 JSON/84 JSONL and 14 hostile tests. Direct finalize also exited 0, adding snapshot-history/0003; current count 367/89 JSON with manifest e279b8e1...5133. Original and new receipts are separate. Closeout recheck: original 362/362 still passes; the later 367-entry receipt has exactly two current-byte differences (artifact-validation.json and check-results.json), preserved as a historical receipt rather than a clean current-manifest PASS.",
       "remaining_obligation": "mathematical lanes and lead-led verdicts continue; monitor acceptance grants no mathematical approval"
     },
     {
@@ -150,6 +150,18 @@
       "scope": "exact Y-fibre slope partition, corrected spread decomposition and adverse limit-object reconstruction; no positive slack",
       "reason": "Lead checked the exact slope identity and corrected necessary condition. The revised spread correction is log|R|-log2-Pr(n_y,J<|R|)log(1+|R|) on the left, giving only o(log M) on admissible ranges. checks.py replay passed with empty stderr and all six manifest entries verified; only one terminal newline differs. No cap or adverse sequence is accepted.",
       "remaining_obligation": "prove the per-slope Y-fibre loss bound uniformly at every available slope, or construct a full-premise adverse sequence"
+    },
+    {
+      "member": "m11",
+      "direction": "d15",
+      "swarm": "smy8hzmhr",
+      "source_root": ".ultramath/smy8hzmhr/m11",
+      "accepted": true,
+      "finish": true,
+      "erratum": "../issues/06-m11-modification/README.md",
+      "scope": "exact pencil-intersection, modification/TV, regular-restriction stability, finite restricted-fibre/usage identities and corrected Proposition 6; excludes stale P2 header, rigid-profile incidence asymptotics and Obligation V as a theorem",
+      "reason": "Lead checked the accepted derivations and corrected Theorem 3(ii) by direct conditioning on the full survival event. Original 16/16 manifest passed; all and all-e2 replays were byte-identical (59.35s and 229.93s). Corrected whole-pencil deletion gives N_prime=20 and exact independence. Direct usage controls passed. A same-cardinality fibre reweighted from (1/2,1/2) to (71/143,72/143) exposes the omitted case, so forced shrinkage/Theta(N) deletion is not accepted.",
+      "remaining_obligation": "prove a variational alternative including posterior reweighting and justified incidence asymptotics, or return to the central-window legal-middle count; no cap or adverse sequence"
     }
   ],
   "green_37": "OPEN",
